@@ -15,7 +15,7 @@ living-swarm {display:block;min-width:0;width:100%;color-scheme:dark;}
 .sw-observation {padding:0 23px 12px;display:flex;flex-direction:column;gap:3px;}
 .sw-timestamp {color:#b3cec2;font-size:10px;}
 .sw-title {font:500 clamp(17px,1.35vw,22px)/1.3 system-ui,sans-serif;letter-spacing:-.035em;color:#f2f6ef;}
-.sw-controls {margin:0 23px;display:flex;align-items:center;justify-content:space-between;gap:4px;border-top:1px solid #3a5151;padding:4px 0;}
+.sw-metric{display:flex;align-items:center;gap:12px;margin-top:5px}.sw-metric-value{font:400 38px/1 Georgia,serif;color:#b9e4bd;font-variant-numeric:tabular-nums}.sw-metric-value[data-state="1"]{color:#f4ca92}.sw-metric-value[data-state="2"]{color:#b7d7ed}.sw-metric>span{font-size:11px;line-height:1.4;color:#d2e1d8}.sw-explain{font-size:11px;color:#b9cfc4;margin-top:3px}.sw-head .sw-sample{text-align:right;letter-spacing:.035em}.sw-controls {margin:0 23px;display:flex;align-items:center;justify-content:space-between;gap:4px;border-top:1px solid #3a5151;padding:4px 0;}
 .sw-instrument button,.sw-inspect select {font:inherit;box-shadow:none;min-height:44px;margin:0;cursor:pointer;border-radius:4px;letter-spacing:normal;text-transform:none;}
 .sw-scenes {display:flex;gap:2px;flex-wrap:wrap;}
 .sw-instrument .sw-scenes button,.sw-instrument .sw-pause {border:0;background:transparent;color:#c0d1c9;padding:0 8px;font-size:12px;}
