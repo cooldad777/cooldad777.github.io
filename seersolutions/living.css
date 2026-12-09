@@ -48,3 +48,6 @@ html{scroll-behavior:auto;scroll-padding-top:20px}
 .home .steps{grid-template-columns:1fr}.home .steps li{border:0;border-left:1px solid #99aa9b;padding:0 0 20px 20px}.home .steps li:last-child{border:0}.steps li:before{left:-5px;top:6px}.home .compare{grid-template-columns:1fr;gap:15px}.home .more{grid-template-columns:1fr;gap:0}}
 @media(max-width:360px){.home .wrap{width:calc(100% - 28px)}.home .actions{gap:10px}.home .hero .btn,.text-link{font-size:13px}.home .hero .btn{padding:12px 14px}}
 @media(prefers-reduced-motion:reduce){.draw path{animation:none}}
+
+/* Less is more: optional detail, clear editorial hierarchy. */
+.home .section,.home .value-lab{padding-block:clamp(38px,4.8vw,70px)}.home .tile .service-mark{margin:0 0 8px;font-size:11px;letter-spacing:.12em}.home #approach .split{align-items:start}.home #approach #engagement,.home #approach #demo{margin:.25rem 0}.home .value-disclosure{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:4px 0}.home .value-disclosure>summary{min-height:48px;cursor:pointer;display:list-item;font-weight:650;color:var(--ink);padding:12px 0}.home .value-disclosure[open]>.calc{margin-top:22px}.home .value-disclosure[open]{padding-bottom:16px}
