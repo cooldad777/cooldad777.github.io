@@ -1,0 +1,20 @@
+#value{padding-block:clamp(3.5rem,7vw,7rem);background:#eeefed;color:#1b304a}
+#value h2{max-width:20ch;font:normal clamp(2.4rem,5vw,4.8rem)/1.05 Georgia,serif;letter-spacing:-.055em;margin:0}
+#value .section-head{display:block;margin-bottom:2rem;max-width:62ch}
+#value .calc{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,7vw,6rem);align-items:start;border:0;border-top:1px solid #bcc6d1;border-radius:0;padding:2rem 0 0;background:transparent}
+#value .field{padding:0;margin:0 0 .55rem;background:none;border:0}
+#value .field label{display:flex;justify-content:space-between;align-items:baseline;gap:12px;color:#1b304a;font-size:.96rem;font-weight:550}
+#value .field output{font:600 1rem/1.5 ui-monospace,monospace;color:#315d84}
+#value .field input{display:block;width:100%;height:32px;margin:0;accent-color:#315d84;cursor:pointer}
+#value .result{background:#1c334f;color:#f7f7f3;padding:clamp(1.25rem,3.6vw,3rem);border-radius:8px;min-width:0}
+#value .result .eyebrow,#value .result .note,#value .result .breakdown span{color:#d1dce8}
+#value .result .total{font:normal clamp(2.1rem,5vw,4.7rem)/1.05 Georgia,serif;color:#f7f7f3;letter-spacing:-.05em;font-variant-numeric:tabular-nums}
+#value .bar{display:flex;height:6px;overflow:hidden;background:#637e9b;margin:1.3rem 0}
+#value #capacity-bar{display:block;width:96%;background:#a9c4df}
+#value #savings-bar{display:block;width:4%;background:#e9c681}
+#value .breakdown{display:grid;gap:.9rem;grid-template-columns:1fr}
+#value .breakdown>div{display:grid;grid-template-columns:1fr auto;gap:0 8px;align-items:baseline;padding:.6rem 0;border-bottom:1px solid #5d7a98}
+#value .breakdown strong{font-size:1.2rem;color:#f5f5f0}#value .result .note{font-size:.83rem;line-height:1.6}
+#value .value-notes{border-block:1px solid #b5c1cc;margin-top:1.5rem;padding:0}#value .value-notes summary{padding:12px 0;min-height:44px;cursor:pointer;font-weight:600}#value .value-notes p{max-width:72ch}
+#value .value-announcement{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:700px){#value .calc{grid-template-columns:minmax(0,1fr);gap:1rem}#value .result .total{font-size:clamp(2.7rem,11vw,4.1rem)}}
