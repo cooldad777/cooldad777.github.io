@@ -9,7 +9,7 @@ document.addEventListener('keydown', event => {
   }
 });
 const diagram = document.querySelector('.converge-art');
-if ('IntersectionObserver' in window) {
+if (diagram && 'IntersectionObserver' in window) {
   const reveal = new IntersectionObserver(entries => {
     if (entries[0].isIntersecting) {
       diagram.classList.add('draw');
