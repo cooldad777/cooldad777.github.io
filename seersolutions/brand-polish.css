@@ -7,3 +7,23 @@
 
 /* Demo uses existing styles: align only its page-level colors and neutral panels. */
 .ss-demo{--ink:#172b43;--muted:#4c5d70;--paper:#f8f6ef;--line:#d3d8de;--mint:#e0e8f0;padding-top:0}.ss-demo .demo-section{background:#eeefed}.ss-demo .demo-shell{border-color:#c6cfd9;box-shadow:0 20px 60px #182d4512}.ss-demo .demo-top{background:#263a51;color:#f1f5f9}.ss-demo .demo-label{color:#c5d4e4}.ss-demo .demo-sidebar,.ss-demo .decision-card,.ss-demo #review-summary{background:#f0f2f4}.ss-demo .field-label,.ss-demo .chart-note,.ss-demo .demo-footnote,.ss-demo .scenario-buttons button span{color:#52677e}.ss-demo .scenario-buttons button[aria-pressed=true],.ss-demo .demo-sidebar select{border-color:#aebdcb}.ss-demo .bar-track{background:#e2e8ee}.ss-demo .bar-track i{background:#8aa6c2}.ss-demo .bar-row.largest .bar-track i{background:#294e73}.ss-demo #detail{background:#f7f8f9}.ss-demo .fault-toggle input{accent-color:#315d84}.ss-demo .ss-intro h1 em{color:#305577}
+
+/* Prospect-first homepage: a focused introduction, then services and a contextualized example. */
+.home .hero{padding-block:clamp(45px,6vw,86px)}
+.home .hero-grid{display:block}
+.home .hero-copy{max-width:920px;margin-inline:auto;text-align:center;padding:0}
+.home .hero-copy .eyebrow{justify-content:center}
+.home .hero h1{font-size:clamp(52px,6.2vw,90px);max-width:900px;margin-inline:auto}
+.home .hero .promise{max-width:none;margin-inline:auto}
+.home .hero .intro{max-width:65ch;margin-inline:auto}
+.home .hero .actions{justify-content:center;align-items:center}
+.home .hero .byline{margin-top:22px}
+.home .signal-showcase{border-top:1px solid var(--line);background:var(--paper)}
+.home .signal-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,76px);align-items:center}
+.home .signal-copy{max-width:42ch}
+.home .signal-copy h2{margin:12px 0 22px}
+.home .signal-copy p:not(.eyebrow){color:var(--muted)}
+.home .signal-copy .note{font-size:13px;max-width:40ch}
+.home .signal-grid #instrument{width:100%;max-width:780px;margin:0;scroll-margin-top:24px}
+@media(max-width:1050px){.home .signal-grid{grid-template-columns:1fr;gap:28px}.home .signal-copy{max-width:64ch}.home .signal-grid #instrument{margin-inline:auto}.home .hero h1{font-size:clamp(48px,7.4vw,76px)}}
+@media(max-width:730px){.home .hero{padding-block:35px 44px}.home .hero-copy{text-align:left}.home .hero-copy .eyebrow,.home .hero .actions{justify-content:flex-start}.home .hero h1{font-size:clamp(44px,10.6vw,68px)}.home .hero .promise,.home .hero .intro{margin-inline:0}.home .signal-copy h2{margin-bottom:15px}.home .signal-grid{gap:20px}}
