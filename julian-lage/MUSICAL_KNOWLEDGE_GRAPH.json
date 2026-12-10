@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "created_on": "2026-12-09",
-  "ledger_blob_sha": "8432e84d99cd35807eb879039c75a422255f6635",
+  "ledger_blob_sha": "bd9a710f0b48193c497f3676b61d30f977fb7729",
   "design_status": "research architecture only; not deployed",
   "attribution": "Atlas editorial learning architecture, not an official Julian Lage method",
   "domains": [
@@ -1788,7 +1788,8 @@
       "relationship": "Alexander Technique teacher account",
       "receipt_id": "claim-thompson_qual",
       "technique_id": "tech-notice",
-      "evidence_status": "prior_text_receipt"
+      "evidence_status": "prior_text_receipt",
+      "pass7_review": "supported"
     },
     {
       "id": "lineage-8",
@@ -1914,7 +1915,8 @@
       "relationship": "admired influence, never met",
       "receipt_id": "pass3-mr2024-jeffbeck",
       "technique_id": "tech-space",
-      "evidence_status": "specific_text_claim_reviewed"
+      "evidence_status": "specific_text_claim_reviewed",
+      "pass7_review": "supported"
     },
     {
       "id": "lineage-22",
@@ -1923,7 +1925,8 @@
       "relationship": "peer collaborator",
       "receipt_id": "pass3-oregon2017-duo-research",
       "technique_id": "tech-arrange",
-      "evidence_status": "specific_text_claim_reviewed"
+      "evidence_status": "specific_text_claim_reviewed",
+      "pass7_review": "supported"
     },
     {
       "id": "lineage-23",
@@ -1932,7 +1935,8 @@
       "relationship": "producer collaborator",
       "receipt_id": "pass3-mr2024-orchestration",
       "technique_id": "tech-arrange",
-      "evidence_status": "specific_text_claim_reviewed"
+      "evidence_status": "specific_text_claim_reviewed",
+      "pass7_review": "supported"
     },
     {
       "id": "lineage-24",
@@ -1941,7 +1945,8 @@
       "relationship": "listening reference",
       "receipt_id": "pass3-mr2024-sound-forward",
       "technique_id": "tech-instrument",
-      "evidence_status": "specific_text_claim_reviewed"
+      "evidence_status": "specific_text_claim_reviewed",
+      "pass7_review": "supported"
     }
   ],
   "source_families": [
@@ -2111,7 +2116,8 @@
       "claim_ids": [
         "deep-watch_rig-signal-connection"
       ],
-      "supports_claim_ids": []
+      "supports_claim_ids": [],
+      "dependency_note": "2023 rig testimony distinct; speech quotation is reused from read_transmitting (2021), not independent speech evidence."
     },
     {
       "entry_id": "read_worldsfair_return",
@@ -2122,7 +2128,8 @@
       "claim_ids": [
         "claim-read_worldsfair_return"
       ],
-      "supports_claim_ids": []
+      "supports_claim_ids": [],
+      "dependency_note": "Quoted songbook foreword is dependent on that publication; 2026 interview itself is a separate event."
     },
     {
       "entry_id": "read_eldridge",
@@ -2428,7 +2435,9 @@
       "claim_ids": [
         "claim-thompson_qual"
       ],
-      "supports_claim_ids": []
+      "supports_claim_ids": [],
+      "dependency_note": "Teacher-authored introductory qualification report is distinct; the reproduced article body belongs to learn_diving and is not an independent source event.",
+      "related_family_id": "learn_diving"
     },
     {
       "entry_id": "knkx_true",
@@ -3335,7 +3344,12 @@
         "tech-sing"
       ],
       "legacy_exercise": "Speak a sentence, then echo its pacing on one note.",
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "2021 interview, The Art of Emulating Speech, lines 103–109"
+      }
     },
     {
       "receipt_id": "claim-read_twang",
@@ -3349,7 +3363,12 @@
         "tech-sing"
       ],
       "legacy_exercise": "Sing and tap a familiar rhythm before playing.",
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "2016 interview lines 103–112, 147–155"
+      }
     },
     {
       "receipt_id": "claim-read_limitations",
@@ -3375,7 +3394,12 @@
       ],
       "technique_anchor_ids": [],
       "legacy_exercise": "Listen to the decay and spaces in a solo guitar recording.",
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "October 2026 Fretboard Journal lines 25–36"
+      }
     },
     {
       "receipt_id": "claim-read_davids",
@@ -3518,7 +3542,12 @@
       ],
       "technique_anchor_ids": [],
       "legacy_exercise": null,
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "Thompson archive introduction lines 20–23"
+      }
     },
     {
       "receipt_id": "claim-knkx_true",
@@ -3598,7 +3627,12 @@
       ],
       "technique_anchor_ids": [],
       "legacy_exercise": "Try a phrase with sparse and dense versions; choose by musical purpose.",
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "Guitar World June 16 2026 lines 210–218"
+      }
     },
     {
       "receipt_id": "deep-gw_dimeola-practice-change",
@@ -3694,7 +3728,12 @@
       ],
       "technique_anchor_ids": [],
       "legacy_exercise": "Play one unaccompanied melody without adding chords.",
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "partial",
+        "date": "2026-12-10",
+        "locator": "Guitar Player April 3 2024 lines 195–200"
+      }
     },
     {
       "receipt_id": "deep-relix_2018-old-habits",
@@ -3705,7 +3744,12 @@
       ],
       "technique_anchor_ids": [],
       "legacy_exercise": "Observe one habitual gesture without forcing a correction.",
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "Relix April 12 2018 lines 55–57"
+      }
     },
     {
       "receipt_id": "deep-aaj_2009-receive-influences",
@@ -3719,7 +3763,12 @@
         "tech-voice"
       ],
       "legacy_exercise": "Listen across two traditions and note one shared musical quality.",
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "All About Jazz March 23 2009 lines 59–65"
+      }
     },
     {
       "receipt_id": "deep-oregon_2015-technical-context",
@@ -3731,7 +3780,12 @@
       ],
       "technique_anchor_ids": [],
       "legacy_exercise": "Read an easy original line twice at different comfortable dynamics.",
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "Oregon Music News Feb 24 2015 lines 125–128"
+      }
     },
     {
       "receipt_id": "deep-oregon_2015-repeat-arrangement",
@@ -3745,7 +3799,12 @@
         "tech-variation"
       ],
       "legacy_exercise": "Repeat the same original phrase while keeping articulation and rhythm consistent.",
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "Oregon Music News lines 128–131"
+      }
     },
     {
       "receipt_id": "deep-read_eldridge-tone-hearing",
@@ -3769,7 +3828,12 @@
       ],
       "technique_anchor_ids": [],
       "legacy_exercise": "In a duo, compare matching and contrasting registers.",
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "2013 Fretboard Journal lines 38–43"
+      }
     },
     {
       "receipt_id": "deep-read_kqed_nels-trust",
@@ -3795,7 +3859,8 @@
       ],
       "technique_anchor_ids": [],
       "legacy_exercise": "Listen to a recording and track when the guitar’s role changes.",
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_reconciliation": "Eric Harland's ensemble specifically, not automatically the Nels Cline duo."
     },
     {
       "receipt_id": "deep-read_grammy_speak-instrument-role",
@@ -3807,7 +3872,12 @@
       ],
       "technique_anchor_ids": [],
       "legacy_exercise": "Compare the same original phrase in two comfortable registers and consider accompaniment.",
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "GRAMMY interview March 8 2024 lines 78–98"
+      }
     },
     {
       "receipt_id": "deep-read_grammy_speak-omission-song",
@@ -3819,7 +3889,12 @@
       ],
       "technique_anchor_ids": [],
       "legacy_exercise": "Give a partner a melody without dictating their part.",
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "GRAMMY lines 101–112"
+      }
     },
     {
       "receipt_id": "deep-read_age30-quarter-note",
@@ -3832,7 +3907,12 @@
         "tech-pulse"
       ],
       "legacy_exercise": "Improvise an original quarter-note line over a simple pulse.",
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "Acoustic Guitar Feb 24 2018 lines 145–147"
+      }
     },
     {
       "receipt_id": "deep-read_age30-responsive-guitar",
@@ -3856,7 +3936,12 @@
       ],
       "technique_anchor_ids": [],
       "legacy_exercise": "On a licensed recording, focus on the accompaniment instead of the lead.",
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "DownBeat March 7 2023 lines 16–20"
+      }
     },
     {
       "receipt_id": "deep-read_blindfold-register-rule",
@@ -3868,7 +3953,12 @@
       ],
       "technique_anchor_ids": [],
       "legacy_exercise": "Explore a low phrase while a partner accompanies, with attention to space.",
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "DownBeat lines 30–35"
+      }
     },
     {
       "receipt_id": "deep-read_blindfold-orchestration",
@@ -3880,7 +3970,12 @@
       ],
       "technique_anchor_ids": [],
       "legacy_exercise": "Record a short original part and add a second part that supports rather than competes.",
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "DownBeat lines 38–54"
+      }
     },
     {
       "receipt_id": "deep-read_davis_dialogue-judgment",
@@ -3894,7 +3989,12 @@
         "tech-respond"
       ],
       "legacy_exercise": "Continue after an unexpected sound and notice what the response contributes.",
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "Jazz Speaks lines 9–11"
+      }
     },
     {
       "receipt_id": "deep-read_davis_dialogue-recording",
@@ -3906,7 +4006,12 @@
       ],
       "technique_anchor_ids": [],
       "legacy_exercise": "Listen back with a collaborator and identify one joint decision.",
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "Jazz Speaks lines 24–32"
+      }
     },
     {
       "receipt_id": "deep-read_davis_dialogue-identity",
@@ -3917,7 +4022,12 @@
       ],
       "technique_anchor_ids": [],
       "legacy_exercise": "Compare his 2009 and 2019 self-descriptions without assuming a contradiction must be resolved.",
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "Jazz Speaks lines 53–55"
+      }
     },
     {
       "receipt_id": "deep-read_ama-listen",
@@ -4005,7 +4115,12 @@
       ],
       "technique_anchor_ids": [],
       "legacy_exercise": "Write down one thing that remains interesting even when progress feels slow.",
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "Official AMA author reply lines 1161–1168"
+      }
     },
     {
       "receipt_id": "deep-read_ama-blues-to-jazz",
@@ -4017,7 +4132,12 @@
       ],
       "technique_anchor_ids": [],
       "legacy_exercise": "Choose a recording you love and play one simple response.",
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "Official AMA author reply lines 1177–1185"
+      }
     },
     {
       "receipt_id": "deep-read_ama-thumb-and-polyphony",
@@ -4029,7 +4149,12 @@
       ],
       "technique_anchor_ids": [],
       "legacy_exercise": "Try two easy independent voices without forcing the hand.",
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "Official AMA author reply lines 1194–1204"
+      }
     },
     {
       "receipt_id": "deep-freshair_2016-grip-belief",
@@ -4560,7 +4685,12 @@
       ],
       "technique_anchor_ids": [],
       "legacy_exercise": "Listen for how a soloist changes in response to another player.",
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "JazzTimes Django section lines 47–53"
+      }
     },
     {
       "receipt_id": "deep-read_before_after-frisell-integration",
@@ -4572,7 +4702,12 @@
       ],
       "technique_anchor_ids": [],
       "legacy_exercise": "Compare ensemble balance at two comfortable playing levels.",
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "JazzTimes Frisell/Hersch section lines 54–58"
+      }
     },
     {
       "receipt_id": "deep-read_before_after-hall-counterpoint",
@@ -4586,7 +4721,12 @@
         "tech-inner-voice"
       ],
       "legacy_exercise": "Accompany an original melody with fewer notes and assess whether the arrangement remains complete.",
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "partial",
+        "date": "2026-12-10",
+        "locator": "JazzTimes Rollins section lines 59–63"
+      }
     },
     {
       "receipt_id": "deep-read_before_after-khan-tuning",
@@ -4614,7 +4754,12 @@
         "tech-instrument"
       ],
       "legacy_exercise": "At a safe listening level, compare your perception of touch with a simple and a more processed signal path.",
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "2023 Rig Rundown publisher text lines 88–93, 109–114"
+      }
     },
     {
       "receipt_id": "pass3-ottawa2009-bach-picking",
@@ -4764,7 +4909,12 @@
       ],
       "technique_anchor_ids": [],
       "legacy_exercise": null,
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "CapitalBop Sept 10 2013 lines 45–48"
+      }
     },
     {
       "receipt_id": "pass3-capitalbop2013-exploration",
@@ -4778,7 +4928,12 @@
         "tech-respond"
       ],
       "legacy_exercise": "Replace one harsh assessment with a concrete musical question.",
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "CapitalBop lines 54–57"
+      }
     },
     {
       "receipt_id": "pass3-capitalbop2013-cross-listening",
@@ -4826,7 +4981,12 @@
       ],
       "technique_anchor_ids": [],
       "legacy_exercise": "Explore one question together with another guitarist.",
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "Oregon Music News April 19 2017 lines 73–78"
+      }
     },
     {
       "receipt_id": "pass3-oregon2017-artistic-care",
@@ -4940,7 +5100,12 @@
       ],
       "technique_anchor_ids": [],
       "legacy_exercise": "Tap a simple original shuffle while singing a contrasting rhythm.",
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "MusicRadar March 4 2024 lines 231–234"
+      }
     },
     {
       "receipt_id": "pass3-mr2024-punctuation",
@@ -4955,7 +5120,12 @@
         "tech-sing"
       ],
       "legacy_exercise": "Speak an original sentence, then play a phrase with similar punctuation.",
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "MusicRadar lines 243–261"
+      }
     },
     {
       "receipt_id": "pass3-mr2024-sound-forward",
@@ -4967,7 +5137,12 @@
       ],
       "technique_anchor_ids": [],
       "legacy_exercise": null,
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "MusicRadar lines 203–209"
+      }
     },
     {
       "receipt_id": "pass3-mr2024-orchestration",
@@ -4979,7 +5154,12 @@
       ],
       "technique_anchor_ids": [],
       "legacy_exercise": "Play an original melody for a collaborator without dictating an accompaniment.",
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "MusicRadar lines 270–280"
+      }
     },
     {
       "receipt_id": "pass3-mr2024-jeffbeck",
@@ -4991,7 +5171,12 @@
       ],
       "technique_anchor_ids": [],
       "legacy_exercise": null,
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "MusicRadar lines 282–285"
+      }
     },
     {
       "receipt_id": "pass3-ej2025-world-instrument",
@@ -5003,7 +5188,12 @@
       ],
       "technique_anchor_ids": [],
       "legacy_exercise": null,
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "Everything Jazz Feb 27 2025 lines 80–83"
+      }
     },
     {
       "receipt_id": "pass3-ej2025-room-solo",
@@ -5015,7 +5205,12 @@
       ],
       "technique_anchor_ids": [],
       "legacy_exercise": "Listen to a solo performance and notice its sense of space.",
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "Everything Jazz lines 85–87"
+      }
     },
     {
       "receipt_id": "pass3-thirdstory2021-speech-weight",
@@ -5029,7 +5224,12 @@
         "tech-sing"
       ],
       "legacy_exercise": "Play a short original phrase as though addressing another person.",
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "Third Story June 13 2021 show notes lines 23–24"
+      }
     },
     {
       "receipt_id": "pass3-blog_intro2009-purpose",
@@ -5446,7 +5646,12 @@
       ],
       "technique_anchor_ids": [],
       "legacy_exercise": null,
-      "publication_gate": "hold_attributed_teaching_pending_verification"
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "report_supported_hold",
+        "date": "2026-12-10",
+        "locator": "Az Samad Jan 31 2017 lines 23–28, 43–45"
+      }
     },
     {
       "receipt_id": "pass4-tijc2017-picking-cycle",
@@ -5460,7 +5665,12 @@
         "tech-pick"
       ],
       "legacy_exercise": "Observe the movement after one gentle stroke; avoid exaggerated or forced motion.",
-      "publication_gate": "hold_attributed_teaching_pending_verification"
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "report_supported_hold",
+        "date": "2026-12-10",
+        "locator": "Az Samad lines 49–56"
+      }
     },
     {
       "receipt_id": "pass4-tijc2017-movement-scale",
@@ -5472,7 +5682,12 @@
       ],
       "technique_anchor_ids": [],
       "legacy_exercise": null,
-      "publication_gate": "hold_attributed_teaching_pending_verification"
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "report_supported_hold",
+        "date": "2026-12-10",
+        "locator": "Az Samad lines 69–71"
+      }
     },
     {
       "receipt_id": "pass4-tijc2017-etudes-breath",
@@ -5484,7 +5699,12 @@
       ],
       "technique_anchor_ids": [],
       "legacy_exercise": "Notice ordinary breathing while playing a short easy phrase; do not impose a breathing rhythm.",
-      "publication_gate": "hold_attributed_teaching_pending_verification"
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "report_supported_hold",
+        "date": "2026-12-10",
+        "locator": "Az Samad lines 72–81"
+      }
     },
     {
       "receipt_id": "pass4-tijc2017-setlist",
@@ -5496,7 +5716,12 @@
       ],
       "technique_anchor_ids": [],
       "legacy_exercise": "Choose an order for three original short ideas and consider why each follows the last.",
-      "publication_gate": "hold_attributed_teaching_pending_verification"
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "report_supported_hold",
+        "date": "2026-12-10",
+        "locator": "Az Samad lines 86–87"
+      }
     },
     {
       "receipt_id": "pass4-learn_diving-anticipation",
@@ -5578,7 +5803,12 @@
       ],
       "technique_anchor_ids": [],
       "legacy_exercise": null,
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "SF Chronicle June 1 2000 lines 145–153"
+      }
     },
     {
       "receipt_id": "pass4-sf2000-expression-first",
@@ -5592,7 +5822,12 @@
         "tech-performance"
       ],
       "legacy_exercise": null,
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "SF Chronicle lines 162–164"
+      }
     },
     {
       "receipt_id": "pass4-acquaro2015-single-note",
@@ -5604,7 +5839,12 @@
       ],
       "technique_anchor_ids": [],
       "legacy_exercise": "Play one original unaccompanied phrase and notice what is already communicated.",
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "Paul Acquaro Oct 8 2015 lines 39–42"
+      }
     },
     {
       "receipt_id": "pass4-acquaro2015-open-score",
@@ -5628,7 +5868,12 @@
       ],
       "technique_anchor_ids": [],
       "legacy_exercise": null,
-      "publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "date": "2026-12-10",
+        "locator": "Paul Acquaro lines 34–38"
+      }
     },
     {
       "receipt_id": "pass5-learn_three_dimensions-inner-line",
@@ -6119,5 +6364,10 @@
     "source_entries": 103,
     "source_families": 101,
     "prerequisite_edges": 36
+  },
+  "pass7_reconciliation": {
+    "date": "2026-12-10",
+    "audit_file": "STAGE_02_PASS_07_AUDIT.json",
+    "scope": "Receipt review annotation, source-family dependency warnings, Eric Harland context correction, lineage evidence refresh; no publication gate changes."
   }
 }
