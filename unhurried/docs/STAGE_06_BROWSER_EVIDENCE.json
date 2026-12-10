@@ -1,0 +1,1162 @@
+{
+  "checks": 288,
+  "passed": 288,
+  "failed": [],
+  "errors": [],
+  "details": [
+    {
+      "label": "overview six nodes and sources",
+      "pass": true
+    },
+    {
+      "label": "desktop no horizontal overflow",
+      "pass": true
+    },
+    {
+      "label": "detail thought",
+      "pass": true
+    },
+    {
+      "label": "practice links thought",
+      "pass": true
+    },
+    {
+      "label": "detail feeling",
+      "pass": true
+    },
+    {
+      "label": "practice links feeling",
+      "pass": true
+    },
+    {
+      "label": "detail will",
+      "pass": true
+    },
+    {
+      "label": "practice links will",
+      "pass": true
+    },
+    {
+      "label": "detail body",
+      "pass": true
+    },
+    {
+      "label": "practice links body",
+      "pass": true
+    },
+    {
+      "label": "detail social",
+      "pass": true
+    },
+    {
+      "label": "practice links social",
+      "pass": true
+    },
+    {
+      "label": "detail soul",
+      "pass": true
+    },
+    {
+      "label": "practice links soul",
+      "pass": true
+    },
+    {
+      "label": "invalid route fallback",
+      "pass": true
+    },
+    {
+      "label": "keyboard Enter activates thought",
+      "pass": true
+    },
+    {
+      "label": "browser back restores overview",
+      "pass": true
+    },
+    {
+      "label": "browser forward restores thought",
+      "pass": true
+    },
+    {
+      "label": "teaching index entry",
+      "pass": true
+    },
+    {
+      "label": "legacy article crosslink",
+      "pass": true
+    },
+    {
+      "label": "global search overview",
+      "pass": true
+    },
+    {
+      "label": "search opens Whole Person",
+      "pass": true
+    },
+    {
+      "label": "synthetic note stored",
+      "pass": true
+    },
+    {
+      "label": "reflection unchanged across new routes",
+      "pass": true
+    },
+    {
+      "label": "reflection visible after return",
+      "pass": true
+    },
+    {
+      "label": "legacy route home",
+      "pass": true
+    },
+    {
+      "label": "legacy route pressures",
+      "pass": true
+    },
+    {
+      "label": "legacy route teachings",
+      "pass": true
+    },
+    {
+      "label": "legacy route practices",
+      "pass": true
+    },
+    {
+      "label": "legacy route library",
+      "pass": true
+    },
+    {
+      "label": "legacy route books",
+      "pass": true
+    },
+    {
+      "label": "legacy route path",
+      "pass": true
+    },
+    {
+      "label": "legacy route rhythm",
+      "pass": true
+    },
+    {
+      "label": "legacy route about",
+      "pass": true
+    },
+    {
+      "label": "legacy route media",
+      "pass": true
+    },
+    {
+      "label": "legacy route routes",
+      "pass": true
+    },
+    {
+      "label": "legacy route archive",
+      "pass": true
+    },
+    {
+      "label": "legacy route daily",
+      "pass": true
+    },
+    {
+      "label": "legacy route daily-plan",
+      "pass": true
+    },
+    {
+      "label": "legacy route daily-notes",
+      "pass": true
+    },
+    {
+      "label": "legacy route pressures/hurry",
+      "pass": true
+    },
+    {
+      "label": "legacy route teachings/grace",
+      "pass": true
+    },
+    {
+      "label": "legacy route practices/silence",
+      "pass": true
+    },
+    {
+      "label": "legacy route library/disciple",
+      "pass": true
+    },
+    {
+      "label": "legacy route daily/84",
+      "pass": true
+    },
+    {
+      "label": "mobile 320 overview no overflow",
+      "pass": true
+    },
+    {
+      "label": "mobile 320 node target sizes",
+      "pass": true
+    },
+    {
+      "label": "mobile 320 detail no overflow",
+      "pass": true
+    },
+    {
+      "label": "mobile 390 overview no overflow",
+      "pass": true
+    },
+    {
+      "label": "mobile 390 node target sizes",
+      "pass": true
+    },
+    {
+      "label": "mobile 390 detail no overflow",
+      "pass": true
+    },
+    {
+      "label": "mobile 768 overview no overflow",
+      "pass": true
+    },
+    {
+      "label": "mobile 768 node target sizes",
+      "pass": true
+    },
+    {
+      "label": "mobile 768 detail no overflow",
+      "pass": true
+    },
+    {
+      "label": "lexicon twelve word cards",
+      "pass": true
+    },
+    {
+      "label": "lexicon desktop overview fits",
+      "pass": true
+    },
+    {
+      "label": "local alias search",
+      "pass": true
+    },
+    {
+      "label": "Greek search without accents",
+      "pass": true
+    },
+    {
+      "label": "empty search state",
+      "pass": true
+    },
+    {
+      "label": "clear search restores all",
+      "pass": true
+    },
+    {
+      "label": "keyboard opens grace",
+      "pass": true
+    },
+    {
+      "label": "lexicon back restores overview",
+      "pass": true
+    },
+    {
+      "label": "lexicon forward restores detail",
+      "pass": true
+    },
+    {
+      "label": "word grace renders with source and scripture",
+      "pass": true
+    },
+    {
+      "label": "word grace no desktop overflow",
+      "pass": true
+    },
+    {
+      "label": "word kingdom renders with source and scripture",
+      "pass": true
+    },
+    {
+      "label": "word kingdom no desktop overflow",
+      "pass": true
+    },
+    {
+      "label": "word disciple renders with source and scripture",
+      "pass": true
+    },
+    {
+      "label": "word disciple no desktop overflow",
+      "pass": true
+    },
+    {
+      "label": "word faith renders with source and scripture",
+      "pass": true
+    },
+    {
+      "label": "word faith no desktop overflow",
+      "pass": true
+    },
+    {
+      "label": "word eternal-life renders with source and scripture",
+      "pass": true
+    },
+    {
+      "label": "word eternal-life no desktop overflow",
+      "pass": true
+    },
+    {
+      "label": "word heart renders with source and scripture",
+      "pass": true
+    },
+    {
+      "label": "word heart no desktop overflow",
+      "pass": true
+    },
+    {
+      "label": "word soul renders with source and scripture",
+      "pass": true
+    },
+    {
+      "label": "word soul no desktop overflow",
+      "pass": true
+    },
+    {
+      "label": "word righteousness renders with source and scripture",
+      "pass": true
+    },
+    {
+      "label": "word righteousness no desktop overflow",
+      "pass": true
+    },
+    {
+      "label": "word love renders with source and scripture",
+      "pass": true
+    },
+    {
+      "label": "word love no desktop overflow",
+      "pass": true
+    },
+    {
+      "label": "word discipline renders with source and scripture",
+      "pass": true
+    },
+    {
+      "label": "word discipline no desktop overflow",
+      "pass": true
+    },
+    {
+      "label": "word repentance renders with source and scripture",
+      "pass": true
+    },
+    {
+      "label": "word repentance no desktop overflow",
+      "pass": true
+    },
+    {
+      "label": "word freedom renders with source and scripture",
+      "pass": true
+    },
+    {
+      "label": "word freedom no desktop overflow",
+      "pass": true
+    },
+    {
+      "label": "invalid word falls back",
+      "pass": true
+    },
+    {
+      "label": "whole person links directly to heart",
+      "pass": true
+    },
+    {
+      "label": "heart links back to will",
+      "pass": true
+    },
+    {
+      "label": "teaching index lexicon entry",
+      "pass": true
+    },
+    {
+      "label": "global search opens repentance",
+      "pass": true
+    },
+    {
+      "label": "daily note unchanged through lexicon",
+      "pass": true
+    },
+    {
+      "label": "all localStorage unchanged through lexicon",
+      "pass": true
+    },
+    {
+      "label": "lexicon 320 overview fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 320 card targets",
+      "pass": true
+    },
+    {
+      "label": "lexicon 320 grace fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 320 kingdom fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 320 disciple fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 320 faith fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 320 eternal-life fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 320 heart fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 320 soul fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 320 righteousness fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 320 love fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 320 discipline fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 320 repentance fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 320 freedom fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 390 overview fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 390 card targets",
+      "pass": true
+    },
+    {
+      "label": "lexicon 390 grace fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 390 kingdom fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 390 disciple fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 390 faith fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 390 eternal-life fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 390 heart fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 390 soul fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 390 righteousness fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 390 love fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 390 discipline fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 390 repentance fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 390 freedom fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 768 overview fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 768 card targets",
+      "pass": true
+    },
+    {
+      "label": "lexicon 768 grace fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 768 kingdom fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 768 disciple fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 768 faith fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 768 eternal-life fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 768 heart fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 768 soul fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 768 righteousness fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 768 love fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 768 discipline fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 768 repentance fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 768 freedom fits",
+      "pass": true
+    },
+    {
+      "label": "original hero identity",
+      "pass": true
+    },
+    {
+      "label": "primary begin here and daily links",
+      "pass": true
+    },
+    {
+      "label": "both signature paths on home",
+      "pass": true
+    },
+    {
+      "label": "two distinct journey links",
+      "pass": true
+    },
+    {
+      "label": "progressive disclosure initially collapsed",
+      "pass": true
+    },
+    {
+      "label": "modern pressures accessible in disclosure",
+      "pass": true
+    },
+    {
+      "label": "library disclosure opens",
+      "pass": true
+    },
+    {
+      "label": "desktop navigation six items",
+      "pass": true
+    },
+    {
+      "label": "portfolio moved to footer",
+      "pass": true
+    },
+    {
+      "label": "local licensed portrait loads",
+      "pass": true
+    },
+    {
+      "label": "photo visible credits",
+      "pass": true
+    },
+    {
+      "label": "social metadata present",
+      "pass": true
+    },
+    {
+      "label": "quiet timer retained",
+      "pass": true
+    },
+    {
+      "label": "quiet timer counts down",
+      "pass": true
+    },
+    {
+      "label": "quiet timer reset",
+      "pass": true
+    },
+    {
+      "label": "start here three pathways",
+      "pass": true
+    },
+    {
+      "label": "start title and focus",
+      "pass": true
+    },
+    {
+      "label": "about licensed portrait",
+      "pass": true
+    },
+    {
+      "label": "privacy warning not encrypted",
+      "pass": true
+    },
+    {
+      "label": "global search Start Here",
+      "pass": true
+    },
+    {
+      "label": "home 320 no overflow",
+      "pass": true
+    },
+    {
+      "label": "mobile 320 menu opens and focuses first link",
+      "pass": true
+    },
+    {
+      "label": "mobile 320 Escape restores focus",
+      "pass": true
+    },
+    {
+      "label": "mobile 320 navigation closes and routes",
+      "pass": true
+    },
+    {
+      "label": "start 320 no overflow",
+      "pass": true
+    },
+    {
+      "label": "home 390 no overflow",
+      "pass": true
+    },
+    {
+      "label": "mobile 390 menu opens and focuses first link",
+      "pass": true
+    },
+    {
+      "label": "mobile 390 Escape restores focus",
+      "pass": true
+    },
+    {
+      "label": "mobile 390 navigation closes and routes",
+      "pass": true
+    },
+    {
+      "label": "start 390 no overflow",
+      "pass": true
+    },
+    {
+      "label": "home 768 no overflow",
+      "pass": true
+    },
+    {
+      "label": "mobile 768 menu opens and focuses first link",
+      "pass": true
+    },
+    {
+      "label": "mobile 768 Escape restores focus",
+      "pass": true
+    },
+    {
+      "label": "mobile 768 navigation closes and routes",
+      "pass": true
+    },
+    {
+      "label": "start 768 no overflow",
+      "pass": true
+    },
+    {
+      "label": "Stage 5 preserves synthetic notes",
+      "pass": true
+    },
+    {
+      "label": "Stage 5 preserves localStorage",
+      "pass": true
+    },
+    {
+      "label": "quiet room title and navigation",
+      "pass": true
+    },
+    {
+      "label": "quiet timer accessible name and non-announcing ticks",
+      "pass": true
+    },
+    {
+      "label": "quiet duration selection",
+      "pass": true
+    },
+    {
+      "label": "quiet pause stable and duration unlocked",
+      "pass": true
+    },
+    {
+      "label": "quiet resumes",
+      "pass": true
+    },
+    {
+      "label": "quiet reset stops and restores selected duration",
+      "pass": true
+    },
+    {
+      "label": "leaving timer resets upon return",
+      "pass": true
+    },
+    {
+      "label": "optional Scripture references revealed",
+      "pass": true
+    },
+    {
+      "label": "practice entry to quiet room",
+      "pass": true
+    },
+    {
+      "label": "study route pathways retained",
+      "pass": true
+    },
+    {
+      "label": "daily 1 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 2 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 3 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 4 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 5 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 6 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 7 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 8 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 9 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 10 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 11 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 12 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 13 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 14 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 15 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 16 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 17 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 18 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 19 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 20 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 21 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 22 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 23 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 24 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 25 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 26 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 27 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 28 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 29 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 30 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 31 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 32 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 33 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 34 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 35 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 36 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 37 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 38 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 39 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 40 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 41 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 42 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 43 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 44 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 45 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 46 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 47 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 48 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 49 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 50 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 51 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 52 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 53 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 54 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 55 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 56 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 57 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 58 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 59 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 60 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 61 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 62 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 63 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 64 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 65 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 66 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 67 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 68 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 69 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 70 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 71 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 72 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 73 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 74 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 75 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 76 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 77 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 78 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 79 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 80 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 81 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 82 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 83 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily 84 valid word and dimension",
+      "pass": true
+    },
+    {
+      "label": "daily word navigates",
+      "pass": true
+    },
+    {
+      "label": "daily dimension navigates",
+      "pass": true
+    },
+    {
+      "label": "quiet 320 fits",
+      "pass": true
+    },
+    {
+      "label": "quiet 320 timer targets",
+      "pass": true
+    },
+    {
+      "label": "daily 320 fits",
+      "pass": true
+    },
+    {
+      "label": "quiet 390 fits",
+      "pass": true
+    },
+    {
+      "label": "quiet 390 timer targets",
+      "pass": true
+    },
+    {
+      "label": "daily 390 fits",
+      "pass": true
+    },
+    {
+      "label": "quiet 768 fits",
+      "pass": true
+    },
+    {
+      "label": "quiet 768 timer targets",
+      "pass": true
+    },
+    {
+      "label": "daily 768 fits",
+      "pass": true
+    },
+    {
+      "label": "daily export exact state",
+      "pass": true
+    },
+    {
+      "label": "daily restore exact state",
+      "pass": true
+    },
+    {
+      "label": "daily restore preserves other storage",
+      "pass": true
+    },
+    {
+      "label": "invalid daily backup leaves state intact",
+      "pass": true
+    },
+    {
+      "label": "restored reflection visible",
+      "pass": true
+    },
+    {
+      "label": "restored pace source and marker",
+      "pass": true
+    },
+    {
+      "label": "library export contains rhythm",
+      "pass": true
+    },
+    {
+      "label": "library restore exact state",
+      "pass": true
+    },
+    {
+      "label": "library restore preserves daily storage",
+      "pass": true
+    },
+    {
+      "label": "no browser page errors",
+      "pass": true
+    }
+  ],
+  "testedCommit": "1ed555522a6382d0bde6fb54511a75eb2c72db2e",
+  "environment": "Headless Chrome on Windows, fresh isolated browser profile, local file URL, external HTTP(S) blocked, fallback fonts; synthetic notes and backups only."
+}
