@@ -1,0 +1,6 @@
+{"w":320,"checked":64,"budgets":192,"scroll":320,"width":320,"storage":[0,0],"cookies":"","interactionRequests":0}
+{"w":390,"checked":64,"budgets":192,"scroll":390,"width":390,"storage":[0,0],"cookies":"","interactionRequests":0}
+{"w":768,"checked":64,"budgets":192,"scroll":753,"width":768,"storage":[0,0],"cookies":"","interactionRequests":0}
+{"w":1440,"checked":64,"budgets":192,"scroll":1425,"width":1440,"storage":[0,0],"cookies":"","interactionRequests":0}
+{"downloaded":9,"clipboard":true,"deniedFallback":true,"keyboard":true,"reset":true,"reload":true,"internalTargets":21,"externalRequests":0,"errors":[],"bad":[],"screenDir":"[local temporary path redacted]"}
+{"sourceFailure":{"hidden":true,"message":"The builder could not load. Use the ready-made downloads below.","presets":8},"verdict":"PASS"}
