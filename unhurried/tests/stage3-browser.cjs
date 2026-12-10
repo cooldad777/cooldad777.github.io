@@ -1,0 +1,43 @@
+const assert=require('node:assert/strict');
+const path=require('node:path');
+const {pathToFileURL}=require('node:url');
+const puppeteer=require(process.env.PUPPETEER_MODULE || 'puppeteer');
+const fs=require('node:fs');
+const os=require('node:os');
+const output=fs.mkdtempSync(path.join(os.tmpdir(),'unhurried-stage3-test-'));
+console.log('Test outputs: '+output);
+const base=pathToFileURL(path.join(__dirname,'..','index.html')).href;
+const checks=[];const errors=[];
+const check=(label,value)=>{checks.push({label,pass:!!value});if(!value)console.error('FAIL',label);};
+(async()=>{
+ const browser=await puppeteer.launch({...(process.env.CHROME_PATH?{executablePath:process.env.CHROME_PATH}:{}),headless:true,args:['--disable-background-networking','--no-first-run','--disable-sync']});
+ try{
+ const p=await browser.newPage();p.on('pageerror',e=>errors.push(String(e)));
+ await p.setRequestInterception(true);p.on('request',r=>/^https?:/.test(r.url())?r.abort():r.continue());
+ await p.setViewport({width:1440,height:1000,deviceScaleFactor:1});
+ await p.goto(base+'#whole-person',{waitUntil:'load'});await p.waitForSelector('.wp-page');
+ const go=async hash=>{await p.evaluate(h=>location.hash=h,hash);await p.waitForFunction(h=>location.hash==='#'+h&&document.querySelector('#content h1')&&document.activeElement===document.querySelector('#content'),{},hash);await new Promise(r=>setTimeout(r,60));};
+ const dom=async()=>p.evaluate(()=>({h1:document.querySelector('#content h1')?.innerText,title:document.title,nodes:document.querySelectorAll('.wp-node').length,selected:document.querySelectorAll('.wp-node[aria-current="page"]').length,overflow:document.documentElement.scrollWidth>innerWidth,source:document.querySelectorAll('.wp-source-list a[href^="https://dwillard.org/"]').length,focus:document.activeElement?.id}));
+ const initial=await dom();check('overview six nodes and sources',initial.nodes===6&&initial.selected===0&&initial.source>=6);check('desktop no horizontal overflow',!initial.overflow);
+ await p.screenshot({path:path.join(output,'whole-person-desktop.png'),fullPage:true});
+ const ids=['thought','feeling','will','body','social','soul'];
+ for(const id of ids){await go('whole-person/'+id);const d=await dom();check('detail '+id,d.nodes===6&&d.selected===1&&d.source>=7&&d.focus==='content'&&!d.overflow);check('practice links '+id,await p.$$eval('.wp-related a[href^="#practices/"]',a=>a.length===2));}
+ await go('whole-person/invalid');check('invalid route fallback',(await dom()).title.startsWith('Page not found'));
+ await go('whole-person');await p.focus('.wp-node-thought');await p.keyboard.press('Enter');await p.waitForFunction(()=>location.hash==='#whole-person/thought'&&document.querySelector('.wp-node-thought[aria-current="page"]'));check('keyboard Enter activates thought',true);
+ await p.goBack();await p.waitForFunction(()=>location.hash==='#whole-person'&&document.querySelectorAll('.wp-node[aria-current="page"]').length===0);check('browser back restores overview',true);
+ await p.goForward();await p.waitForFunction(()=>location.hash==='#whole-person/thought'&&document.querySelector('.wp-node-thought[aria-current="page"]'));check('browser forward restores thought',true);
+ await go('teachings');check('teaching index entry',!!await p.$('.wp-entry a[href="#whole-person"]'));await go('teachings/whole-person');check('legacy article crosslink',!!await p.$('#content a[href="#whole-person"]'));
+ await go('home');await p.click('#search-open');await p.type('#global-search','The Whole Person');await p.waitForSelector('#search-results a[href="#whole-person"]');check('global search overview',true);await p.click('#search-results a[href="#whole-person"]');await p.waitForSelector('.wp-page');check('search opens Whole Person',true);
+ await go('daily');const storage=await p.evaluate(()=>Object.keys(localStorage));const dailyKey=storage.find(k=>/daily/i.test(k))||'unhurried-daily-v1';const baseline=await p.evaluate(()=>Object.fromEntries(Object.keys(localStorage).map(k=>[k,localStorage.getItem(k)])));
+ // Synthetic state only, inside fresh headless browser profile. No real user notes.
+ const keys=await p.evaluate(()=>({daily:document.querySelector('#daily-intention')!==null,notes:[...document.querySelectorAll('textarea,input')].map(e=>({id:e.id,type:e.type}))}));
+ console.log('daily controls',JSON.stringify(keys));
+ if(keys.daily){await p.type('#daily-intention','STAGE3 SYNTHETIC REFLECTION');await new Promise(r=>setTimeout(r,500));}
+ const withNote=await p.evaluate(()=>Object.fromEntries(Object.keys(localStorage).map(k=>[k,localStorage.getItem(k)])));check('synthetic note stored',JSON.stringify(withNote).includes('STAGE3 SYNTHETIC REFLECTION'));
+ await go('whole-person/soul');await go('daily');check('reflection unchanged across new routes',JSON.stringify(await p.evaluate(()=>Object.fromEntries(Object.keys(localStorage).map(k=>[k,localStorage.getItem(k)]))))===JSON.stringify(withNote));check('reflection visible after return',await p.$eval('#daily-intention',e=>e.value.includes('STAGE3 SYNTHETIC REFLECTION')));
+ for(const route of ['home','pressures','teachings','practices','library','books','path','rhythm','about','media','routes','archive','daily','daily-plan','daily-notes','pressures/hurry','teachings/grace','practices/silence','library/disciple','daily/84']){await go(route);check('legacy route '+route,!(await dom()).title.startsWith('Page not found')&&!!(await dom()).h1);}
+ for(const width of [320,390,768]){await p.setViewport({width,height:844,deviceScaleFactor:1});await go('whole-person');let d=await dom();check('mobile '+width+' overview no overflow',!d.overflow);check('mobile '+width+' node target sizes',await p.$$eval('.wp-node',els=>els.every(e=>e.getBoundingClientRect().height>=44&&e.getBoundingClientRect().width>=44)));await go('whole-person/will');check('mobile '+width+' detail no overflow',!(await dom()).overflow);if(width===390){await p.screenshot({path:path.join(output,'whole-person-mobile.png'),fullPage:true});}}
+ check('no browser page errors',errors.length===0);
+ }finally{await browser.close();}
+ const result={checks:checks.length,passed:checks.filter(x=>x.pass).length,failed:checks.filter(x=>!x.pass),errors,details:checks};fs.writeFileSync(path.join(output,'stage3-browser-evidence.json'),JSON.stringify(result,null,2));console.log(JSON.stringify(result));if(result.failed.length||errors.length)process.exitCode=1;
+})().catch(e=>{console.error(e);process.exitCode=1;});

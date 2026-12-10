@@ -1,0 +1,236 @@
+{
+  "checks": 55,
+  "passed": 55,
+  "failed": [],
+  "errors": [],
+  "details": [
+    {
+      "label": "overview six nodes and sources",
+      "pass": true
+    },
+    {
+      "label": "desktop no horizontal overflow",
+      "pass": true
+    },
+    {
+      "label": "detail thought",
+      "pass": true
+    },
+    {
+      "label": "practice links thought",
+      "pass": true
+    },
+    {
+      "label": "detail feeling",
+      "pass": true
+    },
+    {
+      "label": "practice links feeling",
+      "pass": true
+    },
+    {
+      "label": "detail will",
+      "pass": true
+    },
+    {
+      "label": "practice links will",
+      "pass": true
+    },
+    {
+      "label": "detail body",
+      "pass": true
+    },
+    {
+      "label": "practice links body",
+      "pass": true
+    },
+    {
+      "label": "detail social",
+      "pass": true
+    },
+    {
+      "label": "practice links social",
+      "pass": true
+    },
+    {
+      "label": "detail soul",
+      "pass": true
+    },
+    {
+      "label": "practice links soul",
+      "pass": true
+    },
+    {
+      "label": "invalid route fallback",
+      "pass": true
+    },
+    {
+      "label": "keyboard Enter activates thought",
+      "pass": true
+    },
+    {
+      "label": "browser back restores overview",
+      "pass": true
+    },
+    {
+      "label": "browser forward restores thought",
+      "pass": true
+    },
+    {
+      "label": "teaching index entry",
+      "pass": true
+    },
+    {
+      "label": "legacy article crosslink",
+      "pass": true
+    },
+    {
+      "label": "global search overview",
+      "pass": true
+    },
+    {
+      "label": "search opens Whole Person",
+      "pass": true
+    },
+    {
+      "label": "synthetic note stored",
+      "pass": true
+    },
+    {
+      "label": "reflection unchanged across new routes",
+      "pass": true
+    },
+    {
+      "label": "reflection visible after return",
+      "pass": true
+    },
+    {
+      "label": "legacy route home",
+      "pass": true
+    },
+    {
+      "label": "legacy route pressures",
+      "pass": true
+    },
+    {
+      "label": "legacy route teachings",
+      "pass": true
+    },
+    {
+      "label": "legacy route practices",
+      "pass": true
+    },
+    {
+      "label": "legacy route library",
+      "pass": true
+    },
+    {
+      "label": "legacy route books",
+      "pass": true
+    },
+    {
+      "label": "legacy route path",
+      "pass": true
+    },
+    {
+      "label": "legacy route rhythm",
+      "pass": true
+    },
+    {
+      "label": "legacy route about",
+      "pass": true
+    },
+    {
+      "label": "legacy route media",
+      "pass": true
+    },
+    {
+      "label": "legacy route routes",
+      "pass": true
+    },
+    {
+      "label": "legacy route archive",
+      "pass": true
+    },
+    {
+      "label": "legacy route daily",
+      "pass": true
+    },
+    {
+      "label": "legacy route daily-plan",
+      "pass": true
+    },
+    {
+      "label": "legacy route daily-notes",
+      "pass": true
+    },
+    {
+      "label": "legacy route pressures/hurry",
+      "pass": true
+    },
+    {
+      "label": "legacy route teachings/grace",
+      "pass": true
+    },
+    {
+      "label": "legacy route practices/silence",
+      "pass": true
+    },
+    {
+      "label": "legacy route library/disciple",
+      "pass": true
+    },
+    {
+      "label": "legacy route daily/84",
+      "pass": true
+    },
+    {
+      "label": "mobile 320 overview no overflow",
+      "pass": true
+    },
+    {
+      "label": "mobile 320 node target sizes",
+      "pass": true
+    },
+    {
+      "label": "mobile 320 detail no overflow",
+      "pass": true
+    },
+    {
+      "label": "mobile 390 overview no overflow",
+      "pass": true
+    },
+    {
+      "label": "mobile 390 node target sizes",
+      "pass": true
+    },
+    {
+      "label": "mobile 390 detail no overflow",
+      "pass": true
+    },
+    {
+      "label": "mobile 768 overview no overflow",
+      "pass": true
+    },
+    {
+      "label": "mobile 768 node target sizes",
+      "pass": true
+    },
+    {
+      "label": "mobile 768 detail no overflow",
+      "pass": true
+    },
+    {
+      "label": "no browser page errors",
+      "pass": true
+    }
+  ],
+  "testedCommit": "4d01228a29fa202dbfe3b9ed6b53bb51e6f996c6",
+  "environment": "Headless Chrome on Windows, scratch shallow clone, fresh browser profile, file URL, external network requests blocked, existing fonts fallback.",
+  "additionalVisualChecks": {
+    "portfolioHidden": true,
+    "socialLabel": "Social life",
+    "mobileFigureWidth": 346,
+    "mobileViewportWidth": 390
+  }
+}
