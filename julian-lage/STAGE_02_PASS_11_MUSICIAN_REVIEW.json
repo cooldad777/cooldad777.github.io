@@ -1,0 +1,2813 @@
+{
+  "schema": "atlas-musician-review-v1",
+  "date": "2026-12-10",
+  "verdict": "PASS_STATIC_PACKET_HOLD_HUMAN_ACCEPTANCE",
+  "scope": "Original isolated candidate review packet. No audio rendered/auditioned, no human playtest or rights clearance, no product change. Simple patterns intentionally share generic pitches and intervals; no exhaustive originality search.",
+  "baseline": {
+    "ledger": "57c28344f8f9805e1e18982658a0667b6d959eaa",
+    "graph": "e8fff0d044e4627a337c6ee21c70c247118c9f7c",
+    "acceptance": "4cf4082f765c63ce75cdfb5ac9250c7a935086f5",
+    "canon": "81d56e1eac3acaf9837e45610e366598c0dca321",
+    "manifest": "a1b2f077cb1d6460cdbfbec6d6a7ce27deebcd85",
+    "main": "e1835e54e5e92e46ff7fa5b450650a71060aa88f",
+    "stage3": "7f0d100bc5507d9a1282b7cff6a5e284ce78d60f",
+    "research": "e1835e54e5e92e46ff7fa5b450650a71060aa88f"
+  },
+  "notation": "Standard tuning E2 A2 D3 G3 B3 E4; string 1 highest. string:fret, '-' silent beat, '+' optional simultaneous notes; otherwise events separated by spaces at a comfortable pace. Patterns are prompts rather than scores, except where explicit counts are given.",
+  "culture_sources": [
+    {
+      "url": "https://guides.loc.gov/folklife-blues/introduction",
+      "publisher": "Library of Congress, American Folklife Center",
+      "scope": "African American blues origins and archival resources"
+    },
+    {
+      "url": "https://www.si.edu/spotlight/african-american-music/jazz-blues",
+      "publisher": "Smithsonian Institution",
+      "scope": "Southern African American roots of jazz and blues; historical context"
+    }
+  ],
+  "modules": [
+    {
+      "exercise_id": "exercise-notice",
+      "technique_id": "tech-notice",
+      "canonical_title": "Notice anticipation and support",
+      "example_title": "Before the note",
+      "prerequisite_ids": [],
+      "prerequisites_are_suggestions_not_locks": true,
+      "pass10_design_review": "revise",
+      "pass10_delivery_note": "Rest instrument comfortably; notice one easy note or imagine its onset. Do not alter posture to match an artist.",
+      "attribution": "Original Atlas candidate activity and newly authored generic note patterns; not a transcription, prescription or composition by Julian Lage; no endorsement implied.",
+      "source_anchors": [
+        {
+          "claim_id": "pass3-mr2018-breath",
+          "source_url": "https://www.musicradar.com/news/10-questions-for-julian-lage-a-lot-of-tension-and-related-issues-can-be-connected-to-how-we-breathe-as-guitarists",
+          "prior_paraphrase": "He recalls habitual breath holding and unnecessary effort, and would encourage more comfortable breathing while playing.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        }
+      ],
+      "patterns": [
+        {
+          "positions": "3:0 - 3:0 -",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "rest": true
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "rest": true
+            }
+          ]
+        }
+      ],
+      "player": "Rest the guitar comfortably. Before each open-string note, notice your preparation; do not correct posture to match anyone.",
+      "listener": "Imagine or hear the onset of one note; describe whether the second onset feels different.",
+      "theory_optional": "An onset is the beginning of a sound.",
+      "observation_prompt": "What did you notice before the second note?",
+      "accessibility": "No notation literacy, audio playback, recording, partner, or purchases required; choose listening, humming, imagined sound, silent counting or visual tracking as appropriate. Skip unsuitable motions. Stop at pain or discomfort.",
+      "human_result": null,
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-quiet",
+      "technique_id": "tech-quiet",
+      "canonical_title": "Quiet touch and resonance",
+      "example_title": "Two shades",
+      "prerequisite_ids": [
+        "tech-notice"
+      ],
+      "prerequisites_are_suggestions_not_locks": true,
+      "pass10_design_review": "pass",
+      "pass10_delivery_note": "Optional listen-only comparison or hum quietly.",
+      "attribution": "Original Atlas candidate activity and newly authored generic note patterns; not a transcription, prescription or composition by Julian Lage; no endorsement implied.",
+      "source_anchors": [
+        {
+          "claim_id": "claim-learn_quiet",
+          "source_url": "https://acousticguitar.com/5-minute-lesson-practice-warm-up-tips-by-julian-lage/",
+          "prior_paraphrase": "Lage advocates exploring gentle acoustic touch and noticing the instrument's contribution.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        },
+        {
+          "claim_id": "claim-learn_acoustic_tone",
+          "source_url": "https://acousticguitar.com/5-minute-lesson-julian-lage-teaches-you-how-to-get-great-acoustic-guitar-tone/",
+          "prior_paraphrase": "Lage demonstrates attention to points of contact and resonance while repeating a chord.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        }
+      ],
+      "patterns": [
+        {
+          "positions": "2:1 - 2:1 -",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 1,
+                  "midi": 60,
+                  "pitch": "C4"
+                }
+              ]
+            },
+            {
+              "rest": true
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 1,
+                  "midi": 60,
+                  "pitch": "C4"
+                }
+              ]
+            },
+            {
+              "rest": true
+            }
+          ]
+        }
+      ],
+      "player": "Play the same note twice at two gentle dynamics, allowing each to decay.",
+      "listener": "Hum or listen to two comfortable-volume notes; compare their attack and decay.",
+      "theory_optional": "Dynamics describe relative loudness; decay is how sound fades.",
+      "observation_prompt": "Which attack or decay caught your attention?",
+      "accessibility": "No notation literacy, audio playback, recording, partner, or purchases required; choose listening, humming, imagined sound, silent counting or visual tracking as appropriate. Skip unsuitable motions. Stop at pain or discomfort.",
+      "human_result": null,
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-pick",
+      "technique_id": "tech-pick",
+      "canonical_title": "String resistance and release",
+      "example_title": "Two directions",
+      "prerequisite_ids": [
+        "tech-notice",
+        "tech-quiet"
+      ],
+      "prerequisites_are_suggestions_not_locks": true,
+      "pass10_design_review": "pass",
+      "pass10_delivery_note": "Try on one open string; if pain stop; listener hears onset/end without inferring mechanics.",
+      "attribution": "Original Atlas candidate activity and newly authored generic note patterns; not a transcription, prescription or composition by Julian Lage; no endorsement implied.",
+      "source_anchors": [
+        {
+          "claim_id": "pass4-learn_diving-both-strokes",
+          "source_url": "https://www.premierguitar.com/digging-deeper-the-diving-board-effect",
+          "prior_paraphrase": "He applied the same resistance-and-release model in both picking directions rather than relying on force.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        },
+        {
+          "claim_id": "pass4-learn_diving-fretting-release",
+          "source_url": "https://www.premierguitar.com/digging-deeper-the-diving-board-effect",
+          "prior_paraphrase": "He investigated how string resistance affects release of a fretted note, not only the pressure used to sound it.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        }
+      ],
+      "patterns": [
+        {
+          "positions": "3:0 3:0 - 3:0 3:0 -",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "rest": true
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "rest": true
+            }
+          ]
+        }
+      ],
+      "player": "On one open string, try a gentle downstroke then upstroke; rest; repeat only if comfortable. Do not force resistance.",
+      "listener": "Hear or imagine two note onsets and endings. No inference about hand mechanics from sound alone.",
+      "theory_optional": "Picking direction is separate from pitch; the end of a gesture may influence sound.",
+      "observation_prompt": "Did the two attacks feel or sound distinct?",
+      "accessibility": "No notation literacy, audio playback, recording, partner, or purchases required; choose listening, humming, imagined sound, silent counting or visual tracking as appropriate. Skip unsuitable motions. Stop at pain or discomfort.",
+      "human_result": null,
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-shift",
+      "technique_id": "tech-shift",
+      "canonical_title": "Travel rather than reach",
+      "example_title": "Small journey",
+      "prerequisite_ids": [
+        "tech-notice"
+      ],
+      "prerequisites_are_suggestions_not_locks": true,
+      "pass10_design_review": "pass",
+      "pass10_delivery_note": "Use two neighboring positions or one string; listener compare registers.",
+      "attribution": "Original Atlas candidate activity and newly authored generic note patterns; not a transcription, prescription or composition by Julian Lage; no endorsement implied.",
+      "source_anchors": [
+        {
+          "claim_id": "claim-learn_southpaw",
+          "source_url": "https://acousticguitar.com/julian-lage-on-how-to-play-his-position-shifting-guitar-bass-duet-double-southpaw/",
+          "prior_paraphrase": "Lage recommends leading comfortable shifts with the forearm rather than reaching with fingers; a drummer's rhythmic feel informs the piece.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        }
+      ],
+      "patterns": [
+        {
+          "positions": "3:2 3:3 - 3:5 3:3 -",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 2,
+                  "midi": 57,
+                  "pitch": "A3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 3,
+                  "midi": 58,
+                  "pitch": "A#3"
+                }
+              ]
+            },
+            {
+              "rest": true
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 5,
+                  "midi": 60,
+                  "pitch": "C4"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 3,
+                  "midi": 58,
+                  "pitch": "A#3"
+                }
+              ]
+            },
+            {
+              "rest": true
+            }
+          ]
+        }
+      ],
+      "player": "Move the whole hand comfortably between nearby frets rather than stretching. Play one note at a time; omit fret 5 if uncomfortable.",
+      "listener": "Hum a low-to-high-to-middle contour, or follow its direction without playing.",
+      "theory_optional": "A position is a region of the fretboard, not a required fixed hand shape.",
+      "observation_prompt": "Where did movement feel easiest?",
+      "accessibility": "No notation literacy, audio playback, recording, partner, or purchases required; choose listening, humming, imagined sound, silent counting or visual tracking as appropriate. Skip unsuitable motions. Stop at pain or discomfort.",
+      "human_result": null,
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-touchstone",
+      "technique_id": "tech-touchstone",
+      "canonical_title": "A familiar reference",
+      "example_title": "Home and away",
+      "prerequisite_ids": [
+        "tech-notice"
+      ],
+      "prerequisites_are_suggestions_not_locks": true,
+      "pass10_design_review": "revise",
+      "pass10_delivery_note": "Compare two comfortable gestures or two familiar sounds; no pass/fail body score.",
+      "attribution": "Original Atlas candidate activity and newly authored generic note patterns; not a transcription, prescription or composition by Julian Lage; no endorsement implied.",
+      "source_anchors": [
+        {
+          "claim_id": "pass4-read_davids-touchstone",
+          "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+          "prior_paraphrase": "A familiar effortless chord serves as a personal reference when working on unfamiliar material.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        }
+      ],
+      "patterns": [
+        {
+          "positions": "3:0 2:1 -",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 1,
+                  "midi": 60,
+                  "pitch": "C4"
+                }
+              ]
+            },
+            {
+              "rest": true
+            }
+          ]
+        },
+        {
+          "positions": "3:0 2:3 -",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 3,
+                  "midi": 62,
+                  "pitch": "D4"
+                }
+              ]
+            },
+            {
+              "rest": true
+            }
+          ]
+        }
+      ],
+      "player": "Play the first familiar gesture, try the second, then return. Substitute your own comfortable gesture if needed. Compare, never grade your body.",
+      "listener": "Hear or imagine the first two-note pattern, then a changed ending, then return to the original.",
+      "theory_optional": "A reference motif is a musical comparison point, not a benchmark of physical mastery.",
+      "observation_prompt": "What changed besides the last pitch?",
+      "accessibility": "No notation literacy, audio playback, recording, partner, or purchases required; choose listening, humming, imagined sound, silent counting or visual tracking as appropriate. Skip unsuitable motions. Stop at pain or discomfort.",
+      "human_result": null,
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-instrument",
+      "technique_id": "tech-instrument",
+      "canonical_title": "Instrument and amplifier feedback",
+      "example_title": "Same pitch, different touch",
+      "prerequisite_ids": [
+        "tech-quiet"
+      ],
+      "prerequisites_are_suggestions_not_locks": true,
+      "pass10_design_review": "revise",
+      "pass10_delivery_note": "If no amp, compare two comfortable acoustic touches. Keep volume low and do not open equipment.",
+      "attribution": "Original Atlas candidate activity and newly authored generic note patterns; not a transcription, prescription or composition by Julian Lage; no endorsement implied.",
+      "source_anchors": [
+        {
+          "claim_id": "deep-watch_rig-signal-connection",
+          "source_url": "https://www.premierguitar.com/videos/rig-rundown/julian-lage",
+          "prior_paraphrase": "Lage prefers a simple signal path that preserves his sense of connection to the amplified sound, and an amplifier that responds at modest volume.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        }
+      ],
+      "patterns": [
+        {
+          "positions": "2:1 - 2:1 -",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 1,
+                  "midi": 60,
+                  "pitch": "C4"
+                }
+              ]
+            },
+            {
+              "rest": true
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 1,
+                  "midi": 60,
+                  "pitch": "C4"
+                }
+              ]
+            },
+            {
+              "rest": true
+            }
+          ]
+        }
+      ],
+      "player": "Use your existing guitar: two gentle attacks, or compare two low-volume amp settings if available. Never open equipment.",
+      "listener": "Listen to or imagine two timbres of the same pitch. A voice or acoustic guitar is enough.",
+      "theory_optional": "Timbre is sound character, distinct from pitch and loudness.",
+      "observation_prompt": "Which sound invited you to play another note?",
+      "accessibility": "No notation literacy, audio playback, recording, partner, or purchases required; choose listening, humming, imagined sound, silent counting or visual tracking as appropriate. Skip unsuitable motions. Stop at pain or discomfort.",
+      "human_result": null,
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-resonance",
+      "technique_id": "tech-resonance",
+      "canonical_title": "Tuning, resonance and timbre",
+      "example_title": "Let it ring",
+      "prerequisite_ids": [
+        "tech-quiet"
+      ],
+      "prerequisites_are_suggestions_not_locks": true,
+      "pass10_design_review": "pass",
+      "pass10_delivery_note": "No retuning required; listen-only option.",
+      "attribution": "Original Atlas candidate activity and newly authored generic note patterns; not a transcription, prescription or composition by Julian Lage; no endorsement implied.",
+      "source_anchors": [
+        {
+          "claim_id": "claim-learn_acoustic_tone",
+          "source_url": "https://acousticguitar.com/5-minute-lesson-julian-lage-teaches-you-how-to-get-great-acoustic-guitar-tone/",
+          "prior_paraphrase": "Lage demonstrates attention to points of contact and resonance while repeating a chord.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        }
+      ],
+      "patterns": [
+        {
+          "positions": "3:0 - - -",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "rest": true
+            },
+            {
+              "rest": true
+            },
+            {
+              "rest": true
+            }
+          ]
+        },
+        {
+          "positions": "2:0 - - -",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 0,
+                  "midi": 59,
+                  "pitch": "B3"
+                }
+              ]
+            },
+            {
+              "rest": true
+            },
+            {
+              "rest": true
+            },
+            {
+              "rest": true
+            }
+          ]
+        }
+      ],
+      "player": "With ordinary tuning, sound each open string separately and let it decay. No retuning required.",
+      "listener": "Follow a single heard or imagined sound as it fades; stop at comfortable volume.",
+      "theory_optional": "Resonance and decay shape how long and how richly a note is heard.",
+      "observation_prompt": "What changed as the sound faded?",
+      "accessibility": "No notation literacy, audio playback, recording, partner, or purchases required; choose listening, humming, imagined sound, silent counting or visual tracking as appropriate. Skip unsuitable motions. Stop at pain or discomfort.",
+      "human_result": null,
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-sing",
+      "technique_id": "tech-sing",
+      "canonical_title": "Speech and melody away from guitar",
+      "example_title": "A spoken question",
+      "prerequisite_ids": [],
+      "prerequisites_are_suggestions_not_locks": true,
+      "pass10_design_review": "pass",
+      "pass10_delivery_note": "Tap, silently count, hum, or speak; use own sentence.",
+      "attribution": "Original Atlas candidate activity and newly authored generic note patterns; not a transcription, prescription or composition by Julian Lage; no endorsement implied.",
+      "source_anchors": [
+        {
+          "claim_id": "claim-read_transmitting",
+          "source_url": "https://www.premierguitar.com/artists/julian-lage-interview",
+          "prior_paraphrase": "Lage uses everyday speech rhythms and contours as resources for phrasing.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        },
+        {
+          "claim_id": "claim-read_twang",
+          "source_url": "https://www.premierguitar.com/artists/guitarists/julian-lage-surrender-to-the-twang",
+          "prior_paraphrase": "Lage treats guitar and amplification as a responsive system and explores rhythm away from guitar.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        }
+      ],
+      "patterns": [
+        {
+          "positions": "3:0 3:2 - 2:1",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 2,
+                  "midi": 57,
+                  "pitch": "A3"
+                }
+              ]
+            },
+            {
+              "rest": true
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 1,
+                  "midi": 60,
+                  "pitch": "C4"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "player": "Say your own short question, for example 'Where did the light go?' Tap its natural rhythm; use the sample notes only as optional pitches, not fixed syllable durations.",
+      "listener": "Speak, mouth, sign rhythmically, or silently follow the phrase's pacing. Compare a second delivery.",
+      "theory_optional": "Phrasing includes accent, timing and silence; spoken and musical rhythm can differ.",
+      "observation_prompt": "Which syllable or pause seemed important?",
+      "accessibility": "No notation literacy, audio playback, recording, partner, or purchases required; choose listening, humming, imagined sound, silent counting or visual tracking as appropriate. Skip unsuitable motions. Stop at pain or discomfort.",
+      "human_result": null,
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-pulse",
+      "technique_id": "tech-pulse",
+      "canonical_title": "Steady pulse and anticipation",
+      "example_title": "A quiet clock",
+      "prerequisite_ids": [],
+      "prerequisites_are_suggestions_not_locks": true,
+      "pass10_design_review": "revise",
+      "pass10_delivery_note": "Tap or silently follow a comfortable pulse; optionally pause click and restart; no timing score.",
+      "attribution": "Original Atlas candidate activity and newly authored generic note patterns; not a transcription, prescription or composition by Julian Lage; no endorsement implied.",
+      "source_anchors": [
+        {
+          "claim_id": "deep-read_age30-quarter-note",
+          "source_url": "https://acousticguitar.com/julian-lage-at-30-a-visit-in-san-francisco-with-the-jazz-guitar-phenomenon/",
+          "prior_paraphrase": "The journalist observed Lage constrain a pianist to quarter-note melodies to restore ensemble synchronization.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        }
+      ],
+      "patterns": [
+        {
+          "positions": "3:0 3:0 3:0 3:0 - - 3:0 3:0",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "rest": true
+            },
+            {
+              "rest": true
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "player": "Tap eight steady comfortable beats; if useful use a click for the first four, then continue internally. No timing grade.",
+      "listener": "Follow or imagine an even beat; mark a pause without needing sound or movement.",
+      "theory_optional": "A pulse is a recurring time reference; notes need not sound on every beat.",
+      "observation_prompt": "Did the silence alter your sense of the beat?",
+      "accessibility": "No notation literacy, audio playback, recording, partner, or purchases required; choose listening, humming, imagined sound, silent counting or visual tracking as appropriate. Skip unsuitable motions. Stop at pain or discomfort.",
+      "human_result": null,
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-subdivide",
+      "technique_id": "tech-subdivide",
+      "canonical_title": "Subdivision and shifting accents",
+      "example_title": "Three and four",
+      "prerequisite_ids": [
+        "tech-pulse"
+      ],
+      "prerequisites_are_suggestions_not_locks": true,
+      "pass10_design_review": "revise",
+      "pass10_delivery_note": "Tap 12 evenly spaced pulses. Accent every third, then every fourth; keep spacing unchanged; stop if confusing.",
+      "attribution": "Original Atlas candidate activity and newly authored generic note patterns; not a transcription, prescription or composition by Julian Lage; no endorsement implied.",
+      "source_anchors": [
+        {
+          "claim_id": "claim-gw_ramble",
+          "source_url": "https://www.guitarworld.com/lessons/riffing-in-68-and-how-to-play-the-ramble",
+          "prior_paraphrase": "A recurring bass-like figure provides continuity against contrasting melodic subdivisions; ensemble roles can change.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        }
+      ],
+      "patterns": [
+        {
+          "positions": "3:0 3:0 3:0 3:0 3:0 3:0 3:0 3:0 3:0 3:0 3:0 3:0",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "player": "Tap twelve equally spaced pulses. First accent 1,4,7,10; then 1,5,9. Keep speed constant; use gentle emphasis or spoken numbers.",
+      "listener": "Count twelve silently or hear the grouped pulses; accent with imagined emphasis if needed.",
+      "theory_optional": "Twelve supports groups of three or four; grouping is not the same as tempo or a transcription of The Ramble.",
+      "observation_prompt": "Did grouping change the feel without changing speed?",
+      "accessibility": "No notation literacy, audio playback, recording, partner, or purchases required; choose listening, humming, imagined sound, silent counting or visual tracking as appropriate. Skip unsuitable motions. Stop at pain or discomfort.",
+      "human_result": null,
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-space",
+      "technique_id": "tech-space",
+      "canonical_title": "Silence and note endings",
+      "example_title": "An unanswered question",
+      "prerequisite_ids": [
+        "tech-pulse"
+      ],
+      "prerequisites_are_suggestions_not_locks": true,
+      "pass10_design_review": "pass",
+      "pass10_delivery_note": "Use two easy notes or listen to silence.",
+      "attribution": "Original Atlas candidate activity and newly authored generic note patterns; not a transcription, prescription or composition by Julian Lage; no endorsement implied.",
+      "source_anchors": [
+        {
+          "claim_id": "claim-gw_atlantic",
+          "source_url": "https://www.guitarworld.com/lessons/thematic-development-and-how-to-play-atlantic-limited",
+          "prior_paraphrase": "Small melodic fragments and recurring figures can support a composition whose energy depends partly on rests.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        },
+        {
+          "claim_id": "pass5-read_davids-pause-investigation",
+          "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+          "prior_paraphrase": "He describes successive attempts to isolate a musical habit, including deliberately allowing a pause rather than continuing compulsively.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        }
+      ],
+      "patterns": [
+        {
+          "positions": "3:0 2:1 - - 2:3 2:1 - -",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 1,
+                  "midi": 60,
+                  "pitch": "C4"
+                }
+              ]
+            },
+            {
+              "rest": true
+            },
+            {
+              "rest": true
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 3,
+                  "midi": 62,
+                  "pitch": "D4"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 1,
+                  "midi": 60,
+                  "pitch": "C4"
+                }
+              ]
+            },
+            {
+              "rest": true
+            },
+            {
+              "rest": true
+            }
+          ]
+        }
+      ],
+      "player": "Play two notes, leave two silent beats, then answer. Let the gap be part of the phrase.",
+      "listener": "Hum or imagine the two phrases; attend to the silence between.",
+      "theory_optional": "Rests are intentional silence, not missing data.",
+      "observation_prompt": "Did the pause make the answer feel different?",
+      "accessibility": "No notation literacy, audio playback, recording, partner, or purchases required; choose listening, humming, imagined sound, silent counting or visual tracking as appropriate. Skip unsuitable motions. Stop at pain or discomfort.",
+      "human_result": null,
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-map",
+      "technique_id": "tech-map",
+      "canonical_title": "Pitch geography and octave distinction",
+      "example_title": "Same name, different height",
+      "prerequisite_ids": [
+        "tech-quiet"
+      ],
+      "prerequisites_are_suggestions_not_locks": true,
+      "pass10_design_review": "revise",
+      "pass10_delivery_note": "Find one note name with a tuner or chart; compare same pitch name at two octaves if comfortable. Same name does not mean same frequency.",
+      "attribution": "Original Atlas candidate activity and newly authored generic note patterns; not a transcription, prescription or composition by Julian Lage; no endorsement implied.",
+      "source_anchors": [
+        {
+          "claim_id": "claim-learn_lines",
+          "source_url": "https://www.premierguitar.com/lessons/digging-deeper-let-your-line-shine",
+          "prior_paraphrase": "Explore melodic direction and alternate fingerings rather than defaulting to fixed positions.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        }
+      ],
+      "patterns": [
+        {
+          "positions": "5:3 - 2:1 -",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 5,
+                  "fret": 3,
+                  "midi": 48,
+                  "pitch": "C3"
+                }
+              ]
+            },
+            {
+              "rest": true
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 1,
+                  "midi": 60,
+                  "pitch": "C4"
+                }
+              ]
+            },
+            {
+              "rest": true
+            }
+          ]
+        }
+      ],
+      "player": "Find C on the fifth string fret 3 and second string fret 1. Compare by ear or use a chart/tuner. Play separately; no stretch.",
+      "listener": "Hear or imagine a lower and higher C; a chart is enough if audio unavailable.",
+      "theory_optional": "C3 and C4 share a pitch class but are one octave apart; the upper frequency is twice the lower in equal temperament.",
+      "observation_prompt": "Could you hear both likeness and difference?",
+      "accessibility": "No notation literacy, audio playback, recording, partner, or purchases required; choose listening, humming, imagined sound, silent counting or visual tracking as appropriate. Skip unsuitable motions. Stop at pain or discomfort.",
+      "human_result": null,
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-line",
+      "technique_id": "tech-line",
+      "canonical_title": "Melodic endpoints and alternate paths",
+      "example_title": "Two routes home",
+      "prerequisite_ids": [
+        "tech-map",
+        "tech-sing"
+      ],
+      "prerequisites_are_suggestions_not_locks": true,
+      "pass10_design_review": "pass",
+      "pass10_delivery_note": "Choose two familiar pitches; use two paths or sing the paths.",
+      "attribution": "Original Atlas candidate activity and newly authored generic note patterns; not a transcription, prescription or composition by Julian Lage; no endorsement implied.",
+      "source_anchors": [
+        {
+          "claim_id": "claim-learn_lines",
+          "source_url": "https://www.premierguitar.com/lessons/digging-deeper-let-your-line-shine",
+          "prior_paraphrase": "Explore melodic direction and alternate fingerings rather than defaulting to fixed positions.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        },
+        {
+          "claim_id": "claim-gw_range",
+          "source_url": "https://www.guitarworld.com/lessons/learn-to-explore-the-guitars-range-with-these-wide-reaching-jazz-licks",
+          "prior_paraphrase": "Instrument response and ensemble context can change useful registers; deliberately explore different ranges.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        }
+      ],
+      "patterns": [
+        {
+          "positions": "3:0 3:2 2:1",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 2,
+                  "midi": 57,
+                  "pitch": "A3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 1,
+                  "midi": 60,
+                  "pitch": "C4"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "positions": "3:0 2:0 2:1",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 0,
+                  "midi": 59,
+                  "pitch": "B3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 1,
+                  "midi": 60,
+                  "pitch": "C4"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "player": "Play both routes slowly. Hear the same opening and destination, then invent a third if desired.",
+      "listener": "Hum or trace the two contours; notice where both arrive.",
+      "theory_optional": "Both lines start G3 and end C4; middle pitches differ (A3/B3).",
+      "observation_prompt": "Which route sounded more like a question or statement?",
+      "accessibility": "No notation literacy, audio playback, recording, partner, or purchases required; choose listening, humming, imagined sound, silent counting or visual tracking as appropriate. Skip unsuitable motions. Stop at pain or discomfort.",
+      "human_result": null,
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-song",
+      "technique_id": "tech-song",
+      "canonical_title": "Learn a song as a whole",
+      "example_title": "A phrase returns",
+      "prerequisite_ids": [
+        "tech-sing"
+      ],
+      "prerequisites_are_suggestions_not_locks": true,
+      "pass10_design_review": "revise",
+      "pass10_delivery_note": "Start with one phrase of an original or lawfully learned melody, then notice its return and pulse; not full song mastery.",
+      "attribution": "Original Atlas candidate activity and newly authored generic note patterns; not a transcription, prescription or composition by Julian Lage; no endorsement implied.",
+      "source_anchors": [
+        {
+          "claim_id": "claim-learn_three_dimensions",
+          "source_url": "https://www.premierguitar.com/digging-deeper-learning-tunes-in-three-dimensions",
+          "prior_paraphrase": "Develop melody and bass as independent lines before adding inner voices.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        },
+        {
+          "claim_id": "pass4-read_davids-song-led",
+          "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+          "prior_paraphrase": "A loved song can reveal which theoretical and technical skills are worth learning next.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        }
+      ],
+      "patterns": [
+        {
+          "positions": "3:0 3:2 2:1 - 2:3 2:1 3:2 -",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 2,
+                  "midi": 57,
+                  "pitch": "A3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 1,
+                  "midi": 60,
+                  "pitch": "C4"
+                }
+              ]
+            },
+            {
+              "rest": true
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 3,
+                  "midi": 62,
+                  "pitch": "D4"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 1,
+                  "midi": 60,
+                  "pitch": "C4"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 2,
+                  "midi": 57,
+                  "pitch": "A3"
+                }
+              ]
+            },
+            {
+              "rest": true
+            }
+          ]
+        },
+        {
+          "positions": "3:0 3:2 2:1 -",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 2,
+                  "midi": 57,
+                  "pitch": "A3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 1,
+                  "midi": 60,
+                  "pitch": "C4"
+                }
+              ]
+            },
+            {
+              "rest": true
+            }
+          ]
+        }
+      ],
+      "player": "Learn the first small original melody by ear or from positions; repeat the opening phrase. This is a phrase study, not whole-song mastery.",
+      "listener": "Hum, tap, trace, or listen for the returning G-A-C phrase.",
+      "theory_optional": "A motif is a small recurring idea; a phrase is a musical unit.",
+      "observation_prompt": "Did you recognize the return without naming pitches?",
+      "accessibility": "No notation literacy, audio playback, recording, partner, or purchases required; choose listening, humming, imagined sound, silent counting or visual tracking as appropriate. Skip unsuitable motions. Stop at pain or discomfort.",
+      "human_result": null,
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-outer-voices",
+      "technique_id": "tech-outer-voices",
+      "canonical_title": "Melody and bass independence",
+      "example_title": "Two travelers",
+      "prerequisite_ids": [
+        "tech-song",
+        "tech-map"
+      ],
+      "prerequisites_are_suggestions_not_locks": true,
+      "pass10_design_review": "pass",
+      "pass10_delivery_note": "Use separated notes or two recorded original parts if needed.",
+      "attribution": "Original Atlas candidate activity and newly authored generic note patterns; not a transcription, prescription or composition by Julian Lage; no endorsement implied.",
+      "source_anchors": [
+        {
+          "claim_id": "claim-learn_three_dimensions",
+          "source_url": "https://www.premierguitar.com/digging-deeper-learning-tunes-in-three-dimensions",
+          "prior_paraphrase": "Develop melody and bass as independent lines before adding inner voices.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        },
+        {
+          "claim_id": "claim-gw_wordsmith",
+          "source_url": "https://www.guitarworld.com/lessons/learn-how-to-build-solo-guitar-based-compositions",
+          "prior_paraphrase": "Solo guitar can distribute bass, rhythm, melody and harmony to communicate a complete piece.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        }
+      ],
+      "patterns": [
+        {
+          "positions": "5:3 2:1 4:0 2:3 5:3 2:1 - -",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 5,
+                  "fret": 3,
+                  "midi": 48,
+                  "pitch": "C3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 1,
+                  "midi": 60,
+                  "pitch": "C4"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 4,
+                  "fret": 0,
+                  "midi": 50,
+                  "pitch": "D3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 3,
+                  "midi": 62,
+                  "pitch": "D4"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 5,
+                  "fret": 3,
+                  "midi": 48,
+                  "pitch": "C3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 1,
+                  "midi": 60,
+                  "pitch": "C4"
+                }
+              ]
+            },
+            {
+              "rest": true
+            },
+            {
+              "rest": true
+            }
+          ]
+        }
+      ],
+      "player": "Alternate bass and melody in sequence. Only if easy, try playing the two roles with a partner or separately recorded parts.",
+      "listener": "Follow low notes first, then high notes, then imagine both roles together.",
+      "theory_optional": "Bass and melody are independent lines; simultaneity is optional.",
+      "observation_prompt": "Which line felt like an answer to the other?",
+      "accessibility": "No notation literacy, audio playback, recording, partner, or purchases required; choose listening, humming, imagined sound, silent counting or visual tracking as appropriate. Skip unsuitable motions. Stop at pain or discomfort.",
+      "human_result": null,
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-inner-voice",
+      "technique_id": "tech-inner-voice",
+      "canonical_title": "Moving inner lines and counterpoint",
+      "example_title": "A third color",
+      "prerequisite_ids": [
+        "tech-outer-voices"
+      ],
+      "prerequisites_are_suggestions_not_locks": true,
+      "pass10_design_review": "revise",
+      "pass10_delivery_note": "Play a held note and a two-note answer sequentially first; add simultaneous line only if comfortable.",
+      "attribution": "Original Atlas candidate activity and newly authored generic note patterns; not a transcription, prescription or composition by Julian Lage; no endorsement implied.",
+      "source_anchors": [
+        {
+          "claim_id": "claim-learn_dimension",
+          "source_url": "https://acousticguitar.com/5-minute-lesson-julian-lage-teaches-how-to-add-dimension-to-your-playing/",
+          "prior_paraphrase": "Sustaining a note against moving notes and differentiating dynamics can suggest independent voices.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        }
+      ],
+      "patterns": [
+        {
+          "positions": "3:0 - 2:1 2:3",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "rest": true
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 1,
+                  "midi": 60,
+                  "pitch": "C4"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 3,
+                  "midi": 62,
+                  "pitch": "D4"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "positions": "3:0+2:1 - 3:0+2:3 -",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                },
+                {
+                  "string": 2,
+                  "fret": 1,
+                  "midi": 60,
+                  "pitch": "C4"
+                }
+              ]
+            },
+            {
+              "rest": true
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                },
+                {
+                  "string": 2,
+                  "fret": 3,
+                  "midi": 62,
+                  "pitch": "D4"
+                }
+              ]
+            },
+            {
+              "rest": true
+            }
+          ]
+        }
+      ],
+      "player": "Hear the open G first, then two-note response. If comfortable, sound G with each response note; otherwise stay sequential. This two-voice preparation is not full three-voice counterpoint.",
+      "listener": "Trace the recurring G and moving C-D separately, then imagine them together.",
+      "theory_optional": "A sustained or recurring voice can contrast with a moving one; inner voices in fuller textures follow later.",
+      "observation_prompt": "Could you follow one voice without losing the other?",
+      "accessibility": "No notation literacy, audio playback, recording, partner, or purchases required; choose listening, humming, imagined sound, silent counting or visual tracking as appropriate. Skip unsuitable motions. Stop at pain or discomfort.",
+      "human_result": null,
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-voicing",
+      "technique_id": "tech-voicing",
+      "canonical_title": "Voicing as melodic motion",
+      "example_title": "One note moves",
+      "prerequisite_ids": [
+        "tech-map",
+        "tech-outer-voices"
+      ],
+      "prerequisites_are_suggestions_not_locks": true,
+      "pass10_design_review": "pass",
+      "pass10_delivery_note": "Use two-note voicing if full chord difficult; omit acoustical cancellation claim.",
+      "attribution": "Original Atlas candidate activity and newly authored generic note patterns; not a transcription, prescription or composition by Julian Lage; no endorsement implied.",
+      "source_anchors": [
+        {
+          "claim_id": "claim-learn_voicings",
+          "source_url": "https://www.premierguitar.com/digging-deeper-creative-chord-construction",
+          "prior_paraphrase": "Explore compact and spread voicings in one key as improvised choices.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        },
+        {
+          "claim_id": "pass5-learn_voicings-one-note-motion",
+          "source_url": "https://www.premierguitar.com/digging-deeper-creative-chord-construction",
+          "prior_paraphrase": "Move individual notes in a voicing to experience harmony as changing motion rather than a sequence of fixed grips.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        },
+        {
+          "claim_id": "pass5-learn_voicings-kimock-octaves",
+          "source_url": "https://www.premierguitar.com/digging-deeper-creative-chord-construction",
+          "prior_paraphrase": "Lage credits Steve Kimock with teaching him to relocate chord voicings across octaves and registers.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        }
+      ],
+      "patterns": [
+        {
+          "positions": "3:0+2:1 - 3:0+2:3 -",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                },
+                {
+                  "string": 2,
+                  "fret": 1,
+                  "midi": 60,
+                  "pitch": "C4"
+                }
+              ]
+            },
+            {
+              "rest": true
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                },
+                {
+                  "string": 2,
+                  "fret": 3,
+                  "midi": 62,
+                  "pitch": "D4"
+                }
+              ]
+            },
+            {
+              "rest": true
+            }
+          ]
+        }
+      ],
+      "player": "Compare two easy dyads (G+C then G+D); play notes sequentially if needed. Notice the changed note.",
+      "listener": "Hum the stationary G and moving C-D separately, or trace them.",
+      "theory_optional": "A voicing is an arrangement of pitches; one voice can move while another stays.",
+      "observation_prompt": "What did the moving note change?",
+      "accessibility": "No notation literacy, audio playback, recording, partner, or purchases required; choose listening, humming, imagined sound, silent counting or visual tracking as appropriate. Skip unsuitable motions. Stop at pain or discomfort.",
+      "human_result": null,
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-dynamics",
+      "technique_id": "tech-dynamics",
+      "canonical_title": "Density and dynamic hierarchy",
+      "example_title": "Foreground and background",
+      "prerequisite_ids": [
+        "tech-quiet",
+        "tech-outer-voices"
+      ],
+      "prerequisites_are_suggestions_not_locks": true,
+      "pass10_design_review": "revise",
+      "pass10_delivery_note": "Compare two simple voices in sequence first; try combined contrast only if comfortable; listen for relative emphasis.",
+      "attribution": "Original Atlas candidate activity and newly authored generic note patterns; not a transcription, prescription or composition by Julian Lage; no endorsement implied.",
+      "source_anchors": [
+        {
+          "claim_id": "claim-learn_dimension",
+          "source_url": "https://acousticguitar.com/5-minute-lesson-julian-lage-teaches-how-to-add-dimension-to-your-playing/",
+          "prior_paraphrase": "Sustaining a note against moving notes and differentiating dynamics can suggest independent voices.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        },
+        {
+          "claim_id": "pass5-learn_comping-density",
+          "source_url": "https://www.premierguitar.com/digging-deeper-bridging-the-comping-gap",
+          "prior_paraphrase": "Alternate single-note and octave textures to vary density while maintaining a rhythmic narrative.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        }
+      ],
+      "patterns": [
+        {
+          "positions": "3:0 2:1 3:0 2:3",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 1,
+                  "midi": 60,
+                  "pitch": "C4"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 3,
+                  "midi": 62,
+                  "pitch": "D4"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "player": "Play the G notes gently and the C/D notes slightly more prominently, then reverse emphasis. Simultaneous playing is optional and not required.",
+      "listener": "Listen or imagine which notes are emphasized in each version; visual marks also work.",
+      "theory_optional": "Dynamic hierarchy means relative prominence; it is distinct from pitch register.",
+      "observation_prompt": "Which line seemed to lead?",
+      "accessibility": "No notation literacy, audio playback, recording, partner, or purchases required; choose listening, humming, imagined sound, silent counting or visual tracking as appropriate. Skip unsuitable motions. Stop at pain or discomfort.",
+      "human_result": null,
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-form",
+      "technique_id": "tech-form",
+      "canonical_title": "Phrase architecture and solo boundaries",
+      "example_title": "A four-beat thought",
+      "prerequisite_ids": [
+        "tech-pulse",
+        "tech-space",
+        "tech-song"
+      ],
+      "prerequisites_are_suggestions_not_locks": true,
+      "pass10_design_review": "pass",
+      "pass10_delivery_note": "Use one breath-length phrase or one bar; listener notice boundary.",
+      "attribution": "Original Atlas candidate activity and newly authored generic note patterns; not a transcription, prescription or composition by Julian Lage; no endorsement implied.",
+      "source_anchors": [
+        {
+          "claim_id": "pass5-learn_comping-phrase-architecture",
+          "source_url": "https://www.premierguitar.com/digging-deeper-bridging-the-comping-gap",
+          "prior_paraphrase": "Organize accompaniment over larger phrases to avoid reflexively responding to every syncopation in the solo.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        },
+        {
+          "claim_id": "claim-gw_atlantic",
+          "source_url": "https://www.guitarworld.com/lessons/thematic-development-and-how-to-play-atlantic-limited",
+          "prior_paraphrase": "Small melodic fragments and recurring figures can support a composition whose energy depends partly on rests.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        }
+      ],
+      "patterns": [
+        {
+          "positions": "3:0 2:1 3:2 -",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 1,
+                  "midi": 60,
+                  "pitch": "C4"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 2,
+                  "midi": 57,
+                  "pitch": "A3"
+                }
+              ]
+            },
+            {
+              "rest": true
+            }
+          ]
+        },
+        {
+          "positions": "2:0 2:3 2:1 -",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 0,
+                  "midi": 59,
+                  "pitch": "B3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 3,
+                  "midi": 62,
+                  "pitch": "D4"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 1,
+                  "midi": 60,
+                  "pitch": "C4"
+                }
+              ]
+            },
+            {
+              "rest": true
+            }
+          ]
+        }
+      ],
+      "player": "Choose four comfortable beats before playing; try each phrase once. Leave the last beat quiet.",
+      "listener": "Count or trace where each phrase begins and ends.",
+      "theory_optional": "A phrase boundary can be shaped by silence, rhythm or melodic arrival.",
+      "observation_prompt": "Did both phrases feel equally complete?",
+      "accessibility": "No notation literacy, audio playback, recording, partner, or purchases required; choose listening, humming, imagined sound, silent counting or visual tracking as appropriate. Skip unsuitable motions. Stop at pain or discomfort.",
+      "human_result": null,
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-variation",
+      "technique_id": "tech-variation",
+      "canonical_title": "Interpretation by variation and omission",
+      "example_title": "A changed return",
+      "prerequisite_ids": [
+        "tech-song",
+        "tech-space"
+      ],
+      "prerequisites_are_suggestions_not_locks": true,
+      "pass10_design_review": "pass",
+      "pass10_delivery_note": "Change or omit one note of an original phrase; no rankings.",
+      "attribution": "Original Atlas candidate activity and newly authored generic note patterns; not a transcription, prescription or composition by Julian Lage; no endorsement implied.",
+      "source_anchors": [
+        {
+          "claim_id": "deep-oregon_2015-repeat-arrangement",
+          "source_url": "https://www.oregonmusicnews.com/2015-02-24-julian-lage-now-hot-new-major-guitar-voice-portland-jazz-festival-qa",
+          "prior_paraphrase": "Repeating an arrangement convincingly is a distinct challenge from constantly varying it.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        }
+      ],
+      "patterns": [
+        {
+          "positions": "3:0 2:1 3:2 -",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 1,
+                  "midi": 60,
+                  "pitch": "C4"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 2,
+                  "midi": 57,
+                  "pitch": "A3"
+                }
+              ]
+            },
+            {
+              "rest": true
+            }
+          ]
+        },
+        {
+          "positions": "3:0 - 3:2 -",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "rest": true
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 2,
+                  "midi": 57,
+                  "pitch": "A3"
+                }
+              ]
+            },
+            {
+              "rest": true
+            }
+          ]
+        }
+      ],
+      "player": "Play the first phrase plainly twice, then omit one note. Try your own original variation if desired.",
+      "listener": "Compare the two patterns and notice what stayed constant.",
+      "theory_optional": "Omission can preserve identity while changing density; repetition is also an artistic choice.",
+      "observation_prompt": "Did the second phrase still sound related?",
+      "accessibility": "No notation literacy, audio playback, recording, partner, or purchases required; choose listening, humming, imagined sound, silent counting or visual tracking as appropriate. Skip unsuitable motions. Stop at pain or discomfort.",
+      "human_result": null,
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-free",
+      "technique_id": "tech-free",
+      "canonical_title": "Free exploration and emergent ideas",
+      "example_title": "A small discovery",
+      "prerequisite_ids": [
+        "tech-quiet"
+      ],
+      "prerequisites_are_suggestions_not_locks": true,
+      "pass10_design_review": "revise",
+      "pass10_delivery_note": "Play or hum briefly; optionally record locally with consent, or remember one idea.",
+      "attribution": "Original Atlas candidate activity and newly authored generic note patterns; not a transcription, prescription or composition by Julian Lage; no endorsement implied.",
+      "source_anchors": [
+        {
+          "claim_id": "claim-gw_free",
+          "source_url": "https://www.guitarworld.com/lessons/how-free-exploration-can-inspire-new-compositional-creations",
+          "prior_paraphrase": "Free improvisation can generate a personal vocabulary; playback helps identify ideas to develop.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        },
+        {
+          "claim_id": "pass5-gw_free-emergent-tonality",
+          "source_url": "https://www.guitarworld.com/lessons/how-free-exploration-can-inspire-new-compositional-creations",
+          "prior_paraphrase": "Free playing can reveal an unexpected tonal center; the next phrase can develop what emerged instead of following a plan set beforehand.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        },
+        {
+          "claim_id": "pass5-learn_quiet-rut-improv",
+          "source_url": "https://acousticguitar.com/5-minute-lesson-practice-warm-up-tips-by-julian-lage/",
+          "prior_paraphrase": "The lesson also identifies improvising as a way to move beyond habitual practice.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        }
+      ],
+      "patterns": [
+        {
+          "positions": "2:1 3:2 - 2:3",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 1,
+                  "midi": 60,
+                  "pitch": "C4"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 2,
+                  "midi": 57,
+                  "pitch": "A3"
+                }
+              ]
+            },
+            {
+              "rest": true
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 3,
+                  "midi": 62,
+                  "pitch": "D4"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "player": "Use the pattern only as a seed; improvise briefly with any comfortable notes. Remember one discovery or optionally record locally with consent.",
+      "listener": "Imagine or hum a small original gesture; notice one part worth returning to.",
+      "theory_optional": "Improvisation can supply material for composition; a tonal center is not mandatory.",
+      "observation_prompt": "What would you like to hear again?",
+      "accessibility": "No notation literacy, audio playback, recording, partner, or purchases required; choose listening, humming, imagined sound, silent counting or visual tracking as appropriate. Skip unsuitable motions. Stop at pain or discomfort.",
+      "human_result": null,
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-compose",
+      "technique_id": "tech-compose",
+      "canonical_title": "Composition as an inquiry",
+      "example_title": "Two possible endings",
+      "prerequisite_ids": [
+        "tech-form",
+        "tech-free"
+      ],
+      "prerequisites_are_suggestions_not_locks": true,
+      "pass10_design_review": "pass",
+      "pass10_delivery_note": "Use a tiny original idea, two versions, no timer required.",
+      "attribution": "Original Atlas candidate activity and newly authored generic note patterns; not a transcription, prescription or composition by Julian Lage; no endorsement implied.",
+      "source_anchors": [
+        {
+          "claim_id": "claim-read_limitations",
+          "source_url": "https://www.premierguitar.com/features/artist-features/julian-lage-the-art-of-limitations",
+          "prior_paraphrase": "Short timed writing sessions encourage generation before selection and evaluation.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        }
+      ],
+      "patterns": [
+        {
+          "positions": "3:2 2:1 3:0 -",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 2,
+                  "midi": 57,
+                  "pitch": "A3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 1,
+                  "midi": 60,
+                  "pitch": "C4"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "rest": true
+            }
+          ]
+        },
+        {
+          "positions": "3:2 2:1 2:3 -",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 2,
+                  "midi": 57,
+                  "pitch": "A3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 1,
+                  "midi": 60,
+                  "pitch": "C4"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 3,
+                  "midi": 62,
+                  "pitch": "D4"
+                }
+              ]
+            },
+            {
+              "rest": true
+            }
+          ]
+        }
+      ],
+      "player": "Choose the limitation of three notes and a rest. Try both endings before selecting or inventing another; no timer.",
+      "listener": "Imagine each ending or trace its direction; compare before deciding.",
+      "theory_optional": "A constraint narrows options; generation and evaluation can be separate activities.",
+      "observation_prompt": "Which ending fits your intended mood, and why?",
+      "accessibility": "No notation literacy, audio playback, recording, partner, or purchases required; choose listening, humming, imagined sound, silent counting or visual tracking as appropriate. Skip unsuitable motions. Stop at pain or discomfort.",
+      "human_result": null,
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-arrange",
+      "technique_id": "tech-arrange",
+      "canonical_title": "Orchestration for a particular context",
+      "example_title": "Exchange roles",
+      "prerequisite_ids": [
+        "tech-outer-voices",
+        "tech-form"
+      ],
+      "prerequisites_are_suggestions_not_locks": true,
+      "pass10_design_review": "revise",
+      "pass10_delivery_note": "Use a partner with consent, or record two original parts locally, or imagine a second role.",
+      "attribution": "Original Atlas candidate activity and newly authored generic note patterns; not a transcription, prescription or composition by Julian Lage; no endorsement implied.",
+      "source_anchors": [
+        {
+          "claim_id": "claim-gw_ensemble",
+          "source_url": "https://www.guitarworld.com/lessons/ensemble-oriented-composing-and-how-to-play-atlantic-limited",
+          "prior_paraphrase": "Lage cedes the foreground to bass and drums and limits his responses to existing melodic material.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        }
+      ],
+      "patterns": [
+        {
+          "positions": "5:3 - 4:0 -",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 5,
+                  "fret": 3,
+                  "midi": 48,
+                  "pitch": "C3"
+                }
+              ]
+            },
+            {
+              "rest": true
+            },
+            {
+              "notes": [
+                {
+                  "string": 4,
+                  "fret": 0,
+                  "midi": 50,
+                  "pitch": "D3"
+                }
+              ]
+            },
+            {
+              "rest": true
+            }
+          ]
+        },
+        {
+          "positions": "2:1 2:3 - 3:2",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 1,
+                  "midi": 60,
+                  "pitch": "C4"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 3,
+                  "midi": 62,
+                  "pitch": "D4"
+                }
+              ]
+            },
+            {
+              "rest": true
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 2,
+                  "midi": 57,
+                  "pitch": "A3"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "player": "Use the first pattern as bass, second as melody. Try each separately, with a willing partner, or in imagined/optional local layers; swap foreground roles.",
+      "listener": "Follow the low and high roles separately or use a drawn timeline.",
+      "theory_optional": "Orchestration assigns musical roles; a role can change without changing the underlying tune.",
+      "observation_prompt": "What happened when the bass became the focus?",
+      "accessibility": "No notation literacy, audio playback, recording, partner, or purchases required; choose listening, humming, imagined sound, silent counting or visual tracking as appropriate. Skip unsuitable motions. Stop at pain or discomfort.",
+      "human_result": null,
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-comp",
+      "technique_id": "tech-comp",
+      "canonical_title": "Accompaniment as conversation",
+      "example_title": "A reply, not a barrage",
+      "prerequisite_ids": [
+        "tech-pulse",
+        "tech-space"
+      ],
+      "prerequisites_are_suggestions_not_locks": true,
+      "pass10_design_review": "revise",
+      "pass10_delivery_note": "Answer one of your own phrases after a pause or use partner; no backing-track copying.",
+      "attribution": "Original Atlas candidate activity and newly authored generic note patterns; not a transcription, prescription or composition by Julian Lage; no endorsement implied.",
+      "source_anchors": [
+        {
+          "claim_id": "claim-learn_comping",
+          "source_url": "https://www.premierguitar.com/digging-deeper-bridging-the-comping-gap",
+          "prior_paraphrase": "Accompaniment can respond to the solo; restricting pitch resources encourages rhythmic invention.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        },
+        {
+          "claim_id": "pass5-learn_comping-phrase-architecture",
+          "source_url": "https://www.premierguitar.com/digging-deeper-bridging-the-comping-gap",
+          "prior_paraphrase": "Organize accompaniment over larger phrases to avoid reflexively responding to every syncopation in the solo.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        }
+      ],
+      "patterns": [
+        {
+          "positions": "2:1 2:3 - -",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 1,
+                  "midi": 60,
+                  "pitch": "C4"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 3,
+                  "midi": 62,
+                  "pitch": "D4"
+                }
+              ]
+            },
+            {
+              "rest": true
+            },
+            {
+              "rest": true
+            }
+          ]
+        },
+        {
+          "positions": "- - 3:0 -",
+          "events": [
+            {
+              "rest": true
+            },
+            {
+              "rest": true
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "rest": true
+            }
+          ]
+        }
+      ],
+      "player": "Play the two-note call, then respond with one G in the space. Use your own call, a willing partner, or imagine a reply.",
+      "listener": "Follow the call and answer by ear, humming, or a silent timeline.",
+      "theory_optional": "Accompaniment can respond rhythmically without adding dense harmony.",
+      "observation_prompt": "Did one note feel sufficient?",
+      "accessibility": "No notation literacy, audio playback, recording, partner, or purchases required; choose listening, humming, imagined sound, silent counting or visual tracking as appropriate. Skip unsuitable motions. Stop at pain or discomfort.",
+      "human_result": null,
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-respond",
+      "technique_id": "tech-respond",
+      "canonical_title": "Respond to unexpected events",
+      "example_title": "A detour",
+      "prerequisite_ids": [
+        "tech-space"
+      ],
+      "prerequisites_are_suggestions_not_locks": true,
+      "pass10_design_review": "pass",
+      "pass10_delivery_note": "If nothing unexpected occurs, intentionally vary one note in an original phrase.",
+      "attribution": "Original Atlas candidate activity and newly authored generic note patterns; not a transcription, prescription or composition by Julian Lage; no endorsement implied.",
+      "source_anchors": [
+        {
+          "claim_id": "deep-read_kqed_nels-trust",
+          "source_url": "https://www.kqed.org/arts/10314475/ugly-sounds-beautiful-sounds-and-everything-in-between-a-talk-with-guitarist-julian-lage",
+          "prior_paraphrase": "Trust and willingness to own surprising sounds can let a musical encounter continue without treating every unexpected result as failure.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        }
+      ],
+      "patterns": [
+        {
+          "positions": "3:0 3:2 2:1 -",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 2,
+                  "midi": 57,
+                  "pitch": "A3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 1,
+                  "midi": 60,
+                  "pitch": "C4"
+                }
+              ]
+            },
+            {
+              "rest": true
+            }
+          ]
+        },
+        {
+          "positions": "3:0 2:0 2:1 -",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 0,
+                  "midi": 59,
+                  "pitch": "B3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 1,
+                  "midi": 60,
+                  "pitch": "C4"
+                }
+              ]
+            },
+            {
+              "rest": true
+            }
+          ]
+        }
+      ],
+      "player": "If a note surprises you, try a musical answer instead of restarting. Or choose the alternate middle note deliberately. No obligation to keep an unwanted sound.",
+      "listener": "Compare routes without guessing whether a performer made an error.",
+      "theory_optional": "An unexpected pitch can change the context of the next note; not every error is desirable.",
+      "observation_prompt": "What response made the phrase feel coherent?",
+      "accessibility": "No notation literacy, audio playback, recording, partner, or purchases required; choose listening, humming, imagined sound, silent counting or visual tracking as appropriate. Skip unsuitable motions. Stop at pain or discomfort.",
+      "human_result": null,
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-reflect",
+      "technique_id": "tech-reflect",
+      "canonical_title": "Intention, recording and reflection",
+      "example_title": "One question",
+      "prerequisite_ids": [],
+      "prerequisites_are_suggestions_not_locks": true,
+      "pass10_design_review": "pass",
+      "pass10_delivery_note": "Speak, type, or privately note one observation; no recording required.",
+      "attribution": "Original Atlas candidate activity and newly authored generic note patterns; not a transcription, prescription or composition by Julian Lage; no endorsement implied.",
+      "source_anchors": [
+        {
+          "claim_id": "deep-read_ama-practice-short",
+          "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+          "prior_paraphrase": "He endorses brief sessions with a stated intention and a written review of what occurred.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        },
+        {
+          "claim_id": "claim-read_davids",
+          "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+          "prior_paraphrase": "Lage connects movement and sound and investigates habits through successive attempts.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        },
+        {
+          "claim_id": "pass5-read_davids-pause-investigation",
+          "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+          "prior_paraphrase": "He describes successive attempts to isolate a musical habit, including deliberately allowing a pause rather than continuing compulsively.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        }
+      ],
+      "patterns": [
+        {
+          "positions": "3:0 2:1 - 2:3",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 1,
+                  "midi": 60,
+                  "pitch": "C4"
+                }
+              ]
+            },
+            {
+              "rest": true
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 3,
+                  "midi": 62,
+                  "pitch": "D4"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "player": "Ask a question about the phrase, try it briefly, then speak, type, or privately write one observation. Recording not needed.",
+      "listener": "Choose one listening question and note a single observation, verbally or mentally.",
+      "theory_optional": "Reflection distinguishes observation from judgment.",
+      "observation_prompt": "What did you actually hear, and what is your next question?",
+      "accessibility": "No notation literacy, audio playback, recording, partner, or purchases required; choose listening, humming, imagined sound, silent counting or visual tracking as appropriate. Skip unsuitable motions. Stop at pain or discomfort.",
+      "human_result": null,
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-voice",
+      "technique_id": "tech-voice",
+      "canonical_title": "Influence without self-erasure",
+      "example_title": "A quality, not a lick",
+      "prerequisite_ids": [
+        "tech-reflect"
+      ],
+      "prerequisites_are_suggestions_not_locks": true,
+      "pass10_design_review": "pass",
+      "pass10_delivery_note": "Choose a quality such as space or accent, not a specific copied melody.",
+      "attribution": "Original Atlas candidate activity and newly authored generic note patterns; not a transcription, prescription or composition by Julian Lage; no endorsement implied.",
+      "source_anchors": [
+        {
+          "claim_id": "deep-read_ama-caricature",
+          "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+          "prior_paraphrase": "Exaggerating an influence playfully can reveal its larger characteristics and loosen fixation on small details.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        }
+      ],
+      "patterns": [
+        {
+          "positions": "3:2 - 2:1 3:0",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 2,
+                  "midi": 57,
+                  "pitch": "A3"
+                }
+              ]
+            },
+            {
+              "rest": true
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 1,
+                  "midi": 60,
+                  "pitch": "C4"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "positions": "3:2 2:1 - 3:0",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 2,
+                  "midi": 57,
+                  "pitch": "A3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 1,
+                  "midi": 60,
+                  "pitch": "C4"
+                }
+              ]
+            },
+            {
+              "rest": true
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "player": "Choose an abstract quality such as space or emphasis, and express it in these original phrases or your own. Do not copy a recognizable riff.",
+      "listener": "Compare the different placement of silence; describe a quality rather than an artist's private intent.",
+      "theory_optional": "Artistic influence can concern timing, tone, or texture instead of copying a melody.",
+      "observation_prompt": "Which placement sounded more like your own choice?",
+      "accessibility": "No notation literacy, audio playback, recording, partner, or purchases required; choose listening, humming, imagined sound, silent counting or visual tracking as appropriate. Skip unsuitable motions. Stop at pain or discomfort.",
+      "human_result": null,
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-performance",
+      "technique_id": "tech-performance",
+      "canonical_title": "Communication rather than display",
+      "example_title": "One clear intention",
+      "prerequisite_ids": [
+        "tech-form",
+        "tech-reflect"
+      ],
+      "prerequisites_are_suggestions_not_locks": true,
+      "pass10_design_review": "revise",
+      "pass10_delivery_note": "Play privately or for willing listener; no uploading or audience obligation.",
+      "attribution": "Original Atlas candidate activity and newly authored generic note patterns; not a transcription, prescription or composition by Julian Lage; no endorsement implied.",
+      "source_anchors": [
+        {
+          "claim_id": "pass4-sf2000-expression-first",
+          "source_url": "https://www.sfchronicle.com/bayarea/article/an-old-soul-twelve-year-old-julian-lage-will-3240386.php",
+          "prior_paraphrase": "He described improvisation as an early route into expression, with technique developing in its service; he did not aim to display each day's drills onstage.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        }
+      ],
+      "patterns": [
+        {
+          "positions": "3:0 2:1 - 3:2 2:3 2:1 - -",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 1,
+                  "midi": 60,
+                  "pitch": "C4"
+                }
+              ]
+            },
+            {
+              "rest": true
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 2,
+                  "midi": 57,
+                  "pitch": "A3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 3,
+                  "midi": 62,
+                  "pitch": "D4"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 1,
+                  "midi": 60,
+                  "pitch": "C4"
+                }
+              ]
+            },
+            {
+              "rest": true
+            },
+            {
+              "rest": true
+            }
+          ]
+        }
+      ],
+      "player": "Play privately or for a willing listener. Choose one intention (gentle, playful, questioning). No upload or public audience required.",
+      "listener": "Describe the musical contour or pacing without guessing the musician's feelings.",
+      "theory_optional": "Communication involves phrasing, dynamics and context, not note count.",
+      "observation_prompt": "Was your intended quality audible to you or a willing listener?",
+      "accessibility": "No notation literacy, audio playback, recording, partner, or purchases required; choose listening, humming, imagined sound, silent counting or visual tracking as appropriate. Skip unsuitable motions. Stop at pain or discomfort.",
+      "human_result": null,
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-tradition",
+      "technique_id": "tech-tradition",
+      "canonical_title": "Musical lineage and context",
+      "example_title": "Call and answer in context",
+      "prerequisite_ids": [],
+      "prerequisites_are_suggestions_not_locks": true,
+      "pass10_design_review": "revise",
+      "pass10_delivery_note": "Use a sourced history and authorized recording; identify artist, place, community and context before making an original response. Historical curator review required.",
+      "attribution": "Original Atlas candidate activity and newly authored generic note patterns; not a transcription, prescription or composition by Julian Lage; no endorsement implied.",
+      "source_anchors": [
+        {
+          "claim_id": "pass5-harrison2019_public-tradition",
+          "source_url": "https://joelharrison.substack.com/p/my-interview-with-julian-lage",
+          "prior_paraphrase": "He explicitly connects his artistic aims to the heritage of African American jazz, with reverence for the music's expressive and communal power.",
+          "role": "context for broad musical principle only; not authority for exact example"
+        }
+      ],
+      "patterns": [
+        {
+          "positions": "3:0 2:1 - -",
+          "events": [
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 0,
+                  "midi": 55,
+                  "pitch": "G3"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 1,
+                  "midi": 60,
+                  "pitch": "C4"
+                }
+              ]
+            },
+            {
+              "rest": true
+            },
+            {
+              "rest": true
+            }
+          ]
+        },
+        {
+          "positions": "- - 2:3 3:2",
+          "events": [
+            {
+              "rest": true
+            },
+            {
+              "rest": true
+            },
+            {
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 3,
+                  "midi": 62,
+                  "pitch": "D4"
+                }
+              ]
+            },
+            {
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 2,
+                  "midi": 57,
+                  "pitch": "A3"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "player": "First read the Library of Congress blues history and Smithsonian jazz/blues overview. Identify one named artist, place or community and historical context. Listen through an authorized source if available; then try this generic original call/answer, not a representative blues or jazz transcription.",
+      "listener": "Read the context, then follow the original call and answer silently or by ear. No recording required.",
+      "theory_optional": "Call and response is widespread and cannot define a tradition by itself. Blues and jazz have deep African American histories.",
+      "observation_prompt": "What did you learn about the people and history that a note pattern alone cannot convey?",
+      "accessibility": "No notation literacy, audio playback, recording, partner, or purchases required; choose listening, humming, imagined sound, silent counting or visual tracking as appropriate. Skip unsuitable motions. Stop at pain or discomfort.",
+      "human_result": null,
+      "publication_authorized": false
+    }
+  ],
+  "acceptance": {
+    "musical": "Can reviewer understand intended sound and make a meaningful contrast? Mark useful / revise / not tested; include one concrete observation.",
+    "accessibility": "Check ear-first and listen/visual alternatives, plain instructions, no required gear or partner, and comfortable scope. Mark usable / barrier / not tested.",
+    "attribution": "Every artist claim must link to a bounded receipt and be distinguishable from original activities. Human source-semantic check pending.",
+    "culture": "Confirm historical context with credible sources and independent knowledgeable reviewer; no generic phrase presented as an authentic tradition.",
+    "rights": "No copied scores, riffs, recordings, transcripts, or third-party media supplied; no artist endorsement. Desk provenance only; actual delivery requires rights review.",
+    "safety": "Comfortable movements and sound levels; no forced stretches, medical or mastery claims. Stop if pain.",
+    "result_values": [
+      "useful",
+      "revise",
+      "not_tested"
+    ],
+    "release": "All 29 module human reviews and unresolved material/rights/cultural checks must be adjudicated by authorized human owner; no auto-advance."
+  },
+  "first_session": {
+    "title": "First musician review — A phrase that breathes",
+    "duration_minutes": 10,
+    "optional": true,
+    "steps": [
+      {
+        "id": "exercise-notice",
+        "minutes": 1
+      },
+      {
+        "id": "exercise-quiet",
+        "minutes": 2
+      },
+      {
+        "id": "exercise-sing",
+        "minutes": 2
+      },
+      {
+        "id": "exercise-pulse",
+        "minutes": 1
+      },
+      {
+        "id": "exercise-space",
+        "minutes": 3
+      },
+      {
+        "id": "exercise-reflect",
+        "minutes": 1
+      }
+    ],
+    "instruction": "Play by ear first; read optional pitches only if useful. Repeat if curious, not to obtain a score. Report any confusing, unmusical or uncomfortable activity; none of these results are prefilled.",
+    "receipt_template": {
+      "reviewer": "",
+      "date": "",
+      "module_id": "",
+      "mode": "player/listener/visual",
+      "result": "not_tested",
+      "what_heard": "",
+      "barrier_or_discomfort": "",
+      "what_change": "",
+      "permission_to_share": false
+    }
+  },
+  "checks": {
+    "baseline": true,
+    "protected_html": true,
+    "module_count": true,
+    "refinements": true,
+    "all_have_examples": true,
+    "anchor_scope": true,
+    "held_excluded": true,
+    "dag": true,
+    "prerequisites": true,
+    "pitch_mapping": true,
+    "simultaneous_distinct_strings": true,
+    "map_octave": true,
+    "all_alternatives": true,
+    "session_valid": true,
+    "blank_results": true,
+    "archive": true
+  }
+}
