@@ -1,0 +1,1435 @@
+{
+  "schemaVersion": 1,
+  "stage": 2,
+  "reviewDate": "2026-12-09",
+  "status": "research-draft; not release-approved",
+  "publicationPolicy": "No quotes or copied diagrams; independent paraphrases, Scripture references only, no unlicensed media. Editorial applications are not Willard's words. Do not publish held fields.",
+  "sources": [
+    {
+      "id": "s-disciple",
+      "title": "How Does the Disciple Live?",
+      "author": "Dallas Willard",
+      "url": "https://dwillard.org/resources/articles/how-does-the-disciple-live",
+      "locator": "Opening definition; three dimensions of apprenticeship; final discussion of disciplines.",
+      "evidenceLevel": "authored-text",
+      "accessed": "2026-12-09",
+      "rights": "Link and independently paraphrase; no reproduction or unlicensed assets.",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "id": "s-full",
+      "title": "Live Life to the Full",
+      "author": "Dallas Willard",
+      "url": "https://dwillard.org/resources/articles/live-life-to-the-full",
+      "locator": "Discussion following putting off the old person: grace, earning and disciplines.",
+      "evidenceLevel": "authored-text",
+      "accessed": "2026-12-09",
+      "rights": "Link and independently paraphrase; no reproduction or unlicensed assets.",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "id": "s-kingdom",
+      "title": "The Craftiness of Christ",
+      "author": "Dallas Willard",
+      "url": "https://dwillard.org/resources/articles/the-craftiness-of-christ",
+      "locator": "Section: The Kingdom of God.",
+      "evidenceLevel": "authored-text",
+      "accessed": "2026-12-09",
+      "rights": "Link and independently paraphrase; no reproduction or unlicensed assets.",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "id": "s-strategy",
+      "title": "The Need, Vision and Strategy of Growing in Christlikeness",
+      "author": "Dallas Willard",
+      "url": "https://dwillard.org/resources/articles/need-vision-and-strategy-of-growing-in-christlikeness",
+      "locator": "Opening description of formation; discussion of Matthew 5:20–30; see/decide/implement.",
+      "evidenceLevel": "authored-text",
+      "accessed": "2026-12-09",
+      "rights": "Link and independently paraphrase; no reproduction or unlicensed assets.",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "id": "s-will",
+      "title": "Engaging the Will in Personal Transformation",
+      "author": "Dallas Willard",
+      "url": "https://dwillard.org/resources/articles/engaging-the-will-in-personal-transformation",
+      "locator": "WE ESPECIALLY NOTE; V.I.M.; final paragraph; footnote 1 references Renovation of the Heart (2002), p. 29 (book page not independently read).",
+      "evidenceLevel": "authored-text",
+      "accessed": "2026-12-09",
+      "rights": "Link and independently paraphrase; no reproduction or unlicensed assets.",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "id": "s-counsel",
+      "title": "Spiritual Formation and the Work of the Counselor",
+      "author": "Dallas Willard",
+      "url": "https://dwillard.org/resources/articles/spiritual-formation-and-the-work-of-the-counselor",
+      "locator": "Paragraphs on Mark 12:29–31 and the major components; psychological malaise and reorientation.",
+      "evidenceLevel": "authored-text",
+      "accessed": "2026-12-09",
+      "rights": "Link and independently paraphrase; no reproduction or unlicensed assets.",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "id": "s-soul",
+      "title": "The Good Question",
+      "author": "Dallas Willard",
+      "url": "https://dwillard.org/resources/articles/good-question-the",
+      "locator": "Paragraphs beginning with the person as unit of analysis; restoration and redemption.",
+      "evidenceLevel": "authored-text",
+      "accessed": "2026-12-09",
+      "rights": "Link and independently paraphrase; no reproduction or unlicensed assets.",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "id": "s-restoration",
+      "title": "Spiritual Disciplines, Spiritual Formation and the Restoration of the Soul",
+      "author": "Dallas Willard",
+      "url": "https://dwillard.org/resources/articles/spiritual-disciplines-spiritual-formation-and-the-restoration-of-the-soul",
+      "locator": "ASSUMPTIONS FOR THIS DISCUSSION: soul as nonspatial component.",
+      "evidenceLevel": "authored-text",
+      "accessed": "2026-12-09",
+      "rights": "Link and independently paraphrase; no reproduction or unlicensed assets.",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "id": "s-body",
+      "title": "The Human Body and Spiritual Growth",
+      "author": "Dallas Willard",
+      "url": "https://dwillard.org/resources/articles/the-human-body-and-spiritual-growth",
+      "locator": "Closing discussion of bodily tendencies and grace-enabled training.",
+      "evidenceLevel": "authored-text",
+      "accessed": "2026-12-09",
+      "rights": "Link and independently paraphrase; no reproduction or unlicensed assets.",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "id": "s-eternal",
+      "title": "Measuring What Matters",
+      "author": "Dallas Willard (speaker in multi-person interview)",
+      "url": "https://dwillard.org/resources/articles/measuring-what-matters",
+      "locator": "Willard's answer to the question about presenting good news; John 17:3; distinguish other interviewees.",
+      "evidenceLevel": "primary-interview",
+      "accessed": "2026-12-09",
+      "rights": "Link and independently paraphrase; no reproduction or unlicensed assets.",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "id": "s-love",
+      "title": "Economic Wisdom and Human Flourishing",
+      "author": "Dallas Willard",
+      "url": "https://dwillard.org/resources/articles/economic-wisdom-and-human-flourishing",
+      "locator": "Paragraph on the Great Commandment and practical care for the good of the beloved.",
+      "evidenceLevel": "authored-text",
+      "accessed": "2026-12-09",
+      "rights": "Link and independently paraphrase; no reproduction or unlicensed assets.",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "id": "s-freedom",
+      "title": "Why Bother With Discipleship?",
+      "author": "Dallas Willard",
+      "url": "https://dwillard.org/resources/articles/why-bother-with-discipleship",
+      "locator": "Discussion of freedom from failed intentions and inward transformation; John 8.",
+      "evidenceLevel": "authored-text",
+      "accessed": "2026-12-09",
+      "rights": "Link and independently paraphrase; no reproduction or unlicensed assets.",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "id": "s-repent",
+      "title": "The Gospel of the Kingdom and Spiritual Formation",
+      "author": "Dallas Willard",
+      "url": "https://conversatio.org/the-gospel-of-the-kingdom-and-spiritual-formation/",
+      "locator": "Section 03: Think About Your Thinking; chapter in The Kingdom Life, ed. Alan Andrews (NavPress, 2010), pp. 27–57 per host; not a verified pinpoint page.",
+      "evidenceLevel": "authored-text",
+      "accessed": "2026-12-09",
+      "rights": "Link and independently paraphrase; no reproduction or unlicensed assets.",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "id": "s-questions",
+      "title": "Primary Questions for Theologians",
+      "author": "Dallas Willard",
+      "url": "https://dwillard.org/resources/articles/primary-questions-for-theologians",
+      "locator": "May 2006 paper; four questions and Christ's answers; paragraphs about belief and faith.",
+      "evidenceLevel": "authored-text",
+      "accessed": "2026-12-09",
+      "rights": "Link and independently paraphrase; no reproduction or unlicensed assets.",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "id": "s-moral",
+      "title": "The Current Disappearance of Moral Knowledge",
+      "author": "Dallas Willard",
+      "url": "https://dwillard.org/resources/articles/the-current-disappearance-of-moral-knowledge",
+      "locator": "May 2006 paper; closing discussion of Jesus' ethic and moral knowledge.",
+      "evidenceLevel": "authored-text",
+      "accessed": "2026-12-09",
+      "rights": "Link and independently paraphrase; no reproduction or unlicensed assets.",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "id": "s-definitions",
+      "title": "Willard Definitions",
+      "author": "Compiler unspecified; definitions attributed to Willard by DWM",
+      "url": "https://dwillard.s3.amazonaws.com/Willard-Definitions.pdf",
+      "locator": "Entries by headword; PDF pages 1–7, extracted text only; individual original locators and compiler not identified.",
+      "evidenceLevel": "ministry-linked-compilation",
+      "accessed": "2026-12-09",
+      "rights": "Link and independently paraphrase; no reproduction or unlicensed assets.",
+      "reviewStatus": "source-reviewed"
+    },
+    {
+      "id": "s-permissions",
+      "title": "First Time Visitors",
+      "author": "Dallas Willard Ministries",
+      "url": "https://dwillard.org/first-time-visitors",
+      "locator": "How to use free resources; FAQ on permissions; links to definitions, concepts and diagrams.",
+      "evidenceLevel": "rights-policy",
+      "accessed": "2026-12-09",
+      "rights": "Link and independently paraphrase; no reproduction or unlicensed assets.",
+      "reviewStatus": "source-reviewed"
+    }
+  ],
+  "lexical": [
+    {
+      "id": "lex-charis",
+      "language": "Koine Greek",
+      "lemma": "χάρις",
+      "transliteration": "charis",
+      "gloss": "favor, gift, grace; sometimes thanks",
+      "source": {
+        "author": "William D. Mounce",
+        "title": "Greek New Testament Dictionary",
+        "url": "https://billmounce.com/greek-dictionary/charis",
+        "locator": "Headword and gloss",
+        "accessed": "2026-12-09"
+      },
+      "kind": "lexical range, not historical etymology",
+      "reviewStatus": "headword-reviewed",
+      "rights": "Independent brief gloss; link to dictionary; do not copy entries."
+    },
+    {
+      "id": "lex-basileia",
+      "language": "Koine Greek",
+      "lemma": "βασιλεία",
+      "transliteration": "basileia",
+      "gloss": "reign, royal authority or realm",
+      "source": {
+        "author": "William D. Mounce",
+        "title": "Greek New Testament Dictionary",
+        "url": "https://billmounce.com/greek-dictionary/basileia",
+        "locator": "Headword and gloss",
+        "accessed": "2026-12-09"
+      },
+      "kind": "lexical range, not historical etymology",
+      "reviewStatus": "headword-reviewed",
+      "rights": "Independent brief gloss; link to dictionary; do not copy entries."
+    },
+    {
+      "id": "lex-mathetes",
+      "language": "Koine Greek",
+      "lemma": "μαθητής",
+      "transliteration": "mathētēs",
+      "gloss": "student or follower",
+      "source": {
+        "author": "William D. Mounce",
+        "title": "Greek New Testament Dictionary",
+        "url": "https://billmounce.com/greek-dictionary/mathetes",
+        "locator": "Headword and gloss",
+        "accessed": "2026-12-09"
+      },
+      "kind": "lexical range, not historical etymology",
+      "reviewStatus": "headword-reviewed",
+      "rights": "Independent brief gloss; link to dictionary; do not copy entries."
+    },
+    {
+      "id": "lex-pistis",
+      "language": "Koine Greek",
+      "lemma": "πίστις",
+      "transliteration": "pistis",
+      "gloss": "trust, faith, fidelity; context decides",
+      "source": {
+        "author": "William D. Mounce",
+        "title": "Greek New Testament Dictionary",
+        "url": "https://billmounce.com/greek-dictionary/pistis",
+        "locator": "Headword and gloss",
+        "accessed": "2026-12-09"
+      },
+      "kind": "lexical range, not historical etymology",
+      "reviewStatus": "headword-reviewed",
+      "rights": "Independent brief gloss; link to dictionary; do not copy entries."
+    },
+    {
+      "id": "lex-zoe",
+      "language": "Koine Greek",
+      "lemma": "ζωή",
+      "transliteration": "zōē",
+      "gloss": "life, including physical or spiritual life",
+      "source": {
+        "author": "William D. Mounce",
+        "title": "Greek New Testament Dictionary",
+        "url": "https://billmounce.com/greek-dictionary/zoe",
+        "locator": "Headword and gloss",
+        "accessed": "2026-12-09"
+      },
+      "kind": "lexical range, not historical etymology",
+      "reviewStatus": "headword-reviewed",
+      "rights": "Independent brief gloss; link to dictionary; do not copy entries."
+    },
+    {
+      "id": "lex-aionios",
+      "language": "Koine Greek",
+      "lemma": "αἰώνιος",
+      "transliteration": "aiōnios",
+      "gloss": "eternal or lasting; context determines nuance",
+      "source": {
+        "author": "William D. Mounce",
+        "title": "Greek New Testament Dictionary",
+        "url": "https://billmounce.com/greek-dictionary/aionios",
+        "locator": "Headword and gloss",
+        "accessed": "2026-12-09"
+      },
+      "kind": "lexical range, not historical etymology",
+      "reviewStatus": "headword-reviewed",
+      "rights": "Independent brief gloss; link to dictionary; do not copy entries."
+    },
+    {
+      "id": "lex-kardia",
+      "language": "Koine Greek",
+      "lemma": "καρδία",
+      "transliteration": "kardia",
+      "gloss": "heart, inner life including thinking and feeling",
+      "source": {
+        "author": "William D. Mounce",
+        "title": "Greek New Testament Dictionary",
+        "url": "https://billmounce.com/greek-dictionary/kardia",
+        "locator": "Headword and gloss",
+        "accessed": "2026-12-09"
+      },
+      "kind": "lexical range, not historical etymology",
+      "reviewStatus": "headword-reviewed",
+      "rights": "Independent brief gloss; link to dictionary; do not copy entries."
+    },
+    {
+      "id": "lex-pneuma",
+      "language": "Koine Greek",
+      "lemma": "πνεῦμα",
+      "transliteration": "pneuma",
+      "gloss": "wind, breath, spirit; referent varies",
+      "source": {
+        "author": "William D. Mounce",
+        "title": "Greek New Testament Dictionary",
+        "url": "https://billmounce.com/greek-dictionary/pneuma",
+        "locator": "Headword and gloss",
+        "accessed": "2026-12-09"
+      },
+      "kind": "lexical range, not historical etymology",
+      "reviewStatus": "headword-reviewed",
+      "rights": "Independent brief gloss; link to dictionary; do not copy entries."
+    },
+    {
+      "id": "lex-psyche",
+      "language": "Koine Greek",
+      "lemma": "ψυχή",
+      "transliteration": "psychē",
+      "gloss": "life, self, soul; context determines meaning",
+      "source": {
+        "author": "William D. Mounce",
+        "title": "Greek New Testament Dictionary",
+        "url": "https://billmounce.com/greek-dictionary/psyche",
+        "locator": "Headword and gloss",
+        "accessed": "2026-12-09"
+      },
+      "kind": "lexical range, not historical etymology",
+      "reviewStatus": "headword-reviewed",
+      "rights": "Independent brief gloss; link to dictionary; do not copy entries."
+    },
+    {
+      "id": "lex-dikaiosyne",
+      "language": "Koine Greek",
+      "lemma": "δικαιοσύνη",
+      "transliteration": "dikaiosynē",
+      "gloss": "justice, righteousness, right standing; context varies",
+      "source": {
+        "author": "William D. Mounce",
+        "title": "Greek New Testament Dictionary",
+        "url": "https://billmounce.com/greek-dictionary/dikaiosyne",
+        "locator": "Headword and gloss",
+        "accessed": "2026-12-09"
+      },
+      "kind": "lexical range, not historical etymology",
+      "reviewStatus": "headword-reviewed",
+      "rights": "Independent brief gloss; link to dictionary; do not copy entries."
+    },
+    {
+      "id": "lex-agape",
+      "language": "Koine Greek",
+      "lemma": "ἀγάπη",
+      "transliteration": "agapē",
+      "gloss": "love, including practical care",
+      "source": {
+        "author": "William D. Mounce",
+        "title": "Greek New Testament Dictionary",
+        "url": "https://billmounce.com/greek-dictionary/agape",
+        "locator": "Headword and gloss",
+        "accessed": "2026-12-09"
+      },
+      "kind": "lexical range, not historical etymology",
+      "reviewStatus": "headword-reviewed",
+      "rights": "Independent brief gloss; link to dictionary; do not copy entries."
+    },
+    {
+      "id": "lex-gymnazo",
+      "language": "Koine Greek",
+      "lemma": "γυμνάζω",
+      "transliteration": "gymnazō",
+      "gloss": "exercise or train",
+      "source": {
+        "author": "William D. Mounce",
+        "title": "Greek New Testament Dictionary",
+        "url": "https://billmounce.com/greek-dictionary/gymnazo",
+        "locator": "Headword and gloss",
+        "accessed": "2026-12-09"
+      },
+      "kind": "lexical range, not historical etymology",
+      "reviewStatus": "headword-reviewed",
+      "rights": "Independent brief gloss; link to dictionary; do not copy entries."
+    },
+    {
+      "id": "lex-metanoeo",
+      "language": "Koine Greek",
+      "lemma": "μετανοέω",
+      "transliteration": "metanoeō",
+      "gloss": "repent, change one's orientation and conduct",
+      "source": {
+        "author": "William D. Mounce",
+        "title": "Greek New Testament Dictionary",
+        "url": "https://billmounce.com/greek-dictionary/metanoeo",
+        "locator": "Headword and gloss",
+        "accessed": "2026-12-09"
+      },
+      "kind": "lexical range, not historical etymology",
+      "reviewStatus": "headword-reviewed",
+      "rights": "Independent brief gloss; link to dictionary; do not copy entries."
+    }
+  ],
+  "concepts": [
+    {
+      "id": "word-grace",
+      "preferredLabel": "Grace",
+      "aliases": [
+        "divine assistance"
+      ],
+      "definition": "God freely provides forgiveness and help beyond human capacity, empowering a life with him.",
+      "misunderstanding": "Grace is neither a reward for spiritual achievement nor an excuse for inaction.",
+      "scripture": [
+        "Ephesians 2:8–10",
+        "1 Corinthians 15:10",
+        "2 Corinthians 12:9"
+      ],
+      "lexicalIds": [
+        "lex-charis"
+      ],
+      "etymology": {
+        "status": "held",
+        "reason": "Historical derivation not independently established; lexical usage is separate."
+      },
+      "claims": [
+        {
+          "sourceId": "s-disciple",
+          "locator": "Grace after apprenticeship definition",
+          "kind": "independent paraphrase",
+          "scope": "supports definition",
+          "reviewStatus": "source-reviewed"
+        },
+        {
+          "sourceId": "s-full",
+          "locator": "Grace and earning",
+          "kind": "independent paraphrase",
+          "scope": "supports definition",
+          "reviewStatus": "source-reviewed"
+        }
+      ],
+      "application": {
+        "kind": "editorial application",
+        "text": "Before a difficult conversation, ask God for help and make a deliberate choice to listen."
+      },
+      "question": "Where am I relying exclusively on my own ability?",
+      "existingTeachingIds": [
+        "grace"
+      ],
+      "existingPracticeIds": [
+        "work-prayer"
+      ],
+      "reviewStatus": "source-reviewed-draft"
+    },
+    {
+      "id": "word-kingdom",
+      "preferredLabel": "Kingdom of God",
+      "aliases": [
+        "kingdom of heaven",
+        "kingdom of the heavens"
+      ],
+      "definition": "God's active reign, available through Jesus in ordinary life and not exhausted by present experience.",
+      "misunderstanding": "Not simply a place reached after death, a political regime or personal control.",
+      "scripture": [
+        "Mark 1:14–15",
+        "Matthew 6:9–10, 33"
+      ],
+      "lexicalIds": [
+        "lex-basileia"
+      ],
+      "etymology": {
+        "status": "held",
+        "reason": "Historical derivation not independently established; lexical usage is separate."
+      },
+      "claims": [
+        {
+          "sourceId": "s-kingdom",
+          "locator": "The Kingdom of God",
+          "kind": "independent paraphrase",
+          "scope": "supports definition",
+          "reviewStatus": "source-reviewed"
+        }
+      ],
+      "application": {
+        "kind": "editorial application",
+        "text": "Consider what seeking God's purposes might change about a decision at work."
+      },
+      "question": "Whose purposes am I serving?",
+      "existingTeachingIds": [
+        "kingdom"
+      ],
+      "existingPracticeIds": [
+        "lords-prayer"
+      ],
+      "reviewStatus": "source-reviewed-draft"
+    },
+    {
+      "id": "word-disciple",
+      "preferredLabel": "Disciple",
+      "aliases": [
+        "apprentice",
+        "discipleship"
+      ],
+      "definition": "A follower learning from Jesus how to live faithfully in their own circumstances.",
+      "misunderstanding": "Not merely affiliation, attendance or information about Jesus.",
+      "scripture": [
+        "Luke 6:46–49",
+        "Matthew 28:18–20",
+        "John 8:31–32"
+      ],
+      "lexicalIds": [
+        "lex-mathetes"
+      ],
+      "etymology": {
+        "status": "held",
+        "reason": "Historical derivation not independently established; lexical usage is separate."
+      },
+      "claims": [
+        {
+          "sourceId": "s-disciple",
+          "locator": "Opening and three dimensions of learning",
+          "kind": "independent paraphrase",
+          "scope": "supports definition",
+          "reviewStatus": "source-reviewed"
+        }
+      ],
+      "application": {
+        "kind": "editorial application",
+        "text": "Choose one instruction of Jesus to practice in a real relationship."
+      },
+      "question": "What am I actually learning to do from Jesus?",
+      "existingTeachingIds": [
+        "apprenticeship"
+      ],
+      "existingPracticeIds": [
+        "repair"
+      ],
+      "reviewStatus": "source-reviewed-draft"
+    },
+    {
+      "id": "word-faith",
+      "preferredLabel": "Faith",
+      "aliases": [
+        "trust",
+        "confidence"
+      ],
+      "definition": "Reliance on Jesus grounded in confidence in who he is and the truth of what he teaches, informing action.",
+      "misunderstanding": "Not forced certainty, denial of evidence or a promise that God will grant every wish.",
+      "scripture": [
+        "Mark 9:24",
+        "Hebrews 11:1–6",
+        "Romans 10:17"
+      ],
+      "lexicalIds": [
+        "lex-pistis"
+      ],
+      "etymology": {
+        "status": "held",
+        "reason": "Historical derivation not independently established; lexical usage is separate."
+      },
+      "claims": [
+        {
+          "sourceId": "s-questions",
+          "locator": "Belief and faith discussion",
+          "kind": "independent paraphrase",
+          "scope": "supports definition",
+          "reviewStatus": "source-reviewed"
+        },
+        {
+          "sourceId": "s-disciple",
+          "locator": "Confidence in Jesus",
+          "kind": "independent paraphrase",
+          "scope": "supports definition",
+          "reviewStatus": "source-reviewed"
+        }
+      ],
+      "application": {
+        "kind": "editorial application",
+        "text": "Tell the truth when exaggeration might make you look better."
+      },
+      "question": "What would trusting Christ change in this decision?",
+      "existingTeachingIds": [
+        "apprenticeship",
+        "truth-and-reason"
+      ],
+      "existingPracticeIds": [
+        "truth-before-share"
+      ],
+      "reviewStatus": "source-reviewed-draft"
+    },
+    {
+      "id": "word-eternal-life",
+      "preferredLabel": "Eternal life",
+      "aliases": [
+        "life with God"
+      ],
+      "definition": "Life in relationship with God through Jesus, beginning now and extending beyond death.",
+      "misunderstanding": "Not merely endless duration or a benefit reserved for the future.",
+      "scripture": [
+        "John 17:3",
+        "John 5:24",
+        "John 11:25–26"
+      ],
+      "lexicalIds": [
+        "lex-zoe",
+        "lex-aionios"
+      ],
+      "etymology": {
+        "status": "held",
+        "reason": "Historical derivation not independently established; lexical usage is separate."
+      },
+      "claims": [
+        {
+          "sourceId": "s-eternal",
+          "locator": "Willard's answer on John 17:3",
+          "kind": "independent paraphrase",
+          "scope": "supports definition",
+          "reviewStatus": "source-reviewed"
+        },
+        {
+          "sourceId": "s-questions",
+          "locator": "Closing paragraph",
+          "kind": "independent paraphrase",
+          "scope": "supports definition",
+          "reviewStatus": "source-reviewed"
+        }
+      ],
+      "application": {
+        "kind": "editorial application",
+        "text": "Receive a routine moment as an opportunity for prayer."
+      },
+      "question": "How might I live with God in this ordinary hour?",
+      "existingTeachingIds": [
+        "hearing",
+        "kingdom"
+      ],
+      "existingPracticeIds": [
+        "arrival"
+      ],
+      "reviewStatus": "source-reviewed-draft"
+    },
+    {
+      "id": "word-heart",
+      "preferredLabel": "Heart / will / human spirit",
+      "aliases": [
+        "will",
+        "human spirit",
+        "choice"
+      ],
+      "definition": "In Willard's model, the personal capacity to initiate or withhold choices and direct one's life.",
+      "misunderstanding": "Not just feelings; also not a claim that biblical heart, spirit and will always mean the same thing.",
+      "scripture": [
+        "Mark 12:29–31",
+        "Proverbs 4:23"
+      ],
+      "lexicalIds": [
+        "lex-kardia",
+        "lex-pneuma"
+      ],
+      "etymology": {
+        "status": "held",
+        "reason": "Historical derivation not independently established; lexical usage is separate."
+      },
+      "claims": [
+        {
+          "sourceId": "s-will",
+          "locator": "WE ESPECIALLY NOTE",
+          "kind": "independent paraphrase",
+          "scope": "supports definition",
+          "reviewStatus": "source-reviewed"
+        },
+        {
+          "sourceId": "s-strategy",
+          "locator": "Opening account of formation",
+          "kind": "independent paraphrase",
+          "scope": "supports definition",
+          "reviewStatus": "source-reviewed"
+        }
+      ],
+      "application": {
+        "kind": "editorial application",
+        "text": "Choose a small commitment before a predictable distraction."
+      },
+      "question": "What do I intend to become?",
+      "existingTeachingIds": [
+        "vim",
+        "whole-person"
+      ],
+      "existingPracticeIds": [
+        "tool-covenant"
+      ],
+      "reviewStatus": "source-reviewed-draft",
+      "lexicalCaution": "kardia and pneuma are related terms in this conceptual model, not dictionary synonyms; no Greek equivalence asserted for will."
+    },
+    {
+      "id": "word-soul",
+      "preferredLabel": "Soul",
+      "aliases": [
+        "integration"
+      ],
+      "definition": "In Willard's account, a deep nonphysical dimension that unifies the person's capacities into a life.",
+      "misunderstanding": "Neither the whole person in every context nor a detachable saved fragment that makes body and relationships irrelevant.",
+      "scripture": [
+        "Psalm 23:3",
+        "Mark 12:30",
+        "Matthew 11:28–30"
+      ],
+      "lexicalIds": [
+        "lex-psyche"
+      ],
+      "etymology": {
+        "status": "held",
+        "reason": "Historical derivation not independently established; lexical usage is separate."
+      },
+      "claims": [
+        {
+          "sourceId": "s-soul",
+          "locator": "Person as unit of analysis and whole-person redemption",
+          "kind": "independent paraphrase",
+          "scope": "supports definition",
+          "reviewStatus": "source-reviewed"
+        },
+        {
+          "sourceId": "s-restoration",
+          "locator": "Assumptions for this discussion",
+          "kind": "independent paraphrase",
+          "scope": "supports definition",
+          "reviewStatus": "source-reviewed"
+        }
+      ],
+      "application": {
+        "kind": "editorial application",
+        "text": "Notice how a fragmented schedule affects prayer, body and relationships; seek a wise change."
+      },
+      "question": "Where is my life pulled in conflicting directions?",
+      "existingTeachingIds": [
+        "soul-integration"
+      ],
+      "existingPracticeIds": [
+        "small-sabbath"
+      ],
+      "reviewStatus": "source-reviewed-draft"
+    },
+    {
+      "id": "word-righteousness",
+      "preferredLabel": "Righteousness",
+      "aliases": [
+        "right living",
+        "justice"
+      ],
+      "definition": "In Willard's reading of the Sermon on the Mount, goodness that reaches inward character and produces right conduct.",
+      "misunderstanding": "Not external moral display; this does not erase biblical uses involving justice or right standing before God.",
+      "scripture": [
+        "Matthew 5:6, 20–26",
+        "Romans 3:21–26"
+      ],
+      "lexicalIds": [
+        "lex-dikaiosyne"
+      ],
+      "etymology": {
+        "status": "held",
+        "reason": "Historical derivation not independently established; lexical usage is separate."
+      },
+      "claims": [
+        {
+          "sourceId": "s-strategy",
+          "locator": "Matthew 5:20 and the roots of behavior",
+          "kind": "independent paraphrase",
+          "scope": "supports definition",
+          "reviewStatus": "source-reviewed"
+        }
+      ],
+      "application": {
+        "kind": "editorial application",
+        "text": "Repair a hidden wrong instead of merely managing appearances."
+      },
+      "question": "Where does the visible action differ from my intention?",
+      "existingTeachingIds": [
+        "anger-contempt",
+        "judgment-integrity"
+      ],
+      "existingPracticeIds": [
+        "repair"
+      ],
+      "reviewStatus": "source-reviewed-draft"
+    },
+    {
+      "id": "word-love",
+      "preferredLabel": "Love",
+      "aliases": [
+        "agape",
+        "agapē"
+      ],
+      "definition": "A commitment to the genuine good of another, expressed in concrete care under God.",
+      "misunderstanding": "Not mere attraction, indulgence, approval of harm or self-erasure.",
+      "scripture": [
+        "Mark 12:29–31",
+        "John 13:34–35",
+        "1 Corinthians 13"
+      ],
+      "lexicalIds": [
+        "lex-agape"
+      ],
+      "etymology": {
+        "status": "held",
+        "reason": "Historical derivation not independently established; lexical usage is separate."
+      },
+      "claims": [
+        {
+          "sourceId": "s-love",
+          "locator": "Great Commandment paragraph",
+          "kind": "independent paraphrase",
+          "scope": "supports definition",
+          "reviewStatus": "source-reviewed"
+        },
+        {
+          "sourceId": "s-moral",
+          "locator": "Closing ethic of Jesus",
+          "kind": "independent paraphrase",
+          "scope": "supports definition",
+          "reviewStatus": "source-reviewed"
+        }
+      ],
+      "application": {
+        "kind": "editorial application",
+        "text": "Do something useful for a person without needing recognition."
+      },
+      "question": "What would actually be good for this person?",
+      "existingTeachingIds": [
+        "love"
+      ],
+      "existingPracticeIds": [
+        "hidden-service"
+      ],
+      "reviewStatus": "source-reviewed-draft"
+    },
+    {
+      "id": "word-discipline",
+      "preferredLabel": "Spiritual discipline",
+      "aliases": [
+        "training",
+        "disciplines"
+      ],
+      "definition": "A chosen practice that prepares us, through grace, for faithful action beyond what immediate exertion can achieve.",
+      "misunderstanding": "Not punishment, spiritual points or a mechanism to compel God.",
+      "scripture": [
+        "1 Timothy 4:7–8",
+        "John 15:5",
+        "1 Corinthians 9:24–27"
+      ],
+      "lexicalIds": [
+        "lex-gymnazo"
+      ],
+      "etymology": {
+        "status": "held",
+        "reason": "Historical derivation not independently established; lexical usage is separate."
+      },
+      "claims": [
+        {
+          "sourceId": "s-full",
+          "locator": "Definition of discipline and examples",
+          "kind": "independent paraphrase",
+          "scope": "supports definition",
+          "reviewStatus": "source-reviewed"
+        }
+      ],
+      "application": {
+        "kind": "editorial application",
+        "text": "Practice a brief pause in prayer before a recurring situation that provokes impatience."
+      },
+      "question": "What practice might prepare me to respond with love?",
+      "existingTeachingIds": [
+        "disciplines"
+      ],
+      "existingPracticeIds": [
+        "silence"
+      ],
+      "reviewStatus": "source-reviewed-draft",
+      "lexicalCaution": "gymnazō is a contextual training verb in 1 Timothy 4:7, not a direct translation of the full phrase spiritual discipline."
+    },
+    {
+      "id": "word-repentance",
+      "preferredLabel": "Repentance",
+      "aliases": [
+        "repent",
+        "turning"
+      ],
+      "definition": "Reconsidering the way we approach life in view of God's reign through Jesus, with a corresponding change of direction.",
+      "misunderstanding": "Not remorse alone or intellectual reconsideration without changed conduct.",
+      "scripture": [
+        "Mark 1:15",
+        "Matthew 4:17",
+        "Luke 3:8"
+      ],
+      "lexicalIds": [
+        "lex-metanoeo"
+      ],
+      "etymology": {
+        "status": "held",
+        "reason": "Historical derivation not independently established; lexical usage is separate."
+      },
+      "claims": [
+        {
+          "sourceId": "s-repent",
+          "locator": "03. Think About Your Thinking",
+          "kind": "independent paraphrase",
+          "scope": "supports definition",
+          "reviewStatus": "source-reviewed"
+        },
+        {
+          "sourceId": "s-definitions",
+          "locator": "Repent, p. 5 (supporting compilation)",
+          "kind": "independent paraphrase",
+          "scope": "supports definition",
+          "reviewStatus": "source-reviewed"
+        }
+      ],
+      "application": {
+        "kind": "editorial application",
+        "text": "Revisit a recurring choice that assumes everything depends on you."
+      },
+      "question": "What assumption about life needs to change?",
+      "existingTeachingIds": [
+        "kingdom",
+        "vim"
+      ],
+      "existingPracticeIds": [
+        "evening"
+      ],
+      "reviewStatus": "source-reviewed-draft"
+    },
+    {
+      "id": "word-freedom",
+      "preferredLabel": "Freedom",
+      "aliases": [
+        "liberty"
+      ],
+      "definition": "Growing ability to act according to what is good through Christ rather than being ruled by entrenched impulses.",
+      "misunderstanding": "Not the ability to obtain whatever one wants or an absence of suffering.",
+      "scripture": [
+        "John 8:31–36",
+        "Galatians 5:1, 13"
+      ],
+      "lexicalIds": [],
+      "etymology": {
+        "status": "held",
+        "reason": "Historical derivation not independently established; lexical usage is separate."
+      },
+      "claims": [
+        {
+          "sourceId": "s-freedom",
+          "locator": "Freedom from failed intentions",
+          "kind": "independent paraphrase",
+          "scope": "supports definition",
+          "reviewStatus": "source-reviewed"
+        },
+        {
+          "sourceId": "s-will",
+          "locator": "First freedom and desire",
+          "kind": "independent paraphrase",
+          "scope": "supports definition",
+          "reviewStatus": "source-reviewed"
+        }
+      ],
+      "application": {
+        "kind": "editorial application",
+        "text": "Practice choosing a generous reply instead of an automatic defensive reaction."
+      },
+      "question": "Which repeated impulse gets in the way of doing what I intend?",
+      "existingTeachingIds": [
+        "desire-freedom"
+      ],
+      "existingPracticeIds": [
+        "gentle-reply"
+      ],
+      "reviewStatus": "source-reviewed-draft",
+      "lexicalHold": "ἐλευθερία (eleutheria) candidate; dictionary detail retrieval failed; do not display until verified."
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "dim-thought",
+      "preferredLabel": "Thought",
+      "group": "mind",
+      "description": "Ideas, images, interpretations and reasoning help shape the possibilities we perceive and the choices we make.",
+      "claims": [
+        {
+          "sourceId": "s-counsel",
+          "locator": "Thoughts and images; change of thought and its effects",
+          "kind": "independent paraphrase",
+          "reviewStatus": "source-reviewed"
+        }
+      ],
+      "example": {
+        "kind": "editorial illustration",
+        "text": "A delayed message is interpreted as disrespect rather than as an unknown circumstance."
+      },
+      "existingPracticeIds": [
+        "scripture",
+        "truth-before-share"
+      ],
+      "relatedConceptIds": [
+        "word-faith",
+        "word-repentance"
+      ],
+      "diagramRole": "mind-subdimension",
+      "reviewStatus": "source-reviewed-draft"
+    },
+    {
+      "id": "dim-feeling",
+      "preferredLabel": "Feeling",
+      "group": "mind",
+      "description": "Emotions, desires and aversions interact with our thinking, choices, bodily tendencies and relationships.",
+      "claims": [
+        {
+          "sourceId": "s-counsel",
+          "locator": "Psychological malaise and interconnected responses",
+          "kind": "independent paraphrase",
+          "reviewStatus": "source-reviewed"
+        }
+      ],
+      "example": {
+        "kind": "editorial illustration",
+        "text": "Fear or anger arises before a reply; notice it without assuming it must direct your response."
+      },
+      "existingPracticeIds": [
+        "evening",
+        "silence"
+      ],
+      "relatedConceptIds": [
+        "word-love",
+        "word-freedom"
+      ],
+      "diagramRole": "mind-subdimension",
+      "reviewStatus": "source-reviewed-draft"
+    },
+    {
+      "id": "dim-will",
+      "preferredLabel": "Will / heart / human spirit",
+      "group": "choice",
+      "description": "The capacity to originate or refrain from action, directing life but not sufficient by itself to change the whole person.",
+      "claims": [
+        {
+          "sourceId": "s-will",
+          "locator": "WE ESPECIALLY NOTE and final paragraph",
+          "kind": "independent paraphrase",
+          "reviewStatus": "source-reviewed"
+        }
+      ],
+      "example": {
+        "kind": "editorial illustration",
+        "text": "Choose to listen even when you want to interrupt."
+      },
+      "existingPracticeIds": [
+        "tool-covenant",
+        "repair"
+      ],
+      "relatedConceptIds": [
+        "word-heart",
+        "word-grace"
+      ],
+      "diagramRole": "center-of-choice",
+      "reviewStatus": "source-reviewed-draft"
+    },
+    {
+      "id": "dim-body",
+      "preferredLabel": "Body",
+      "group": "embodiment",
+      "description": "Embodied action and acquired habits can support or resist our intentions; training matters.",
+      "claims": [
+        {
+          "sourceId": "s-body",
+          "locator": "Closing paragraphs on bodily tendencies",
+          "kind": "independent paraphrase",
+          "reviewStatus": "source-reviewed"
+        }
+      ],
+      "example": {
+        "kind": "editorial illustration",
+        "text": "Your hand reaches for your phone before you consciously decide."
+      },
+      "existingPracticeIds": [
+        "embodied-meal",
+        "walk"
+      ],
+      "relatedConceptIds": [
+        "word-discipline",
+        "word-freedom"
+      ],
+      "diagramRole": "embodied-life",
+      "reviewStatus": "source-reviewed-draft"
+    },
+    {
+      "id": "dim-social",
+      "preferredLabel": "Social relationships",
+      "group": "relationships",
+      "description": "Our interactions and belonging are dimensions of personal life that participate in formation.",
+      "claims": [
+        {
+          "sourceId": "s-counsel",
+          "locator": "Great Commandment and neighbor; social impulses",
+          "kind": "independent paraphrase",
+          "reviewStatus": "source-reviewed"
+        }
+      ],
+      "example": {
+        "kind": "editorial illustration",
+        "text": "A habit of patient listening changes the quality of a family conversation."
+      },
+      "existingPracticeIds": [
+        "presence",
+        "study-with-friend"
+      ],
+      "relatedConceptIds": [
+        "word-love",
+        "word-righteousness"
+      ],
+      "diagramRole": "relational-life",
+      "reviewStatus": "source-reviewed-draft"
+    },
+    {
+      "id": "dim-soul",
+      "preferredLabel": "Soul",
+      "group": "integration",
+      "description": "The deep nonphysical dimension that brings other capacities into a unified life; distinguish it from the entire person.",
+      "claims": [
+        {
+          "sourceId": "s-soul",
+          "locator": "Person as unit of analysis and integrated life",
+          "kind": "independent paraphrase",
+          "reviewStatus": "source-reviewed"
+        }
+      ],
+      "example": {
+        "kind": "editorial illustration",
+        "text": "A schedule may be efficient while one's relationships, desires and commitments remain at odds."
+      },
+      "existingPracticeIds": [
+        "small-sabbath",
+        "solitude"
+      ],
+      "relatedConceptIds": [
+        "word-soul",
+        "word-grace"
+      ],
+      "diagramRole": "integrative-dimension",
+      "reviewStatus": "source-reviewed-draft"
+    }
+  ],
+  "auxiliaryThemes": [
+    {
+      "id": "theme-formation",
+      "label": "Formation in Christ",
+      "summary": "Renewal of the person in Christ rather than mere outward performance.",
+      "sourceId": "s-strategy",
+      "locator": "Opening paragraphs",
+      "existingTeachingId": "whole-person",
+      "reviewStatus": "source-reviewed-draft",
+      "kind": "independent paraphrase"
+    },
+    {
+      "id": "theme-vim",
+      "label": "Vision · Intention · Means",
+      "summary": "See the good, choose it, and adopt wise means in reliance on God.",
+      "sourceId": "s-will",
+      "locator": "V.I.M. passage",
+      "existingTeachingId": "vim",
+      "reviewStatus": "source-reviewed-draft",
+      "kind": "independent paraphrase"
+    },
+    {
+      "id": "theme-four-questions",
+      "label": "Four great questions",
+      "summary": "Reality, blessedness, goodness of persons, and becoming good. Willard centers his answers on God, the kingdom, love and confidence in Christ.",
+      "sourceId": "s-questions",
+      "locator": "Four questions and answers",
+      "reviewStatus": "source-reviewed-draft",
+      "kind": "independent paraphrase"
+    },
+    {
+      "id": "theme-moral-knowledge",
+      "label": "Moral knowledge",
+      "summary": "Willard argues for knowledge of moral goodness and the importance of character beyond rule compliance.",
+      "sourceId": "s-moral",
+      "locator": "Closing discussion",
+      "existingTeachingId": "truth-and-reason",
+      "reviewStatus": "source-reviewed-draft",
+      "kind": "independent paraphrase"
+    }
+  ],
+  "edges": [
+    {
+      "from": "dim-thought",
+      "to": "word-faith",
+      "type": "illuminates",
+      "rationale": "Related concept for understanding this dimension.",
+      "kind": "editorial navigation, not causal assertion"
+    },
+    {
+      "from": "dim-thought",
+      "to": "word-repentance",
+      "type": "illuminates",
+      "rationale": "Related concept for understanding this dimension.",
+      "kind": "editorial navigation, not causal assertion"
+    },
+    {
+      "from": "dim-thought",
+      "to": "theme-formation",
+      "type": "dimension-of",
+      "rationale": "Included in whole-person formation.",
+      "kind": "editorial navigation, not causal assertion"
+    },
+    {
+      "from": "dim-feeling",
+      "to": "word-love",
+      "type": "illuminates",
+      "rationale": "Related concept for understanding this dimension.",
+      "kind": "editorial navigation, not causal assertion"
+    },
+    {
+      "from": "dim-feeling",
+      "to": "word-freedom",
+      "type": "illuminates",
+      "rationale": "Related concept for understanding this dimension.",
+      "kind": "editorial navigation, not causal assertion"
+    },
+    {
+      "from": "dim-feeling",
+      "to": "theme-formation",
+      "type": "dimension-of",
+      "rationale": "Included in whole-person formation.",
+      "kind": "editorial navigation, not causal assertion"
+    },
+    {
+      "from": "dim-will",
+      "to": "word-heart",
+      "type": "illuminates",
+      "rationale": "Related concept for understanding this dimension.",
+      "kind": "editorial navigation, not causal assertion"
+    },
+    {
+      "from": "dim-will",
+      "to": "word-grace",
+      "type": "illuminates",
+      "rationale": "Related concept for understanding this dimension.",
+      "kind": "editorial navigation, not causal assertion"
+    },
+    {
+      "from": "dim-will",
+      "to": "theme-formation",
+      "type": "dimension-of",
+      "rationale": "Included in whole-person formation.",
+      "kind": "editorial navigation, not causal assertion"
+    },
+    {
+      "from": "dim-body",
+      "to": "word-discipline",
+      "type": "illuminates",
+      "rationale": "Related concept for understanding this dimension.",
+      "kind": "editorial navigation, not causal assertion"
+    },
+    {
+      "from": "dim-body",
+      "to": "word-freedom",
+      "type": "illuminates",
+      "rationale": "Related concept for understanding this dimension.",
+      "kind": "editorial navigation, not causal assertion"
+    },
+    {
+      "from": "dim-body",
+      "to": "theme-formation",
+      "type": "dimension-of",
+      "rationale": "Included in whole-person formation.",
+      "kind": "editorial navigation, not causal assertion"
+    },
+    {
+      "from": "dim-social",
+      "to": "word-love",
+      "type": "illuminates",
+      "rationale": "Related concept for understanding this dimension.",
+      "kind": "editorial navigation, not causal assertion"
+    },
+    {
+      "from": "dim-social",
+      "to": "word-righteousness",
+      "type": "illuminates",
+      "rationale": "Related concept for understanding this dimension.",
+      "kind": "editorial navigation, not causal assertion"
+    },
+    {
+      "from": "dim-social",
+      "to": "theme-formation",
+      "type": "dimension-of",
+      "rationale": "Included in whole-person formation.",
+      "kind": "editorial navigation, not causal assertion"
+    },
+    {
+      "from": "dim-soul",
+      "to": "word-soul",
+      "type": "illuminates",
+      "rationale": "Related concept for understanding this dimension.",
+      "kind": "editorial navigation, not causal assertion"
+    },
+    {
+      "from": "dim-soul",
+      "to": "word-grace",
+      "type": "illuminates",
+      "rationale": "Related concept for understanding this dimension.",
+      "kind": "editorial navigation, not causal assertion"
+    },
+    {
+      "from": "dim-soul",
+      "to": "theme-formation",
+      "type": "dimension-of",
+      "rationale": "Included in whole-person formation.",
+      "kind": "editorial navigation, not causal assertion"
+    },
+    {
+      "from": "word-grace",
+      "to": "word-discipline",
+      "type": "related-to",
+      "rationale": "Practice cooperates with grace, never earns it.",
+      "kind": "editorial navigation, not causal assertion"
+    },
+    {
+      "from": "word-kingdom",
+      "to": "word-repentance",
+      "type": "illuminates",
+      "rationale": "Jesus' announcement invites reorientation.",
+      "kind": "editorial navigation, not causal assertion"
+    },
+    {
+      "from": "word-disciple",
+      "to": "word-faith",
+      "type": "related-to",
+      "rationale": "Trust informs apprenticeship.",
+      "kind": "editorial navigation, not causal assertion"
+    },
+    {
+      "from": "word-eternal-life",
+      "to": "word-kingdom",
+      "type": "related-to",
+      "rationale": "Life with God under his reign.",
+      "kind": "editorial navigation, not causal assertion"
+    },
+    {
+      "from": "word-heart",
+      "to": "word-freedom",
+      "type": "related-to",
+      "rationale": "Choices and cultivated capacity for good.",
+      "kind": "editorial navigation, not causal assertion"
+    },
+    {
+      "from": "word-love",
+      "to": "word-righteousness",
+      "type": "illuminates",
+      "rationale": "Love helps explain inward goodness.",
+      "kind": "editorial navigation, not causal assertion"
+    },
+    {
+      "from": "word-soul",
+      "to": "word-heart",
+      "type": "related-to",
+      "rationale": "Integration includes choice without identifying soul with will.",
+      "kind": "editorial navigation, not causal assertion"
+    },
+    {
+      "from": "theme-vim",
+      "to": "word-discipline",
+      "type": "practiced-through",
+      "rationale": "Means include wise spiritual practices.",
+      "kind": "editorial navigation, not causal assertion"
+    },
+    {
+      "from": "theme-four-questions",
+      "to": "theme-moral-knowledge",
+      "type": "related-to",
+      "rationale": "Goodness and how it is known.",
+      "kind": "editorial navigation, not causal assertion"
+    },
+    {
+      "from": "theme-formation",
+      "to": "word-grace",
+      "type": "related-to",
+      "rationale": "Grace is central, not a manufactured outcome.",
+      "kind": "editorial navigation, not causal assertion"
+    }
+  ],
+  "diagramRules": {
+    "basis": [
+      "s-counsel",
+      "s-will",
+      "s-soul",
+      "s-disciple"
+    ],
+    "notes": [
+      "Six displayed dimensions, thought and feeling grouped under mind; five groupings if mind counted together.",
+      "Represent will as choice center, not sovereign self or isolated master switch.",
+      "Soul is integrative and nonspatial; do not depict as a physical shell or equate with entire person.",
+      "Whole person in relationship to God through Christ; grace not an input that can be controlled.",
+      "Original schematic, not a reproduction of Willard's original diagrams; provide text alternative and source links."
+    ]
+  },
+  "holds": [
+    "Historical etymologies not verified; no root-word claims.",
+    "Freedom Greek headword detail inaccessible; hold lexical field.",
+    "Official diagrams PDF images inaccessible to screenshot tool; do not reproduce or claim reviewed.",
+    "Renovation of the Heart original book page not inspected; source article footnote only.",
+    "Independent theological and rights review before release; no direct quotations cleared.",
+    "Full archive audit and original recording playback not completed."
+  ],
+  "validation": {
+    "concepts": 12,
+    "dimensions": 6,
+    "auxiliaryThemes": 4,
+    "sources": 17,
+    "lexicalHeadwords": 13,
+    "edges": 28,
+    "errors": []
+  }
+}
