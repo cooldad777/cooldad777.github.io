@@ -176,7 +176,7 @@
       "reason": "Convergence examines technological change and possible futures; Prepare the Way explores resilience when technology-dependent systems fail.",
       "sources": [
         "/convergence/",
-        "/#prepare-the-way"
+        "/prepare-the-way/"
       ]
     },
     {
@@ -186,7 +186,7 @@
       "label": "Testing AI under constraints",
       "reason": "The offline initiative emphasizes validation; Human Signal emphasizes defined test conditions and limitations.",
       "sources": [
-        "/#prepare-the-way",
+        "/prepare-the-way/",
         "/seersolutions/s33r/"
       ]
     },
@@ -197,7 +197,7 @@
       "label": "Service and stewardship",
       "reason": "Prepare the Way describes love of neighbor and Christian stewardship; GROUNDED emphasizes shared Christian practice.",
       "sources": [
-        "/#prepare-the-way",
+        "/prepare-the-way/",
         "/grounded/"
       ]
     },
@@ -208,7 +208,7 @@
       "label": "Cooperation",
       "reason": "Prepare the Way explores community cooperation; Open Fruit explores collaboration under explicit agreements.",
       "sources": [
-        "/#prepare-the-way",
+        "/prepare-the-way/",
         "/open-fruit/"
       ]
     },
@@ -286,7 +286,7 @@
       "reason": "SEER Solutions aims for practical business outcomes; Prepare the Way aims for useful offline intelligence and community resilience.",
       "sources": [
         "/seersolutions/",
-        "/#prepare-the-way"
+        "/prepare-the-way/"
       ]
     }
   ],
