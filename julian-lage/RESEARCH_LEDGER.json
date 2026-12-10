@@ -1455,7 +1455,9 @@
         "pass3-berklee2009-research-student"
       ],
       "rights_status": "paraphrase and source link only",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass8_alternate_url": "https://www.berklee.edu/berklee-today/summer-2009/alumni-profile/julian-lage",
+      "pass8_note": "Same Mary Hurley Summer 2009 profile, restored publisher path; original locator retained."
     },
     {
       "id": "flatpick2012",
@@ -3539,7 +3541,15 @@
       ],
       "original_atlas_exercise": "With a partner, reduce accompaniment density until the melody is clear.",
       "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass8_review": {
+        "status": "supported",
+        "locator": "Guitar Player Apr 3 2024 lines 177–183",
+        "note": "Studio separation, monitoring and responsive musicians enable gentle acoustic sound; no general guarantee.",
+        "date": "2026-12-10",
+        "source_url": "https://www.guitarplayer.com/players/julian-lage-speak-to-me",
+        "prior_grade": "specific_text_claim_reviewed"
+      }
     },
     {
       "claim_id": "deep-gp_acoustic-solo-complete",
@@ -3569,6 +3579,14 @@
         "source_url": "https://www.guitarplayer.com/players/julian-lage-speak-to-me",
         "prior_grade": "specific_text_claim_reviewed",
         "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      },
+      "pass8_review": {
+        "status": "supported",
+        "locator": "Guitar Player lines 193–200",
+        "note": "Artist explicitly says unaccompanied melodic line can carry whole story; his experience, not rule against polyphony.",
+        "date": "2026-12-10",
+        "source_url": "https://www.guitarplayer.com/players/julian-lage-speak-to-me",
+        "prior_grade": "specific_text_claim_reviewed"
       }
     },
     {
@@ -3896,7 +3914,15 @@
       ],
       "original_atlas_exercise": "Compare comfortable quiet and ordinary playing on the guitar you already own.",
       "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass8_review": {
+        "status": "supported",
+        "locator": "Acoustic Guitar 2018 lines 125–128",
+        "note": "Reporter describes search for responsive acoustic guitar after changing technique; personal history, not causal clinical conclusion.",
+        "date": "2026-12-10",
+        "source_url": "https://acousticguitar.com/julian-lage-at-30-a-visit-in-san-francisco-with-the-jazz-guitar-phenomenon/",
+        "prior_grade": "specific_text_claim_reviewed"
+      }
     },
     {
       "claim_id": "deep-read_blindfold-accompaniment",
@@ -4138,7 +4164,15 @@
       ],
       "original_atlas_exercise": "If useful, note one judgment and reframe it as a testable musical question.",
       "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass8_review": {
+        "status": "supported",
+        "locator": "Official Reddit AMA June 16 2021, author reply lines 350–351",
+        "note": "Writing down harsh internal commentary helps him identify it as unreliable and approach practice with compassion; not mental health treatment.",
+        "date": "2026-12-10",
+        "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+        "prior_grade": "specific_text_claim_reviewed"
+      }
     },
     {
       "claim_id": "deep-read_ama-caricature",
@@ -4159,7 +4193,15 @@
       ],
       "original_atlas_exercise": "Exaggerate a rhythmic characteristic you admire in an original phrase.",
       "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass8_review": {
+        "status": "supported",
+        "locator": "AMA author reply lines 383–384",
+        "note": "Playfully magnify influence to recognize larger characteristics and let go of minor details.",
+        "date": "2026-12-10",
+        "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+        "prior_grade": "specific_text_claim_reviewed"
+      }
     },
     {
       "claim_id": "deep-read_ama-kimock",
@@ -4201,7 +4243,15 @@
       ],
       "original_atlas_exercise": "Play along with a legitimate recording at a comfortable tempo.",
       "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass8_review": {
+        "status": "supported",
+        "locator": "AMA author reply line 1126",
+        "note": "Compare own phrasing with admired recordings; vary solo chorus count.",
+        "date": "2026-12-10",
+        "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+        "prior_grade": "specific_text_claim_reviewed"
+      }
     },
     {
       "claim_id": "deep-read_ama-plateau",
@@ -4413,7 +4463,15 @@
       ],
       "original_atlas_exercise": "Play a little music without setting an achievement target.",
       "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass8_review": {
+        "status": "transcript_support_hold",
+        "locator": "iHeart auto transcript Speaker 3 01:57–03:09 lines 90–124",
+        "note": "Playing outside professional obligations and listening back supports personal reflection. Published Feb 3 2026; recorded Dec 11 2024.",
+        "date": "2026-12-10",
+        "source_url": "https://www.iheart.com/podcast/1119-norah-jones-is-playing-al-102152218/episode/julian-lage-320722443/",
+        "prior_grade": "automatic_transcript_reviewed_no_playback"
+      }
     },
     {
       "claim_id": "deep-norah_2026-guitars-teachers",
@@ -4434,7 +4492,15 @@
       ],
       "original_atlas_exercise": "Explore a different touch on the instrument you already have.",
       "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass8_review": {
+        "status": "transcript_support_hold",
+        "locator": "iHeart Speaker 3 03:19–04:38 lines 136–167",
+        "note": "Small number of instruments as teachers; stewardship metaphor, not gear requirement.",
+        "date": "2026-12-10",
+        "source_url": "https://www.iheart.com/podcast/1119-norah-jones-is-playing-al-102152218/episode/julian-lage-320722443/",
+        "prior_grade": "automatic_transcript_reviewed_no_playback"
+      }
     },
     {
       "claim_id": "deep-norah_2026-detune-story",
@@ -4476,7 +4542,15 @@
       ],
       "original_atlas_exercise": "Listen to a safely tuned open string and its decay.",
       "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass8_review": {
+        "status": "transcript_support_hold",
+        "locator": "iHeart Speaker 3 01:02:24–01:03:25 lines 1515–1542",
+        "note": "Same Khan lesson as JazzTimes; 50 vs 40 minutes recalled, retain only most of lesson. No playback.",
+        "date": "2026-12-10",
+        "source_url": "https://www.iheart.com/podcast/1119-norah-jones-is-playing-al-102152218/episode/julian-lage-320722443/",
+        "prior_grade": "automatic_transcript_reviewed_no_playback"
+      }
     },
     {
       "claim_id": "deep-dad_improv-agenda",
@@ -5276,6 +5350,14 @@
         "source_url": "https://www.jazztimes.com/features/lists/before-after-with-julian-lage/",
         "prior_grade": "specific_text_claim_reviewed",
         "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      },
+      "pass8_review": {
+        "status": "supported",
+        "locator": "JazzTimes originally Aug 9 2014, lines 62–69",
+        "note": "Rollins/Hall distinct but complementary voices; separate Burton/Hall discussion explicitly links sparse comping to harmonic implication.",
+        "date": "2026-12-10",
+        "source_url": "https://www.jazztimes.com/features/lists/before-after-with-julian-lage/",
+        "prior_grade": "specific_text_claim_reviewed"
       }
     },
     {
@@ -5297,7 +5379,15 @@
       ],
       "original_atlas_exercise": "After tuning, listen to the decay and blend of a comfortable chord.",
       "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass8_review": {
+        "status": "supported",
+        "locator": "JazzTimes lines 73–76",
+        "note": "Lage recalls most of an hour spent tuning and hearing blended overtones; approximate duration differs from 2026 recollection.",
+        "date": "2026-12-10",
+        "source_url": "https://www.jazztimes.com/features/lists/before-after-with-julian-lage/",
+        "prior_grade": "specific_text_claim_reviewed"
+      }
     },
     {
       "claim_id": "deep-watch_rig-signal-connection",
@@ -5412,7 +5502,16 @@
       ],
       "original_atlas_exercise": null,
       "exercise_attribution": "Original Atlas application, not attributed to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass8_review": {
+        "status": "supported",
+        "locator": "Berklee Today Summer 2009 lines 51–52",
+        "note": "Artist credits Burton's organization, set planning, freshness and travel stamina.",
+        "date": "2026-12-10",
+        "alternate_url": "https://www.berklee.edu/berklee-today/summer-2009/alumni-profile/julian-lage",
+        "source_url": "https://www.berklee.edu/news/alumni-profile-julian-lage-08",
+        "prior_grade": "specific_text_claim_reviewed"
+      }
     },
     {
       "claim_id": "pass3-berklee2009-research-student",
@@ -5433,7 +5532,16 @@
       ],
       "original_atlas_exercise": null,
       "exercise_attribution": "Original Atlas application, not attributed to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass8_review": {
+        "status": "supported",
+        "locator": "Berklee Today Summer 2009 lines 53–54",
+        "note": "Research student, study and interaction; artist diploma supported classical composition and debut recording.",
+        "date": "2026-12-10",
+        "alternate_url": "https://www.berklee.edu/berklee-today/summer-2009/alumni-profile/julian-lage",
+        "source_url": "https://www.berklee.edu/news/alumni-profile-julian-lage-08",
+        "prior_grade": "specific_text_claim_reviewed"
+      }
     },
     {
       "claim_id": "pass3-flatpick2012-grismans-role",
@@ -5734,7 +5842,15 @@
       ],
       "original_atlas_exercise": null,
       "exercise_attribution": "Original Atlas application, not attributed to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass8_review": {
+        "status": "supported",
+        "locator": "Oregon Music News April 19 2017 lines 64–68",
+        "note": "Specific context is album artwork and record preparation; delay for quality, not general deadline avoidance.",
+        "date": "2026-12-10",
+        "source_url": "https://www.oregonmusicnews.com/julian-lage-profile",
+        "prior_grade": "specific_text_claim_reviewed"
+      }
     },
     {
       "claim_id": "pass3-analogue2018-electric-touch",
@@ -6524,7 +6640,15 @@
       "original_atlas_exercise": "Try an original melody without adding accompaniment.",
       "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
       "sonic_validation": "not_auditioned",
-      "timestamp_status": "publisher transcript turn boundaries; not independently playback verified"
+      "timestamp_status": "publisher transcript turn boundaries; not independently playback verified",
+      "pass8_review": {
+        "status": "transcript_support_hold",
+        "locator": "Publisher transcript guest turn 8:01 lines 109–112",
+        "note": "Rejects obligatory one-person band, values omission; no audition.",
+        "date": "2026-12-10",
+        "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+        "prior_grade": "publisher_hosted_transcript_reviewed_no_playback"
+      }
     },
     {
       "claim_id": "pass4-bja538-solo-responsibility",
@@ -6546,7 +6670,15 @@
       "original_atlas_exercise": null,
       "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
       "sonic_validation": "not_auditioned",
-      "timestamp_status": "publisher transcript turn boundaries; not independently playback verified"
+      "timestamp_status": "publisher transcript turn boundaries; not independently playback verified",
+      "pass8_review": {
+        "status": "transcript_support_hold",
+        "locator": "Publisher transcript 8:01 lines 112–113",
+        "note": "Individual responsibility in ensemble; speaker labels and exact audio not independently confirmed.",
+        "date": "2026-12-10",
+        "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+        "prior_grade": "publisher_hosted_transcript_reviewed_no_playback"
+      }
     },
     {
       "claim_id": "pass4-bja538-nonhierarchical-time",
@@ -6568,7 +6700,15 @@
       "original_atlas_exercise": "Listen to an authorized solo recording and follow whichever voice provides momentum.",
       "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
       "sonic_validation": "not_auditioned",
-      "timestamp_status": "publisher transcript turn boundaries; not independently playback verified"
+      "timestamp_status": "publisher transcript turn boundaries; not independently playback verified",
+      "pass8_review": {
+        "status": "transcript_support_hold",
+        "locator": "Publisher transcript lines 124–127",
+        "note": "Kottke and Spence examples: bass need not always underpin time; contextual.",
+        "date": "2026-12-10",
+        "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+        "prior_grade": "publisher_hosted_transcript_reviewed_no_playback"
+      }
     },
     {
       "claim_id": "pass4-bja538-counterpoint",
@@ -6590,7 +6730,15 @@
       "original_atlas_exercise": "Write two short original lines and omit one temporarily.",
       "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
       "sonic_validation": "not_auditioned",
-      "timestamp_status": "publisher transcript turn boundaries; not independently playback verified"
+      "timestamp_status": "publisher transcript turn boundaries; not independently playback verified",
+      "pass8_review": {
+        "status": "transcript_support_hold",
+        "locator": "Publisher transcript 14:09 lines 147–149",
+        "note": "Independent voices, omission and return produce orchestration possibilities.",
+        "date": "2026-12-10",
+        "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+        "prior_grade": "publisher_hosted_transcript_reviewed_no_playback"
+      }
     },
     {
       "claim_id": "pass4-bja538-two-axes",
@@ -6612,7 +6760,15 @@
       "original_atlas_exercise": "Compare a comfortable note in two locations.",
       "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
       "sonic_validation": "not_auditioned",
-      "timestamp_status": "publisher transcript turn boundaries; not independently playback verified"
+      "timestamp_status": "publisher transcript turn boundaries; not independently playback verified",
+      "pass8_review": {
+        "status": "transcript_support_hold",
+        "locator": "Publisher transcript 15:17 lines 155–158",
+        "note": "Two axes and variable timbre of a simple chord; no quantitative acoustics claim.",
+        "date": "2026-12-10",
+        "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+        "prior_grade": "publisher_hosted_transcript_reviewed_no_playback"
+      }
     },
     {
       "claim_id": "pass4-bja538-interpret-own",
@@ -6634,7 +6790,15 @@
       "original_atlas_exercise": "Finish a tiny original piece, then return later to interpret it.",
       "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
       "sonic_validation": "not_auditioned",
-      "timestamp_status": "publisher transcript turn boundaries; not independently playback verified"
+      "timestamp_status": "publisher transcript turn boundaries; not independently playback verified",
+      "pass8_review": {
+        "status": "transcript_support_hold",
+        "locator": "Publisher transcript 18:11 lines 163–168",
+        "note": "Unfinished writing displaced interpretation; discarded first recording.",
+        "date": "2026-12-10",
+        "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+        "prior_grade": "publisher_hosted_transcript_reviewed_no_playback"
+      }
     },
     {
       "claim_id": "pass4-bja538-transcription-snapshot",
@@ -6656,7 +6820,15 @@
       "original_atlas_exercise": "Play two interpretations of your own melody.",
       "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
       "sonic_validation": "not_auditioned",
-      "timestamp_status": "publisher transcript turn boundaries; not independently playback verified"
+      "timestamp_status": "publisher transcript turn boundaries; not independently playback verified",
+      "pass8_review": {
+        "status": "transcript_support_hold",
+        "locator": "Publisher transcript 20:33 lines 173–177",
+        "note": "Book transcribes record performance; underlying tune can vary. Do not reproduce score.",
+        "date": "2026-12-10",
+        "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+        "prior_grade": "publisher_hosted_transcript_reviewed_no_playback"
+      }
     },
     {
       "claim_id": "pass4-bja538-interpretation",
@@ -6678,7 +6850,15 @@
       "original_atlas_exercise": "Revisit an original piece with a different pace or texture.",
       "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
       "sonic_validation": "not_auditioned",
-      "timestamp_status": "publisher transcript turn boundaries; not independently playback verified"
+      "timestamp_status": "publisher transcript turn boundaries; not independently playback verified",
+      "pass8_review": {
+        "status": "transcript_support_hold",
+        "locator": "Publisher transcript 22:34 lines 189–193",
+        "note": "Continued reinterpretation valued; compatible with deliberately fixed arrangement elsewhere.",
+        "date": "2026-12-10",
+        "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+        "prior_grade": "publisher_hosted_transcript_reviewed_no_playback"
+      }
     },
     {
       "claim_id": "pass4-bja538-resonant-environment",
@@ -6700,7 +6880,15 @@
       "original_atlas_exercise": "Listen for how a comfortable guitar sound changes in two rooms.",
       "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
       "sonic_validation": "not_auditioned",
-      "timestamp_status": "publisher transcript turn boundaries; not independently playback verified"
+      "timestamp_status": "publisher transcript turn boundaries; not independently playback verified",
+      "pass8_review": {
+        "status": "transcript_support_hold",
+        "locator": "Publisher transcript 27:52 lines 214–217",
+        "note": "Speaker/room as analogical resonant environment; not literal equivalent cavity.",
+        "date": "2026-12-10",
+        "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+        "prior_grade": "publisher_hosted_transcript_reviewed_no_playback"
+      }
     },
     {
       "claim_id": "pass4-ag2015session-trust",
@@ -6835,6 +7023,14 @@
         "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
         "prior_grade": "attendee_report_reviewed_primary_verification_pending",
         "prior_publication_gate": "hold_attributed_teaching_pending_verification"
+      },
+      "pass8_review": {
+        "status": "secondary_report_hold",
+        "locator": "Az Samad Jan 31 2017 lines 23–28,43–45",
+        "note": "Attendee openly reconstructs from notes and memory; confirms report but not artist-level attribution.",
+        "date": "2026-12-10",
+        "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
+        "prior_grade": "attendee_report_reviewed_primary_verification_pending"
       }
     },
     {
@@ -6865,6 +7061,14 @@
         "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
         "prior_grade": "attendee_report_reviewed_primary_verification_pending",
         "prior_publication_gate": "hold_attributed_teaching_pending_verification"
+      },
+      "pass8_review": {
+        "status": "secondary_report_hold",
+        "locator": "Az Samad lines 49–56",
+        "note": "Three stages and continuity; author explicitly distinguishes personal interpretation.",
+        "date": "2026-12-10",
+        "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
+        "prior_grade": "attendee_report_reviewed_primary_verification_pending"
       }
     },
     {
@@ -6895,6 +7099,14 @@
         "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
         "prior_grade": "attendee_report_reviewed_primary_verification_pending",
         "prior_publication_gate": "hold_attributed_teaching_pending_verification"
+      },
+      "pass8_review": {
+        "status": "secondary_report_hold",
+        "locator": "Az Samad lines 69–71",
+        "note": "Relative movement scale is reported, not validated biomechanics.",
+        "date": "2026-12-10",
+        "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
+        "prior_grade": "attendee_report_reviewed_primary_verification_pending"
       }
     },
     {
@@ -6925,6 +7137,14 @@
         "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
         "prior_grade": "attendee_report_reviewed_primary_verification_pending",
         "prior_publication_gate": "hold_attributed_teaching_pending_verification"
+      },
+      "pass8_review": {
+        "status": "secondary_report_hold",
+        "locator": "Az Samad lines 72–81",
+        "note": "Four etudes reported as breathing awareness context; linked original videos not auditioned.",
+        "date": "2026-12-10",
+        "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
+        "prior_grade": "attendee_report_reviewed_primary_verification_pending"
       }
     },
     {
@@ -6955,6 +7175,14 @@
         "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
         "prior_grade": "attendee_report_reviewed_primary_verification_pending",
         "prior_publication_gate": "hold_attributed_teaching_pending_verification"
+      },
+      "pass8_review": {
+        "status": "secondary_report_hold",
+        "locator": "Az Samad lines 86–91",
+        "note": "Listener acclimatization and contrast fully supported as attendee report; primary gate unchanged.",
+        "date": "2026-12-10",
+        "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
+        "prior_grade": "attendee_report_reviewed_primary_verification_pending"
       }
     },
     {
@@ -7171,7 +7399,15 @@
       ],
       "original_atlas_exercise": "Give a collaborator one original motif and invite a response.",
       "exercise_attribution": "Original Atlas application; no attributed prescribed regimen",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass8_review": {
+        "status": "supported",
+        "locator": "Paul Acquaro Oct 8 2015 lines 47–48",
+        "note": "Lage directly describes Cline duo pieces using short phrases and loose movement directions; related to Giuffre/Swallow writing.",
+        "date": "2026-12-10",
+        "source_url": "https://acquaro.com/2015/10/08/julian-lage-an-interview/",
+        "prior_grade": "specific_text_claim_reviewed"
+      }
     },
     {
       "claim_id": "pass4-acquaro2015-instrument-specific",
@@ -11121,5 +11357,32 @@
     "audit_file": "STAGE_02_PASS_07_AUDIT.json",
     "scope": "Bounded written-source reconciliation; all earlier grades retained, no new claims or exercises.",
     "verdict": "HOLD"
+  },
+  "stage_02_pass8": {
+    "date": "2026-12-10",
+    "summary": {
+      "target": 87,
+      "reviewed": 29,
+      "dispositions": {
+        "archive_access_or_fidelity_pending": 21,
+        "supported": 12,
+        "transcript_support_hold": 12,
+        "not_freshly_reviewed": 1,
+        "recording_pending_no_fresh_playback": 36,
+        "secondary_report_hold": 5
+      },
+      "manifest": {
+        "PRIOR_TEXT_REVIEW_PENDING": 75,
+        "FRESH_TEXT_EDITORIAL_CANDIDATE": 80,
+        "HOLD_TIMING": 2,
+        "HOLD_PROVISIONAL": 63
+      },
+      "all_release_authorized": 0,
+      "original_provisional": 63,
+      "original_timing": 2
+    },
+    "verdict": "HOLD",
+    "audit_file": "STAGE_02_PASS_08_AUDIT.json",
+    "manifest_file": "RELEASE_ELIGIBILITY_MANIFEST.json"
   }
 }
