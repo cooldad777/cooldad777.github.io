@@ -1,11 +1,15 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "baseline_commit": "912b8db52a42e4ebc2c97b78c7b62d2f79ef68e4",
   "baseline_version": "4.0.0",
   "scope": "Public primary-source discovery and editorial synthesis. Imported entries are inherited, not independently reverified in Stage 01.",
   "counts": {
     "existing_source_records": 304,
-    "existing_study_entries": 32
+    "existing_study_entries": 32,
+    "stage_02_total_study_entries": 42,
+    "stage_02_specific_claims": 25,
+    "stage_02_reviewed_inherited": 15,
+    "stage_02_new_entries": 10
   },
   "entries": [
     {
@@ -23,10 +27,14 @@
       "source_id": "s_tuck",
       "prior_reviewed_on": "2026-11-04",
       "prior_verification_note": "Author byline, date and article text retrieved; the direct Tuck Andress teaching attribution is explicit.",
-      "status": "inherited_pending_independent_review",
-      "locator": null,
-      "rights_status": "link_only_pending_review",
-      "sonic_validation": "not_auditioned"
+      "status": "specific_text_claim_reviewed",
+      "locator": "Tuck Andress discussion; figures 1–3",
+      "rights_status": "original paraphrase and source link only",
+      "sonic_validation": "not_auditioned",
+      "reviewed_on": "2026-12-09",
+      "verified_claim_ids": [
+        "claim-learn_three_dimensions"
+      ]
     },
     {
       "id": "learn_comping",
@@ -43,10 +51,14 @@
       "source_id": "source-b1d1c28b07b9",
       "prior_reviewed_on": "2026-11-04",
       "prior_verification_note": "Author byline, date and article text retrieved.",
-      "status": "inherited_pending_independent_review",
-      "locator": null,
-      "rights_status": "link_only_pending_review",
-      "sonic_validation": "not_auditioned"
+      "status": "specific_text_claim_reviewed",
+      "locator": "Rhythm-first practice; figure 1",
+      "rights_status": "original paraphrase and source link only",
+      "sonic_validation": "not_auditioned",
+      "reviewed_on": "2026-12-09",
+      "verified_claim_ids": [
+        "claim-learn_comping"
+      ]
     },
     {
       "id": "learn_lines",
@@ -63,10 +75,14 @@
       "source_id": "source-ed745ce2a3c5",
       "prior_reviewed_on": "2026-11-04",
       "prior_verification_note": "Author byline, date and article text retrieved; Metheny reference is stated by Lage.",
-      "status": "inherited_pending_independent_review",
-      "locator": null,
-      "rights_status": "link_only_pending_review",
-      "sonic_validation": "not_auditioned"
+      "status": "specific_text_claim_reviewed",
+      "locator": "Figures 1–3; alternative fingerings",
+      "rights_status": "original paraphrase and source link only",
+      "sonic_validation": "not_auditioned",
+      "reviewed_on": "2026-12-09",
+      "verified_claim_ids": [
+        "claim-learn_lines"
+      ]
     },
     {
       "id": "learn_voicings",
@@ -83,10 +99,14 @@
       "source_id": "source-9ef4fc6334df",
       "prior_reviewed_on": "2026-11-04",
       "prior_verification_note": "Author byline, date and article text retrieved; Hall-to-Burton-to-Lage connection is explicit, not inferred.",
-      "status": "inherited_pending_independent_review",
-      "locator": null,
-      "rights_status": "link_only_pending_review",
-      "sonic_validation": "not_auditioned"
+      "status": "specific_text_claim_reviewed",
+      "locator": "Burton/Hall discussion; figure 1",
+      "rights_status": "original paraphrase and source link only",
+      "sonic_validation": "not_auditioned",
+      "reviewed_on": "2026-12-09",
+      "verified_claim_ids": [
+        "claim-learn_voicings"
+      ]
     },
     {
       "id": "learn_diving",
@@ -103,10 +123,14 @@
       "source_id": "source-946af9bd3d94",
       "prior_reviewed_on": "2026-11-04",
       "prior_verification_note": "Author byline, date and article text retrieved. Personal technique account; no medical efficacy claim added.",
-      "status": "inherited_pending_independent_review",
-      "locator": null,
-      "rights_status": "link_only_pending_review",
-      "sonic_validation": "not_auditioned"
+      "status": "specific_text_claim_reviewed",
+      "locator": "Opening account of anticipation; diving-board analogy",
+      "rights_status": "original paraphrase and source link only",
+      "sonic_validation": "not_auditioned",
+      "reviewed_on": "2026-12-09",
+      "verified_claim_ids": [
+        "claim-learn_diving"
+      ]
     },
     {
       "id": "learn_polyrhythm",
@@ -123,10 +147,14 @@
       "source_id": "source-3f9194565acc",
       "prior_reviewed_on": "2026-11-04",
       "prior_verification_note": "Author byline, date and article text retrieved.",
-      "status": "inherited_pending_independent_review",
-      "locator": null,
-      "rights_status": "link_only_pending_review",
-      "sonic_validation": "not_auditioned"
+      "status": "specific_text_claim_reviewed",
+      "locator": "Subdivision exercises, figures 2–6",
+      "rights_status": "original paraphrase and source link only",
+      "sonic_validation": "not_auditioned",
+      "reviewed_on": "2026-12-09",
+      "verified_claim_ids": [
+        "claim-learn_polyrhythm"
+      ]
     },
     {
       "id": "learn_quiet",
@@ -143,10 +171,14 @@
       "source_id": "source-299c722ab495",
       "prior_reviewed_on": "2026-11-04",
       "prior_verification_note": "Publisher text and displayed publication date retrieved; filmed in 2016. Video not auditioned during this research.",
-      "status": "inherited_pending_independent_review",
-      "locator": null,
-      "rights_status": "link_only_pending_review",
-      "sonic_validation": "not_auditioned"
+      "status": "specific_text_claim_reviewed",
+      "locator": "Quiet playing paragraph; footage filmed 2016",
+      "rights_status": "original paraphrase and source link only",
+      "sonic_validation": "not_auditioned",
+      "reviewed_on": "2026-12-09",
+      "verified_claim_ids": [
+        "claim-learn_quiet"
+      ]
     },
     {
       "id": "learn_acoustic_tone",
@@ -163,10 +195,14 @@
       "source_id": "source-a6c3a65c66c2",
       "prior_reviewed_on": "2026-11-04",
       "prior_verification_note": "Publisher text and date retrieved; description avoids health claims. Video not auditioned.",
-      "status": "inherited_pending_independent_review",
-      "locator": null,
-      "rights_status": "link_only_pending_review",
-      "sonic_validation": "not_auditioned"
+      "status": "specific_text_claim_reviewed",
+      "locator": "Reset chord paragraph; Debi Adams attribution",
+      "rights_status": "original paraphrase and source link only",
+      "sonic_validation": "not_auditioned",
+      "reviewed_on": "2026-12-09",
+      "verified_claim_ids": [
+        "claim-learn_acoustic_tone"
+      ]
     },
     {
       "id": "learn_dimension",
@@ -183,10 +219,14 @@
       "source_id": "source-658e57f4a937",
       "prior_reviewed_on": "2026-11-04",
       "prior_verification_note": "Publisher text, title and date retrieved; no excerpt timestamps transferred or independently validated.",
-      "status": "inherited_pending_independent_review",
-      "locator": null,
-      "rights_status": "link_only_pending_review",
-      "sonic_validation": "not_auditioned"
+      "status": "specific_text_claim_reviewed",
+      "locator": "Examples 1–4; publisher timestamps 1:03, 2:38, 2:58, 3:21 (not independently played)",
+      "rights_status": "original paraphrase and source link only",
+      "sonic_validation": "not_auditioned",
+      "reviewed_on": "2026-12-09",
+      "verified_claim_ids": [
+        "claim-learn_dimension"
+      ]
     },
     {
       "id": "learn_southpaw",
@@ -203,10 +243,14 @@
       "source_id": "s_southpaw_version",
       "prior_reviewed_on": "2026-11-04",
       "prior_verification_note": "Article text and date retrieved; explicit distinction between album version and YouTube performance retained.",
-      "status": "inherited_pending_independent_review",
-      "locator": null,
-      "rights_status": "link_only_pending_review",
-      "sonic_validation": "not_auditioned"
+      "status": "specific_text_claim_reviewed",
+      "locator": "Final interview paragraphs; shifts and Elvin Jones",
+      "rights_status": "original paraphrase and source link only",
+      "sonic_validation": "not_auditioned",
+      "reviewed_on": "2026-12-09",
+      "verified_claim_ids": [
+        "claim-learn_southpaw"
+      ]
     },
     {
       "id": "read_transmitting",
@@ -224,10 +268,14 @@
       "source_id": "s_squint_interview",
       "prior_reviewed_on": "2026-11-04",
       "prior_verification_note": "Interview text and publication date retrieved. Emily rehearsals and George Barnes tone reference confirmed in the text.",
-      "status": "inherited_pending_independent_review",
-      "locator": null,
-      "rights_status": "link_only_pending_review",
-      "sonic_validation": "not_auditioned"
+      "status": "specific_text_claim_reviewed",
+      "locator": "The Art of Emulating Speech",
+      "rights_status": "original paraphrase and source link only",
+      "sonic_validation": "not_auditioned",
+      "reviewed_on": "2026-12-09",
+      "verified_claim_ids": [
+        "claim-read_transmitting"
+      ]
     },
     {
       "id": "read_twang",
@@ -245,10 +293,14 @@
       "source_id": "s_twang",
       "prior_reviewed_on": "2026-11-04",
       "prior_verification_note": "Interview text and date retrieved; Whiteside-to-Rosoff-to-Lage distinction confirmed.",
-      "status": "inherited_pending_independent_review",
-      "locator": null,
-      "rights_status": "link_only_pending_review",
-      "sonic_validation": "not_auditioned"
+      "status": "specific_text_claim_reviewed",
+      "locator": "Telecaster/amplifier discussion; tapping and singing passage",
+      "rights_status": "original paraphrase and source link only",
+      "sonic_validation": "not_auditioned",
+      "reviewed_on": "2026-12-09",
+      "verified_claim_ids": [
+        "claim-read_twang"
+      ]
     },
     {
       "id": "read_limitations",
@@ -266,10 +318,14 @@
       "source_id": "s_pg_limitations_2026",
       "prior_reviewed_on": "2026-11-04",
       "prior_verification_note": "Interview text and date retrieved; summary deliberately focuses on music and does not reproduce personal medical material.",
-      "status": "inherited_pending_independent_review",
-      "locator": null,
-      "rights_status": "link_only_pending_review",
-      "sonic_validation": "not_auditioned"
+      "status": "specific_text_claim_reviewed",
+      "locator": "Opening timed-composition discussion",
+      "rights_status": "original paraphrase and source link only",
+      "sonic_validation": "not_auditioned",
+      "reviewed_on": "2026-12-09",
+      "verified_claim_ids": [
+        "claim-read_limitations"
+      ]
     },
     {
       "id": "watch_rig",
@@ -307,10 +363,14 @@
       "source_id": "s_worlds_fair",
       "prior_reviewed_on": "2026-11-04",
       "prior_verification_note": "Interview retrieved; publisher displays October 2026 with no exact day.",
-      "status": "inherited_pending_independent_review",
-      "locator": null,
-      "rights_status": "link_only_pending_review",
-      "sonic_validation": "not_auditioned"
+      "status": "specific_text_claim_reviewed",
+      "locator": "Opening discussion of solo playing and songbook foreword",
+      "rights_status": "original paraphrase and source link only",
+      "sonic_validation": "not_auditioned",
+      "reviewed_on": "2026-12-09",
+      "verified_claim_ids": [
+        "claim-read_worldsfair_return"
+      ]
     },
     {
       "id": "read_eldridge",
@@ -537,10 +597,14 @@
       "source_id": "source-8284487b612d",
       "prior_reviewed_on": "2026-11-04",
       "prior_verification_note": "Host-published article and date retrieved; embedded interview not auditioned. Descriptions are based on the article.",
-      "status": "inherited_pending_independent_review",
-      "locator": null,
-      "rights_status": "link_only_pending_review",
-      "sonic_validation": "not_auditioned"
+      "status": "specific_text_claim_reviewed",
+      "locator": "Mystery of Touch; Practice of Self-Investigation",
+      "rights_status": "original paraphrase and source link only",
+      "sonic_validation": "not_auditioned",
+      "reviewed_on": "2026-12-09",
+      "verified_claim_ids": [
+        "claim-read_davids"
+      ]
     },
     {
       "id": "listen_wong",
@@ -663,6 +727,196 @@
       "locator": null,
       "rights_status": "link_only_pending_review",
       "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "gw_ramble",
+      "title": "Riffing in 6/8, and How to Play The Ramble",
+      "url": "https://www.guitarworld.com/lessons/riffing-in-68-and-how-to-play-the-ramble",
+      "date": "2019-04-19",
+      "type": "Artist-written lesson",
+      "publisher": "Guitar World",
+      "themes": [],
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "status": "specific_text_claim_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Figures 1–3; ostinato and melody",
+      "rights_status": "original paraphrase and source link only",
+      "sonic_validation": "not_auditioned",
+      "verified_claim_ids": [
+        "claim-gw_ramble"
+      ]
+    },
+    {
+      "id": "gw_atlantic",
+      "title": "Thematic Development, and How to Play Atlantic Limited",
+      "url": "https://www.guitarworld.com/lessons/thematic-development-and-how-to-play-atlantic-limited",
+      "date": "2019-05-10",
+      "type": "Artist-written lesson",
+      "publisher": "Guitar World",
+      "themes": [],
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "status": "specific_text_claim_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Figures 2–5; space and trio discussion",
+      "rights_status": "original paraphrase and source link only",
+      "sonic_validation": "not_auditioned",
+      "verified_claim_ids": [
+        "claim-gw_atlantic"
+      ]
+    },
+    {
+      "id": "gw_ensemble",
+      "title": "Ensemble-Oriented Composing, and How to Play Atlantic Limited",
+      "url": "https://www.guitarworld.com/lessons/ensemble-oriented-composing-and-how-to-play-atlantic-limited",
+      "date": "2019-06-21",
+      "type": "Artist-written lesson",
+      "publisher": "Guitar World",
+      "themes": [],
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "status": "specific_text_claim_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Body discussing Earth Science, figures 1–5; publisher headline says Atlantic Limited",
+      "rights_status": "original paraphrase and source link only",
+      "sonic_validation": "not_auditioned",
+      "verified_claim_ids": [
+        "claim-gw_ensemble"
+      ]
+    },
+    {
+      "id": "gw_free",
+      "title": "How Free Exploration Can Inspire New Compositional Creations",
+      "url": "https://www.guitarworld.com/lessons/how-free-exploration-can-inspire-new-compositional-creations",
+      "date": "2019-08-06",
+      "type": "Artist-written lesson",
+      "publisher": "Guitar World",
+      "themes": [],
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "status": "specific_text_claim_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Regular solo exploration and recording; figures 1–2",
+      "rights_status": "original paraphrase and source link only",
+      "sonic_validation": "not_auditioned",
+      "verified_claim_ids": [
+        "claim-gw_free"
+      ]
+    },
+    {
+      "id": "gw_splendor",
+      "title": "All That Jazz: how to expand your compositional creativity and play Splendor Riot",
+      "url": "https://www.guitarworld.com/lessons/get-creative-with-your-compositions",
+      "date": "2019-08-26",
+      "type": "Artist-written lesson",
+      "publisher": "Guitar World",
+      "themes": [],
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "status": "specific_text_claim_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Opening and figures 1–4; alternative versions",
+      "rights_status": "original paraphrase and source link only",
+      "sonic_validation": "not_auditioned",
+      "verified_claim_ids": [
+        "claim-gw_splendor"
+      ]
+    },
+    {
+      "id": "gw_range",
+      "title": "Learn to explore the guitar's range with these wide-reaching jazz licks",
+      "url": "https://www.guitarworld.com/lessons/learn-to-explore-the-guitars-range-with-these-wide-reaching-jazz-licks",
+      "date": "2019-09-10",
+      "type": "Artist-written lesson",
+      "publisher": "Guitar World",
+      "themes": [],
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "status": "specific_text_claim_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Look Book discussion; figures 1–2",
+      "rights_status": "original paraphrase and source link only",
+      "sonic_validation": "not_auditioned",
+      "verified_claim_ids": [
+        "claim-gw_range"
+      ]
+    },
+    {
+      "id": "gw_wordsmith",
+      "title": "Learn how to build solo guitar-based compositions",
+      "url": "https://www.guitarworld.com/lessons/learn-how-to-build-solo-guitar-based-compositions",
+      "date": "2019-11-01",
+      "type": "Artist-written lesson",
+      "publisher": "Guitar World",
+      "themes": [],
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "status": "specific_text_claim_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Wordsmith discussion; figures 1–4",
+      "rights_status": "original paraphrase and source link only",
+      "sonic_validation": "not_auditioned",
+      "verified_claim_ids": [
+        "claim-gw_wordsmith"
+      ]
+    },
+    {
+      "id": "freshair_2016",
+      "title": "Fresh Air: Arclight and Shifting Musical Genres",
+      "url": "https://freshairarchive.org/segments/jazz-guitarist-julian-lage-arclight-and-shifting-musical-genres",
+      "date": "2016-04-13",
+      "type": "Publisher transcript",
+      "publisher": "Fresh Air",
+      "themes": [],
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "status": "specific_text_claim_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Questions about World's Fair, injury and technique; father recording-session story",
+      "rights_status": "original paraphrase and source link only",
+      "sonic_validation": "not_auditioned",
+      "verified_claim_ids": [
+        "claim-freshair_2016"
+      ]
+    },
+    {
+      "id": "thompson_qual",
+      "title": "Tommy Thompson: The Diving-Board Effect introduction",
+      "url": "https://www.easeofbeing.com/digging-deeper-the-diving-board-effect",
+      "date": null,
+      "type": "Teacher account",
+      "publisher": "Tommy Thompson",
+      "themes": [],
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "status": "specific_text_claim_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Introductory paragraph preceding reproduced article",
+      "rights_status": "original paraphrase and source link only",
+      "sonic_validation": "not_auditioned",
+      "verified_claim_ids": [
+        "claim-thompson_qual"
+      ]
+    },
+    {
+      "id": "knkx_true",
+      "title": "Guitarist and composer Julian Lage plays his true nature",
+      "url": "https://www.knkx.org/podcast/studio-session-shorts/2026-10-06/guitarist-composer-julian-lage",
+      "date": "2026-10-06",
+      "type": "Publisher interview",
+      "publisher": "KNKX",
+      "themes": [],
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "status": "specific_text_claim_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "2022 interview excerpt; sound and trio paragraphs",
+      "rights_status": "original paraphrase and source link only",
+      "sonic_validation": "not_auditioned",
+      "verified_claim_ids": [
+        "claim-knkx_true"
+      ]
     }
   ],
   "discovery_queue": [
@@ -670,19 +924,125 @@
       "id": "queue-groundup-2026",
       "url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
       "title": "GroundUP Music Festival 2026 workshop",
-      "status": "candidate_not_verified"
+      "status": "transcript_excerpt_discovered_not_timestamp_verified",
+      "note": "Indexed transcript excerpts; original video unavailable in web reader. Timestamp and uploader rights unverified."
     },
     {
       "id": "queue-pg-author",
       "url": "https://www.premierguitar.com/u/julian-lage",
       "title": "Premier Guitar author archive",
-      "status": "candidate_not_verified"
+      "status": "archive_reviewed"
     },
     {
       "id": "queue-gw-author",
       "url": "https://www.guitarworld.com/author/julian-lage",
       "title": "Guitar World author archive",
-      "status": "candidate_not_verified"
+      "status": "archive_reviewed"
+    },
+    {
+      "id": "workshop_dennis",
+      "title": "Julian Lage Workshop (Japanese subtitles)",
+      "url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "note": "Indexed transcript excerpts; event date and upload rights unresolved",
+      "status": "discovery_only"
+    },
+    {
+      "id": "daddario",
+      "title": "Untold Story interview",
+      "url": "https://www.youtube.com/watch?v=fX98RkM14vU",
+      "note": "Publisher video; audio and timestamps pending",
+      "status": "discovery_only"
+    },
+    {
+      "id": "guitarcenter_tele",
+      "title": "Tales of the Tele",
+      "url": "https://www.youtube.com/watch?v=pQ_q5Shsa5M",
+      "note": "Publisher video; audio/timestamps pending",
+      "status": "discovery_only"
+    },
+    {
+      "id": "ag_session_2015",
+      "title": "Acoustic Guitar Sessions",
+      "url": "https://www.youtube.com/watch?v=GoLK4Gq3wMA",
+      "note": "Publisher video; 2015 interview",
+      "status": "discovery_only"
+    },
+    {
+      "id": "no_guitar_safe",
+      "title": "No Guitar Is Safe episode 138",
+      "url": "https://podcasts.apple.com/us/podcast/138-julian-lage/id1020669587?i=1000523479230",
+      "note": "Episode metadata; full audio review pending",
+      "status": "discovery_only"
+    },
+    {
+      "id": "fj453_publisher",
+      "title": "Fretboard Journal Podcast 453",
+      "url": "https://www.fretboardjournal.com/podcasts/podcast-453-julian-lage/",
+      "note": "Likely same interview as existing listen_fj453; reconcile as alias",
+      "status": "discovery_only"
+    },
+    {
+      "id": "guitarplayer_improv",
+      "title": "Julian Lage Shares His Advice for Improvisation",
+      "url": "https://www.guitarplayer.com/lessons/julian-lage-shares-his-advice-for-improvisation",
+      "note": "Relevant passage pending",
+      "status": "discovery_only"
+    },
+    {
+      "id": "harrison_2019",
+      "title": "Joel Harrison interview (2019, republished 2026)",
+      "url": "https://joelharrison.substack.com/p/my-interview-with-julian-lage",
+      "note": "Paywall; public preview only, protected content excluded",
+      "status": "discovery_only"
+    },
+    {
+      "id": "blog_2009",
+      "title": "Sounding Point 2009 archive",
+      "url": "https://julianlage.blogspot.com/2009/",
+      "note": "Verify authorship and post-level sources",
+      "status": "discovery_only"
+    },
+    {
+      "id": "eigsti_2009",
+      "title": "Conversation with Taylor Eigsti and Julian Lage",
+      "url": "https://jazz.com/features-and-interviews/2009-1-9-a-conversation-with-taylor-eigsti-and-julian-lage",
+      "note": "Date and content pending",
+      "status": "discovery_only"
+    },
+    {
+      "id": "masterclass_archive",
+      "title": "2020–2021 masterclass archive",
+      "url": "https://www.julianlage.com/masterclasses-1",
+      "note": "Indexed legacy page; availability and access conditions unresolved",
+      "status": "discovery_only"
+    },
+    {
+      "id": "truefire",
+      "title": "TrueFire educator page",
+      "url": "https://truefire.com/educators/julian-lage/e4276",
+      "note": "Commercial education link; paid material excluded",
+      "status": "discovery_only"
+    },
+    {
+      "id": "berklee_2010",
+      "title": "Berklee clinic report",
+      "url": "https://blogs.berklee.edu/2010/10/7081/",
+      "note": "Secondary Japanese report; verify against primary evidence",
+      "status": "discovery_only"
+    },
+    {
+      "id": "azsamad_workshop",
+      "title": "Workshop discovery via Az Samad",
+      "url": "https://www.azsamad.com/news/2014/2/3/azjazzlessons-3-how-julian-lage-practices-guitar.html",
+      "note": "Secondary pointer; identify authorized original video",
+      "status": "discovery_only"
+    },
+    {
+      "id": "al_dimeola",
+      "title": "Al Di Meola and Julian Lage conversation",
+      "url": "https://www.guitarworld.com/artists/guitarists/julian-lage-and-al-di-meola-in-conversation",
+      "note": "Full text pending",
+      "status": "discovery_only"
     }
   ],
   "required_fields_for_new_claims": [
@@ -698,5 +1058,3577 @@
     "editorial exercise distinction",
     "related concept ids",
     "sonic verification if applicable"
-  ]
+  ],
+  "claims": [
+    {
+      "claim_id": "claim-learn_three_dimensions",
+      "entry_id": "learn_three_dimensions",
+      "source_id": "s_tuck",
+      "source_url": "https://www.premierguitar.com/digging-deeper-learning-tunes-in-three-dimensions",
+      "locator": "Tuck Andress discussion; figures 1–3",
+      "review_date": "2026-12-09",
+      "source_type": "Artist-written lesson",
+      "paraphrase": "Develop melody and bass as independent lines before adding inner voices.",
+      "attribution_status": "artist authored",
+      "rights_status": "paraphrase_only",
+      "confidence": "high for scoped textual claim, no audio verification",
+      "related_concept_ids": [
+        "mind-song",
+        "mind-voices"
+      ],
+      "original_atlas_exercise": "Try a familiar melody with occasional bass notes.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "claim-learn_comping",
+      "entry_id": "learn_comping",
+      "source_id": "source-b1d1c28b07b9",
+      "source_url": "https://www.premierguitar.com/digging-deeper-bridging-the-comping-gap",
+      "locator": "Rhythm-first practice; figure 1",
+      "review_date": "2026-12-09",
+      "source_type": "Artist-written lesson",
+      "paraphrase": "Accompaniment can respond to the solo; restricting pitch resources encourages rhythmic invention.",
+      "attribution_status": "artist authored",
+      "rights_status": "paraphrase_only",
+      "confidence": "high for scoped textual claim, no audio verification",
+      "related_concept_ids": [
+        "mind-conversation",
+        "mind-pulse"
+      ],
+      "original_atlas_exercise": "Answer a phrase using one pitch.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "claim-learn_lines",
+      "entry_id": "learn_lines",
+      "source_id": "source-ed745ce2a3c5",
+      "source_url": "https://www.premierguitar.com/lessons/digging-deeper-let-your-line-shine",
+      "locator": "Figures 1–3; alternative fingerings",
+      "review_date": "2026-12-09",
+      "source_type": "Artist-written lesson",
+      "paraphrase": "Explore melodic direction and alternate fingerings rather than defaulting to fixed positions.",
+      "attribution_status": "artist authored",
+      "rights_status": "paraphrase_only",
+      "confidence": "high for scoped textual claim, no audio verification",
+      "related_concept_ids": [
+        "mind-line",
+        "mind-intuition"
+      ],
+      "original_atlas_exercise": "Play an ascending phrase in two different locations.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "claim-learn_voicings",
+      "entry_id": "learn_voicings",
+      "source_id": "source-9ef4fc6334df",
+      "source_url": "https://www.premierguitar.com/digging-deeper-creative-chord-construction",
+      "locator": "Burton/Hall discussion; figure 1",
+      "review_date": "2026-12-09",
+      "source_type": "Artist-written lesson",
+      "paraphrase": "Explore compact and spread voicings in one key as improvised choices.",
+      "attribution_status": "artist authored",
+      "rights_status": "paraphrase_only",
+      "confidence": "high for scoped textual claim, no audio verification",
+      "related_concept_ids": [
+        "mind-voices",
+        "mind-intuition"
+      ],
+      "original_atlas_exercise": "Rearrange three notes into different registers.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "claim-learn_diving",
+      "entry_id": "learn_diving",
+      "source_id": "source-946af9bd3d94",
+      "source_url": "https://www.premierguitar.com/digging-deeper-the-diving-board-effect",
+      "locator": "Opening account of anticipation; diving-board analogy",
+      "review_date": "2026-12-09",
+      "source_type": "Artist-written lesson",
+      "paraphrase": "Lage notices bracing before sounding a note and explores string resistance to reduce unnecessary effort.",
+      "attribution_status": "artist authored",
+      "rights_status": "paraphrase_only",
+      "confidence": "high for scoped textual claim, no audio verification",
+      "related_concept_ids": [
+        "mind-ease",
+        "mind-sound"
+      ],
+      "original_atlas_exercise": "Briefly rest a pick against a string; notice bracing before sounding it.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "claim-learn_polyrhythm",
+      "entry_id": "learn_polyrhythm",
+      "source_id": "source-3f9194565acc",
+      "source_url": "https://www.premierguitar.com/digging-deeper-polyrhythmic-fundamentals",
+      "locator": "Subdivision exercises, figures 2–6",
+      "review_date": "2026-12-09",
+      "source_type": "Artist-written lesson",
+      "paraphrase": "A steady pulse anchors changing subdivisions and accent patterns.",
+      "attribution_status": "artist authored",
+      "rights_status": "paraphrase_only",
+      "confidence": "high for scoped textual claim, no audio verification",
+      "related_concept_ids": [
+        "mind-pulse",
+        "mind-sing"
+      ],
+      "original_atlas_exercise": "Tap a pulse and alternate two and three syllables per beat.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "claim-learn_quiet",
+      "entry_id": "learn_quiet",
+      "source_id": "source-299c722ab495",
+      "source_url": "https://acousticguitar.com/5-minute-lesson-practice-warm-up-tips-by-julian-lage/",
+      "locator": "Quiet playing paragraph; footage filmed 2016",
+      "review_date": "2026-12-09",
+      "source_type": "Artist video lesson",
+      "paraphrase": "Lage advocates exploring gentle acoustic touch and noticing the instrument's contribution.",
+      "attribution_status": "publisher text, scoped passage",
+      "rights_status": "paraphrase_only",
+      "confidence": "high for scoped textual claim, no audio verification",
+      "related_concept_ids": [
+        "mind-ease",
+        "mind-sound"
+      ],
+      "original_atlas_exercise": "Play one comfortable quiet note; listen to decay.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "claim-learn_acoustic_tone",
+      "entry_id": "learn_acoustic_tone",
+      "source_id": "source-a6c3a65c66c2",
+      "source_url": "https://acousticguitar.com/5-minute-lesson-julian-lage-teaches-you-how-to-get-great-acoustic-guitar-tone/",
+      "locator": "Reset chord paragraph; Debi Adams attribution",
+      "review_date": "2026-12-09",
+      "source_type": "Artist video lesson",
+      "paraphrase": "Lage demonstrates attention to points of contact and resonance while repeating a chord.",
+      "attribution_status": "publisher text, scoped passage",
+      "rights_status": "paraphrase_only",
+      "confidence": "high for scoped textual claim, no audio verification",
+      "related_concept_ids": [
+        "mind-ease",
+        "mind-sound"
+      ],
+      "original_atlas_exercise": "Choose a comfortable ringing chord and observe the sound without imposing posture.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "claim-learn_dimension",
+      "entry_id": "learn_dimension",
+      "source_id": "source-658e57f4a937",
+      "source_url": "https://acousticguitar.com/5-minute-lesson-julian-lage-teaches-how-to-add-dimension-to-your-playing/",
+      "locator": "Examples 1–4; publisher timestamps 1:03, 2:38, 2:58, 3:21 (not independently played)",
+      "review_date": "2026-12-09",
+      "source_type": "Artist video lesson",
+      "paraphrase": "Sustaining a note against moving notes and differentiating dynamics can suggest independent voices.",
+      "attribution_status": "publisher text, scoped passage",
+      "rights_status": "paraphrase_only",
+      "confidence": "high for scoped textual claim, no audio verification",
+      "related_concept_ids": [
+        "mind-voices",
+        "mind-line"
+      ],
+      "original_atlas_exercise": "Hold an open string while playing two softer notes.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "claim-learn_southpaw",
+      "entry_id": "learn_southpaw",
+      "source_id": "s_southpaw_version",
+      "source_url": "https://acousticguitar.com/julian-lage-on-how-to-play-his-position-shifting-guitar-bass-duet-double-southpaw/",
+      "locator": "Final interview paragraphs; shifts and Elvin Jones",
+      "review_date": "2026-12-09",
+      "source_type": "Artist lesson interview",
+      "paraphrase": "Lage recommends leading comfortable shifts with the forearm rather than reaching with fingers; a drummer's rhythmic feel informs the piece.",
+      "attribution_status": "publisher text, scoped passage",
+      "rights_status": "paraphrase_only",
+      "confidence": "high for scoped textual claim, no audio verification",
+      "related_concept_ids": [
+        "mind-ease",
+        "mind-pulse"
+      ],
+      "original_atlas_exercise": "Move hand and arm together between comfortable positions; stop if discomfort arises.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "claim-read_transmitting",
+      "entry_id": "read_transmitting",
+      "source_id": "s_squint_interview",
+      "source_url": "https://www.premierguitar.com/artists/julian-lage-interview",
+      "locator": "The Art of Emulating Speech",
+      "review_date": "2026-12-09",
+      "source_type": "Interview",
+      "paraphrase": "Lage uses everyday speech rhythms and contours as resources for phrasing.",
+      "attribution_status": "publisher text, scoped passage",
+      "rights_status": "paraphrase_only",
+      "confidence": "high for scoped textual claim, no audio verification",
+      "related_concept_ids": [
+        "mind-sing",
+        "mind-purpose",
+        "mind-line"
+      ],
+      "original_atlas_exercise": "Speak a sentence, then echo its pacing on one note.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "claim-read_twang",
+      "entry_id": "read_twang",
+      "source_id": "s_twang",
+      "source_url": "https://www.premierguitar.com/artists/guitarists/julian-lage-surrender-to-the-twang",
+      "locator": "Telecaster/amplifier discussion; tapping and singing passage",
+      "review_date": "2026-12-09",
+      "source_type": "Interview",
+      "paraphrase": "Lage treats guitar and amplification as a responsive system and explores rhythm away from guitar.",
+      "attribution_status": "publisher text, scoped passage",
+      "rights_status": "paraphrase_only",
+      "confidence": "high for scoped textual claim, no audio verification",
+      "related_concept_ids": [
+        "mind-sound",
+        "mind-sing"
+      ],
+      "original_atlas_exercise": "Sing and tap a familiar rhythm before playing.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "claim-read_limitations",
+      "entry_id": "read_limitations",
+      "source_id": "s_pg_limitations_2026",
+      "source_url": "https://www.premierguitar.com/features/artist-features/julian-lage-the-art-of-limitations",
+      "locator": "Opening timed-composition discussion",
+      "review_date": "2026-12-09",
+      "source_type": "Interview",
+      "paraphrase": "Short timed writing sessions encourage generation before selection and evaluation.",
+      "attribution_status": "publisher text, scoped passage",
+      "rights_status": "paraphrase_only",
+      "confidence": "high for scoped textual claim, no audio verification",
+      "related_concept_ids": [
+        "mind-constraints",
+        "mind-curiosity"
+      ],
+      "original_atlas_exercise": "Make an original motif within five minutes; postpone evaluation.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "claim-read_worldsfair_return",
+      "entry_id": "read_worldsfair_return",
+      "source_id": "s_worlds_fair",
+      "source_url": "https://www.fretboardjournal.com/features/revisiting-worlds-fair-with-julian-lage/",
+      "locator": "Opening discussion of solo playing and songbook foreword",
+      "review_date": "2026-12-09",
+      "source_type": "Interview",
+      "paraphrase": "Lage reflects on possibilities of musical space and time exposed by solo acoustic playing.",
+      "attribution_status": "publisher text, scoped passage",
+      "rights_status": "paraphrase_only",
+      "confidence": "high for scoped textual claim, no audio verification",
+      "related_concept_ids": [
+        "mind-space",
+        "mind-sound"
+      ],
+      "original_atlas_exercise": "Listen to the decay and spaces in a solo guitar recording.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "claim-read_davids",
+      "entry_id": "read_davids",
+      "source_id": "source-8284487b612d",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "locator": "Mystery of Touch; Practice of Self-Investigation",
+      "review_date": "2026-12-09",
+      "source_type": "Interview / lesson",
+      "paraphrase": "Lage connects movement and sound and investigates habits through successive attempts.",
+      "attribution_status": "publisher text, scoped passage",
+      "rights_status": "paraphrase_only",
+      "confidence": "high for scoped textual claim, no audio verification",
+      "related_concept_ids": [
+        "mind-ease",
+        "mind-curiosity",
+        "mind-mistakes"
+      ],
+      "original_atlas_exercise": "Record two short passes and ask what changed.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "claim-gw_ramble",
+      "entry_id": "gw_ramble",
+      "source_id": null,
+      "source_url": "https://www.guitarworld.com/lessons/riffing-in-68-and-how-to-play-the-ramble",
+      "locator": "Figures 1–3; ostinato and melody",
+      "review_date": "2026-12-09",
+      "source_type": "Artist-written lesson",
+      "paraphrase": "A recurring bass-like figure provides continuity against contrasting melodic subdivisions; ensemble roles can change.",
+      "attribution_status": "artist authored",
+      "rights_status": "paraphrase_only",
+      "confidence": "high for scoped textual claim, no audio verification",
+      "related_concept_ids": [
+        "mind-pulse",
+        "mind-song",
+        "mind-people"
+      ],
+      "original_atlas_exercise": "Clap a compound pulse and sing a short contrasting pattern.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "claim-gw_atlantic",
+      "entry_id": "gw_atlantic",
+      "source_id": null,
+      "source_url": "https://www.guitarworld.com/lessons/thematic-development-and-how-to-play-atlantic-limited",
+      "locator": "Figures 2–5; space and trio discussion",
+      "review_date": "2026-12-09",
+      "source_type": "Artist-written lesson",
+      "paraphrase": "Small melodic fragments and recurring figures can support a composition whose energy depends partly on rests.",
+      "attribution_status": "artist authored",
+      "rights_status": "paraphrase_only",
+      "confidence": "high for scoped textual claim, no audio verification",
+      "related_concept_ids": [
+        "mind-space",
+        "mind-purpose"
+      ],
+      "original_atlas_exercise": "Invent a three-note motif and alternate it with silence.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "claim-gw_ensemble",
+      "entry_id": "gw_ensemble",
+      "source_id": null,
+      "source_url": "https://www.guitarworld.com/lessons/ensemble-oriented-composing-and-how-to-play-atlantic-limited",
+      "locator": "Body discussing Earth Science, figures 1–5; publisher headline says Atlantic Limited",
+      "review_date": "2026-12-09",
+      "source_type": "Artist-written lesson",
+      "paraphrase": "Lage cedes the foreground to bass and drums and limits his responses to existing melodic material.",
+      "attribution_status": "artist authored",
+      "rights_status": "paraphrase_only",
+      "confidence": "high for scoped textual claim, no audio verification",
+      "related_concept_ids": [
+        "mind-people",
+        "mind-conversation",
+        "mind-constraints"
+      ],
+      "original_atlas_exercise": "In a duo, listen for one phrase before answering with a small motif.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "claim-gw_free",
+      "entry_id": "gw_free",
+      "source_id": null,
+      "source_url": "https://www.guitarworld.com/lessons/how-free-exploration-can-inspire-new-compositional-creations",
+      "locator": "Regular solo exploration and recording; figures 1–2",
+      "review_date": "2026-12-09",
+      "source_type": "Artist-written lesson",
+      "paraphrase": "Free improvisation can generate a personal vocabulary; playback helps identify ideas to develop.",
+      "attribution_status": "artist authored",
+      "rights_status": "paraphrase_only",
+      "confidence": "high for scoped textual claim, no audio verification",
+      "related_concept_ids": [
+        "mind-curiosity",
+        "mind-permission",
+        "mind-constraints"
+      ],
+      "original_atlas_exercise": "Record a brief original improvisation and identify one gesture to revisit.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "claim-gw_splendor",
+      "entry_id": "gw_splendor",
+      "source_id": null,
+      "source_url": "https://www.guitarworld.com/lessons/get-creative-with-your-compositions",
+      "locator": "Opening and figures 1–4; alternative versions",
+      "review_date": "2026-12-09",
+      "source_type": "Artist-written lesson",
+      "paraphrase": "A groove can seed multiple versions of a composition before choosing a form that supports the ensemble.",
+      "attribution_status": "artist authored",
+      "rights_status": "paraphrase_only",
+      "confidence": "high for scoped textual claim, no audio verification",
+      "related_concept_ids": [
+        "mind-constraints",
+        "mind-people",
+        "mind-purpose"
+      ],
+      "original_atlas_exercise": "Invent a groove and imagine three contrasting melodies.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "claim-gw_range",
+      "entry_id": "gw_range",
+      "source_id": null,
+      "source_url": "https://www.guitarworld.com/lessons/learn-to-explore-the-guitars-range-with-these-wide-reaching-jazz-licks",
+      "locator": "Look Book discussion; figures 1–2",
+      "review_date": "2026-12-09",
+      "source_type": "Artist-written lesson",
+      "paraphrase": "Instrument response and ensemble context can change useful registers; deliberately explore different ranges.",
+      "attribution_status": "artist authored",
+      "rights_status": "paraphrase_only",
+      "confidence": "high for scoped textual claim, no audio verification",
+      "related_concept_ids": [
+        "mind-sound",
+        "mind-line",
+        "mind-permission"
+      ],
+      "original_atlas_exercise": "Play a phrase low and high; compare.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "claim-gw_wordsmith",
+      "entry_id": "gw_wordsmith",
+      "source_id": null,
+      "source_url": "https://www.guitarworld.com/lessons/learn-how-to-build-solo-guitar-based-compositions",
+      "locator": "Wordsmith discussion; figures 1–4",
+      "review_date": "2026-12-09",
+      "source_type": "Artist-written lesson",
+      "paraphrase": "Solo guitar can distribute bass, rhythm, melody and harmony to communicate a complete piece.",
+      "attribution_status": "artist authored",
+      "rights_status": "paraphrase_only",
+      "confidence": "high for scoped textual claim, no audio verification",
+      "related_concept_ids": [
+        "mind-voices",
+        "mind-song",
+        "mind-purpose"
+      ],
+      "original_atlas_exercise": "Create a tiny original piece with recurring bass and an upper melody.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "claim-freshair_2016",
+      "entry_id": "freshair_2016",
+      "source_id": null,
+      "source_url": "https://freshairarchive.org/segments/jazz-guitarist-julian-lage-arclight-and-shifting-musical-genres",
+      "locator": "Questions about World's Fair, injury and technique; father recording-session story",
+      "review_date": "2026-12-09",
+      "source_type": "Publisher transcript",
+      "paraphrase": "Lage recalls rethinking how the guitar was supported and learning musical space through his father's cues. Personal history, not medical advice.",
+      "attribution_status": "publisher text, scoped passage",
+      "rights_status": "paraphrase_only",
+      "confidence": "high for scoped textual claim, no audio verification",
+      "related_concept_ids": [
+        "mind-ease",
+        "mind-space"
+      ],
+      "original_atlas_exercise": "Ensure the guitar is comfortably supported; listen during a pause.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "claim-thompson_qual",
+      "entry_id": "thompson_qual",
+      "source_id": null,
+      "source_url": "https://www.easeofbeing.com/digging-deeper-the-diving-board-effect",
+      "locator": "Introductory paragraph preceding reproduced article",
+      "review_date": "2026-12-09",
+      "source_type": "Teacher account",
+      "paraphrase": "His teacher reports that Lage trained and qualified in Alexander Technique teaching. The article itself duplicates the Premier Guitar column.",
+      "attribution_status": "teacher report",
+      "rights_status": "paraphrase_only",
+      "confidence": "high for scoped textual claim, no audio verification",
+      "related_concept_ids": [
+        "mind-ease"
+      ],
+      "original_atlas_exercise": null,
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "claim-knkx_true",
+      "entry_id": "knkx_true",
+      "source_id": null,
+      "source_url": "https://www.knkx.org/podcast/studio-session-shorts/2026-10-06/guitarist-composer-julian-lage",
+      "locator": "2022 interview excerpt; sound and trio paragraphs",
+      "review_date": "2026-12-09",
+      "source_type": "Publisher interview",
+      "paraphrase": "Lage frames personal sound as present in movement and sensibility; ensemble playing involves shared responsibility. Published in 2026 from a 2022 visit.",
+      "attribution_status": "publisher text, scoped passage",
+      "rights_status": "paraphrase_only",
+      "confidence": "high for scoped textual claim, no audio verification",
+      "related_concept_ids": [
+        "mind-sound",
+        "mind-people",
+        "mind-permission"
+      ],
+      "original_atlas_exercise": "Play naturally and listen without trying to imitate anyone.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    }
+  ],
+  "source_inventory": [
+    {
+      "id": "s_tuck",
+      "title": "Learning Tunes in Three Dimensions",
+      "url": "https://www.premierguitar.com/digging-deeper-learning-tunes-in-three-dimensions",
+      "kind": "artist_written_lesson",
+      "published_date": "2011-09-20",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "specific_text_claim_reviewed"
+    },
+    {
+      "id": "s_squint_interview",
+      "title": "What Are You Transmitting",
+      "url": "https://www.premierguitar.com/artists/julian-lage-interview",
+      "kind": "artist_interview",
+      "published_date": "2021-05-03",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "specific_text_claim_reviewed"
+    },
+    {
+      "id": "s_cmiel",
+      "title": "Scott Cmiel is Educating the Next Generation of Guitar Heroes",
+      "url": "https://www.sfcm.edu/discover/newsroom/scott-cmiel-sfcm-pre-college-guitar",
+      "kind": "institutional_account",
+      "published_date": "2025-03-12",
+      "prior_reviewed_on": "2026-10-27",
+      "prior_review_basis": "Inherited Atlas source record",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_jazzarium",
+      "title": "Julian Lage interview with Przemyslaw Chmiel",
+      "url": "https://jazzarium.com/wywiad/absolutely-we-have-responsibility-wake-fuck-basically-interview-julian-lage/",
+      "kind": "artist_interview",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_twang",
+      "title": "Surrender to the Twang",
+      "url": "https://www.premierguitar.com/artists/guitarists/julian-lage-surrender-to-the-twang",
+      "kind": "artist_interview",
+      "published_date": "2016-05-25",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "specific_text_claim_reviewed"
+    },
+    {
+      "id": "s_nels",
+      "title": "Ugly Sounds Beautiful Sounds and Everything In Between",
+      "url": "https://www.kqed.org/arts/10314475/ugly-sounds-beautiful-sounds-and-everything-in-between-a-talk-with-guitarist-julian-lage",
+      "kind": "artist_interview",
+      "published_date": "2015-01-18",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_eldridge",
+      "title": "Interview Chris Eldridge and Julian Lage",
+      "url": "https://www.fretboardjournal.com/features/interview-chris-eldridge-and-julian-lage/",
+      "kind": "joint_artist_interview",
+      "published_date": "2013-08",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_squint_label",
+      "title": "Squint release and track listing",
+      "url": "https://shop.bluenote.com/products/squint",
+      "kind": "official_release",
+      "published_date": "2021-06-11",
+      "prior_reviewed_on": "2026-10-27",
+      "prior_review_basis": "Inherited Atlas source record",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_squint_announcement",
+      "title": "Blue Note announces Squint",
+      "url": "https://www.bluenote.com/guitar-virtuoso-julian-lage-to-release-his-blue-note-debut-squint-on-june-11/",
+      "kind": "official_release",
+      "published_date": "2021-03-17",
+      "prior_reviewed_on": "2026-10-27",
+      "prior_review_basis": "Inherited Atlas source record",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_layers",
+      "title": "Blue Note releases The Layers",
+      "url": "https://www.bluenote.com/julian-lage-the-layers-featuring-bill-frisell-jorge-roeder-dave-king/",
+      "kind": "official_release",
+      "published_date": "2023-03-17",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_this_world",
+      "title": "Lage and Frisell acoustic duet This World",
+      "url": "https://www.bluenote.com/julian-lage-bill-frisell-this-world/",
+      "kind": "artist_statement_in_release",
+      "published_date": "2023-02-24",
+      "prior_reviewed_on": "2026-10-27",
+      "prior_review_basis": "Inherited Atlas source record",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_speak",
+      "title": "On New Album Speak to Me",
+      "url": "https://www.grammy.com/news/julian-lage-interview-new-album-speak-to-me/",
+      "kind": "artist_interview",
+      "published_date": "2024-03-08",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_worlds_fair",
+      "title": "Revisiting Worlds Fair with Julian Lage",
+      "url": "https://www.fretboardjournal.com/features/revisiting-worlds-fair-with-julian-lage/",
+      "kind": "artist_interview",
+      "published_date": "2026-10",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "specific_text_claim_reviewed"
+    },
+    {
+      "id": "s_close_picture",
+      "title": "Close to Picture EP",
+      "url": "https://chriseldridge.bandcamp.com/album/close-to-picture-ep",
+      "kind": "artist_release",
+      "published_date": "2013-08-06",
+      "prior_reviewed_on": "2026-10-27",
+      "prior_review_basis": "Inherited Atlas source record",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_emily_video",
+      "title": "Emily official video",
+      "url": "https://www.youtube.com/watch?v=fO9tjkE-F5w",
+      "kind": "official_media",
+      "published_date": "2021-08-16",
+      "prior_reviewed_on": "2026-10-27",
+      "prior_review_basis": "Inherited Atlas source record",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_southpaw_video",
+      "title": "Double Southpaw official video",
+      "url": "https://www.youtube.com/watch?v=d6nwFxkTNjM",
+      "kind": "official_media",
+      "published_date": "2023-03-16",
+      "prior_reviewed_on": "2026-10-27",
+      "prior_review_basis": "Inherited Atlas source record",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_southpaw_version",
+      "title": "How to Play Double Southpaw",
+      "url": "https://acousticguitar.com/julian-lage-on-how-to-play-his-position-shifting-guitar-bass-duet-double-southpaw/",
+      "kind": "artist_lesson",
+      "published_date": "2023-08-09",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "specific_text_claim_reviewed"
+    },
+    {
+      "id": "s_rare_downbeat_squint",
+      "title": "Julian Lage: A Clear-Sighted ‘Squint’",
+      "url": "https://downbeat.com/news/detail/julian-lage-a-clear-sighted-squint",
+      "kind": "artist_interview",
+      "published_date": "2021-08-03",
+      "prior_reviewed_on": "2026-10-27",
+      "prior_review_basis": "Inherited Atlas source record",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_rare_bluenote_room",
+      "title": "Julian Lage's View With A Room",
+      "url": "https://www.bluenote.com/spotlight/julian-lages-view-with-a-room/",
+      "kind": "artist_statement_in_release",
+      "published_date": "2022-09-16",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_rare_musicradar_squint",
+      "title": "Julian Lage stethoscope / Squint interview",
+      "url": "https://www.musicradar.com/news/julian-lage-interview-2021",
+      "kind": "artist_interview",
+      "published_date": "2021 interview; page updated 2022-04-11",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_rare_straight_2018",
+      "title": "Spectre of the Band looms large in life of Julian Lage",
+      "url": "https://www.straight.com/music/1092506/spectre-band-looms-large-life-julian-lage",
+      "kind": "artist_interview",
+      "published_date": "2018-06-20",
+      "prior_reviewed_on": "2026-10-27",
+      "prior_review_basis": "Inherited Atlas source record",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_rare_harrison_2019",
+      "title": "My interview with Julian Lage",
+      "url": "https://joelharrison.substack.com/p/my-interview-with-julian-lage",
+      "kind": "artist_interview",
+      "published_date": "2019 interview; republished 2026-09-24",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_rare_vg_2015",
+      "title": "Julian Lage: A Guitar Wizard Comes of Age",
+      "url": "https://www.vintageguitar.com/22798/julian-lage-2/",
+      "kind": "artist_interview",
+      "published_date": "April 2015 issue",
+      "prior_reviewed_on": "2026-10-27",
+      "prior_review_basis": "Inherited Atlas source record",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_rare_vg_2023",
+      "title": "Julian Lage: Jazz Memoir",
+      "url": "https://www.vintageguitar.com/49492/julian-lage-4/",
+      "kind": "artist_interview",
+      "published_date": "January 2023 issue",
+      "prior_reviewed_on": "2026-10-27",
+      "prior_review_basis": "Inherited Atlas source record",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_rare_db_blindfold",
+      "title": "Blindfold Test: Julian Lage",
+      "url": "https://downbeat.com/news/detail/blindfold-test-julian-lage",
+      "kind": "artist_interview",
+      "published_date": "2023-03-07",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_rare_jt_before_after",
+      "title": "Before & After With Julian Lage",
+      "url": "https://www.jazztimes.com/features/lists/before-after-with-julian-lage/",
+      "kind": "artist_interview",
+      "published_date": "Originally 2014-08-09; not 2024 modification date",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_rare_reddit_ama",
+      "title": "I Am Julian Lage. Ask Me Anything",
+      "url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "kind": "verified_artist_ama",
+      "published_date": "2021-06-16 (Squint release AMA)",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_rare_jazzgallery_2019",
+      "title": "In Constant Conversation: Kris Davis and Julian Lage Speak",
+      "url": "https://celery-begonia-cm23.squarespace.com/jazz-speaks/in-constant-conversation-kris-davis-and-julian-lage-speak",
+      "kind": "artist_interview",
+      "published_date": "2019-08-19",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_barnes_media",
+      "title": "George Barnes Rockabilly Boogie",
+      "url": "https://georgebarnes.bandcamp.com/track/rockabilly-boogie",
+      "kind": "label_hosted_media",
+      "published_date": "2018",
+      "prior_reviewed_on": "2026-10-27",
+      "prior_review_basis": "Inherited Atlas source record",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_barnes_archive",
+      "title": "George Barnes family archive Country Jazz",
+      "url": "https://georgebarneslegacy.com/?page_id=649",
+      "kind": "artist_family_archive",
+      "published_date": null,
+      "prior_reviewed_on": "2026-10-27",
+      "prior_review_basis": "Inherited Atlas source record",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_hall_credits",
+      "title": "Jim Hall Magic Meeting",
+      "url": "https://jimhallmusic.com/home/albuminfo?id=774",
+      "kind": "artist_release",
+      "published_date": "2004",
+      "prior_reviewed_on": "2026-10-27",
+      "prior_review_basis": "Inherited Atlas source record",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_chavez_video",
+      "title": "Blue Note shares Chavez",
+      "url": "https://www.bluenote.com/julian-lage-shares-new-single-chavez/",
+      "kind": "official_media",
+      "published_date": "2022",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_media_barnes_squint",
+      "title": "Rockabilly Boogie provider metadata",
+      "url": "https://georgebarnes.bandcamp.com/track/rockabilly-boogie",
+      "kind": "provider_recording_metadata",
+      "published_date": null,
+      "prior_reviewed_on": "2026-10-27",
+      "prior_review_basis": "Inherited Atlas source record",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_lage_barnes_squint",
+      "title": "Twilight Surfer linked performance",
+      "url": "https://www.youtube.com/watch?v=D_fAbhR84LQ",
+      "kind": "official_media",
+      "published_date": null,
+      "prior_reviewed_on": "2026-10-27",
+      "prior_review_basis": "Inherited Atlas source record",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_media_hall_skylark",
+      "title": "Skylark provider metadata",
+      "url": "https://music.amazon.com/tracks/B08FRT19R3",
+      "kind": "provider_recording_metadata",
+      "published_date": null,
+      "prior_reviewed_on": "2026-10-27",
+      "prior_review_basis": "Inherited Atlas source record",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_lage_hall_skylark",
+      "title": "Skylark linked performance",
+      "url": "https://www.youtube.com/watch?v=8XiJzCfl6NI",
+      "kind": "official_media",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_media_breau_song_to_improv",
+      "title": "Don't Think Twice, It's All Right provider metadata",
+      "url": "https://www.qobuz.com/no-en/album/guitar-sounds-lenny-breau/0888880514592",
+      "kind": "provider_recording_metadata",
+      "published_date": null,
+      "prior_reviewed_on": "2026-10-27",
+      "prior_review_basis": "Inherited Atlas source record",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_lage_breau_song_to_improv",
+      "title": "Day and Age linked performance",
+      "url": "https://www.youtube.com/watch?v=CJqQ3Y4j4JQ",
+      "kind": "official_media",
+      "published_date": null,
+      "prior_reviewed_on": "2026-10-27",
+      "prior_review_basis": "Inherited Atlas source record",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_media_christian_interaction",
+      "title": "Flying Home provider metadata",
+      "url": "https://open.spotify.com/track/1Y12Imhq7pY0vE0B3SC004",
+      "kind": "provider_recording_metadata",
+      "published_date": null,
+      "prior_reviewed_on": "2026-10-27",
+      "prior_review_basis": "Inherited Atlas source record",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_lage_christian_interaction",
+      "title": "Boo's Blues linked performance",
+      "url": "https://www.youtube.com/watch?v=-0E9Fu-uQ3c",
+      "kind": "official_media",
+      "published_date": null,
+      "prior_reviewed_on": "2026-10-27",
+      "prior_review_basis": "Inherited Atlas source record",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_media_bryant_volatility",
+      "title": "Stratosphere Boogie provider metadata",
+      "url": "https://open.spotify.com/track/6UaI0NcXHoZRXkP6L2zF0N",
+      "kind": "provider_recording_metadata",
+      "published_date": null,
+      "prior_reviewed_on": "2026-10-27",
+      "prior_review_basis": "Inherited Atlas source record",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_lage_bryant_volatility",
+      "title": "Chavez linked performance",
+      "url": "https://www.youtube.com/watch?v=6ZsoGoDex4A",
+      "kind": "official_media",
+      "published_date": null,
+      "prior_reviewed_on": "2026-10-27",
+      "prior_review_basis": "Inherited Atlas source record",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_bryant_media",
+      "title": "Jimmy Bryant and Speedy West credits",
+      "url": "https://www.qobuz.com/ca-en/album/deep-water-stratosphere-boogie-jimmy-bryant-speedy-west/3610157644773",
+      "kind": "provider_recording_metadata",
+      "published_date": null,
+      "prior_reviewed_on": "2026-10-27",
+      "prior_review_basis": "Inherited Atlas source record",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_media_django_gesture",
+      "title": "Vendredi 13 provider metadata",
+      "url": "https://www.youtube.com/watch?v=LrpT5RFy4do",
+      "kind": "provider_recording_metadata",
+      "published_date": null,
+      "prior_reviewed_on": "2026-10-27",
+      "prior_review_basis": "Inherited Atlas source record",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_lage_django_gesture",
+      "title": "Chavez linked performance",
+      "url": "https://www.youtube.com/watch?v=6ZsoGoDex4A",
+      "kind": "official_media",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_media_roy_smeck",
+      "title": "Guitarese provider page",
+      "url": "https://open.spotify.com/track/3KPQ959MbtvnIhzGhLFlBr",
+      "kind": "provider_recording_metadata",
+      "published_date": null,
+      "prior_reviewed_on": "2026-10-27",
+      "prior_review_basis": "Inherited Atlas source record",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_media_eddie_lang",
+      "title": "April Kisses provider page",
+      "url": "https://open.spotify.com/album/00MGR1Ws2XJRSbnpxE54nb",
+      "kind": "provider_recording_metadata",
+      "published_date": null,
+      "prior_reviewed_on": "2026-10-27",
+      "prior_review_basis": "Inherited Atlas source record",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_rare_ag_2018",
+      "title": "Julian Lage at 30",
+      "url": "https://acousticguitar.com/julian-lage-at-30-a-visit-in-san-francisco-with-the-jazz-guitar-phenomenon/",
+      "kind": "artist_interview",
+      "published_date": "2018-02-24",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_pg_rig_2023",
+      "title": "Rig Rundown: Julian Lage",
+      "url": "https://www.premierguitar.com/videos/rig-rundown/julian-lage",
+      "kind": "artist_interview",
+      "published_date": "2023-01-25",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_pg_limitations_2026",
+      "title": "Julian Lage: The Art of Limitations",
+      "url": "https://www.premierguitar.com/features/artist-features/julian-lage-the-art-of-limitations",
+      "kind": "artist_interview",
+      "published_date": "2026-01-27",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "specific_text_claim_reviewed"
+    },
+    {
+      "id": "s_collings_470jl",
+      "title": "470 JL | Electric Guitar — Collings Guitars",
+      "url": "https://collingsguitars.com/electrics/470-jl/",
+      "kind": "official_release",
+      "published_date": "2021-01-19",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_collings_om1jl",
+      "title": "OM1 JL | Acoustic Guitar — Collings Guitars",
+      "url": "https://collingsguitars.com/acoustics/om1-jl/",
+      "kind": "official_release",
+      "published_date": "2017",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_fj_40s_video",
+      "title": "Julian Lage – '40's' (Fretboard Journal)",
+      "url": "https://www.fretboardjournal.com/video/julian-lage-40s/",
+      "kind": "official_media",
+      "published_date": "2017-06",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_mr_speak_2024",
+      "title": "Julian Lage on the electric shuffles and engineering miracles behind Speak To Me",
+      "url": "https://www.musicradar.com/news/julian-lage-speak-to-me-interview",
+      "kind": "artist_interview",
+      "published_date": "2024-03-04",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_ag_speak_2024",
+      "title": "Review: Julian Lage's 'Speak to Me' Is a Deep and Multifaceted Album",
+      "url": "https://acousticguitar.com/review-julian-lage-speak-to-me/",
+      "kind": "album_review",
+      "published_date": "2024-06-19",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "s_manzer_bluenote",
+      "title": "16-Inch Archtops: The Blue Note — Manzer Guitars",
+      "url": "https://manzer.com/guitars/archtop-guitars/16-inch/",
+      "kind": "official_release",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-b1d1c28b07b9",
+      "title": "Bridging the Comping Gap",
+      "url": "https://www.premierguitar.com/digging-deeper-bridging-the-comping-gap",
+      "kind": "Artist-written lesson",
+      "published_date": "2011-11-15",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "specific_text_claim_reviewed"
+    },
+    {
+      "id": "source-ed745ce2a3c5",
+      "title": "Let Your Line Shine",
+      "url": "https://www.premierguitar.com/lessons/digging-deeper-let-your-line-shine",
+      "kind": "Artist-written lesson",
+      "published_date": "2012-01-10",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "specific_text_claim_reviewed"
+    },
+    {
+      "id": "source-9ef4fc6334df",
+      "title": "Creative Chord Construction",
+      "url": "https://www.premierguitar.com/digging-deeper-creative-chord-construction",
+      "kind": "Artist-written lesson",
+      "published_date": "2012-03-09",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "specific_text_claim_reviewed"
+    },
+    {
+      "id": "source-946af9bd3d94",
+      "title": "The Diving-Board Effect",
+      "url": "https://www.premierguitar.com/digging-deeper-the-diving-board-effect",
+      "kind": "Artist-written lesson",
+      "published_date": "2012-05-11",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "specific_text_claim_reviewed"
+    },
+    {
+      "id": "source-3f9194565acc",
+      "title": "Polyrhythmic Fundamentals",
+      "url": "https://www.premierguitar.com/digging-deeper-polyrhythmic-fundamentals",
+      "kind": "Artist-written lesson",
+      "published_date": "2012-07-09",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "specific_text_claim_reviewed"
+    },
+    {
+      "id": "source-299c722ab495",
+      "title": "Practice & Warm-Up Tips from Julian Lage",
+      "url": "https://acousticguitar.com/5-minute-lesson-practice-warm-up-tips-by-julian-lage/",
+      "kind": "Artist video lesson",
+      "published_date": "2022-01-01",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "specific_text_claim_reviewed"
+    },
+    {
+      "id": "source-a6c3a65c66c2",
+      "title": "How to Get Great Acoustic Guitar Tone",
+      "url": "https://acousticguitar.com/5-minute-lesson-julian-lage-teaches-you-how-to-get-great-acoustic-guitar-tone/",
+      "kind": "Artist video lesson",
+      "published_date": "2024-03-13",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "specific_text_claim_reviewed"
+    },
+    {
+      "id": "source-658e57f4a937",
+      "title": "How to Add Dimension to Your Playing",
+      "url": "https://acousticguitar.com/5-minute-lesson-julian-lage-teaches-how-to-add-dimension-to-your-playing/",
+      "kind": "Artist video lesson",
+      "published_date": "2025-07-16",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "specific_text_claim_reviewed"
+    },
+    {
+      "id": "source-9b55fa0675b0",
+      "title": "There Are No ‘Bad’ Guitar Sounds",
+      "url": "https://www.premierguitar.com/podcast/julian-lage-speak-to-me",
+      "kind": "Podcast interview",
+      "published_date": "2024-03-11",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-8284487b612d",
+      "title": "Guitar Mastery: Touch, Nerves, and Finding Your True Voice",
+      "url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "kind": "Interview / lesson",
+      "published_date": "2024-07-09",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "specific_text_claim_reviewed"
+    },
+    {
+      "id": "source-5c8a75aaec8c",
+      "title": "What Scares Julian Lage?",
+      "url": "https://www.premierguitar.com/podcast/wong-notes/what-scares-julian-lage",
+      "kind": "Podcast interview",
+      "published_date": "2022-08-18",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-fb468abc567e",
+      "title": "The 12 Commandments of Julian Lage",
+      "url": "https://www.premierguitar.com/artists/the-12-commandments-of-julian-lage",
+      "kind": "Podcast interview",
+      "published_date": "2020-12-28",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-ac979f7d4b67",
+      "title": "Why Every Guitarist Loves Julian Lage",
+      "url": "https://www.youtube.com/watch?v=49KwbU0hT3w",
+      "kind": "Video interview",
+      "published_date": "2023-06-14",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-b9119692dc0c",
+      "title": "Fretboard Journal Podcast 453: Julian Lage",
+      "url": "https://www.youtube.com/watch?v=G71c9C_o0gE",
+      "kind": "Podcast interview",
+      "published_date": "2024-03-06",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-50beb8ed673b",
+      "title": "Julian Lage Masterclass — official information",
+      "url": "https://julianlage.com/pages/masterclass",
+      "kind": "Official education resource",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-80cf6cefde91",
+      "title": "Guitar.Study",
+      "url": "https://www.guitar.study/",
+      "kind": "Official education resource",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-6355f21fd2bb",
+      "title": "Sounding Point · universalmusic.it",
+      "url": "https://www.universalmusic.it/musica-jazz/album/sounding-point_30239611789/",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-d15365f7d7df",
+      "title": "Gladwell · universal-music.de",
+      "url": "https://www.universal-music.de/julianlage/musik/gladwell-175444",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-7aa7c93f0f17",
+      "title": "Gladwell · open.spotify.com",
+      "url": "https://open.spotify.com/album/54zq5ow1EFUYBIAaAEnh1H",
+      "kind": "licensed_platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-46e1922049bb",
+      "title": "Close to Picture · lageeldridge.bandcamp.com",
+      "url": "https://lageeldridge.bandcamp.com/album/close-to-picture",
+      "kind": "artist",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-27d119178c35",
+      "title": "Free Flying · fredhersch.com",
+      "url": "https://fredhersch.com/discography/free-flying/",
+      "kind": "artist",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-535e36c1564e",
+      "title": "Free Flying · fredhersch.com",
+      "url": "https://fredhersch.com/fred-hersch-julian-lage-new-duo-cd/",
+      "kind": "artist",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-22cf5b0fbfe7",
+      "title": "Free Flying · music.apple.com",
+      "url": "https://music.apple.com/us/album/free-flying/687504267",
+      "kind": "licensed_platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-20a2f23c62af",
+      "title": "Avalon · lageeldridge.bandcamp.com",
+      "url": "https://lageeldridge.bandcamp.com/album/avalon",
+      "kind": "artist",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-3d133d2836ff",
+      "title": "Room · mackavenue.com",
+      "url": "https://mackavenue.com/products/room",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-f56ef2e80fcd",
+      "title": "Room · julianlage.bandcamp.com",
+      "url": "https://julianlage.bandcamp.com/album/room",
+      "kind": "artist_label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-28a0ad4d19bf",
+      "title": "World's Fair · julianlage.bandcamp.com",
+      "url": "https://julianlage.bandcamp.com/album/worlds-fair",
+      "kind": "artist",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-c5f80f0cfa53",
+      "title": "World's Fair · bluenote.co.jp",
+      "url": "https://www.bluenote.co.jp/jp/sp/artists/julian-lage/index.html",
+      "kind": "official_venue",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-6a92e36f66ee",
+      "title": "Arclight · mackavenue.com",
+      "url": "https://mackavenue.com/products/arclight",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-3b5cdd52e2c5",
+      "title": "Arclight · julianlage.bandcamp.com",
+      "url": "https://julianlage.bandcamp.com/album/arclight",
+      "kind": "artist_label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-1b98eee64471",
+      "title": "Live in Los Angeles · julianlage.bandcamp.com",
+      "url": "https://julianlage.bandcamp.com/album/live-in-los-angeles",
+      "kind": "artist_label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-4af31178c458",
+      "title": "Mount Royal · freedirt.net",
+      "url": "https://freedirt.net/products/julian-lage-chris-eldridge-mount-royal",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-d2d948c39f94",
+      "title": "Mount Royal · lageeldridge.bandcamp.com",
+      "url": "https://lageeldridge.bandcamp.com/album/mount-royal",
+      "kind": "artist",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-4d976f9c0911",
+      "title": "Midsummer Moons · bluenote.com",
+      "url": "https://www.bluenote.com/artist/julian-lage/",
+      "kind": "label_biography",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-aa7ab26a237c",
+      "title": "Midsummer Moons · classical.music.apple.com",
+      "url": "https://classical.music.apple.com/us/album/1252058419?l=en-US",
+      "kind": "licensed_platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-eb5612149099",
+      "title": "Modern Lore · mackavenue.com",
+      "url": "https://mackavenue.com/products/modern-lore",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-1c680e73e00f",
+      "title": "Modern Lore · julianlage.bandcamp.com",
+      "url": "https://julianlage.bandcamp.com/album/modern-lore",
+      "kind": "artist_label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-b1a89c096027",
+      "title": "Love Hurts · mackavenue.com",
+      "url": "https://mackavenue.com/products/love-hurts",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-6b1b6fb2f91e",
+      "title": "Love Hurts · julianlage.bandcamp.com",
+      "url": "https://julianlage.bandcamp.com/album/love-hurts",
+      "kind": "artist_label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-b04cdad62923",
+      "title": "The Book Beri'ah, Vol. 4: Chesed · music.apple.com",
+      "url": "https://music.apple.com/us/album/the-book-beriah-vol-4-chesed/1460323734",
+      "kind": "licensed_platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-c790393ccf47",
+      "title": "The Book Beri'ah, Vol. 4: Chesed · music.apple.com",
+      "url": "https://music.apple.com/us/song/1460323985",
+      "kind": "licensed_platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-2da1d8be4a6d",
+      "title": "Squint · universalmusic.it",
+      "url": "https://www.universalmusic.it/musica-jazz/album/squint_34428517190/",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-b7e77c53c5c2",
+      "title": "Squint · store.bluenote.com",
+      "url": "https://store.bluenote.com/products/julian-lage-squint",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-2f1ea132b8bd",
+      "title": "View With A Room · universalmusic.it",
+      "url": "https://www.universalmusic.it/musica-jazz/album/view-with-a-room_35349703621/",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-bdb88fcf6277",
+      "title": "The Layers · music.apple.com",
+      "url": "https://music.apple.com/us/album/this-world/1667402521?i=1667402532",
+      "kind": "licensed_platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-98e0e62fbefb",
+      "title": "Quatrain · aaa-angelica.com",
+      "url": "https://aaa-angelica.com/aaa/wp-content/uploads/2023-Quaderno-ZORN-70-flip.pdf",
+      "kind": "official_festival_program",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-8b6240ca174a",
+      "title": "Quatrain · music.apple.com",
+      "url": "https://music.apple.com/us/album/hallucinations/1688589527?i=1688589533",
+      "kind": "licensed_platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-e0db7959292a",
+      "title": "Speak To Me · store.bluenote.com",
+      "url": "https://store.bluenote.com/products/julian-lage-speak-to-me",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-dcadddc5f581",
+      "title": "Her Melodious Lay · qobuz.com",
+      "url": "https://www.qobuz.com/us-en/album/her-melodious-lay-john-zorn-feat-julian-lage-gyan-riley/gtbynw5shalqa",
+      "kind": "licensed_platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-0020f3593934",
+      "title": "Apple Music Nashville Sessions · music.apple.com",
+      "url": "https://music.apple.com/us/album/apple-music-nashville-sessions/1792089321",
+      "kind": "first_party_session_platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-01222cdcdedd",
+      "title": "Solo Live · store.universal-music.co.jp",
+      "url": "https://store.universal-music.co.jp/collections/julian-lage/products/proz1158",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-e8ab7367cb84",
+      "title": "Solo Live · universal-music.co.jp",
+      "url": "https://www.universal-music.co.jp/julian-lage/news/2025-11-21/",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-7db7447fd467",
+      "title": "Scenes From Above · store.bluenote.com",
+      "url": "https://store.bluenote.com/products/julian-lage-scenes-from-above",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-bbc3ffdff5f4",
+      "title": "Scenes From Above · universal-music.de",
+      "url": "https://www.universal-music.de/julianlage/musik/scenes-from-above-1245524",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-f962fb530a22",
+      "title": "Seven Sonnets · qobuz.com",
+      "url": "https://www.qobuz.com/gb-en/album/seven-sonnets-john-zorn-julian-lage-gyan-riley/sfeupu7dyhe4d",
+      "kind": "licensed_platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-f416010d0adb",
+      "title": "Seven Sonnets · music.apple.com",
+      "url": "https://music.apple.com/us/album/seven-sonnets-feat-julian-lage-gyan-riley/1885423500",
+      "kind": "licensed_platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-9522e7e6c28b",
+      "title": "Paramount Quartet · ecmrecords.com",
+      "url": "https://ecmrecords.com/product/paramount-quartet-joe-lovano-julian-lage-asante-santi-debriano-will-calhoun/",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-c24f9bfb19ab",
+      "title": "Aberdeen · bluenote.com",
+      "url": "https://www.bluenote.com/julian-lage-releases-new-single-aberdeen/",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-8423642a6ba3",
+      "title": "The Reservoir Sessions · universal-music.de",
+      "url": "https://www.universal-music.de/julianlage/musik/the-reservoir-sessions-exclusive-lp-rsd-2026-1296340",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-564bf81324bc",
+      "title": "Generations · concord.com",
+      "url": "https://concord.com/concord-albums/gary-burton-generations/",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-92bf96ad0096",
+      "title": "Generations · prestomusic.com",
+      "url": "https://www.prestomusic.com/jazz/products/8508038--generations",
+      "kind": "licensed retailer",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-43007de77c8a",
+      "title": "Generations · music.apple.com",
+      "url": "https://music.apple.com/us/album/generations/1444146868",
+      "kind": "licensed platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-56b882bfb6d1",
+      "title": "Next Generation · concord.com",
+      "url": "https://concord.com/concord-albums/gary-burton-next-generation/",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-c136172ba7fe",
+      "title": "Next Generation · open.spotify.com",
+      "url": "https://open.spotify.com/album/62oVdzDxZgUFUsaNgQ6xiY",
+      "kind": "licensed platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-e7dcbfd508b7",
+      "title": "Common Ground · garyburton.bandcamp.com",
+      "url": "https://garyburton.bandcamp.com/album/common-ground",
+      "kind": "artist/label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-8561d872ddd7",
+      "title": "Common Ground · mackavenue.com",
+      "url": "https://mackavenue.com/products/common-ground",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-7d46673bca7d",
+      "title": "Guided Tour · garyburton.bandcamp.com",
+      "url": "https://garyburton.bandcamp.com/album/guided-tour",
+      "kind": "artist/label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-dbe79bbc15de",
+      "title": "Guided Tour · pennlivearts.org",
+      "url": "https://pennlivearts.org/pdf/events/318.pdf",
+      "kind": "presenter",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-b103d53ad3ee",
+      "title": "Lucky To Be Me · tayjazz.com",
+      "url": "https://www.tayjazz.com/new-page",
+      "kind": "artist",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-53827dba0b3c",
+      "title": "Lucky To Be Me · concord.com",
+      "url": "https://concord.com/concord-albums/taylor-eigsti-lucky-to-be-me/",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-5fdfe931de52",
+      "title": "Lucky To Be Me · music.amazon.ca",
+      "url": "https://music.amazon.ca/albums/B09D671BMC",
+      "kind": "licensed platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-21c4763e6280",
+      "title": "Lucky To Be Me · musicweb-international.com",
+      "url": "https://www.musicweb-international.com/jazz/2006/Eigsti_0013431229926.htm",
+      "kind": "secondary credits transcription",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-cc6d900ce99f",
+      "title": "Let It Come To You · concord.com",
+      "url": "https://concord.com/concord-albums/taylor-eigsti-let-it-come-to-you/",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-7b61c875763e",
+      "title": "Let It Come To You · open.spotify.com",
+      "url": "https://open.spotify.com/track/2sG167xyjRzJAUjTYAEouM",
+      "kind": "licensed platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-58aa0644a7b3",
+      "title": "Daylight at Midnight · concord.com",
+      "url": "https://concord.com/concord-albums/taylor-eigsti-daylight-at-midnight/",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-b118b58de304",
+      "title": "Daylight at Midnight · prestomusic.com",
+      "url": "https://www.prestomusic.com/jazz/products/8508091--daylight-at-midnight",
+      "kind": "licensed retailer",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-cfa1092b1f62",
+      "title": "Dawg Duos · acousticdisc.com",
+      "url": "https://acousticdisc.com/product/david-grisman-and-various-artists-dawg-duos-download/",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-3b97cff1c100",
+      "title": "Today Is Tomorrow · crisscrossjazz.com",
+      "url": "https://www.crisscrossjazz.com/album/1345.html",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-879175414234",
+      "title": "Peace · daynastephens.bandcamp.com",
+      "url": "https://daynastephens.bandcamp.com/album/peace",
+      "kind": "artist",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-ce3f7272bdd8",
+      "title": "Gratitude · daynastephens.bandcamp.com",
+      "url": "https://daynastephens.bandcamp.com/album/gratitude",
+      "kind": "artist",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-ab4d67a8900d",
+      "title": "Duopoly · krisdavis.bandcamp.com",
+      "url": "https://krisdavis.bandcamp.com/album/duopoly",
+      "kind": "artist/label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-51a5f483afcf",
+      "title": "Diatom Ribbons Live at the Village Vanguard · krisdavis.bandcamp.com",
+      "url": "https://krisdavis.bandcamp.com/album/diatom-ribbons-live-at-the-village-vanguard",
+      "kind": "artist/label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-b542169229c1",
+      "title": "Currents, Constellations · bluenote.com",
+      "url": "https://www.bluenote.com/the-nels-cline-4-currents-constellations/",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-6b431a6b72ce",
+      "title": "Lovers · nelscline.com",
+      "url": "https://www.nelscline.com/lovers",
+      "kind": "artist",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-98c40b253339",
+      "title": "Lovers · music.apple.com",
+      "url": "https://music.apple.com/us/album/lovers/1440830655",
+      "kind": "licensed platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-714280708ee7",
+      "title": "8: Kindred Spirits (Live from the Lobero) · bluenote.com",
+      "url": "https://www.bluenote.com/out-now-charles-lloyd-8-kindred-spirits-live-from-the-lobero/",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-167589f8c6cd",
+      "title": "8: Kindred Spirits (Live from the Lobero) · store.bluenote.com",
+      "url": "https://store.bluenote.com/products/charles-lloyd-8-kindred-spirits-live-from-the-lobero",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-778cc71c959e",
+      "title": "8: Kindred Spirits (Live from the Lobero) · bluenote.com",
+      "url": "https://www.bluenote.com/spotlight/charles-lloyd-8-kindred-spirits-live-from-the-lobero/",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-29561bd99f3b",
+      "title": "Trios: Sacred Thread · bluenote.com",
+      "url": "https://www.bluenote.com/charles-lloyd-trios-sacred-thread-featuring-julian-lage-zakir-hussain/",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-530020ce6416",
+      "title": "Trios: Sacred Thread · universalmusic.it",
+      "url": "https://www.universalmusic.it/musica-jazz/album/trios-sacred-thread_35914719572/",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-379f5bddc3d1",
+      "title": "UPLIFT (Twelve Pieces for Positive Action) · greenleafmusic.com",
+      "url": "https://greenleafmusic.com/uplift-cds-are-here/",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-4a450c3ea9d3",
+      "title": "UPLIFT (Twelve Pieces for Positive Action) · greenleafmusic.com",
+      "url": "https://greenleafmusic.com/ss-uplift/",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-f6227319832e",
+      "title": "UPLIFT (Twelve Pieces for Positive Action) · davedouglas.com",
+      "url": "https://davedouglas.com/album/uplift/",
+      "kind": "artist",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-b56c71543fef",
+      "title": "UPLIFT (Twelve Pieces for Positive Action) · davedouglas.bandcamp.com",
+      "url": "https://davedouglas.bandcamp.com/track/truth-is-truth-take-one?action=download",
+      "kind": "artist",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-b63e8ce295a8",
+      "title": "New Standards Vol. 1 · terrilynecarrington.bandcamp.com",
+      "url": "https://terrilynecarrington.bandcamp.com/album/new-standards-vol-1",
+      "kind": "artist",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-b8de71d550db",
+      "title": "New Standards Vol. 1 · terrilynecarrington.bandcamp.com",
+      "url": "https://terrilynecarrington.bandcamp.com/track/ima",
+      "kind": "artist",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-2fa273f23ddc",
+      "title": "New Standards Vol. 1 · open.spotify.com",
+      "url": "https://open.spotify.com/embed/album/3fn7tQJA1sjZuZbxPiqlWF?theme=0",
+      "kind": "licensed platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-2ef298c9a4a2",
+      "title": "No Wrong No Right · jesseharrismusic.com",
+      "url": "https://jesseharrismusic.com/albums/jesse-harris-with-star-rover-no-wrong-no-right/",
+      "kind": "artist",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-14ead5e75e42",
+      "title": "No Wrong No Right · dangerbirdrecords.com",
+      "url": "https://dangerbirdrecords.com/news/2014/grammy-award-winning-jesse-harris-to-release-no-wrong-no-right-on-february-10th-2015/",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-cfb4a36cdd9a",
+      "title": "Voyager: Live By Night · ericharlanddrums.com",
+      "url": "https://ericharlanddrums.com/music",
+      "kind": "artist",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-00486776db35",
+      "title": "Voyager: Live By Night · open.spotify.com",
+      "url": "https://open.spotify.com/album/3GgJFSC4KVQZhfw5BUw7PH",
+      "kind": "licensed platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-636d7d82d6df",
+      "title": "Incerto · qobuz.com",
+      "url": "https://www.qobuz.com/jp-ja/album/incerto-john-zorn/lusf9b3upgbfc",
+      "kind": "licensed platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-e07ebf02d79b",
+      "title": "Homenaje a Remedios Varo · qobuz.com",
+      "url": "https://www.qobuz.com/us-en/album/homenaje-a-remedios-varo-john-zorn/p6kx98y1jgmfb",
+      "kind": "licensed platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-8d51ff380e4e",
+      "title": "New Masada Quartet, Vol. 3 (Live) · qobuz.com",
+      "url": "https://www.qobuz.com/us-en/album/new-masada-quartet-vol-3-john-zorn/n1s2rah5egqqb",
+      "kind": "licensed platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-715669795f39",
+      "title": "Virtue · qobuz.com",
+      "url": "https://www.qobuz.com/be-nl/album/virtue-john-zorn/ol4qjc6okz9va",
+      "kind": "licensed platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-aef93387a16a",
+      "title": "Lamentations · qobuz.com",
+      "url": "https://www.qobuz.com/us-en/album/lamentations-john-zorn-feat-bill-frisell-julian-lage-gyan-riley/do3k0he54ak4b",
+      "kind": "licensed platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-119ffaa97e27",
+      "title": "New Masada Quartet · johnzornresource.com",
+      "url": "https://johnzornresource.com/new-masada-quartet",
+      "kind": "secondary discography",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-910b89becbae",
+      "title": "New Masada Quartet · music.amazon.in",
+      "url": "https://music.amazon.in/albums/B09KMYWRGW",
+      "kind": "licensed platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-6f202fba9eec",
+      "title": "New Masada Quartet, Vol. 2 · johnzornresource.com",
+      "url": "https://johnzornresource.com/new-masada-quartet-vol-2",
+      "kind": "secondary discography",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-3cc35a05aefb",
+      "title": "New Masada Quartet, Vol. 2 · discrepancy-records.com.au",
+      "url": "https://www.discrepancy-records.com.au/john-zorn-new-masada-quartet-vol-2-cd-vi-222769",
+      "kind": "retailer catalog",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-43034d736803",
+      "title": "Full Fathom Five · qobuz.com",
+      "url": "https://www.qobuz.com/no-en/album/full-fathom-five-john-zorn/jadz5canrolua",
+      "kind": "licensed platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-badc86d9f096",
+      "title": "Full Fathom Five · johnzornresource.com",
+      "url": "https://johnzornresource.com/full-fathom-five",
+      "kind": "secondary discography",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-5b506b2e06e4",
+      "title": "Vipassana · music.apple.com",
+      "url": "https://music.apple.com/us/album/vipassana/896305966",
+      "kind": "licensed platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-e904bf3f073b",
+      "title": "Vipassana · allaboutjazz.com",
+      "url": "https://www.allaboutjazz.com/album/index_new.php?url=eric-harlands-voyager-vipassana-eric-harland%2F",
+      "kind": "secondary album personnel",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-943e68596a48",
+      "title": "Parables · qobuz.com",
+      "url": "https://www.qobuz.com/at-de/album/parables-john-zorn/a6kys72xb909b",
+      "kind": "licensed platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-b929c88c2b6f",
+      "title": "Parables · johnzornresource.com",
+      "url": "https://johnzornresource.com/parables",
+      "kind": "secondary discography",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-fff19d600eb9",
+      "title": "Nothing Is as Real as Nothing · qobuz.com",
+      "url": "https://www.qobuz.com/ie-en/album/nothing-is-as-real-as-nothing-john-zorn/bwme5a2zu3wcb",
+      "kind": "licensed platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-a3da6e7a486b",
+      "title": "Nove Cantici per Francesco d'Assisi · qobuz.com",
+      "url": "https://www.qobuz.com/jp-ja/album/nove-cantici-per-francesco-dassisi-john-zorn/zg2azoy0uqrqa",
+      "kind": "licensed platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-78005c0ac560",
+      "title": "Nove Cantici per Francesco d'Assisi · e.leclerc",
+      "url": "https://www.e.leclerc/fp/0702397836421",
+      "kind": "retailer catalog",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-0c661cb09b9b",
+      "title": "A Garden of Forking Paths · squidco.com",
+      "url": "https://www.squidco.com/r.cgi?p=31486",
+      "kind": "retailer catalog",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-e64ba99f5350",
+      "title": "A Garden of Forking Paths · deepdiscount.com",
+      "url": "https://www.deepdiscount.com/john-zorn-garden-of-forking-paths/702397838623",
+      "kind": "retailer catalog",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-f45f7b506d4c",
+      "title": "A Garden of Forking Paths · johnzornresource.com",
+      "url": "https://johnzornresource.com/a-garden-of-forking-paths",
+      "kind": "secondary discography",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-1ee75891c34c",
+      "title": "Teresa de Ávila · music.apple.com",
+      "url": "https://music.apple.com/us/album/teresa-de-%C3%A1vila/1559032885",
+      "kind": "licensed platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-cf4becf84e45",
+      "title": "Teresa de Ávila · ccmusic.com",
+      "url": "https://www.ccmusic.com/john-zorn-teresa-de-avila/702397837923",
+      "kind": "retailer catalog",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-50e92d6319a1",
+      "title": "Teresa de Ávila · johnzornresource.com",
+      "url": "https://johnzornresource.com/teresa-de-avila",
+      "kind": "secondary discography",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-9fba00848ace",
+      "title": "Insurrection · tzadik.com",
+      "url": "https://www.tzadik.com/volume.php?VolumeID=860",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-a1e73169c4a0",
+      "title": "Insurrection · qobuz.com",
+      "url": "https://www.qobuz.com/us-en/album/insurrection-john-zorn/aomfcy5e04b7b",
+      "kind": "licensed platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-874c769ad61e",
+      "title": "Insurrection · classical.music.apple.com",
+      "url": "https://classical.music.apple.com/us/album/1373933369?l=en-US",
+      "kind": "licensed platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-b4084e5f00d3",
+      "title": "Salem, 1692 · tzadik.com",
+      "url": "https://www.tzadik.com/volume.php?VolumeID=867",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-f0c50a407289",
+      "title": "Salem, 1692 · qobuz.com",
+      "url": "https://www.qobuz.com/ie-en/album/salem-1692-john-zorn/hfnhwohtr0rfa",
+      "kind": "licensed platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-c90a2a13fe8d",
+      "title": "Salem, 1692 · squidco.com",
+      "url": "https://www.squidco.com/miva/merchant.mv?Product_Code=26630&Screen=PROD&Store_Code=S",
+      "kind": "licensed retailer",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-88622550a74f",
+      "title": "Songs for Petra · jesseharrismusic.com",
+      "url": "https://jesseharrismusic.com/albums/songs-for-petra/",
+      "kind": "artist",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-02db49090366",
+      "title": "Songs for Petra · qobuz.com",
+      "url": "https://www.qobuz.com/ca-en/album/songs-for-petra-john-zorn-and-jesse-harris/euqkctys6w3pa",
+      "kind": "licensed platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-099bb39a5118",
+      "title": "John Zorn's Bagatelles, Vol. 10 · diskunion-jazztokyo.blog.jp",
+      "url": "https://diskunion-jazztokyo.blog.jp/archives/18081451.html",
+      "kind": "licensed retailer",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-1a4069d93bbe",
+      "title": "John Zorn's Bagatelles, Vol. 10 · jazzmusicarchives.com",
+      "url": "https://www.jazzmusicarchives.com/album/john-zorn/john-zorn%E2%80%99s-bagatelles-vol-9-12",
+      "kind": "secondary credits transcription",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-b2298e397933",
+      "title": "Multiplicities II: A Repository of Nonexistent Objects · tzadik.com",
+      "url": "https://www.tzadik.com/volume.php?VolumeID=937",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-fbc1fbdac874",
+      "title": "Multiplicities II: A Repository of Nonexistent Objects · squidco.com",
+      "url": "https://www.squidco.com/miva/merchant.mvc?Category_Code=202306&Product_Code=33123&Screen=PROD&Store_Code=S",
+      "kind": "licensed retailer",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-85ba8ff5a778",
+      "title": "Multiplicities II: A Repository of Nonexistent Objects · musicbase.net",
+      "url": "https://musicbase.net/multiplicities-ii",
+      "kind": "secondary credits transcription",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-89a23ace81d5",
+      "title": "Seasons (Live at the Metropolitan Museum of Art) · anthonywilson.bandcamp.com",
+      "url": "https://anthonywilson.bandcamp.com/album/seasons-live-at-the-metropolitan-museum-of-art",
+      "kind": "artist",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-aeff40da6c7d",
+      "title": "Seasons (Live at the Metropolitan Museum of Art) · anthonywilson.bandcamp.com",
+      "url": "https://anthonywilson.bandcamp.com/track/april-kisses",
+      "kind": "artist",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-00c345e2d958",
+      "title": "Seasons (Live at the Metropolitan Museum of Art) · anthonywilson.bandcamp.com",
+      "url": "https://anthonywilson.bandcamp.com/track/meditation-on-autumn-fall",
+      "kind": "artist",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-59048e12483e",
+      "title": "Seasons (Live at the Metropolitan Museum of Art) · anthonywilson.bandcamp.com",
+      "url": "https://anthonywilson.bandcamp.com/track/tide",
+      "kind": "artist",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-bd7b5adef5c2",
+      "title": "Seasons (Live at the Metropolitan Museum of Art) · anthonywilson.bandcamp.com",
+      "url": "https://anthonywilson.bandcamp.com/track/spring-can-really-hang-you-up-the-most",
+      "kind": "artist",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-06f99c0c3329",
+      "title": "Take Me to the Land of Hell · yopob.com",
+      "url": "https://www.yopob.com/",
+      "kind": "artist",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-9265d74953b6",
+      "title": "Take Me to the Land of Hell · musicbrainz.org",
+      "url": "https://musicbrainz.org/release/5bd877c6-f751-45f9-9f6a-e50df6a8fdc4",
+      "kind": "secondary credits transcription",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-556761d16141",
+      "title": "Ruination · virgil-donati.backstreetmerch.com",
+      "url": "https://virgil-donati.backstreetmerch.com/en-gb/cds/ruination-cd-digital-booklet",
+      "kind": "artist store",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-5e7fb08e0156",
+      "title": "Ruination · groovespin.com",
+      "url": "https://www.groovespin.com/album/virgil-donati-ruination-2019-197638",
+      "kind": "licensed retailer",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-77bb2f94d00d",
+      "title": "Ruination · musik-sammler.de",
+      "url": "https://www.musik-sammler.de/release/virgil-donati-ruination-cd-1457128/",
+      "kind": "secondary credits transcription",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-cd99c7c5dbcb",
+      "title": "In the Moonlight · music.apple.com",
+      "url": "https://music.apple.com/us/album/in-the-moonlight-deluxe-edition/462789407",
+      "kind": "licensed platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-be7c9f254df0",
+      "title": "In the Moonlight · allmusic.com",
+      "url": "https://www.allmusic.com/album/in-the-moonlight-mw0002198130",
+      "kind": "secondary discography",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-f946a7837f26",
+      "title": "In the Moonlight · musicbase.net",
+      "url": "https://musicbase.net/in-the-moonlight",
+      "kind": "secondary credits transcription",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-b61079a18859",
+      "title": "In the Moonlight · canadianjazzarchive.net",
+      "url": "https://www.canadianjazzarchive.net/musicians/sophie-milman.html",
+      "kind": "institutional artist biography",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-21974c67c4dd",
+      "title": "Blueprint of a Lady: Sketches of Billie Holiday · concord.com",
+      "url": "https://concord.com/concord-albums/nnenna-freelon-blueprint-of-a-lady-sketches-of-billie-holiday/",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-ddca19114ca0",
+      "title": "Blueprint of a Lady: Sketches of Billie Holiday · allaboutjazz.com",
+      "url": "https://www.allaboutjazz.com/blueprint-of-a-lady-sketches-of-billie-holiday-nnenna-freelon-concord-music-group-review-by-ken-franckling",
+      "kind": "contemporary review with personnel transcription",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-5ab91081f54a",
+      "title": "Blueprint of a Lady: Sketches of Billie Holiday · librarycatalog.ecu.edu",
+      "url": "https://librarycatalog.ecu.edu/catalog/3502498",
+      "kind": "library catalog of physical release",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-7dd2dc69b30a",
+      "title": "Blueprint of a Lady: Sketches of Billie Holiday · allmusic.com",
+      "url": "https://www.allmusic.com/album/blueprint-of-a-lady-sketches-of-billie-holiday-mw0000213351",
+      "kind": "music reference catalog",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-6212f33b58a2",
+      "title": "Embraceable · nicolehenry.bandcamp.com",
+      "url": "https://nicolehenry.bandcamp.com/album/embraceable",
+      "kind": "artist",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-52a5ab134a47",
+      "title": "Embraceable · allaboutjazz.com",
+      "url": "https://www.allaboutjazz.com/album/embraceable-nicole-henry",
+      "kind": "music catalog with personnel transcription",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-70ab9b388822",
+      "title": "Embraceable · music.apple.com",
+      "url": "https://music.apple.com/us/album/embraceable/1556512188",
+      "kind": "licensed platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-cc01eb77a982",
+      "title": "More to Say... (Real Life Story: NextGen) · allmusic.com",
+      "url": "https://www.allmusic.com/album/more-to-sayreal-life-story-mw0000815906",
+      "kind": "music reference catalog",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-06d6807221cc",
+      "title": "More to Say... (Real Life Story: NextGen) · musicbase.net",
+      "url": "https://musicbase.net/more-to-say-real-life-story-nextgen",
+      "kind": "physical-release credit transcription",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-9cb1ee826ea8",
+      "title": "13th Floor · downbeat.com",
+      "url": "https://www.downbeat.com/digitaledition/2018/DB1804/_art/DB1804.pdf",
+      "kind": "contemporary artist interview",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-183945be8d4b",
+      "title": "13th Floor · jazzblues.eu",
+      "url": "https://jazzblues.eu/2018/11/09/cd-review-eric-harland-13th-floor-2018-video/",
+      "kind": "contemporary review with personnel",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-6e02b43ec532",
+      "title": "13th Floor · beta.critiquebrainz.org",
+      "url": "https://beta.critiquebrainz.org/release-group/c71a58af-fbe0-4b5c-9591-9955bb39c8ab",
+      "kind": "community music catalog",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-85176a8c454b",
+      "title": "13th Floor · musicbrainz.org",
+      "url": "https://musicbrainz.org/release-group/c71a58af-fbe0-4b5c-9591-9955bb39c8ab",
+      "kind": "community music catalog",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-b64b26fd0993",
+      "title": "All Species Parade · royalpotatofamily.com",
+      "url": "https://royalpotatofamily.com/product/jenny-scheinman-all-species-parade/",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-39eee4f48f7a",
+      "title": "All Species Parade · jennyscheinman.bandcamp.com",
+      "url": "https://jennyscheinman.bandcamp.com/album/all-species-parade",
+      "kind": "artist",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-bab5b2c4e6b0",
+      "title": "Lauren Daigle · qobuz.com",
+      "url": "https://www.qobuz.com/us-en/album/lauren-daigle-lauren-daigle/vhzwujtub2f2a",
+      "kind": "licensed platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-756edbac27f1",
+      "title": "Lauren Daigle · ccmmagazine.com",
+      "url": "https://www.ccmmagazine.com/news/lauren-daigle-releases-complete-23-track-self-titled-album/",
+      "kind": "published release announcement",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-5f0a3e2a2515",
+      "title": "KARPEH · universalmusic.it",
+      "url": "https://www.universalmusic.it/musica-jazz/album/karpeh_36388688465/",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-4fbf7e1f68fb",
+      "title": "Gabi Hartmann · static.qobuz.com",
+      "url": "https://static.qobuz.com/goodies/70/000155207.pdf",
+      "kind": "original digital booklet",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-63925d51c21c",
+      "title": "Gabi Hartmann · sonymusic.fr",
+      "url": "https://www.sonymusic.fr/news/ecoutez-le-1er-album-de-gabi-hartmann/",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-8cf12efc245b",
+      "title": "Gabi Hartmann · qobuz.com",
+      "url": "https://www.qobuz.com/us-en/album/gabi-hartmann-gabi-hartmann/iqdz33f39s9ec",
+      "kind": "licensed platform",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-7bbf94977693",
+      "title": "The Golden Heart Protector · margaretglaspy.bandcamp.com",
+      "url": "https://margaretglaspy.bandcamp.com/album/the-golden-heart-protector",
+      "kind": "artist",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-3dfcd38b6b56",
+      "title": "The Golden Heart Protector · youtube.com",
+      "url": "https://www.youtube.com/watch?v=G3qLqJ68M8o",
+      "kind": "official distributor-supplied recording credits",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-747d93ee3f52",
+      "title": "Plot Armor · tayjazz.com",
+      "url": "https://www.tayjazz.com/plotarmorfyc",
+      "kind": "artist",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-4fb8c8322725",
+      "title": "Plot Armor · store.groundupmusic.net",
+      "url": "https://store.groundupmusic.net/products/plot-armor-cd",
+      "kind": "label",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-6db0e520eae4",
+      "title": "Plot Armor · tower.jp",
+      "url": "https://tower.jp/item/6249616",
+      "kind": "licensed retailer",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-e77a8537d6e0",
+      "title": "Atlantic Limited (Live from Savannah Music Festival) · julianlage.bandcamp.com",
+      "url": "https://julianlage.bandcamp.com/track/atlantic-limited-live-from-savannah-music-festival",
+      "kind": "artist",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-db663db71bcc",
+      "title": "An NPR Jazz Christmas with Marian McPartland and Friends III · allmusic.com",
+      "url": "https://www.allmusic.com/song/christmas-time-is-here-mt0003345270",
+      "kind": "music reference catalog",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-aa8727158651",
+      "title": "An NPR Jazz Christmas with Marian McPartland and Friends III · allmusic.com",
+      "url": "https://www.allmusic.com/album/an-npr-jazz-christmas-with-marian-mcpartland-and-friends-vol-3-mw0000482793",
+      "kind": "music reference catalog",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-f2695a5abe82",
+      "title": "An NPR Jazz Christmas with Marian McPartland and Friends III · musicfactsdb.com",
+      "url": "https://musicfactsdb.com/Release/Index/2974545",
+      "kind": "community music catalog",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-2a0bdae38104",
+      "title": "Paul Davids · published lesson and timing",
+      "url": "https://www.youtube.com/watch?v=c5l7DlGTUcQ",
+      "kind": "timestamp_evidence",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-8974c2695215",
+      "title": "Julian Lage · official performance chapters",
+      "url": "https://www.youtube.com/watch?v=YDigSh_K59g",
+      "kind": "timestamp_evidence",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-0dddc17266d0",
+      "title": "Julian Lage · composition interview / statement",
+      "url": "https://www.guitarplayer.com/music/julian-lage-on-his-latest-album-scenes-from-above",
+      "kind": "timestamp_evidence",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-740146994278",
+      "title": "Julian Lage · official performance chapters",
+      "url": "https://www.youtube.com/watch?v=d9d_j8BIcI0",
+      "kind": "timestamp_evidence",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-a463b8290bc0",
+      "title": "Julian Lage · composition interview / statement",
+      "url": "https://www.bluenote.com/julian-lage-new-single-omission-out-now-spring-2024-tour-announced-a-grammy-nomination-for-the-layers/",
+      "kind": "timestamp_evidence",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-729582bbee45",
+      "title": "Goose with Julian Lage — A Western Sun / Turned Clouds · www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=89OnW-5Z9zI",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-253834d2f2a4",
+      "title": "Goose with Julian Lage — A Western Sun / Turned Clouds · www.jambase.com",
+      "url": "https://www.jambase.com/article/goose-julian-lage-chicago-salt-shed-setlist",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-90dc55bb2428",
+      "title": "Goose with Julian Lage — Travelers → This Old Sea · www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=OirasNUc10c",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-5d8883931f70",
+      "title": "Goose with Julian Lage — Travelers → This Old Sea · www.jambase.com",
+      "url": "https://www.jambase.com/article/goose-julian-lage-toronto-video-setlist",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-799dba21d002",
+      "title": "Goose with Julian Lage — Travelers → This Old Sea · jambands.com",
+      "url": "https://jambands.com/news/2026/06/15/watch-julian-lage-joins-goose-for-travelers/",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-3882627f9ce8",
+      "title": "Goose with Julian Lage — Dripfield (Toronto encore) · www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=8FrRCT0A9Bs",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-8a4ca346a601",
+      "title": "Tedeschi Trucks Band with Julian Lage — Keep On Growing · www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=-iS1Xtuu-OM",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-b164d46f2300",
+      "title": "Tedeschi Trucks Band with Julian Lage — Keep On Growing · www.jambase.com",
+      "url": "https://www.jambase.com/article/tedeschi-trucks-band-warren-haynes-julian-lage-cyndi-lauper-beacon-theatre",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-00cd14ad4963",
+      "title": "Tedeschi Trucks Band with Julian Lage — Keep On Growing · jambands.com",
+      "url": "https://jambands.com/news/2026/03/21/warren-haynes-and-julian-lage-join-tedeschi-trucks-band-as-group-performs-new-album-in-its-entirety/",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-7accb7ccf1bb",
+      "title": "Julian Lage Trio — Tiny Desk Concert · www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=GXMRg2snp1g",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-8b5515f7f84c",
+      "title": "Julian Lage Trio — Tiny Desk Concert · www.wbur.org",
+      "url": "https://www.wbur.org/npr/137646119/julian-lage-trio-tiny-desk-concert",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-e8789ab503ee",
+      "title": "Gary Burton and Julian Lage — Tiny Desk Concert · www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=fXjfvEcAV6w",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-7cfde4d111ff",
+      "title": "Julian Lage, Randy Vincent and George Marsh — Bruce Latimer Show · www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=6UaSIzM9eZk",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-8e1a9f801106",
+      "title": "Margaret Glaspy and Julian Lage — Lazy Bones · www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=195v0xJjer4",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-b637e269ab09",
+      "title": "Julian Lage — 40's at Fretboard Journal · www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=rbtoVdukElg",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-94045e76ad79",
+      "title": "Julian Lage and Chris Eldridge — Rygar · www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=vHAqBm7Pc9Y",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-f04a36dc083f",
+      "title": "Julian Lage and Chris Eldridge — Rygar · www.fretboardjournal.com",
+      "url": "https://www.fretboardjournal.com/video/chris-eldridge-julian-lage-rygar/",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-b0ae1f2d6ab4",
+      "title": "Chris Eldridge and Julian Lage — Wintergrass vintage-guitar workshop · www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=3ximNaHx_Oc",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-740464bb4029",
+      "title": "Chris Eldridge and Julian Lage — Wintergrass vintage-guitar workshop · www.fretboardjournal.com",
+      "url": "https://www.fretboardjournal.com/video/chris-eldridge-and-julian-lages-vintage-guitar-workshop/",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-564ee20d6449",
+      "title": "Nels Cline and Julian Lage — Fretboard Journal Live · www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=XnXC4R8spD0",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-784c66584a42",
+      "title": "Nels Cline and Julian Lage — Fretboard Journal Live · www.fretboardjournal.com",
+      "url": "https://www.fretboardjournal.com/video/fretboard-journal-live-nels-cline-and-julian-lage/",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-08ec410b5b3e",
+      "title": "Fred Hersch and Julian Lage — Beatrice · www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=bUzCXIZuO88",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-c567fed2a1ee",
+      "title": "Fred Hersch and Julian Lage — Beatrice · fredhersch.com",
+      "url": "https://fredhersch.com/videos/",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-062248d3a721",
+      "title": "Fred Hersch and Julian Lage — Free Flying at Jazz at Lincoln Center · www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=W5zZJ3wuYt0",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-6bc5754e0250",
+      "title": "Fred Hersch and Julian Lage — Free Flying at Jazz at Lincoln Center · chicagopresents.uchicago.edu",
+      "url": "https://chicagopresents.uchicago.edu/greenroom/video-fred-hersch-and-julian-lage-free-flying",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-5408f8048743",
+      "title": "Ben Wendel and Julian Lage — The Seasons: July · www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=p-a07KpEa9A",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-7d79a9009002",
+      "title": "Ben Wendel and Julian Lage — The Seasons: July · www.benwendel.com",
+      "url": "https://www.benwendel.com/julian-lage",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-9fb8054651cd",
+      "title": "Julian Lage — Emily (home performance) · www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=Y10ZbXSW1Go",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-f9d95b08f978",
+      "title": "Julian Lage Trio — Atlantic Limited (Live in Nashville) · www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=t-ReVx3QttA",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-b76bad1103c1",
+      "title": "Julian Lage — The Ramble (solo version) · www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=YEbf44jFhRE",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-caaf9268751d",
+      "title": "Julian Lage — Live in Bristol (full performance) · www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=3I_DfTWFq8U",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-4c08b2525628",
+      "title": "Julian Lage — Live in Bristol (full performance) · julianlage.com",
+      "url": "https://julianlage.com/",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-07fd5ba8b847",
+      "title": "Julian Lage — Live in Bristol (full performance) · linktr.ee",
+      "url": "https://linktr.ee/julianlage",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-2956ccbaace9",
+      "title": "Julian Lage — Live in Bristol (full performance) · www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=x_quxQtSzRc",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-c1d5d6aff3cc",
+      "title": "Julian Lage — World's Fair at Elbphilharmonie · www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=v2TeaOK-4Bo",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-9898206b51e9",
+      "title": "Julian Lage — World's Fair at Elbphilharmonie · www.elbphilharmonie.de",
+      "url": "https://www.elbphilharmonie.de/de/programm/julian-lage/23862",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-d8d1184727a7",
+      "title": "Julian Lage — Speak to Me (full performance) · www.universal-music.co.jp",
+      "url": "https://www.universal-music.co.jp/julian-lage/news/speak-to-me-live/",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-c81836992fd5",
+      "title": "Julian Lage with John Medeski — Speak To Me at SFJAZZ · www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=1zFyomnlHDQ",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-d270feddf2e5",
+      "title": "Julian Lage Quartet — Opal at Big Ears · www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=Lq9r0mWJXIk",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-0f841f95a725",
+      "title": "Julian Lage Quartet — Opal at Big Ears · www.universal-music.co.jp",
+      "url": "https://www.universal-music.co.jp/julian-lage/news/2026-04-03/",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-f7d2cc7ad6be",
+      "title": "Cautious Clay and Julian Lage — Another Half (live) · www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=MUzy2YtN_M8",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-59bfb7ff17a3",
+      "title": "Cautious Clay and Julian Lage — Another Half (live) · www.bluenote.com",
+      "url": "https://www.bluenote.com/spotlight/cautious-clay-karpeh-a-deeply-personal-exploration-of-jazz-roots/",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-6b72397ffef4",
+      "title": "Cautious Clay and Julian Lage — Unfinished House (live) · www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=N0ARv3YXfmw",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-462f5499b4e7",
+      "title": "Cautious Clay and Julian Lage — Unfinished House (live) · www.bluenote.com",
+      "url": "https://www.bluenote.com/videos/",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-aaa941a6ee57",
+      "title": "Norah Jones Is Playing Along with Julian Lage · www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=ue6-Roz86e0",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-29085f8842f2",
+      "title": "Norah Jones Is Playing Along with Julian Lage · www.iheart.com",
+      "url": "https://www.iheart.com/podcast/1119-norah-jones-is-playing-al-102152218/episode/julian-lage-320722443/",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-c3d78c4f979c",
+      "title": "Julian Lage Trio — Live from Studio A · www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=s7FY65rd03I",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-4f0f1b7fec66",
+      "title": "Julian Lage Trio — Live from Studio A · www.interlochenpublicradio.org",
+      "url": "https://www.interlochenpublicradio.org/classical-music/2015-11-17/live-from-studio-a-the-julian-lage-trio",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-1b81d2e75047",
+      "title": "Julian Lage and Chris Eldridge — Mean Mother Blues at Music City Roots · www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=kLH7gk0sJfk",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-bbe42c247b81",
+      "title": "Julian Lage and Chris Eldridge — Mean Mother Blues at Music City Roots · www.chriseldridge.net",
+      "url": "https://www.chriseldridge.net/video",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-9e4adc60d00e",
+      "title": "Julian Lage and Chris Eldridge — Mean Mother Blues at Music City Roots · www.sonicjunction.com",
+      "url": "https://www.sonicjunction.com/chris-eldridge/mean-mother-blues-soloing-part-1",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-343af1516f77",
+      "title": "Julian Lage and Chris Eldridge — Mean Mother Blues at Fretboard Summit · www.fretboardjournal.com",
+      "url": "https://www.fretboardjournal.com/video/chris-eldridge-julian-lage-mean-mother-blues/",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-f404c5512660",
+      "title": "Rude Ruth — Julian Lage and Margaret Glaspy at SFJAZZ · athome.sfjazz.org",
+      "url": "https://athome.sfjazz.org/videos/julian-lage-rude-ruth-1",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-ae125c1c07a7",
+      "title": "Jules at Eight — filmmaker's streaming page · www.meteorfilms.org",
+      "url": "https://www.meteorfilms.org/jules-at-eight",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-9d9456ad267d",
+      "title": "Add dimension to your playing · www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=V1-89g7DTjs",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-38c5db4337e6",
+      "title": "Practice and warm-up ideas · www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=CCxq_A5yfVE",
+      "kind": "performance_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-1ef036b17608",
+      "title": "Learning alongside Gary Burton · photo credit",
+      "url": "https://commons.wikimedia.org/wiki/File:Gary-burton-and-julian-lage.jpg",
+      "kind": "image_credit",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-7bf4e7ea2413",
+      "title": "With Margaret Glaspy at Club Passim · photo credit",
+      "url": "https://commons.wikimedia.org/wiki/File:Julian_Lage_performing_with_Margaret_Glaspy.jpg",
+      "kind": "image_credit",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-207f59986ad2",
+      "title": "At the Monterey Jazz Festival · photo credit",
+      "url": "https://commons.wikimedia.org/wiki/File:Julian_Lage.jpg",
+      "kind": "image_credit",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-a4162f899301",
+      "title": "The New Yorker — The Guitar Playing of Julian Lage (film date)",
+      "url": "https://www.newyorker.com/culture/culture-desk/the-guitar-playing-of-julian-lage",
+      "kind": "documentary_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    },
+    {
+      "id": "source-6b6c218dad12",
+      "title": "Berklee — 2009 alumni profile",
+      "url": "https://www.berklee.edu/berklee-today/summer-2009/alumni-profile/julian-lage",
+      "kind": "biographical_source",
+      "published_date": null,
+      "prior_reviewed_on": "2026-11-04",
+      "prior_review_basis": "Text or publisher metadata reviewed for this edition",
+      "stage_02_status": "inventoried_not_independently_reread"
+    }
+  ],
+  "stage_02": {
+    "review_date": "2026-12-09",
+    "coverage": "bounded multi-source pass; not exhaustive",
+    "source_inventory_count": 304,
+    "exa_requested_results": 32,
+    "archive_coverage": [
+      {
+        "url": "https://www.premierguitar.com/u/julian-lage",
+        "listed": 6,
+        "reviewed": 6
+      },
+      {
+        "url": "https://www.guitarworld.com/author/julian-lage",
+        "listed": 7,
+        "reviewed": 7
+      }
+    ],
+    "production_base": "40fa98ecddff60dc60957249214da1adf6dcf374",
+    "scope_note": "304 inventoried, not each independently reread; specific passages reviewed; audio not auditioned. 15 inherited entries updated; 10 entries added."
+  }
 }
