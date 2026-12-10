@@ -1,0 +1,702 @@
+{
+  "schema_version": 1,
+  "baseline_commit": "912b8db52a42e4ebc2c97b78c7b62d2f79ef68e4",
+  "baseline_version": "4.0.0",
+  "scope": "Public primary-source discovery and editorial synthesis. Imported entries are inherited, not independently reverified in Stage 01.",
+  "counts": {
+    "existing_source_records": 304,
+    "existing_study_entries": 32
+  },
+  "entries": [
+    {
+      "id": "learn_three_dimensions",
+      "title": "Learning Tunes in Three Dimensions",
+      "url": "https://www.premierguitar.com/digging-deeper-learning-tunes-in-three-dimensions",
+      "publisher": "Premier Guitar",
+      "type": "Artist-written lesson",
+      "date": "2011-09-20",
+      "themes": [
+        "Songs",
+        "Harmony",
+        "Counterpoint"
+      ],
+      "source_id": "s_tuck",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_verification_note": "Author byline, date and article text retrieved; the direct Tuck Andress teaching attribution is explicit.",
+      "status": "inherited_pending_independent_review",
+      "locator": null,
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "learn_comping",
+      "title": "Bridging the Comping Gap",
+      "url": "https://www.premierguitar.com/digging-deeper-bridging-the-comping-gap",
+      "publisher": "Premier Guitar",
+      "type": "Artist-written lesson",
+      "date": "2011-11-15",
+      "themes": [
+        "Rhythm",
+        "Comping",
+        "Collaboration"
+      ],
+      "source_id": "source-b1d1c28b07b9",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_verification_note": "Author byline, date and article text retrieved.",
+      "status": "inherited_pending_independent_review",
+      "locator": null,
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "learn_lines",
+      "title": "Let Your Line Shine",
+      "url": "https://www.premierguitar.com/lessons/digging-deeper-let-your-line-shine",
+      "publisher": "Premier Guitar",
+      "type": "Artist-written lesson",
+      "date": "2012-01-10",
+      "themes": [
+        "Melody",
+        "Improvisation",
+        "Fretboard"
+      ],
+      "source_id": "source-ed745ce2a3c5",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_verification_note": "Author byline, date and article text retrieved; Metheny reference is stated by Lage.",
+      "status": "inherited_pending_independent_review",
+      "locator": null,
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "learn_voicings",
+      "title": "Creative Chord Construction",
+      "url": "https://www.premierguitar.com/digging-deeper-creative-chord-construction",
+      "publisher": "Premier Guitar",
+      "type": "Artist-written lesson",
+      "date": "2012-03-09",
+      "themes": [
+        "Harmony",
+        "Comping",
+        "Mentors"
+      ],
+      "source_id": "source-9ef4fc6334df",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_verification_note": "Author byline, date and article text retrieved; Hall-to-Burton-to-Lage connection is explicit, not inferred.",
+      "status": "inherited_pending_independent_review",
+      "locator": null,
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "learn_diving",
+      "title": "The Diving-Board Effect",
+      "url": "https://www.premierguitar.com/digging-deeper-the-diving-board-effect",
+      "publisher": "Premier Guitar",
+      "type": "Artist-written lesson",
+      "date": "2012-05-11",
+      "themes": [
+        "Touch",
+        "Technique",
+        "Practice"
+      ],
+      "source_id": "source-946af9bd3d94",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_verification_note": "Author byline, date and article text retrieved. Personal technique account; no medical efficacy claim added.",
+      "status": "inherited_pending_independent_review",
+      "locator": null,
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "learn_polyrhythm",
+      "title": "Polyrhythmic Fundamentals",
+      "url": "https://www.premierguitar.com/digging-deeper-polyrhythmic-fundamentals",
+      "publisher": "Premier Guitar",
+      "type": "Artist-written lesson",
+      "date": "2012-07-09",
+      "themes": [
+        "Rhythm",
+        "Pulse",
+        "Improvisation"
+      ],
+      "source_id": "source-3f9194565acc",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_verification_note": "Author byline, date and article text retrieved.",
+      "status": "inherited_pending_independent_review",
+      "locator": null,
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "learn_quiet",
+      "title": "Practice & Warm-Up Tips from Julian Lage",
+      "url": "https://acousticguitar.com/5-minute-lesson-practice-warm-up-tips-by-julian-lage/",
+      "publisher": "Acoustic Guitar",
+      "type": "Artist video lesson",
+      "date": "2022-01-01",
+      "themes": [
+        "Practice",
+        "Touch",
+        "Improvisation"
+      ],
+      "source_id": "source-299c722ab495",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_verification_note": "Publisher text and displayed publication date retrieved; filmed in 2016. Video not auditioned during this research.",
+      "status": "inherited_pending_independent_review",
+      "locator": null,
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "learn_acoustic_tone",
+      "title": "How to Get Great Acoustic Guitar Tone",
+      "url": "https://acousticguitar.com/5-minute-lesson-julian-lage-teaches-you-how-to-get-great-acoustic-guitar-tone/",
+      "publisher": "Acoustic Guitar",
+      "type": "Artist video lesson",
+      "date": "2024-03-13",
+      "themes": [
+        "Touch",
+        "Acoustic guitar",
+        "Practice"
+      ],
+      "source_id": "source-a6c3a65c66c2",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_verification_note": "Publisher text and date retrieved; description avoids health claims. Video not auditioned.",
+      "status": "inherited_pending_independent_review",
+      "locator": null,
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "learn_dimension",
+      "title": "How to Add Dimension to Your Playing",
+      "url": "https://acousticguitar.com/5-minute-lesson-julian-lage-teaches-how-to-add-dimension-to-your-playing/",
+      "publisher": "Acoustic Guitar",
+      "type": "Artist video lesson",
+      "date": "2025-07-16",
+      "themes": [
+        "Counterpoint",
+        "Melody",
+        "Dynamics"
+      ],
+      "source_id": "source-658e57f4a937",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_verification_note": "Publisher text, title and date retrieved; no excerpt timestamps transferred or independently validated.",
+      "status": "inherited_pending_independent_review",
+      "locator": null,
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "learn_southpaw",
+      "title": "How to Play Double Southpaw",
+      "url": "https://acousticguitar.com/julian-lage-on-how-to-play-his-position-shifting-guitar-bass-duet-double-southpaw/",
+      "publisher": "Acoustic Guitar",
+      "type": "Artist lesson interview",
+      "date": "2023-08-09",
+      "themes": [
+        "Rhythm",
+        "Fretboard",
+        "Duo"
+      ],
+      "source_id": "s_southpaw_version",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_verification_note": "Article text and date retrieved; explicit distinction between album version and YouTube performance retained.",
+      "status": "inherited_pending_independent_review",
+      "locator": null,
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "read_transmitting",
+      "title": "What Are You Transmitting?",
+      "url": "https://www.premierguitar.com/artists/julian-lage-interview",
+      "publisher": "Premier Guitar",
+      "type": "Interview",
+      "date": "2021-05-03",
+      "themes": [
+        "Squint",
+        "Composition",
+        "Tone",
+        "Collaboration"
+      ],
+      "source_id": "s_squint_interview",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_verification_note": "Interview text and publication date retrieved. Emily rehearsals and George Barnes tone reference confirmed in the text.",
+      "status": "inherited_pending_independent_review",
+      "locator": null,
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "read_twang",
+      "title": "Surrender to the Twang",
+      "url": "https://www.premierguitar.com/artists/guitarists/julian-lage-surrender-to-the-twang",
+      "publisher": "Premier Guitar",
+      "type": "Interview",
+      "date": "2016-05-25",
+      "themes": [
+        "Arclight",
+        "Telecaster",
+        "Composition",
+        "Mentors"
+      ],
+      "source_id": "s_twang",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_verification_note": "Interview text and date retrieved; Whiteside-to-Rosoff-to-Lage distinction confirmed.",
+      "status": "inherited_pending_independent_review",
+      "locator": null,
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "read_limitations",
+      "title": "The Art of Limitations",
+      "url": "https://www.premierguitar.com/features/artist-features/julian-lage-the-art-of-limitations",
+      "publisher": "Premier Guitar",
+      "type": "Interview",
+      "date": "2026-01-27",
+      "themes": [
+        "Scenes from Above",
+        "Composition",
+        "Ensemble",
+        "Tone"
+      ],
+      "source_id": "s_pg_limitations_2026",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_verification_note": "Interview text and date retrieved; summary deliberately focuses on music and does not reproduce personal medical material.",
+      "status": "inherited_pending_independent_review",
+      "locator": null,
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "watch_rig",
+      "title": "Rig Rundown: Julian Lage",
+      "url": "https://www.premierguitar.com/videos/rig-rundown/julian-lage",
+      "publisher": "Premier Guitar",
+      "type": "Gear interview",
+      "date": "2023-01-25",
+      "themes": [
+        "Gear",
+        "Tone",
+        "Electric guitar"
+      ],
+      "source_id": "s_pg_rig_2023",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_verification_note": "Publisher article and date retrieved; equipment claims date-specific. Embedded video not auditioned.",
+      "status": "inherited_pending_independent_review",
+      "locator": null,
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "read_worldsfair_return",
+      "title": "Revisiting World’s Fair with Julian Lage",
+      "url": "https://www.fretboardjournal.com/features/revisiting-worlds-fair-with-julian-lage/",
+      "publisher": "Fretboard Journal",
+      "type": "Interview",
+      "date": "2026-10",
+      "themes": [
+        "World’s Fair",
+        "Solo guitar",
+        "Sequencing",
+        "Composition"
+      ],
+      "source_id": "s_worlds_fair",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_verification_note": "Interview retrieved; publisher displays October 2026 with no exact day.",
+      "status": "inherited_pending_independent_review",
+      "locator": null,
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "read_eldridge",
+      "title": "Chris Eldridge and Julian Lage: Close to Picture",
+      "url": "https://www.fretboardjournal.com/features/interview-chris-eldridge-and-julian-lage/",
+      "publisher": "Fretboard Journal",
+      "type": "Joint interview",
+      "date": "2013-08",
+      "themes": [
+        "Duo",
+        "Acoustic guitar",
+        "Collaboration",
+        "Gear"
+      ],
+      "source_id": "s_eldridge",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_verification_note": "Joint interview retrieved; publisher displays August 2013. Both 1939 guitar identities are explicitly discussed.",
+      "status": "inherited_pending_independent_review",
+      "locator": null,
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "read_kqed_nels",
+      "title": "Ugly Sounds, Beautiful Sounds, and Everything In Between",
+      "url": "https://www.kqed.org/arts/10314475/ugly-sounds-beautiful-sounds-and-everything-in-between-a-talk-with-guitarist-julian-lage",
+      "publisher": "KQED",
+      "type": "Interview",
+      "date": "2015-01-18",
+      "themes": [
+        "Nels Cline",
+        "Duo",
+        "Expression",
+        "Improvisation"
+      ],
+      "source_id": "s_nels",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_verification_note": "Interview text retrieved. Original date January 18, 2015; page updated January 12, 2024.",
+      "status": "inherited_pending_independent_review",
+      "locator": null,
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "read_grammy_speak",
+      "title": "On Speak to Me, Julian Lage Blurs His Universe With Other Jazz Heavies",
+      "url": "https://www.grammy.com/news/julian-lage-interview-new-album-speak-to-me/",
+      "publisher": "Recording Academy / GRAMMY.com",
+      "type": "Interview",
+      "date": "2024-03-08",
+      "themes": [
+        "Speak to Me",
+        "Collaboration",
+        "Kris Davis",
+        "Orchestration"
+      ],
+      "source_id": "s_speak",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_verification_note": "Interview text and date retrieved; no claims that this research auditioned the examples.",
+      "status": "inherited_pending_independent_review",
+      "locator": null,
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "read_age30",
+      "title": "Julian Lage at 30",
+      "url": "https://acousticguitar.com/julian-lage-at-30-a-visit-in-san-francisco-with-the-jazz-guitar-phenomenon/",
+      "publisher": "Acoustic Guitar",
+      "type": "Interview / profile",
+      "date": "2018-02-24",
+      "themes": [
+        "Acoustic guitar",
+        "Development",
+        "Practice",
+        "Modern Lore"
+      ],
+      "source_id": "s_rare_ag_2018",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_verification_note": "Publisher text and online date retrieved; article is associated with the April 2018 issue.",
+      "status": "inherited_pending_independent_review",
+      "locator": null,
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "read_blindfold",
+      "title": "Blindfold Test: Julian Lage",
+      "url": "https://downbeat.com/news/detail/blindfold-test-julian-lage",
+      "publisher": "DownBeat",
+      "type": "Listening interview",
+      "date": "2023-03-07",
+      "themes": [
+        "Listening",
+        "Jim Hall",
+        "Lenny Breau",
+        "Charlie Christian"
+      ],
+      "source_id": "s_rare_db_blindfold",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_verification_note": "Text and publication date retrieved; event described as North Sea Jazz Festival the previous July (2022). Source misspells Breau as Breaux.",
+      "status": "inherited_pending_independent_review",
+      "locator": null,
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "read_before_after",
+      "title": "Before & After With Julian Lage",
+      "url": "https://www.jazztimes.com/features/lists/before-after-with-julian-lage/",
+      "publisher": "JazzTimes",
+      "type": "Listening interview",
+      "date": null,
+      "themes": [
+        "Listening",
+        "Django Reinhardt",
+        "Bill Frisell",
+        "Fred Hersch"
+      ],
+      "source_id": "s_rare_jt_before_after",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_verification_note": "Full text retrieved. Page says updated May 12, 2024, while the conversation context is older; exact original date not established here.",
+      "status": "inherited_pending_independent_review",
+      "locator": null,
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "read_ama",
+      "title": "I Am Julian Lage. Ask Me Anything",
+      "url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "publisher": "Reddit r/Jazz",
+      "type": "Artist AMA",
+      "date": null,
+      "themes": [
+        "Practice",
+        "Songs",
+        "Influences",
+        "Listening"
+      ],
+      "source_id": "s_rare_reddit_ama",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_verification_note": "Thread and artist-account replies retrieved; opening post includes proof image and official flair. Exact original date not independently extracted.",
+      "status": "inherited_pending_independent_review",
+      "locator": null,
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "read_davis_dialogue",
+      "title": "In Constant Conversation: Kris Davis and Julian Lage Speak",
+      "url": "https://celery-begonia-cm23.squarespace.com/jazz-speaks/in-constant-conversation-kris-davis-and-julian-lage-speak",
+      "publisher": "The Jazz Gallery / Jazz Speaks",
+      "type": "Joint interview",
+      "date": null,
+      "themes": [
+        "Kris Davis",
+        "Improvisation",
+        "Collaboration",
+        "Listening"
+      ],
+      "source_id": "s_rare_jazzgallery_2019",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_verification_note": "Interview text retrieved from the Jazz Speaks archive; exact publication date not established in visible text.",
+      "status": "inherited_pending_independent_review",
+      "locator": null,
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "watch_40s",
+      "title": "40’s — Fretboard Journal performance",
+      "url": "https://www.fretboardjournal.com/video/julian-lage-40s/",
+      "publisher": "Fretboard Journal",
+      "type": "Publisher performance",
+      "date": "2017-06",
+      "themes": [
+        "World’s Fair",
+        "Solo guitar",
+        "Acoustic guitar"
+      ],
+      "source_id": "s_fj_40s_video",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_verification_note": "Publisher metadata retrieved; recorded October 6, 2015, page published June 2017. Performance not auditioned here.",
+      "status": "inherited_pending_independent_review",
+      "locator": null,
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "read_dipped",
+      "title": "There Are No ‘Bad’ Guitar Sounds",
+      "url": "https://www.premierguitar.com/podcast/julian-lage-speak-to-me",
+      "publisher": "Premier Guitar / Dipped in Tone",
+      "type": "Podcast interview",
+      "date": "2024-03-11",
+      "themes": [
+        "Tone",
+        "Composition",
+        "Practice",
+        "Speak to Me"
+      ],
+      "source_id": "source-9b55fa0675b0",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_verification_note": "Publisher episode page, description and date retrieved; full audio not auditioned or transcribed.",
+      "status": "inherited_pending_independent_review",
+      "locator": null,
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "read_davids",
+      "title": "Guitar Mastery: Touch, Nerves, and Finding Your True Voice",
+      "url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "publisher": "Paul Davids",
+      "type": "Interview / lesson",
+      "date": "2024-07-09",
+      "themes": [
+        "Touch",
+        "Songs",
+        "Theory",
+        "Practice"
+      ],
+      "source_id": "source-8284487b612d",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_verification_note": "Host-published article and date retrieved; embedded interview not auditioned. Descriptions are based on the article.",
+      "status": "inherited_pending_independent_review",
+      "locator": null,
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "listen_wong",
+      "title": "What Scares Julian Lage?",
+      "url": "https://www.premierguitar.com/podcast/wong-notes/what-scares-julian-lage",
+      "publisher": "Premier Guitar / Wong Notes",
+      "type": "Podcast interview",
+      "date": "2022-08-18",
+      "themes": [
+        "Technique",
+        "Gear",
+        "Tunings",
+        "Creative process"
+      ],
+      "source_id": "source-5c8a75aaec8c",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_verification_note": "Publisher episode page and date retrieved; full audio not auditioned.",
+      "status": "inherited_pending_independent_review",
+      "locator": null,
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "listen_commandments",
+      "title": "The 12 Commandments of Julian Lage",
+      "url": "https://www.premierguitar.com/artists/the-12-commandments-of-julian-lage",
+      "publisher": "Premier Guitar",
+      "type": "Podcast interview",
+      "date": "2020-12-28",
+      "themes": [
+        "Practice",
+        "Creative process",
+        "Learning"
+      ],
+      "source_id": "source-fb468abc567e",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_verification_note": "Publisher title, byline, date and short description retrieved. Episode audio not auditioned; no list of twelve claims fabricated.",
+      "status": "inherited_pending_independent_review",
+      "locator": null,
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "watch_beato",
+      "title": "Why Every Guitarist Loves Julian Lage",
+      "url": "https://www.youtube.com/watch?v=49KwbU0hT3w",
+      "publisher": "Rick Beato",
+      "type": "Video interview",
+      "date": "2023-06-14",
+      "themes": [
+        "Creative process",
+        "Improvisation",
+        "Composition"
+      ],
+      "source_id": "source-ac979f7d4b67",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_verification_note": "Host-channel search metadata verified; direct page retrieval failed. Full video not auditioned or transcribed.",
+      "status": "inherited_pending_independent_review",
+      "locator": null,
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "listen_fj453",
+      "title": "Fretboard Journal Podcast 453: Julian Lage",
+      "url": "https://www.youtube.com/watch?v=G71c9C_o0gE",
+      "publisher": "Fretboard Journal",
+      "type": "Podcast interview",
+      "date": "2024-03-06",
+      "themes": [
+        "Speak to Me",
+        "Joe Henry",
+        "Composition",
+        "Gear"
+      ],
+      "source_id": "source-b9119692dc0c",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_verification_note": "Publisher-channel description and publication date verified in search results; full audio not auditioned.",
+      "status": "inherited_pending_independent_review",
+      "locator": null,
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "official_masterclass",
+      "title": "Julian Lage Masterclass — official information",
+      "url": "https://julianlage.com/pages/masterclass",
+      "publisher": "Julian Lage",
+      "type": "Official education resource",
+      "date": null,
+      "themes": [
+        "Learning",
+        "Community",
+        "Improvisation"
+      ],
+      "source_id": "source-50beb8ed673b",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_verification_note": "Official page retrieved November 4, 2026. Retrospective of a completed event; future scheduling not asserted.",
+      "status": "inherited_pending_independent_review",
+      "locator": null,
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "official_guitarstudy",
+      "title": "Guitar.Study",
+      "url": "https://www.guitar.study/",
+      "publisher": "Guitar.Study",
+      "type": "Official education resource",
+      "date": null,
+      "themes": [
+        "Learning",
+        "Practice",
+        "Community"
+      ],
+      "source_id": "source-80cf6cefde91",
+      "prior_reviewed_on": "2026-11-04",
+      "prior_verification_note": "Provider homepage retrieved November 4, 2026. Page states founded in 2020; live booking availability not checked.",
+      "status": "inherited_pending_independent_review",
+      "locator": null,
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    }
+  ],
+  "discovery_queue": [
+    {
+      "id": "queue-groundup-2026",
+      "url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "title": "GroundUP Music Festival 2026 workshop",
+      "status": "candidate_not_verified"
+    },
+    {
+      "id": "queue-pg-author",
+      "url": "https://www.premierguitar.com/u/julian-lage",
+      "title": "Premier Guitar author archive",
+      "status": "candidate_not_verified"
+    },
+    {
+      "id": "queue-gw-author",
+      "url": "https://www.guitarworld.com/author/julian-lage",
+      "title": "Guitar World author archive",
+      "status": "candidate_not_verified"
+    }
+  ],
+  "required_fields_for_new_claims": [
+    "claim_id",
+    "source_id",
+    "exact locator",
+    "review date",
+    "source type",
+    "paraphrase or short licensed quotation",
+    "attribution status",
+    "rights status",
+    "confidence",
+    "editorial exercise distinction",
+    "related concept ids",
+    "sonic verification if applicable"
+  ]
+}
