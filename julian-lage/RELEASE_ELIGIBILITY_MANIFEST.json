@@ -1,0 +1,1994 @@
+{
+  "date": "2026-12-10",
+  "scope": "Conservative evidence-only eligibility, not publication approval; no claim authorized for release.",
+  "ledger_blob": "57c28344f8f9805e1e18982658a0667b6d959eaa",
+  "graph_blob": "e8fff0d044e4627a337c6ee21c70c247118c9f7c",
+  "summary": {
+    "PRIOR_TEXT_REVIEW_PENDING": 75,
+    "FRESH_TEXT_EDITORIAL_CANDIDATE": 80,
+    "HOLD_TIMING": 2,
+    "HOLD_PROVISIONAL": 63
+  },
+  "records": [
+    {
+      "claim_id": "claim-learn_three_dimensions",
+      "source_url": "https://www.premierguitar.com/digging-deeper-learning-tunes-in-three-dimensions",
+      "evidence_status": "prior_text_receipt",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise"
+    },
+    {
+      "claim_id": "claim-learn_comping",
+      "source_url": "https://www.premierguitar.com/digging-deeper-bridging-the-comping-gap",
+      "evidence_status": "prior_text_receipt",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise"
+    },
+    {
+      "claim_id": "claim-learn_lines",
+      "source_url": "https://www.premierguitar.com/lessons/digging-deeper-let-your-line-shine",
+      "evidence_status": "prior_text_receipt",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise"
+    },
+    {
+      "claim_id": "claim-learn_voicings",
+      "source_url": "https://www.premierguitar.com/digging-deeper-creative-chord-construction",
+      "evidence_status": "prior_text_receipt",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise"
+    },
+    {
+      "claim_id": "claim-learn_diving",
+      "source_url": "https://www.premierguitar.com/digging-deeper-the-diving-board-effect",
+      "evidence_status": "prior_text_receipt",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise"
+    },
+    {
+      "claim_id": "claim-learn_polyrhythm",
+      "source_url": "https://www.premierguitar.com/digging-deeper-polyrhythmic-fundamentals",
+      "evidence_status": "prior_text_receipt",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise"
+    },
+    {
+      "claim_id": "claim-learn_quiet",
+      "source_url": "https://acousticguitar.com/5-minute-lesson-practice-warm-up-tips-by-julian-lage/",
+      "evidence_status": "prior_text_receipt",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise"
+    },
+    {
+      "claim_id": "claim-learn_acoustic_tone",
+      "source_url": "https://acousticguitar.com/5-minute-lesson-julian-lage-teaches-you-how-to-get-great-acoustic-guitar-tone/",
+      "evidence_status": "prior_text_receipt",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise"
+    },
+    {
+      "claim_id": "claim-learn_dimension",
+      "source_url": "https://acousticguitar.com/5-minute-lesson-julian-lage-teaches-how-to-add-dimension-to-your-playing/",
+      "evidence_status": "prior_text_receipt",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise"
+    },
+    {
+      "claim_id": "claim-learn_southpaw",
+      "source_url": "https://acousticguitar.com/julian-lage-on-how-to-play-his-position-shifting-guitar-bass-duet-double-southpaw/",
+      "evidence_status": "prior_text_receipt",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise"
+    },
+    {
+      "claim_id": "claim-read_transmitting",
+      "source_url": "https://www.premierguitar.com/artists/julian-lage-interview",
+      "evidence_status": "prior_text_receipt",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise"
+    },
+    {
+      "claim_id": "claim-read_twang",
+      "source_url": "https://www.premierguitar.com/artists/guitarists/julian-lage-surrender-to-the-twang",
+      "evidence_status": "prior_text_receipt",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise"
+    },
+    {
+      "claim_id": "claim-read_limitations",
+      "source_url": "https://www.premierguitar.com/features/artist-features/julian-lage-the-art-of-limitations",
+      "evidence_status": "prior_text_receipt",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise"
+    },
+    {
+      "claim_id": "claim-read_worldsfair_return",
+      "source_url": "https://www.fretboardjournal.com/features/revisiting-worlds-fair-with-julian-lage/",
+      "evidence_status": "prior_text_receipt",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise"
+    },
+    {
+      "claim_id": "claim-read_davids",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "evidence_status": "prior_text_receipt",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise"
+    },
+    {
+      "claim_id": "claim-gw_ramble",
+      "source_url": "https://www.guitarworld.com/lessons/riffing-in-68-and-how-to-play-the-ramble",
+      "evidence_status": "prior_text_receipt",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise"
+    },
+    {
+      "claim_id": "claim-gw_atlantic",
+      "source_url": "https://www.guitarworld.com/lessons/thematic-development-and-how-to-play-atlantic-limited",
+      "evidence_status": "prior_text_receipt",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise"
+    },
+    {
+      "claim_id": "claim-gw_ensemble",
+      "source_url": "https://www.guitarworld.com/lessons/ensemble-oriented-composing-and-how-to-play-atlantic-limited",
+      "evidence_status": "prior_text_receipt",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise"
+    },
+    {
+      "claim_id": "claim-gw_free",
+      "source_url": "https://www.guitarworld.com/lessons/how-free-exploration-can-inspire-new-compositional-creations",
+      "evidence_status": "prior_text_receipt",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise"
+    },
+    {
+      "claim_id": "claim-gw_splendor",
+      "source_url": "https://www.guitarworld.com/lessons/get-creative-with-your-compositions",
+      "evidence_status": "prior_text_receipt",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise"
+    },
+    {
+      "claim_id": "claim-gw_range",
+      "source_url": "https://www.guitarworld.com/lessons/learn-to-explore-the-guitars-range-with-these-wide-reaching-jazz-licks",
+      "evidence_status": "prior_text_receipt",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise"
+    },
+    {
+      "claim_id": "claim-gw_wordsmith",
+      "source_url": "https://www.guitarworld.com/lessons/learn-how-to-build-solo-guitar-based-compositions",
+      "evidence_status": "prior_text_receipt",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise"
+    },
+    {
+      "claim_id": "claim-freshair_2016",
+      "source_url": "https://freshairarchive.org/segments/jazz-guitarist-julian-lage-arclight-and-shifting-musical-genres",
+      "evidence_status": "prior_text_receipt",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise"
+    },
+    {
+      "claim_id": "claim-thompson_qual",
+      "source_url": "https://www.easeofbeing.com/digging-deeper-the-diving-board-effect",
+      "evidence_status": "prior_text_receipt",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise"
+    },
+    {
+      "claim_id": "claim-knkx_true",
+      "source_url": "https://www.knkx.org/podcast/studio-session-shorts/2026-10-06/guitarist-composer-julian-lage",
+      "evidence_status": "prior_text_receipt",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise"
+    },
+    {
+      "claim_id": "deep-gp_improv-plan-solo",
+      "source_url": "https://www.guitarplayer.com/lessons/julian-lage-shares-his-advice-for-improvisation",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-gp_improv-omit",
+      "source_url": "https://www.guitarplayer.com/lessons/julian-lage-shares-his-advice-for-improvisation",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-gp_improv-interdependence",
+      "source_url": "https://www.guitarplayer.com/lessons/julian-lage-shares-his-advice-for-improvisation",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-gp_improv-composer",
+      "source_url": "https://www.guitarplayer.com/lessons/julian-lage-shares-his-advice-for-improvisation",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-gw_dimeola-virtuosity",
+      "source_url": "https://www.guitarworld.com/artists/guitarists/julian-lage-and-al-di-meola-in-conversation",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-gw_dimeola-practice-change",
+      "source_url": "https://www.guitarworld.com/artists/guitarists/julian-lage-and-al-di-meola-in-conversation",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-ej_scenes-enough-writing",
+      "source_url": "https://www.everythingjazz.com/story/julian-lage-on-scenes-from-above-i-feel-like-im-at-the-beginning/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-ej_scenes-self-appreciation",
+      "source_url": "https://www.everythingjazz.com/story/julian-lage-on-scenes-from-above-i-feel-like-im-at-the-beginning/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-ej_scenes-community",
+      "source_url": "https://www.everythingjazz.com/story/julian-lage-on-scenes-from-above-i-feel-like-im-at-the-beginning/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-jazz_eigsti-environment",
+      "source_url": "https://www.jazz.com/features-and-interviews/2009-1-9-a-conversation-with-taylor-eigsti-and-julian-lage",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-jazz_eigsti-spontaneous-composition",
+      "source_url": "https://www.jazz.com/features-and-interviews/2009-1-9-a-conversation-with-taylor-eigsti-and-julian-lage",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-gp_acoustic-acoustic-loudness",
+      "source_url": "https://www.guitarplayer.com/players/julian-lage-speak-to-me",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-gp_acoustic-solo-complete",
+      "source_url": "https://www.guitarplayer.com/players/julian-lage-speak-to-me",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-relix_2018-old-habits",
+      "source_url": "https://relix.com/features/detail/spotlight_julian_lage",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-aaj_2009-receive-influences",
+      "source_url": "https://www.allaboutjazz.com/julian-lage-stepping-into-the-limelight-julian-lage-by-rj-deluke",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-oregon_2015-technical-context",
+      "source_url": "https://www.oregonmusicnews.com/2015-02-24-julian-lage-now-hot-new-major-guitar-voice-portland-jazz-festival-qa",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-oregon_2015-repeat-arrangement",
+      "source_url": "https://www.oregonmusicnews.com/2015-02-24-julian-lage-now-hot-new-major-guitar-voice-portland-jazz-festival-qa",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-read_eldridge-tone-hearing",
+      "source_url": "https://www.fretboardjournal.com/features/interview-chris-eldridge-and-julian-lage/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-read_eldridge-complement",
+      "source_url": "https://www.fretboardjournal.com/features/interview-chris-eldridge-and-julian-lage/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-read_kqed_nels-trust",
+      "source_url": "https://www.kqed.org/arts/10314475/ugly-sounds-beautiful-sounds-and-everything-in-between-a-talk-with-guitarist-julian-lage",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-read_kqed_nels-texture",
+      "source_url": "https://www.kqed.org/arts/10314475/ugly-sounds-beautiful-sounds-and-everything-in-between-a-talk-with-guitarist-julian-lage",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-read_grammy_speak-instrument-role",
+      "source_url": "https://www.grammy.com/news/julian-lage-interview-new-album-speak-to-me/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-read_grammy_speak-omission-song",
+      "source_url": "https://www.grammy.com/news/julian-lage-interview-new-album-speak-to-me/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-read_age30-quarter-note",
+      "source_url": "https://acousticguitar.com/julian-lage-at-30-a-visit-in-san-francisco-with-the-jazz-guitar-phenomenon/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-read_age30-responsive-guitar",
+      "source_url": "https://acousticguitar.com/julian-lage-at-30-a-visit-in-san-francisco-with-the-jazz-guitar-phenomenon/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-read_blindfold-accompaniment",
+      "source_url": "https://downbeat.com/news/detail/blindfold-test-julian-lage",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-read_blindfold-register-rule",
+      "source_url": "https://downbeat.com/news/detail/blindfold-test-julian-lage",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-read_blindfold-orchestration",
+      "source_url": "https://downbeat.com/news/detail/blindfold-test-julian-lage",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-read_davis_dialogue-judgment",
+      "source_url": "https://celery-begonia-cm23.squarespace.com/jazz-speaks/in-constant-conversation-kris-davis-and-julian-lage-speak",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-read_davis_dialogue-recording",
+      "source_url": "https://celery-begonia-cm23.squarespace.com/jazz-speaks/in-constant-conversation-kris-davis-and-julian-lage-speak",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-read_davis_dialogue-identity",
+      "source_url": "https://celery-begonia-cm23.squarespace.com/jazz-speaks/in-constant-conversation-kris-davis-and-julian-lage-speak",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-read_ama-listen",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-read_ama-practice-short",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-read_ama-inner-critic",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-read_ama-caricature",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-read_ama-kimock",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-read_ama-swing",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-read_ama-plateau",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-read_ama-blues-to-jazz",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-read_ama-thumb-and-polyphony",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-freshair_2016-grip-belief",
+      "source_url": "https://freshairarchive.org/segments/jazz-guitarist-julian-lage-arclight-and-shifting-musical-genres",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-freshair_2016-teachers",
+      "source_url": "https://freshairarchive.org/segments/jazz-guitarist-julian-lage-arclight-and-shifting-musical-genres",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-broken_record-map-neck",
+      "source_url": "https://www.iheart.com/podcast/1297-broken-record-with-rick-r-28643863/episode/julian-lagedon-was-232508212/",
+      "evidence_status": "text_corroborated_timestamp_pending",
+      "eligibility": "HOLD_TIMING",
+      "publication_authorized": false,
+      "reason": "No exact audio timestamp verified.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-broken_record-touchstone",
+      "source_url": "https://www.iheart.com/podcast/1297-broken-record-with-rick-r-28643863/episode/julian-lagedon-was-232508212/",
+      "evidence_status": "text_corroborated_timestamp_pending",
+      "eligibility": "HOLD_TIMING",
+      "publication_authorized": false,
+      "reason": "No exact audio timestamp verified.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-norah_2026-renewal",
+      "source_url": "https://www.iheart.com/podcast/1119-norah-jones-is-playing-al-102152218/episode/julian-lage-320722443/",
+      "evidence_status": "automatic_transcript_reviewed_no_playback",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-norah_2026-guitars-teachers",
+      "source_url": "https://www.iheart.com/podcast/1119-norah-jones-is-playing-al-102152218/episode/julian-lage-320722443/",
+      "evidence_status": "automatic_transcript_reviewed_no_playback",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-norah_2026-detune-story",
+      "source_url": "https://www.iheart.com/podcast/1119-norah-jones-is-playing-al-102152218/episode/julian-lage-320722443/",
+      "evidence_status": "automatic_transcript_reviewed_no_playback",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-norah_2026-tuning-care",
+      "source_url": "https://www.iheart.com/podcast/1119-norah-jones-is-playing-al-102152218/episode/julian-lage-320722443/",
+      "evidence_status": "automatic_transcript_reviewed_no_playback",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-dad_improv-agenda",
+      "source_url": "https://www.youtube.com/watch?v=ImAJx_SfwMA",
+      "evidence_status": "publisher_video_transcript_reviewed_no_playback",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-dad_improv-pause",
+      "source_url": "https://www.youtube.com/watch?v=ImAJx_SfwMA",
+      "evidence_status": "publisher_video_transcript_reviewed_no_playback",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-dad_improv-continue",
+      "source_url": "https://www.youtube.com/watch?v=ImAJx_SfwMA",
+      "evidence_status": "publisher_video_transcript_reviewed_no_playback",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-dad_improv-bigger-beat",
+      "source_url": "https://www.youtube.com/watch?v=ImAJx_SfwMA",
+      "evidence_status": "publisher_video_transcript_reviewed_no_playback",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-dad_improv-sparse-click",
+      "source_url": "https://www.youtube.com/watch?v=ImAJx_SfwMA",
+      "evidence_status": "publisher_video_transcript_reviewed_no_playback",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-groundup_2026-write-challenge",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-groundup_2026-time-free",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-groundup_2026-speed-motive",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-groundup_2026-beat-placement",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-groundup_2026-blues-love",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-groundup_2026-practice-categories",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-groundup_2026-play-diagnose",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-groundup_2026-versions",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-groundup_2026-terms",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-groundup_2026-teachers",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-groundup_2026-compose-record",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-dennis_workshop-arrangements",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-dennis_workshop-register-map",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-dennis_workshop-pivot",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-dennis_workshop-voicing-choice",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-dennis_workshop-rhythm-first",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-dennis_workshop-gesture",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-dennis_workshop-movement",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-dennis_workshop-endpoints",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-dennis_workshop-hands",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-dennis_workshop-pick",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-dad_story-father",
+      "source_url": "https://www.youtube.com/watch?v=fX98RkM14vU",
+      "evidence_status": "publisher_video_transcript_reviewed_no_playback",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-dad_story-burton",
+      "source_url": "https://www.youtube.com/watch?v=fX98RkM14vU",
+      "evidence_status": "publisher_video_transcript_reviewed_no_playback",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-dad_story-adapt",
+      "source_url": "https://www.youtube.com/watch?v=fX98RkM14vU",
+      "evidence_status": "publisher_video_transcript_reviewed_no_playback",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-dad_story-dynamic-asymmetry",
+      "source_url": "https://www.youtube.com/watch?v=fX98RkM14vU",
+      "evidence_status": "publisher_video_transcript_reviewed_no_playback",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-dad_story-gear-context",
+      "source_url": "https://www.youtube.com/watch?v=fX98RkM14vU",
+      "evidence_status": "publisher_video_transcript_reviewed_no_playback",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-blog_solo-solo-environment",
+      "source_url": "http://julianlage.blogspot.com/2009/12/i-want-to-get-better-at-playing-solo.html",
+      "evidence_status": "indexed_text_reviewed_authorship_pending",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-blog_etude-etude-project",
+      "source_url": "http://julianlage.blogspot.com/2010/06/guitar-etude-series-etude-1.html",
+      "evidence_status": "indexed_text_reviewed_authorship_pending",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-blog_rehearsal-recompose",
+      "source_url": "http://julianlage.blogspot.com/2009/12/rehearsal-with-dan-blake-in-sf.html",
+      "evidence_status": "indexed_text_reviewed_authorship_pending",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage"
+    },
+    {
+      "claim_id": "deep-read_before_after-django-gesture",
+      "source_url": "https://www.jazztimes.com/features/lists/before-after-with-julian-lage/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise"
+    },
+    {
+      "claim_id": "deep-read_before_after-frisell-integration",
+      "source_url": "https://www.jazztimes.com/features/lists/before-after-with-julian-lage/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise"
+    },
+    {
+      "claim_id": "deep-read_before_after-hall-counterpoint",
+      "source_url": "https://www.jazztimes.com/features/lists/before-after-with-julian-lage/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise"
+    },
+    {
+      "claim_id": "deep-read_before_after-khan-tuning",
+      "source_url": "https://www.jazztimes.com/features/lists/before-after-with-julian-lage/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise"
+    },
+    {
+      "claim_id": "deep-watch_rig-signal-connection",
+      "source_url": "https://www.premierguitar.com/videos/rig-rundown/julian-lage",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise"
+    },
+    {
+      "claim_id": "pass3-ottawa2009-bach-picking",
+      "source_url": "https://ottawacitizen.com/entertainment/jazzblog/take-five-julian-lage",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass3-ottawa2009-alexander-2009",
+      "source_url": "https://ottawacitizen.com/entertainment/jazzblog/take-five-julian-lage",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass3-ottawa2009-desert-island",
+      "source_url": "https://ottawacitizen.com/entertainment/jazzblog/take-five-julian-lage",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass3-berklee2009-burton-leadership",
+      "source_url": "https://www.berklee.edu/news/alumni-profile-julian-lage-08",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass3-berklee2009-research-student",
+      "source_url": "https://www.berklee.edu/news/alumni-profile-julian-lage-08",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass3-flatpick2012-grismans-role",
+      "source_url": "https://www.flatpick.com/v/vspfiles/downloadables/Vol_16_No_3.pdf#page=27",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass3-flatpick2012-fiddle-variation",
+      "source_url": "https://www.flatpick.com/v/vspfiles/downloadables/Vol_16_No_3.pdf#page=27",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass3-flatpick2012-collective",
+      "source_url": "https://www.flatpick.com/v/vspfiles/downloadables/Vol_16_No_3.pdf#page=27",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass3-flatpick2012-mozart-assignment",
+      "source_url": "https://www.flatpick.com/v/vspfiles/downloadables/Vol_16_No_3.pdf#page=27",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass3-flatpick2012-seasonal-practice",
+      "source_url": "https://www.flatpick.com/v/vspfiles/downloadables/Vol_16_No_3.pdf#page=27",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass3-flatpick2012-poise",
+      "source_url": "https://www.flatpick.com/v/vspfiles/downloadables/Vol_16_No_3.pdf#page=27",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass3-capitalbop2013-colleague",
+      "source_url": "https://www.capitalbop.com/interview-gary-burton-julian-lage-the-legend-and-his-famous-protege-answer-five-questions/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass3-capitalbop2013-exploration",
+      "source_url": "https://www.capitalbop.com/interview-gary-burton-julian-lage-the-legend-and-his-famous-protege-answer-five-questions/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass3-capitalbop2013-cross-listening",
+      "source_url": "https://www.capitalbop.com/interview-gary-burton-julian-lage-the-legend-and-his-famous-protege-answer-five-questions/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass3-flagpole2014-let-expire",
+      "source_url": "https://flagpole.com/music/music-features/2014/10/22/julian-lage-on-collaboration-in-the-new-age-of-guitar/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass3-flagpole2014-individual-blueprint",
+      "source_url": "https://flagpole.com/music/music-features/2014/10/22/julian-lage-on-collaboration-in-the-new-age-of-guitar/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass3-oregon2017-duo-research",
+      "source_url": "https://www.oregonmusicnews.com/julian-lage-profile",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass3-oregon2017-artistic-care",
+      "source_url": "https://www.oregonmusicnews.com/julian-lage-profile",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass3-analogue2018-electric-touch",
+      "source_url": "https://analogue.io/interviews/julian-lage",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass3-analogue2018-register-rethink",
+      "source_url": "https://analogue.io/interviews/julian-lage",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass3-analogue2018-album-purpose",
+      "source_url": "https://analogue.io/interviews/julian-lage",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass3-mr2018-breath",
+      "source_url": "https://www.musicradar.com/news/10-questions-for-julian-lage-a-lot-of-tension-and-related-issues-can-be-connected-to-how-we-breathe-as-guitarists",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass3-mr2018-metronome-kaye",
+      "source_url": "https://www.musicradar.com/news/10-questions-for-julian-lage-a-lot-of-tension-and-related-issues-can-be-connected-to-how-we-breathe-as-guitarists",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass3-mr2018-recording-variable",
+      "source_url": "https://www.musicradar.com/news/10-questions-for-julian-lage-a-lot-of-tension-and-related-issues-can-be-connected-to-how-we-breathe-as-guitarists",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass3-mr2018-balance",
+      "source_url": "https://www.musicradar.com/news/10-questions-for-julian-lage-a-lot-of-tension-and-related-issues-can-be-connected-to-how-we-breathe-as-guitarists",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass3-mr2024-shuffle",
+      "source_url": "https://www.musicradar.com/news/julian-lage-speak-to-me-interview",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass3-mr2024-punctuation",
+      "source_url": "https://www.musicradar.com/news/julian-lage-speak-to-me-interview",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass3-mr2024-sound-forward",
+      "source_url": "https://www.musicradar.com/news/julian-lage-speak-to-me-interview",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass3-mr2024-orchestration",
+      "source_url": "https://www.musicradar.com/news/julian-lage-speak-to-me-interview",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass3-mr2024-jeffbeck",
+      "source_url": "https://www.musicradar.com/news/julian-lage-speak-to-me-interview",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass3-ej2025-world-instrument",
+      "source_url": "https://www.everythingjazz.com/story/julian-lage-the-shape-shifter/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass3-ej2025-room-solo",
+      "source_url": "https://www.everythingjazz.com/story/julian-lage-the-shape-shifter/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass3-thirdstory2021-speech-weight",
+      "source_url": "https://www.third-story.com/listen/julianlage",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass3-blog_intro2009-purpose",
+      "source_url": "http://julianlage.blogspot.com/2009/",
+      "evidence_status": "indexed_text_reviewed_authorship_pending",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass3-blog_showing2009-teacher-reading",
+      "source_url": "http://julianlage.blogspot.com/2009/",
+      "evidence_status": "indexed_text_reviewed_authorship_pending",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass3-blog_swap2010-learning-by-listening",
+      "source_url": "http://julianlage.blogspot.com/2010/",
+      "evidence_status": "indexed_text_reviewed_authorship_pending",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass3-blog_dance2010-anticipate-movement",
+      "source_url": "http://julianlage.blogspot.com/2010/",
+      "evidence_status": "indexed_text_reviewed_authorship_pending",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass4-read_davids-theory-language",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise"
+    },
+    {
+      "claim_id": "pass4-read_davids-known-basics",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise"
+    },
+    {
+      "claim_id": "pass4-read_davids-touchstone",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise"
+    },
+    {
+      "claim_id": "pass4-read_davids-avoidance",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise"
+    },
+    {
+      "claim_id": "pass4-read_davids-realistic-performance",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise"
+    },
+    {
+      "claim_id": "pass4-read_davids-audience",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise"
+    },
+    {
+      "claim_id": "pass4-read_davids-song-led",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise"
+    },
+    {
+      "claim_id": "pass4-read_davids-intonation",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise"
+    },
+    {
+      "claim_id": "pass4-gw_wong_excerpt-release",
+      "source_url": "https://www.guitarworld.com/news/julian-lage-effects-pedals-cory-wong",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise"
+    },
+    {
+      "claim_id": "pass4-gw_wong_excerpt-signal",
+      "source_url": "https://www.guitarworld.com/news/julian-lage-effects-pedals-cory-wong",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise"
+    },
+    {
+      "claim_id": "pass4-vg2015-squeaks",
+      "source_url": "https://www.vintageguitar.com/22798/julian-lage-2/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise"
+    },
+    {
+      "claim_id": "pass4-vg2015-musical-intention",
+      "source_url": "https://www.vintageguitar.com/22798/julian-lage-2/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise"
+    },
+    {
+      "claim_id": "pass4-vg2015-rest",
+      "source_url": "https://www.vintageguitar.com/22798/julian-lage-2/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise"
+    },
+    {
+      "claim_id": "pass4-vg2015-implication",
+      "source_url": "https://www.vintageguitar.com/22798/julian-lage-2/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise"
+    },
+    {
+      "claim_id": "pass4-bja538-solo-space",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "evidence_status": "publisher_hosted_transcript_reviewed_no_playback",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise"
+    },
+    {
+      "claim_id": "pass4-bja538-solo-responsibility",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "evidence_status": "publisher_hosted_transcript_reviewed_no_playback",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise"
+    },
+    {
+      "claim_id": "pass4-bja538-nonhierarchical-time",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "evidence_status": "publisher_hosted_transcript_reviewed_no_playback",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise"
+    },
+    {
+      "claim_id": "pass4-bja538-counterpoint",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "evidence_status": "publisher_hosted_transcript_reviewed_no_playback",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise"
+    },
+    {
+      "claim_id": "pass4-bja538-two-axes",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "evidence_status": "publisher_hosted_transcript_reviewed_no_playback",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise"
+    },
+    {
+      "claim_id": "pass4-bja538-interpret-own",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "evidence_status": "publisher_hosted_transcript_reviewed_no_playback",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise"
+    },
+    {
+      "claim_id": "pass4-bja538-transcription-snapshot",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "evidence_status": "publisher_hosted_transcript_reviewed_no_playback",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise"
+    },
+    {
+      "claim_id": "pass4-bja538-interpretation",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "evidence_status": "publisher_hosted_transcript_reviewed_no_playback",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise"
+    },
+    {
+      "claim_id": "pass4-bja538-resonant-environment",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "evidence_status": "publisher_hosted_transcript_reviewed_no_playback",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise"
+    },
+    {
+      "claim_id": "pass4-ag2015session-trust",
+      "source_url": "https://www.youtube.com/watch?v=GoLK4Gq3wMA",
+      "evidence_status": "publisher_video_transcript_reviewed_no_playback",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise"
+    },
+    {
+      "claim_id": "pass4-ag2015session-instrument-feedback",
+      "source_url": "https://www.youtube.com/watch?v=GoLK4Gq3wMA",
+      "evidence_status": "publisher_video_transcript_reviewed_no_playback",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise"
+    },
+    {
+      "claim_id": "pass4-ag2015session-constraints",
+      "source_url": "https://www.youtube.com/watch?v=GoLK4Gq3wMA",
+      "evidence_status": "publisher_video_transcript_reviewed_no_playback",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise"
+    },
+    {
+      "claim_id": "pass4-ag2015session-voice",
+      "source_url": "https://www.youtube.com/watch?v=GoLK4Gq3wMA",
+      "evidence_status": "publisher_video_transcript_reviewed_no_playback",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise"
+    },
+    {
+      "claim_id": "pass4-ag2015session-melody-first",
+      "source_url": "https://www.youtube.com/watch?v=GoLK4Gq3wMA",
+      "evidence_status": "publisher_video_transcript_reviewed_no_playback",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise"
+    },
+    {
+      "claim_id": "pass4-tijc2017-pick-grip",
+      "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
+      "evidence_status": "attendee_report_reviewed_primary_verification_pending",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise"
+    },
+    {
+      "claim_id": "pass4-tijc2017-picking-cycle",
+      "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
+      "evidence_status": "attendee_report_reviewed_primary_verification_pending",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise"
+    },
+    {
+      "claim_id": "pass4-tijc2017-movement-scale",
+      "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
+      "evidence_status": "attendee_report_reviewed_primary_verification_pending",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise"
+    },
+    {
+      "claim_id": "pass4-tijc2017-etudes-breath",
+      "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
+      "evidence_status": "attendee_report_reviewed_primary_verification_pending",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise"
+    },
+    {
+      "claim_id": "pass4-tijc2017-setlist",
+      "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
+      "evidence_status": "attendee_report_reviewed_primary_verification_pending",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise"
+    },
+    {
+      "claim_id": "pass4-learn_diving-anticipation",
+      "source_url": "https://www.premierguitar.com/digging-deeper-the-diving-board-effect",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application; no attributed prescribed regimen"
+    },
+    {
+      "claim_id": "pass4-learn_diving-both-strokes",
+      "source_url": "https://www.premierguitar.com/digging-deeper-the-diving-board-effect",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application; no attributed prescribed regimen"
+    },
+    {
+      "claim_id": "pass4-learn_diving-support-conflict",
+      "source_url": "https://www.premierguitar.com/digging-deeper-the-diving-board-effect",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application; no attributed prescribed regimen"
+    },
+    {
+      "claim_id": "pass4-learn_diving-fretting-release",
+      "source_url": "https://www.premierguitar.com/digging-deeper-the-diving-board-effect",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application; no attributed prescribed regimen"
+    },
+    {
+      "claim_id": "pass4-learn_diving-trajectory",
+      "source_url": "https://www.premierguitar.com/digging-deeper-the-diving-board-effect",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Original Atlas application; no attributed prescribed regimen"
+    },
+    {
+      "claim_id": "pass4-sf2000-study-crossings",
+      "source_url": "https://www.sfchronicle.com/bayarea/article/an-old-soul-twelve-year-old-julian-lage-will-3240386.php",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application; no attributed prescribed regimen"
+    },
+    {
+      "claim_id": "pass4-sf2000-expression-first",
+      "source_url": "https://www.sfchronicle.com/bayarea/article/an-old-soul-twelve-year-old-julian-lage-will-3240386.php",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application; no attributed prescribed regimen"
+    },
+    {
+      "claim_id": "pass4-acquaro2015-single-note",
+      "source_url": "https://acquaro.com/2015/10/08/julian-lage-an-interview/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application; no attributed prescribed regimen"
+    },
+    {
+      "claim_id": "pass4-acquaro2015-open-score",
+      "source_url": "https://acquaro.com/2015/10/08/julian-lage-an-interview/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application; no attributed prescribed regimen"
+    },
+    {
+      "claim_id": "pass4-acquaro2015-instrument-specific",
+      "source_url": "https://acquaro.com/2015/10/08/julian-lage-an-interview/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "FRESH_TEXT_EDITORIAL_CANDIDATE",
+      "publication_authorized": false,
+      "reason": "Scoped text support; independent semantic, rights and safety review required.",
+      "exercise_attribution": "Original Atlas application; no attributed prescribed regimen"
+    },
+    {
+      "claim_id": "pass5-learn_three_dimensions-inner-line",
+      "source_url": "https://www.premierguitar.com/digging-deeper-learning-tunes-in-three-dimensions",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Atlas editorial application, not an attributed lesson or regimen"
+    },
+    {
+      "claim_id": "pass5-learn_comping-phrase-architecture",
+      "source_url": "https://www.premierguitar.com/digging-deeper-bridging-the-comping-gap",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Atlas editorial application, not an attributed lesson or regimen"
+    },
+    {
+      "claim_id": "pass5-learn_comping-density",
+      "source_url": "https://www.premierguitar.com/digging-deeper-bridging-the-comping-gap",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Atlas editorial application, not an attributed lesson or regimen"
+    },
+    {
+      "claim_id": "pass5-learn_voicings-one-note-motion",
+      "source_url": "https://www.premierguitar.com/digging-deeper-creative-chord-construction",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Atlas editorial application, not an attributed lesson or regimen"
+    },
+    {
+      "claim_id": "pass5-learn_voicings-kimock-octaves",
+      "source_url": "https://www.premierguitar.com/digging-deeper-creative-chord-construction",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Atlas editorial application, not an attributed lesson or regimen"
+    },
+    {
+      "claim_id": "pass5-learn_polyrhythm-predict-pulse",
+      "source_url": "https://www.premierguitar.com/digging-deeper-polyrhythmic-fundamentals",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Atlas editorial application, not an attributed lesson or regimen"
+    },
+    {
+      "claim_id": "pass5-learn_polyrhythm-accent-cycle",
+      "source_url": "https://www.premierguitar.com/digging-deeper-polyrhythmic-fundamentals",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Atlas editorial application, not an attributed lesson or regimen"
+    },
+    {
+      "claim_id": "pass5-gw_free-emergent-tonality",
+      "source_url": "https://www.guitarworld.com/lessons/how-free-exploration-can-inspire-new-compositional-creations",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Atlas editorial application, not an attributed lesson or regimen"
+    },
+    {
+      "claim_id": "pass5-learn_dimension-bass-under-line",
+      "source_url": "https://acousticguitar.com/5-minute-lesson-julian-lage-teaches-how-to-add-dimension-to-your-playing/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Atlas editorial application, not an attributed lesson or regimen"
+    },
+    {
+      "claim_id": "pass5-learn_quiet-rut-improv",
+      "source_url": "https://acousticguitar.com/5-minute-lesson-practice-warm-up-tips-by-julian-lage/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Atlas editorial application, not an attributed lesson or regimen"
+    },
+    {
+      "claim_id": "pass5-read_ama-standards-return",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Atlas editorial application, not an attributed lesson or regimen"
+    },
+    {
+      "claim_id": "pass5-read_ama-timing-test",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Atlas editorial application, not an attributed lesson or regimen"
+    },
+    {
+      "claim_id": "pass5-read_ama-lead-sheets",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Atlas editorial application, not an attributed lesson or regimen"
+    },
+    {
+      "claim_id": "pass5-read_davids-pause-investigation",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Atlas editorial application, not an attributed lesson or regimen"
+    },
+    {
+      "claim_id": "pass5-broken_record-adapt-instrument",
+      "source_url": "https://www.iheart.com/podcast/1297-broken-record-with-rick-r-28643863/episode/julian-lagedon-was-232508212/",
+      "evidence_status": "automatic_transcript_reviewed_no_playback",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Atlas editorial application, not an attributed lesson or regimen"
+    },
+    {
+      "claim_id": "pass5-broken_record-position-rotation",
+      "source_url": "https://www.iheart.com/podcast/1297-broken-record-with-rick-r-28643863/episode/julian-lagedon-was-232508212/",
+      "evidence_status": "automatic_transcript_reviewed_no_playback",
+      "eligibility": "HOLD_PROVISIONAL",
+      "publication_authorized": false,
+      "reason": "Existing attribution/audio/authorship/secondary report gate retained.",
+      "exercise_attribution": "Atlas editorial application, not an attributed lesson or regimen"
+    },
+    {
+      "claim_id": "pass5-harrison2019_public-ornament",
+      "source_url": "https://joelharrison.substack.com/p/my-interview-with-julian-lage",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Atlas editorial application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass5-harrison2019_public-composition-gap",
+      "source_url": "https://joelharrison.substack.com/p/my-interview-with-julian-lage",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Atlas editorial application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass5-harrison2019_public-standards-writing",
+      "source_url": "https://joelharrison.substack.com/p/my-interview-with-julian-lage",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Atlas editorial application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass5-harrison2019_public-tradition",
+      "source_url": "https://joelharrison.substack.com/p/my-interview-with-julian-lage",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Atlas editorial application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass5-mergner2025-cline-freedom",
+      "source_url": "https://leemergner.substack.com/p/julian-lage-a-guitar-has-to-get-you",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Atlas editorial application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass5-mergner2025-roeder-composition",
+      "source_url": "https://leemergner.substack.com/p/julian-lage-a-guitar-has-to-get-you",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Atlas editorial application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass5-mergner2025-glaspy-editor",
+      "source_url": "https://leemergner.substack.com/p/julian-lage-a-guitar-has-to-get-you",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Atlas editorial application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass5-mergner2025-instrument-curiosity",
+      "source_url": "https://leemergner.substack.com/p/julian-lage-a-guitar-has-to-get-you",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Atlas editorial application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass5-gp_scenes2026-ensemble-pivot",
+      "source_url": "https://www.guitarplayer.com/music/julian-lage-on-his-latest-album-scenes-from-above",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Atlas editorial application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass5-gp_scenes2026-opal-form",
+      "source_url": "https://www.guitarplayer.com/music/julian-lage-on-his-latest-album-scenes-from-above",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Atlas editorial application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass5-gp_scenes2026-talking-drum",
+      "source_url": "https://www.guitarplayer.com/music/julian-lage-on-his-latest-album-scenes-from-above",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Atlas editorial application, not attributed to Lage"
+    },
+    {
+      "claim_id": "pass5-gp_scenes2026-ocala",
+      "source_url": "https://www.guitarplayer.com/music/julian-lage-on-his-latest-album-scenes-from-above",
+      "evidence_status": "specific_text_claim_reviewed",
+      "eligibility": "PRIOR_TEXT_REVIEW_PENDING",
+      "publication_authorized": false,
+      "reason": "Prior grade retained; no fresh supported disposition in Pass VI–VIII overlay.",
+      "exercise_attribution": "Atlas editorial application, not attributed to Lage"
+    }
+  ]
+}
