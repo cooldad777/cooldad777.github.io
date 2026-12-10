@@ -1,0 +1,741 @@
+{
+  "date": "2026-12-10",
+  "verdict": "HOLD",
+  "scope": "Bounded continuation; direct publisher text and transcript reread, not audio or independent second-agent verification. Unreviewed claims explicitly retained.",
+  "summary": {
+    "target": 87,
+    "reviewed": 29,
+    "dispositions": {
+      "archive_access_or_fidelity_pending": 21,
+      "supported": 12,
+      "transcript_support_hold": 12,
+      "not_freshly_reviewed": 1,
+      "recording_pending_no_fresh_playback": 36,
+      "secondary_report_hold": 5
+    },
+    "manifest": {
+      "PRIOR_TEXT_REVIEW_PENDING": 75,
+      "FRESH_TEXT_EDITORIAL_CANDIDATE": 80,
+      "HOLD_TIMING": 2,
+      "HOLD_PROVISIONAL": 63
+    },
+    "all_release_authorized": 0,
+    "original_provisional": 63,
+    "original_timing": 2
+  },
+  "checks": {
+    "baseline": true,
+    "target": true,
+    "review_unique": true,
+    "claims": true,
+    "claim_originals": true,
+    "inventory": true,
+    "queue": true,
+    "entries": true,
+    "exercises": true,
+    "techniques": true,
+    "principles": true,
+    "links": true,
+    "principle_edges": true,
+    "technique_edges": true,
+    "dag": true,
+    "lineage": true,
+    "gates": true,
+    "manifest": true,
+    "protected": true
+  },
+  "baseline": {
+    "ledger": "bd9a710f0b48193c497f3676b61d30f977fb7729",
+    "graph": "2949ab10698ae3871924980195c171ed0f8b895e",
+    "audit": "8570f6411ebaea93b3822f171c58fbbbc2810c9c"
+  },
+  "reconciled": {
+    "ledger": "57c28344f8f9805e1e18982658a0667b6d959eaa",
+    "graph": "e8fff0d044e4627a337c6ee21c70c247118c9f7c"
+  },
+  "protected_before": {
+    "main": "e1835e54e5e92e46ff7fa5b450650a71060aa88f",
+    "research": "e1835e54e5e92e46ff7fa5b450650a71060aa88f",
+    "stage3": "7f0d100bc5507d9a1282b7cff6a5e284ce78d60f"
+  },
+  "records": [
+    {
+      "claim_id": "deep-jazz_eigsti-environment",
+      "entry_id": "jazz_eigsti",
+      "source_url": "https://www.jazz.com/features-and-interviews/2009-1-9-a-conversation-with-taylor-eigsti-and-julian-lage",
+      "status": "archive_access_or_fidelity_pending",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "deep-jazz_eigsti-spontaneous-composition",
+      "entry_id": "jazz_eigsti",
+      "source_url": "https://www.jazz.com/features-and-interviews/2009-1-9-a-conversation-with-taylor-eigsti-and-julian-lage",
+      "status": "archive_access_or_fidelity_pending",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "deep-gp_acoustic-acoustic-loudness",
+      "entry_id": "gp_acoustic",
+      "source_url": "https://www.guitarplayer.com/players/julian-lage-speak-to-me",
+      "status": "supported",
+      "locator": "Guitar Player Apr 3 2024 lines 177–183",
+      "note": "Studio separation, monitoring and responsive musicians enable gentle acoustic sound; no general guarantee.",
+      "date": "2026-12-10"
+    },
+    {
+      "claim_id": "deep-gp_acoustic-solo-complete",
+      "entry_id": "gp_acoustic",
+      "source_url": "https://www.guitarplayer.com/players/julian-lage-speak-to-me",
+      "status": "supported",
+      "locator": "Guitar Player lines 193–200",
+      "note": "Artist explicitly says unaccompanied melodic line can carry whole story; his experience, not rule against polyphony.",
+      "date": "2026-12-10"
+    },
+    {
+      "claim_id": "deep-read_age30-responsive-guitar",
+      "entry_id": "read_age30",
+      "source_url": "https://acousticguitar.com/julian-lage-at-30-a-visit-in-san-francisco-with-the-jazz-guitar-phenomenon/",
+      "status": "supported",
+      "locator": "Acoustic Guitar 2018 lines 125–128",
+      "note": "Reporter describes search for responsive acoustic guitar after changing technique; personal history, not causal clinical conclusion.",
+      "date": "2026-12-10"
+    },
+    {
+      "claim_id": "deep-read_ama-inner-critic",
+      "entry_id": "read_ama",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "status": "supported",
+      "locator": "Official Reddit AMA June 16 2021, author reply lines 350–351",
+      "note": "Writing down harsh internal commentary helps him identify it as unreliable and approach practice with compassion; not mental health treatment.",
+      "date": "2026-12-10"
+    },
+    {
+      "claim_id": "deep-read_ama-caricature",
+      "entry_id": "read_ama",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "status": "supported",
+      "locator": "AMA author reply lines 383–384",
+      "note": "Playfully magnify influence to recognize larger characteristics and let go of minor details.",
+      "date": "2026-12-10"
+    },
+    {
+      "claim_id": "deep-read_ama-swing",
+      "entry_id": "read_ama",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "status": "supported",
+      "locator": "AMA author reply line 1126",
+      "note": "Compare own phrasing with admired recordings; vary solo chorus count.",
+      "date": "2026-12-10"
+    },
+    {
+      "claim_id": "deep-norah_2026-renewal",
+      "entry_id": "norah_2026",
+      "source_url": "https://www.iheart.com/podcast/1119-norah-jones-is-playing-al-102152218/episode/julian-lage-320722443/",
+      "status": "transcript_support_hold",
+      "locator": "iHeart auto transcript Speaker 3 01:57–03:09 lines 90–124",
+      "note": "Playing outside professional obligations and listening back supports personal reflection. Published Feb 3 2026; recorded Dec 11 2024.",
+      "date": "2026-12-10"
+    },
+    {
+      "claim_id": "deep-norah_2026-guitars-teachers",
+      "entry_id": "norah_2026",
+      "source_url": "https://www.iheart.com/podcast/1119-norah-jones-is-playing-al-102152218/episode/julian-lage-320722443/",
+      "status": "transcript_support_hold",
+      "locator": "iHeart Speaker 3 03:19–04:38 lines 136–167",
+      "note": "Small number of instruments as teachers; stewardship metaphor, not gear requirement.",
+      "date": "2026-12-10"
+    },
+    {
+      "claim_id": "deep-norah_2026-detune-story",
+      "entry_id": "norah_2026",
+      "source_url": "https://www.iheart.com/podcast/1119-norah-jones-is-playing-al-102152218/episode/julian-lage-320722443/",
+      "status": "not_freshly_reviewed",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "deep-norah_2026-tuning-care",
+      "entry_id": "norah_2026",
+      "source_url": "https://www.iheart.com/podcast/1119-norah-jones-is-playing-al-102152218/episode/julian-lage-320722443/",
+      "status": "transcript_support_hold",
+      "locator": "iHeart Speaker 3 01:02:24–01:03:25 lines 1515–1542",
+      "note": "Same Khan lesson as JazzTimes; 50 vs 40 minutes recalled, retain only most of lesson. No playback.",
+      "date": "2026-12-10"
+    },
+    {
+      "claim_id": "deep-dad_improv-agenda",
+      "entry_id": "dad_improv",
+      "source_url": "https://www.youtube.com/watch?v=ImAJx_SfwMA",
+      "status": "recording_pending_no_fresh_playback",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "deep-dad_improv-pause",
+      "entry_id": "dad_improv",
+      "source_url": "https://www.youtube.com/watch?v=ImAJx_SfwMA",
+      "status": "recording_pending_no_fresh_playback",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "deep-dad_improv-continue",
+      "entry_id": "dad_improv",
+      "source_url": "https://www.youtube.com/watch?v=ImAJx_SfwMA",
+      "status": "recording_pending_no_fresh_playback",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "deep-dad_improv-bigger-beat",
+      "entry_id": "dad_improv",
+      "source_url": "https://www.youtube.com/watch?v=ImAJx_SfwMA",
+      "status": "recording_pending_no_fresh_playback",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "deep-dad_improv-sparse-click",
+      "entry_id": "dad_improv",
+      "source_url": "https://www.youtube.com/watch?v=ImAJx_SfwMA",
+      "status": "recording_pending_no_fresh_playback",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "deep-groundup_2026-write-challenge",
+      "entry_id": "groundup_2026",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "status": "recording_pending_no_fresh_playback",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "deep-groundup_2026-time-free",
+      "entry_id": "groundup_2026",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "status": "recording_pending_no_fresh_playback",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "deep-groundup_2026-speed-motive",
+      "entry_id": "groundup_2026",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "status": "recording_pending_no_fresh_playback",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "deep-groundup_2026-beat-placement",
+      "entry_id": "groundup_2026",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "status": "recording_pending_no_fresh_playback",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "deep-groundup_2026-blues-love",
+      "entry_id": "groundup_2026",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "status": "recording_pending_no_fresh_playback",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "deep-groundup_2026-practice-categories",
+      "entry_id": "groundup_2026",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "status": "recording_pending_no_fresh_playback",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "deep-groundup_2026-play-diagnose",
+      "entry_id": "groundup_2026",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "status": "recording_pending_no_fresh_playback",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "deep-groundup_2026-versions",
+      "entry_id": "groundup_2026",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "status": "recording_pending_no_fresh_playback",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "deep-groundup_2026-terms",
+      "entry_id": "groundup_2026",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "status": "recording_pending_no_fresh_playback",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "deep-groundup_2026-teachers",
+      "entry_id": "groundup_2026",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "status": "recording_pending_no_fresh_playback",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "deep-groundup_2026-compose-record",
+      "entry_id": "groundup_2026",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "status": "recording_pending_no_fresh_playback",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "deep-dennis_workshop-arrangements",
+      "entry_id": "dennis_workshop",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "status": "recording_pending_no_fresh_playback",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "deep-dennis_workshop-register-map",
+      "entry_id": "dennis_workshop",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "status": "recording_pending_no_fresh_playback",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "deep-dennis_workshop-pivot",
+      "entry_id": "dennis_workshop",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "status": "recording_pending_no_fresh_playback",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "deep-dennis_workshop-voicing-choice",
+      "entry_id": "dennis_workshop",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "status": "recording_pending_no_fresh_playback",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "deep-dennis_workshop-rhythm-first",
+      "entry_id": "dennis_workshop",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "status": "recording_pending_no_fresh_playback",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "deep-dennis_workshop-gesture",
+      "entry_id": "dennis_workshop",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "status": "recording_pending_no_fresh_playback",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "deep-dennis_workshop-movement",
+      "entry_id": "dennis_workshop",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "status": "recording_pending_no_fresh_playback",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "deep-dennis_workshop-endpoints",
+      "entry_id": "dennis_workshop",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "status": "recording_pending_no_fresh_playback",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "deep-dennis_workshop-hands",
+      "entry_id": "dennis_workshop",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "status": "recording_pending_no_fresh_playback",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "deep-dennis_workshop-pick",
+      "entry_id": "dennis_workshop",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "status": "recording_pending_no_fresh_playback",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "deep-dad_story-father",
+      "entry_id": "dad_story",
+      "source_url": "https://www.youtube.com/watch?v=fX98RkM14vU",
+      "status": "recording_pending_no_fresh_playback",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "deep-dad_story-burton",
+      "entry_id": "dad_story",
+      "source_url": "https://www.youtube.com/watch?v=fX98RkM14vU",
+      "status": "recording_pending_no_fresh_playback",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "deep-dad_story-adapt",
+      "entry_id": "dad_story",
+      "source_url": "https://www.youtube.com/watch?v=fX98RkM14vU",
+      "status": "recording_pending_no_fresh_playback",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "deep-dad_story-dynamic-asymmetry",
+      "entry_id": "dad_story",
+      "source_url": "https://www.youtube.com/watch?v=fX98RkM14vU",
+      "status": "recording_pending_no_fresh_playback",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "deep-dad_story-gear-context",
+      "entry_id": "dad_story",
+      "source_url": "https://www.youtube.com/watch?v=fX98RkM14vU",
+      "status": "recording_pending_no_fresh_playback",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "deep-blog_solo-solo-environment",
+      "entry_id": "blog_solo",
+      "source_url": "http://julianlage.blogspot.com/2009/12/i-want-to-get-better-at-playing-solo.html",
+      "status": "archive_access_or_fidelity_pending",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "deep-blog_etude-etude-project",
+      "entry_id": "blog_etude",
+      "source_url": "http://julianlage.blogspot.com/2010/06/guitar-etude-series-etude-1.html",
+      "status": "archive_access_or_fidelity_pending",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "deep-blog_rehearsal-recompose",
+      "entry_id": "blog_rehearsal",
+      "source_url": "http://julianlage.blogspot.com/2009/12/rehearsal-with-dan-blake-in-sf.html",
+      "status": "archive_access_or_fidelity_pending",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "deep-read_before_after-hall-counterpoint",
+      "entry_id": "read_before_after",
+      "source_url": "https://www.jazztimes.com/features/lists/before-after-with-julian-lage/",
+      "status": "supported",
+      "locator": "JazzTimes originally Aug 9 2014, lines 62–69",
+      "note": "Rollins/Hall distinct but complementary voices; separate Burton/Hall discussion explicitly links sparse comping to harmonic implication.",
+      "date": "2026-12-10"
+    },
+    {
+      "claim_id": "deep-read_before_after-khan-tuning",
+      "entry_id": "read_before_after",
+      "source_url": "https://www.jazztimes.com/features/lists/before-after-with-julian-lage/",
+      "status": "supported",
+      "locator": "JazzTimes lines 73–76",
+      "note": "Lage recalls most of an hour spent tuning and hearing blended overtones; approximate duration differs from 2026 recollection.",
+      "date": "2026-12-10"
+    },
+    {
+      "claim_id": "pass3-ottawa2009-bach-picking",
+      "entry_id": "ottawa2009",
+      "source_url": "https://ottawacitizen.com/entertainment/jazzblog/take-five-julian-lage",
+      "status": "archive_access_or_fidelity_pending",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "pass3-ottawa2009-alexander-2009",
+      "entry_id": "ottawa2009",
+      "source_url": "https://ottawacitizen.com/entertainment/jazzblog/take-five-julian-lage",
+      "status": "archive_access_or_fidelity_pending",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "pass3-ottawa2009-desert-island",
+      "entry_id": "ottawa2009",
+      "source_url": "https://ottawacitizen.com/entertainment/jazzblog/take-five-julian-lage",
+      "status": "archive_access_or_fidelity_pending",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "pass3-berklee2009-burton-leadership",
+      "entry_id": "berklee2009",
+      "source_url": "https://www.berklee.edu/news/alumni-profile-julian-lage-08",
+      "status": "supported",
+      "locator": "Berklee Today Summer 2009 lines 51–52",
+      "note": "Artist credits Burton's organization, set planning, freshness and travel stamina.",
+      "date": "2026-12-10",
+      "alternate_url": "https://www.berklee.edu/berklee-today/summer-2009/alumni-profile/julian-lage"
+    },
+    {
+      "claim_id": "pass3-berklee2009-research-student",
+      "entry_id": "berklee2009",
+      "source_url": "https://www.berklee.edu/news/alumni-profile-julian-lage-08",
+      "status": "supported",
+      "locator": "Berklee Today Summer 2009 lines 53–54",
+      "note": "Research student, study and interaction; artist diploma supported classical composition and debut recording.",
+      "date": "2026-12-10",
+      "alternate_url": "https://www.berklee.edu/berklee-today/summer-2009/alumni-profile/julian-lage"
+    },
+    {
+      "claim_id": "pass3-flatpick2012-grismans-role",
+      "entry_id": "flatpick2012",
+      "source_url": "https://www.flatpick.com/v/vspfiles/downloadables/Vol_16_No_3.pdf#page=27",
+      "status": "archive_access_or_fidelity_pending",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "pass3-flatpick2012-fiddle-variation",
+      "entry_id": "flatpick2012",
+      "source_url": "https://www.flatpick.com/v/vspfiles/downloadables/Vol_16_No_3.pdf#page=27",
+      "status": "archive_access_or_fidelity_pending",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "pass3-flatpick2012-collective",
+      "entry_id": "flatpick2012",
+      "source_url": "https://www.flatpick.com/v/vspfiles/downloadables/Vol_16_No_3.pdf#page=27",
+      "status": "archive_access_or_fidelity_pending",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "pass3-flatpick2012-mozart-assignment",
+      "entry_id": "flatpick2012",
+      "source_url": "https://www.flatpick.com/v/vspfiles/downloadables/Vol_16_No_3.pdf#page=27",
+      "status": "archive_access_or_fidelity_pending",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "pass3-flatpick2012-seasonal-practice",
+      "entry_id": "flatpick2012",
+      "source_url": "https://www.flatpick.com/v/vspfiles/downloadables/Vol_16_No_3.pdf#page=27",
+      "status": "archive_access_or_fidelity_pending",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "pass3-flatpick2012-poise",
+      "entry_id": "flatpick2012",
+      "source_url": "https://www.flatpick.com/v/vspfiles/downloadables/Vol_16_No_3.pdf#page=27",
+      "status": "archive_access_or_fidelity_pending",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "pass3-oregon2017-artistic-care",
+      "entry_id": "oregon2017",
+      "source_url": "https://www.oregonmusicnews.com/julian-lage-profile",
+      "status": "supported",
+      "locator": "Oregon Music News April 19 2017 lines 64–68",
+      "note": "Specific context is album artwork and record preparation; delay for quality, not general deadline avoidance.",
+      "date": "2026-12-10"
+    },
+    {
+      "claim_id": "pass3-analogue2018-electric-touch",
+      "entry_id": "analogue2018",
+      "source_url": "https://analogue.io/interviews/julian-lage",
+      "status": "archive_access_or_fidelity_pending",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "pass3-analogue2018-register-rethink",
+      "entry_id": "analogue2018",
+      "source_url": "https://analogue.io/interviews/julian-lage",
+      "status": "archive_access_or_fidelity_pending",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "pass3-analogue2018-album-purpose",
+      "entry_id": "analogue2018",
+      "source_url": "https://analogue.io/interviews/julian-lage",
+      "status": "archive_access_or_fidelity_pending",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "pass3-blog_intro2009-purpose",
+      "entry_id": "blog_intro2009",
+      "source_url": "http://julianlage.blogspot.com/2009/",
+      "status": "archive_access_or_fidelity_pending",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "pass3-blog_showing2009-teacher-reading",
+      "entry_id": "blog_showing2009",
+      "source_url": "http://julianlage.blogspot.com/2009/",
+      "status": "archive_access_or_fidelity_pending",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "pass3-blog_swap2010-learning-by-listening",
+      "entry_id": "blog_swap2010",
+      "source_url": "http://julianlage.blogspot.com/2010/",
+      "status": "archive_access_or_fidelity_pending",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "pass3-blog_dance2010-anticipate-movement",
+      "entry_id": "blog_dance2010",
+      "source_url": "http://julianlage.blogspot.com/2010/",
+      "status": "archive_access_or_fidelity_pending",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "pass4-bja538-solo-space",
+      "entry_id": "bja538",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "status": "transcript_support_hold",
+      "locator": "Publisher transcript guest turn 8:01 lines 109–112",
+      "note": "Rejects obligatory one-person band, values omission; no audition.",
+      "date": "2026-12-10"
+    },
+    {
+      "claim_id": "pass4-bja538-solo-responsibility",
+      "entry_id": "bja538",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "status": "transcript_support_hold",
+      "locator": "Publisher transcript 8:01 lines 112–113",
+      "note": "Individual responsibility in ensemble; speaker labels and exact audio not independently confirmed.",
+      "date": "2026-12-10"
+    },
+    {
+      "claim_id": "pass4-bja538-nonhierarchical-time",
+      "entry_id": "bja538",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "status": "transcript_support_hold",
+      "locator": "Publisher transcript lines 124–127",
+      "note": "Kottke and Spence examples: bass need not always underpin time; contextual.",
+      "date": "2026-12-10"
+    },
+    {
+      "claim_id": "pass4-bja538-counterpoint",
+      "entry_id": "bja538",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "status": "transcript_support_hold",
+      "locator": "Publisher transcript 14:09 lines 147–149",
+      "note": "Independent voices, omission and return produce orchestration possibilities.",
+      "date": "2026-12-10"
+    },
+    {
+      "claim_id": "pass4-bja538-two-axes",
+      "entry_id": "bja538",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "status": "transcript_support_hold",
+      "locator": "Publisher transcript 15:17 lines 155–158",
+      "note": "Two axes and variable timbre of a simple chord; no quantitative acoustics claim.",
+      "date": "2026-12-10"
+    },
+    {
+      "claim_id": "pass4-bja538-interpret-own",
+      "entry_id": "bja538",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "status": "transcript_support_hold",
+      "locator": "Publisher transcript 18:11 lines 163–168",
+      "note": "Unfinished writing displaced interpretation; discarded first recording.",
+      "date": "2026-12-10"
+    },
+    {
+      "claim_id": "pass4-bja538-transcription-snapshot",
+      "entry_id": "bja538",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "status": "transcript_support_hold",
+      "locator": "Publisher transcript 20:33 lines 173–177",
+      "note": "Book transcribes record performance; underlying tune can vary. Do not reproduce score.",
+      "date": "2026-12-10"
+    },
+    {
+      "claim_id": "pass4-bja538-interpretation",
+      "entry_id": "bja538",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "status": "transcript_support_hold",
+      "locator": "Publisher transcript 22:34 lines 189–193",
+      "note": "Continued reinterpretation valued; compatible with deliberately fixed arrangement elsewhere.",
+      "date": "2026-12-10"
+    },
+    {
+      "claim_id": "pass4-bja538-resonant-environment",
+      "entry_id": "bja538",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "status": "transcript_support_hold",
+      "locator": "Publisher transcript 27:52 lines 214–217",
+      "note": "Speaker/room as analogical resonant environment; not literal equivalent cavity.",
+      "date": "2026-12-10"
+    },
+    {
+      "claim_id": "pass4-ag2015session-trust",
+      "entry_id": "ag2015session",
+      "source_url": "https://www.youtube.com/watch?v=GoLK4Gq3wMA",
+      "status": "recording_pending_no_fresh_playback",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "pass4-ag2015session-instrument-feedback",
+      "entry_id": "ag2015session",
+      "source_url": "https://www.youtube.com/watch?v=GoLK4Gq3wMA",
+      "status": "recording_pending_no_fresh_playback",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "pass4-ag2015session-constraints",
+      "entry_id": "ag2015session",
+      "source_url": "https://www.youtube.com/watch?v=GoLK4Gq3wMA",
+      "status": "recording_pending_no_fresh_playback",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "pass4-ag2015session-voice",
+      "entry_id": "ag2015session",
+      "source_url": "https://www.youtube.com/watch?v=GoLK4Gq3wMA",
+      "status": "recording_pending_no_fresh_playback",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "pass4-ag2015session-melody-first",
+      "entry_id": "ag2015session",
+      "source_url": "https://www.youtube.com/watch?v=GoLK4Gq3wMA",
+      "status": "recording_pending_no_fresh_playback",
+      "note": "No new claim-level evidence certified."
+    },
+    {
+      "claim_id": "pass4-tijc2017-pick-grip",
+      "entry_id": "tijc2017",
+      "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
+      "status": "secondary_report_hold",
+      "locator": "Az Samad Jan 31 2017 lines 23–28,43–45",
+      "note": "Attendee openly reconstructs from notes and memory; confirms report but not artist-level attribution.",
+      "date": "2026-12-10"
+    },
+    {
+      "claim_id": "pass4-tijc2017-picking-cycle",
+      "entry_id": "tijc2017",
+      "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
+      "status": "secondary_report_hold",
+      "locator": "Az Samad lines 49–56",
+      "note": "Three stages and continuity; author explicitly distinguishes personal interpretation.",
+      "date": "2026-12-10"
+    },
+    {
+      "claim_id": "pass4-tijc2017-movement-scale",
+      "entry_id": "tijc2017",
+      "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
+      "status": "secondary_report_hold",
+      "locator": "Az Samad lines 69–71",
+      "note": "Relative movement scale is reported, not validated biomechanics.",
+      "date": "2026-12-10"
+    },
+    {
+      "claim_id": "pass4-tijc2017-etudes-breath",
+      "entry_id": "tijc2017",
+      "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
+      "status": "secondary_report_hold",
+      "locator": "Az Samad lines 72–81",
+      "note": "Four etudes reported as breathing awareness context; linked original videos not auditioned.",
+      "date": "2026-12-10"
+    },
+    {
+      "claim_id": "pass4-tijc2017-setlist",
+      "entry_id": "tijc2017",
+      "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
+      "status": "secondary_report_hold",
+      "locator": "Az Samad lines 86–91",
+      "note": "Listener acclimatization and contrast fully supported as attendee report; primary gate unchanged.",
+      "date": "2026-12-10"
+    },
+    {
+      "claim_id": "pass4-acquaro2015-open-score",
+      "entry_id": "acquaro2015",
+      "source_url": "https://acquaro.com/2015/10/08/julian-lage-an-interview/",
+      "status": "supported",
+      "locator": "Paul Acquaro Oct 8 2015 lines 47–48",
+      "note": "Lage directly describes Cline duo pieces using short phrases and loose movement directions; related to Giuffre/Swallow writing.",
+      "date": "2026-12-10"
+    }
+  ],
+  "access_notes": [
+    "Berklee profile recovered on current publisher path; original preserved.",
+    "Ottawa, Analogue, Flatpick PDF, blog annual pages direct access failed. Flatpick search metadata and Analogue search excerpt are leads only; PDF not analyzed.",
+    "Recording sources were not freshly auditioned; previous access failures do not imply contradictory evidence.",
+    "Jazz.com fidelity not established. No rights clearance."
+  ],
+  "contradictions": [
+    "Khan tuning lesson recollections differ (2014 roughly 40 min, 2026 automatic transcript roughly 50 min); same event, no precise duration asserted."
+  ]
+}
