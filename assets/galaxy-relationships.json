@@ -1,0 +1,342 @@
+{
+  "version": 1,
+  "relationshipPolicy": "Documented means an explicit link or reference in a public project. Thematic means an editorial connection between stated project purposes, not a causal claim or evidence of personal influence. No private source material.",
+  "nodes": [
+    {
+      "id": "solutions",
+      "label": "SEER Solutions",
+      "icon": "work"
+    },
+    {
+      "id": "human-signal",
+      "label": "Human Signal",
+      "icon": "research"
+    },
+    {
+      "id": "convergence",
+      "label": "Convergence",
+      "icon": "inquiry"
+    },
+    {
+      "id": "chronicle",
+      "label": "Chronicle",
+      "icon": "journal"
+    },
+    {
+      "id": "grounded",
+      "label": "GROUNDED",
+      "icon": "faith"
+    },
+    {
+      "id": "adventure",
+      "label": "Adventure Within",
+      "icon": "music"
+    },
+    {
+      "id": "faded",
+      "label": "Faded Dependence",
+      "icon": "attention"
+    },
+    {
+      "id": "boundaries",
+      "label": "AI Boundaries",
+      "icon": "boundaries"
+    },
+    {
+      "id": "lenses",
+      "label": "Lenses",
+      "icon": "inquiry"
+    },
+    {
+      "id": "open-fruit",
+      "label": "Open Fruit",
+      "icon": "experiment"
+    },
+    {
+      "id": "lage",
+      "label": "Julian Lage",
+      "icon": "music"
+    },
+    {
+      "id": "willard",
+      "label": "Unhurried",
+      "icon": "faith"
+    },
+    {
+      "id": "prepare",
+      "label": "Prepare the Way",
+      "icon": "resilience"
+    }
+  ],
+  "edges": [
+    {
+      "a": "adventure",
+      "b": "lage",
+      "kind": "documented",
+      "label": "Musical influence",
+      "reason": "Adventure Within explicitly features a Julian Lage-inspired improvisation.",
+      "sources": [
+        "/adventure/",
+        "/julian-lage/"
+      ]
+    },
+    {
+      "a": "boundaries",
+      "b": "human-signal",
+      "kind": "documented",
+      "label": "Research and application",
+      "reason": "Anti-Attachment explicitly links to the broader Human Signal research and tests whether models honor human boundaries.",
+      "sources": [
+        "/anti-attachment/",
+        "/seersolutions/s33r/"
+      ]
+    },
+    {
+      "a": "willard",
+      "b": "grounded",
+      "kind": "thematic",
+      "label": "Christian formation",
+      "reason": "Both explore practical Christian formation through attention, Scripture, reflection and lived practice.",
+      "sources": [
+        "/unhurried/",
+        "/grounded/"
+      ]
+    },
+    {
+      "a": "grounded",
+      "b": "faded",
+      "kind": "thematic",
+      "label": "Reclaiming attention",
+      "reason": "GROUNDED puts phones outside the room; Faded Dependence introduces friction to interrupt screen use.",
+      "sources": [
+        "/grounded/",
+        "/faded-dependence/"
+      ]
+    },
+    {
+      "a": "willard",
+      "b": "faded",
+      "kind": "thematic",
+      "label": "Unhurried attention",
+      "reason": "The field guide explores living in an accelerated age; the screen timer offers a concrete attention practice.",
+      "sources": [
+        "/unhurried/",
+        "/faded-dependence/"
+      ]
+    },
+    {
+      "a": "willard",
+      "b": "boundaries",
+      "kind": "thematic",
+      "label": "Human agency",
+      "reason": "The field guide emphasizes formation and attention, while the boundary profile explicitly protects human decision authority.",
+      "sources": [
+        "/unhurried/",
+        "/anti-attachment/"
+      ]
+    },
+    {
+      "a": "human-signal",
+      "b": "solutions",
+      "kind": "thematic",
+      "label": "Responsible AI",
+      "reason": "Human Signal studies model behavior under defined conditions; SEER Solutions applies AI to real business questions.",
+      "sources": [
+        "/seersolutions/s33r/",
+        "/seersolutions/"
+      ]
+    },
+    {
+      "a": "human-signal",
+      "b": "lenses",
+      "kind": "thematic",
+      "label": "Uncertainty and judgment",
+      "reason": "Human Signal examines how models handle uncertainty and authority; Lenses surfaces assumptions and asks visitors to retain judgment.",
+      "sources": [
+        "/seersolutions/s33r/",
+        "/lenses/"
+      ]
+    },
+    {
+      "a": "convergence",
+      "b": "lenses",
+      "kind": "thematic",
+      "label": "Perspective and evidence",
+      "reason": "Both compare perspectives while distinguishing assumptions, sources and conclusions.",
+      "sources": [
+        "/convergence/",
+        "/lenses/"
+      ]
+    },
+    {
+      "a": "convergence",
+      "b": "prepare",
+      "kind": "thematic",
+      "label": "Technology and futures",
+      "reason": "Convergence examines technological change and possible futures; Prepare the Way explores resilience when technology-dependent systems fail.",
+      "sources": [
+        "/convergence/",
+        "/#prepare-the-way"
+      ]
+    },
+    {
+      "a": "prepare",
+      "b": "human-signal",
+      "kind": "thematic",
+      "label": "Testing AI under constraints",
+      "reason": "The offline initiative emphasizes validation; Human Signal emphasizes defined test conditions and limitations.",
+      "sources": [
+        "/#prepare-the-way",
+        "/seersolutions/s33r/"
+      ]
+    },
+    {
+      "a": "prepare",
+      "b": "grounded",
+      "kind": "thematic",
+      "label": "Service and stewardship",
+      "reason": "Prepare the Way describes love of neighbor and Christian stewardship; GROUNDED emphasizes shared Christian practice.",
+      "sources": [
+        "/#prepare-the-way",
+        "/grounded/"
+      ]
+    },
+    {
+      "a": "prepare",
+      "b": "open-fruit",
+      "kind": "thematic",
+      "label": "Cooperation",
+      "reason": "Prepare the Way explores community cooperation; Open Fruit explores collaboration under explicit agreements.",
+      "sources": [
+        "/#prepare-the-way",
+        "/open-fruit/"
+      ]
+    },
+    {
+      "a": "open-fruit",
+      "b": "solutions",
+      "kind": "thematic",
+      "label": "Building with clarity",
+      "reason": "Open Fruit requires explicit ownership and economic agreements; SEER Solutions frames work around real business outcomes.",
+      "sources": [
+        "/open-fruit/",
+        "/seersolutions/"
+      ]
+    },
+    {
+      "a": "chronicle",
+      "b": "convergence",
+      "kind": "thematic",
+      "label": "Making inquiry visible",
+      "reason": "Chronicle records changes and open questions; Convergence presents competing perspectives with source distinctions.",
+      "sources": [
+        "/chronicle/",
+        "/convergence/"
+      ]
+    },
+    {
+      "a": "chronicle",
+      "b": "human-signal",
+      "kind": "thematic",
+      "label": "Evidence and revision",
+      "reason": "Chronicle records decisions and what changed; Human Signal distinguishes demonstrations from research results.",
+      "sources": [
+        "/chronicle/",
+        "/seersolutions/s33r/"
+      ]
+    },
+    {
+      "a": "boundaries",
+      "b": "faded",
+      "kind": "thematic",
+      "label": "Intentional technology",
+      "reason": "One makes human-AI interaction boundaries explicit; the other introduces friction against excessive screen use.",
+      "sources": [
+        "/anti-attachment/",
+        "/faded-dependence/"
+      ]
+    },
+    {
+      "a": "lage",
+      "b": "willard",
+      "kind": "thematic",
+      "label": "Attention as practice",
+      "reason": "The Listening Atlas invites careful musical listening; Unhurried invites attentive Christian formation. This is an editorial parallel, not a claim of influence between them.",
+      "sources": [
+        "/julian-lage/",
+        "/unhurried/"
+      ]
+    },
+    {
+      "a": "adventure",
+      "b": "open-fruit",
+      "kind": "thematic",
+      "label": "Creative exploration",
+      "reason": "Adventure Within explores improvisation; Open Fruit explores how ideas and builders can work together.",
+      "sources": [
+        "/adventure/",
+        "/open-fruit/"
+      ]
+    },
+    {
+      "a": "solutions",
+      "b": "prepare",
+      "kind": "thematic",
+      "label": "Technology in service of people",
+      "reason": "SEER Solutions aims for practical business outcomes; Prepare the Way aims for useful offline intelligence and community resilience.",
+      "sources": [
+        "/seersolutions/",
+        "/#prepare-the-way"
+      ]
+    }
+  ],
+  "trails": [
+    {
+      "id": "attention",
+      "title": "Attention & the good life",
+      "description": "Move from Christian formation to practical boundaries on technology.",
+      "steps": [
+        "willard",
+        "grounded",
+        "faded",
+        "boundaries",
+        "human-signal"
+      ]
+    },
+    {
+      "id": "creative",
+      "title": "The creative life",
+      "description": "Listen carefully, improvise, then explore how ideas become collaborations.",
+      "steps": [
+        "willard",
+        "lage",
+        "adventure",
+        "open-fruit",
+        "solutions"
+      ]
+    },
+    {
+      "id": "resilience",
+      "title": "Preparing with wisdom",
+      "description": "Connect future inquiry, offline resilience, AI validation and human judgment.",
+      "steps": [
+        "convergence",
+        "prepare",
+        "human-signal",
+        "lenses"
+      ]
+    },
+    {
+      "id": "discernment",
+      "title": "Discernment in the AI age",
+      "description": "Follow the thread from applied AI to research, perspective and public reflection.",
+      "steps": [
+        "solutions",
+        "human-signal",
+        "lenses",
+        "convergence",
+        "chronicle"
+      ]
+    }
+  ]
+}

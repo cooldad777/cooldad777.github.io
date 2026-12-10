@@ -5,7 +5,8 @@
     "description": "Analytics, AI implementation, and operating decisions shaped around real business questions.",
     "href": "/seersolutions/index.html",
     "status": "Professional practice",
-    "realm": "work"
+    "realm": "work",
+    "id": "solutions"
   },
   {
     "name": "S33R Human Signal",
@@ -13,7 +14,8 @@
     "description": "Investigating model behavior and the boundaries people bring to AI.",
     "href": "/seersolutions/s33r/index.html",
     "status": "Research in progress",
-    "realm": "research"
+    "realm": "research",
+    "id": "human-signal"
   },
   {
     "name": "The Convergence",
@@ -21,7 +23,8 @@
     "description": "Compare how different sources frame technology, power, meaning, and responsibility.",
     "href": "/convergence/index.html",
     "status": "Interactive atlas",
-    "realm": "inquiry"
+    "realm": "inquiry",
+    "id": "convergence"
   },
   {
     "name": "Chronicle",
@@ -29,7 +32,8 @@
     "description": "A living record of public decisions, changes of direction, and questions still open.",
     "href": "/chronicle/index.html",
     "status": "Decision journal",
-    "realm": "inquiry"
+    "realm": "inquiry",
+    "id": "chronicle"
   },
   {
     "name": "GROUNDED",
@@ -37,7 +41,8 @@
     "description": "A small Christian formation practice for men: phones outside, Scripture open, silence, community, and one concrete commitment at a time.",
     "href": "/grounded/index.html",
     "status": "Four-week pilot",
-    "realm": "faith"
+    "realm": "faith",
+    "id": "grounded"
   },
   {
     "name": "Adventure Within",
@@ -45,7 +50,8 @@
     "description": "Original improvisational guitar. Follow the sound, see where it goes.",
     "href": "/adventure/index.html",
     "status": "Music",
-    "realm": "music"
+    "realm": "music",
+    "id": "adventure"
   },
   {
     "name": "Faded Dependence",
@@ -53,7 +59,8 @@
     "description": "A timer that gradually fades the screen: a small invitation to put it down.",
     "href": "/faded-dependence/",
     "status": "Working app",
-    "realm": "experiments"
+    "realm": "experiments",
+    "id": "faded"
   },
   {
     "name": "Anti-Attachment",
@@ -61,7 +68,8 @@
     "description": "A portable human–AI boundary profile you can adapt and test.",
     "href": "/anti-attachment/index.html",
     "status": "Public-interest prototype",
-    "realm": "research"
+    "realm": "research",
+    "id": "boundaries"
   },
   {
     "name": "Lenses",
@@ -69,7 +77,8 @@
     "description": "A thinking exercise: what does a perspective reveal, and what might it miss?",
     "href": "/lenses/index.html",
     "status": "Thinking tool",
-    "realm": "inquiry"
+    "realm": "inquiry",
+    "id": "lenses"
   },
   {
     "name": "Open Fruit",
@@ -77,7 +86,8 @@
     "description": "An experiment in bringing ideas and builders together with explicit agreements.",
     "href": "/open-fruit/index.html",
     "status": "Open experiment",
-    "realm": "experiments"
+    "realm": "experiments",
+    "id": "open-fruit"
   },
   {
     "status": "Interactive tribute",
@@ -85,7 +95,8 @@
     "category": "Music",
     "name": "Julian Lage - The Listening Atlas",
     "description": "Explore 83 releases, musical influences, gear, timestamped studies, and a 28-day practice sequence.",
-    "realm": "music"
+    "realm": "music",
+    "id": "lage"
   },
   {
     "status": "Interactive tribute",
@@ -93,7 +104,8 @@
     "category": "Faith",
     "name": "Unhurried - Dallas Willard",
     "description": "An 84-day field guide to Christian formation, daily practices, source-linked recordings, and life in an accelerated age.",
-    "realm": "faith"
+    "realm": "faith",
+    "id": "willard"
   },
   {
     "name": "Prepare the Way",
@@ -101,6 +113,7 @@
     "description": "Frontier-model research, local Qwen, offline intelligence and community resilience. Preparation without fear.",
     "href": "/#prepare-the-way",
     "status": "Active development",
-    "realm": "resilience"
+    "realm": "resilience",
+    "id": "prepare"
   }
 ]
