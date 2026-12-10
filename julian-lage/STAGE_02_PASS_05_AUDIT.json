@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-12-09",
   "baseline_commit": "55763fb8702ae1fa196eb949d963aecb12109395",
-  "scope": "All 192 baseline receipts structural validation; selected 15 source groups reread for factual support; remaining receipts retain inherited grades.",
+  "scope": "All 192 prior receipts structurally audited. Fresh source review of 37 specific prior receipts across 15 source entries. Remaining 155 not independently reread in Pass V; previous evidence grades retained. Additional 28 new claims recorded separately in ledger.",
   "checks": [
     "unique ids",
     "entry link",
@@ -18,15 +18,55 @@
     "original_receipts": 192,
     "structural_checks_pass": 192,
     "fresh_prior_receipts_checked": 37,
-    "new_receipts": 16,
-    "new_text_receipts": 14,
+    "new_receipts": 28,
+    "new_text_receipts": 26,
     "new_provisional_receipts": 2,
-    "total_receipts": 208,
+    "total_receipts": 220,
     "source_passes": 15,
     "full_evidence_revalidation": false,
     "blocker": "No full source-by-source replay for all receipts; inaccessible audio and rights/authorship remain unresolved. Fresh passage recheck distinct from inherited evidence grades.",
     "audit_file": "STAGE_02_PASS_05_AUDIT.json",
-    "graph_file": "MUSICAL_KNOWLEDGE_GRAPH.json"
+    "graph_file": "MUSICAL_KNOWLEDGE_GRAPH.json",
+    "total_entries": 103,
+    "total_queue": 53,
+    "all_claim_status_counts": {
+      "prior_text_receipt": 25,
+      "specific_text_claim_reviewed": 130,
+      "text_corroborated_timestamp_pending": 2,
+      "automatic_transcript_reviewed_no_playback": 6,
+      "publisher_video_transcript_reviewed_no_playback": 15,
+      "transcript_text_reviewed_rights_and_timestamp_pending": 21,
+      "indexed_text_reviewed_authorship_pending": 7,
+      "publisher_hosted_transcript_reviewed_no_playback": 9,
+      "attendee_report_reviewed_primary_verification_pending": 5
+    },
+    "new_sources": 3,
+    "entry_status_counts": {
+      "specific_text_claim_reviewed": 61,
+      "metadata_only_reviewed": 26,
+      "automatic_transcript_reviewed_no_playback": 2,
+      "publisher_video_transcript_reviewed_no_playback": 3,
+      "transcript_text_reviewed_rights_and_timestamp_pending": 2,
+      "indexed_text_reviewed_authorship_pending": 7,
+      "publisher_hosted_transcript_reviewed_no_playback": 1,
+      "attendee_report_reviewed_primary_verification_pending": 1
+    },
+    "graph_metrics": {
+      "domains": 6,
+      "principles": 16,
+      "techniques": 29,
+      "exercises": 29,
+      "lineage_edges": 24,
+      "unique_people": 23,
+      "receipt_links": 220,
+      "principle_edges": 455,
+      "technique_anchor_edges": 102,
+      "receipts_with_technique_anchor": 92,
+      "legacy_exercises_preserved": 193,
+      "source_entries": 103,
+      "source_families": 101,
+      "prerequisite_edges": 36
+    }
   },
   "records": [
     {
