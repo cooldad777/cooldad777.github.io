@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "people": [
+    {
+      "id": "lage",
+      "name": "Julian Lage",
+      "realm": "Music",
+      "theme": "Listen more closely",
+      "subtitle": "The Listening Atlas",
+      "status": "Public companion",
+      "description": "A guitarist whose work invites exploration through recordings, improvisation, collaboration and attentive listening.",
+      "project": "lage",
+      "href": "/julian-lage/",
+      "official": "https://julianlage.com/",
+      "related": [
+        "adventure"
+      ],
+      "topics": [
+        "Listening",
+        "Creativity",
+        "Craft"
+      ],
+      "entry": "Begin with a recording, then follow a musical idea into the Atlas.",
+      "icon": "music"
+    },
+    {
+      "id": "willard",
+      "name": "Dallas Willard",
+      "realm": "Formation",
+      "theme": "Live more deeply",
+      "subtitle": "Unhurried",
+      "status": "Public review edition",
+      "description": "An independent Christ-centered field guide exploring spiritual formation, discipleship and everyday practice through Willard's teaching.",
+      "project": "willard",
+      "href": "/unhurried/",
+      "official": "https://dwillard.org/resources",
+      "related": [
+        "grounded",
+        "boundaries"
+      ],
+      "topics": [
+        "Faith",
+        "Attention",
+        "Formation"
+      ],
+      "entry": "Begin with the daily guide, or explore the official teaching library.",
+      "icon": "faith"
+    },
+    {
+      "id": "lewis",
+      "name": "C. S. Lewis",
+      "realm": "Imagination",
+      "theme": "Wonder more freely",
+      "subtitle": "Further Up & Further In",
+      "status": "Forthcoming · no released companion",
+      "description": "A planned exploration of reason, imagination, longing and the Christian life. For now, explore the official author's resources and a documented connection to Dallas Willard.",
+      "project": null,
+      "href": null,
+      "official": "https://www.cslewis.com/us/",
+      "related": [
+        "willard"
+      ],
+      "topics": [
+        "Reason",
+        "Imagination",
+        "Faith"
+      ],
+      "entry": "Begin with the official works, or the Willard interview below.",
+      "icon": "lewis"
+    }
+  ],
+  "bridges": [
+    {
+      "id": "musical",
+      "from": "lage",
+      "to": "adventure",
+      "type": "Documented project reference",
+      "title": "From listening to playing",
+      "description": "Adventure Within explicitly identifies a Julian Lage-inspired improvisation.",
+      "url": "/adventure/"
+    },
+    {
+      "id": "lewis-willard",
+      "from": "lewis",
+      "to": "willard",
+      "type": "Documented source",
+      "title": "Reason, knowledge and Christian life",
+      "description": "Willard's official library describes a 2010 interview in which he discusses Lewis's influence and approach to Christianity, knowledge and the academy.",
+      "url": "https://dwillard.org/resources/video/the-influence-of-cs-lewis"
+    },
+    {
+      "id": "attention",
+      "from": "lage",
+      "to": "willard",
+      "type": "Editorial parallel",
+      "title": "The practice of attention",
+      "description": "Careful listening and attentive Christian formation are different practices. Placing them alongside one another invites reflection; it does not imply shared beliefs, a relationship between the two people, or historical influence.",
+      "url": "/?world=willard&trail=creative#connections"
+    }
+  ],
+  "paths": [
+    {
+      "title": "A listening life",
+      "description": "Start with music, follow the documented influence into original improvisation.",
+      "links": [
+        [
+          "The Listening Atlas",
+          "/julian-lage/"
+        ],
+        [
+          "Adventure Within",
+          "/adventure/"
+        ],
+        [
+          "Connected worlds",
+          "/?world=lage#connections"
+        ]
+      ]
+    },
+    {
+      "title": "A life with God",
+      "description": "Move from Willard's teaching companion toward everyday Christian practice.",
+      "links": [
+        [
+          "Unhurried",
+          "/unhurried/"
+        ],
+        [
+          "GROUNDED",
+          "/grounded/"
+        ],
+        [
+          "Attention & the good life",
+          "/?world=willard&trail=attention#connections"
+        ]
+      ]
+    },
+    {
+      "title": "Faith seeking understanding",
+      "description": "Explore Lewis through official works and Willard's documented discussion, not an unpublished tribute.",
+      "links": [
+        [
+          "C. S. Lewis official site",
+          "https://www.cslewis.com/us/"
+        ],
+        [
+          "Willard on Lewis",
+          "https://dwillard.org/resources/video/the-influence-of-cs-lewis"
+        ],
+        [
+          "Unhurried",
+          "/unhurried/"
+        ]
+      ]
+    }
+  ]
+}

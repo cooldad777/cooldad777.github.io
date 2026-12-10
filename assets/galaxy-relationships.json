@@ -338,5 +338,35 @@
         "chronicle"
       ]
     }
+  ],
+  "influenceLinks": [
+    {
+      "project": "lage",
+      "person": "Julian Lage",
+      "kind": "Tribute subject",
+      "label": "Explore the influence collection",
+      "href": "/heroes/#lage"
+    },
+    {
+      "project": "adventure",
+      "person": "Julian Lage",
+      "kind": "Documented project reference",
+      "label": "Explore the musical influence",
+      "href": "/heroes/#bridge-musical"
+    },
+    {
+      "project": "willard",
+      "person": "Dallas Willard",
+      "kind": "Tribute subject",
+      "label": "Explore the influence collection",
+      "href": "/heroes/#willard"
+    },
+    {
+      "project": "willard",
+      "person": "C. S. Lewis",
+      "kind": "Documented source",
+      "label": "Willard on Lewis: 2010 interview",
+      "href": "/heroes/#bridge-lewis-willard"
+    }
   ]
 }

@@ -176,7 +176,7 @@
     "href": "/julian-lage/",
     "category": "Music",
     "name": "Julian Lage - The Listening Atlas",
-    "description": "Explore 83 releases, musical influences, gear, timestamped studies, and a 28-day practice sequence.",
+    "description": "An independent listening companion: recordings, collaborations, instruments, musical ideas and practice.",
     "realm": "music",
     "id": "lage",
     "format": "Interactive tribute",
@@ -195,7 +195,7 @@
     "href": "/unhurried/",
     "category": "Faith",
     "name": "Unhurried - Dallas Willard",
-    "description": "An 84-day field guide to Christian formation, daily practices, source-linked recordings, and life in an accelerated age.",
+    "description": "An independent Christ-centered guide to spiritual formation, Scripture, practices and everyday life.",
     "realm": "faith",
     "id": "willard",
     "format": "Interactive tribute",
@@ -205,7 +205,8 @@
       "formation"
     ],
     "influences": [
-      "Dallas Willard"
+      "Dallas Willard",
+      "C. S. Lewis"
     ],
     "featured": true
   },
