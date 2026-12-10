@@ -15,8 +15,8 @@
     "stage_02_deep_new_receipts": 87,
     "stage_02_pass3_total_entries": 89,
     "stage_02_pass3_total_claims": 149,
-    "stage_02_pass4_total_entries": 98,
-    "stage_02_pass4_total_claims": 182
+    "stage_02_pass4_total_entries": 100,
+    "stage_02_pass4_total_claims": 192
   },
   "entries": [
     {
@@ -136,7 +136,12 @@
       "sonic_validation": "not_auditioned",
       "reviewed_on": "2026-12-09",
       "verified_claim_ids": [
-        "claim-learn_diving"
+        "claim-learn_diving",
+        "pass4-learn_diving-anticipation",
+        "pass4-learn_diving-both-strokes",
+        "pass4-learn_diving-support-conflict",
+        "pass4-learn_diving-fretting-release",
+        "pass4-learn_diving-trajectory"
       ]
     },
     {
@@ -2183,6 +2188,45 @@
         "deep-broken_record-map-neck",
         "deep-broken_record-touchstone"
       ]
+    },
+    {
+      "id": "sf2000",
+      "title": "An Old Soul: twelve-year-old Julian Lage",
+      "url": "https://www.sfchronicle.com/bayarea/article/an-old-soul-twelve-year-old-julian-lage-will-3240386.php",
+      "date": "2000-06-01",
+      "publisher": "San Francisco Chronicle",
+      "type": "Contemporaneous profile; artist statements and reporter observations",
+      "source_id": null,
+      "themes": [],
+      "status": "specific_text_claim_reviewed",
+      "reviewed_on": "2026-12-09",
+      "rights_status": "paraphrase only",
+      "sonic_validation": "not_auditioned",
+      "verified_claim_ids": [
+        "pass4-sf2000-study-crossings",
+        "pass4-sf2000-expression-first"
+      ],
+      "locator": "Reported daily studies and Lage's response"
+    },
+    {
+      "id": "acquaro2015",
+      "title": "Julian Lage: an Interview",
+      "url": "https://acquaro.com/2015/10/08/julian-lage-an-interview/",
+      "date": "2015-10-08",
+      "publisher": "Paul Acquaro",
+      "type": "First-person interview",
+      "source_id": null,
+      "themes": [],
+      "status": "specific_text_claim_reviewed",
+      "reviewed_on": "2026-12-09",
+      "rights_status": "paraphrase only",
+      "sonic_validation": "not_auditioned",
+      "verified_claim_ids": [
+        "pass4-acquaro2015-single-note",
+        "pass4-acquaro2015-open-score",
+        "pass4-acquaro2015-instrument-specific"
+      ],
+      "locator": "World’s Fair and abandoned recording discussion"
     }
   ],
   "discovery_queue": [
@@ -6396,6 +6440,216 @@
       "original_atlas_exercise": "Choose an order for three original short ideas and consider why each follows the last.",
       "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
       "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass4-learn_diving-anticipation",
+      "entry_id": "learn_diving",
+      "source_url": "https://www.premierguitar.com/digging-deeper-the-diving-board-effect",
+      "source_id": "source-946af9bd3d94",
+      "locator": "Paragraphs on stimulus and reaction before sounding the string",
+      "review_date": "2026-12-09",
+      "source_type": "Artist-written lesson",
+      "paraphrase": "He noticed that merely preparing to pick could trigger breath holding and shoulder bracing. Observing the response before acting helped him reconsider it.",
+      "attribution_status": "Artist-authored text or interview statements",
+      "rights_status": "original paraphrase and link only",
+      "confidence": "high for scoped text passage",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-ease",
+        "mind-curiosity"
+      ],
+      "original_atlas_exercise": "Notice your ordinary preparation for a comfortable note, without deliberately tensing.",
+      "exercise_attribution": "Original Atlas application; no attributed prescribed regimen",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass4-learn_diving-both-strokes",
+      "entry_id": "learn_diving",
+      "source_url": "https://www.premierguitar.com/digging-deeper-the-diving-board-effect",
+      "source_id": "source-946af9bd3d94",
+      "locator": "Downstroke and upstroke discussion",
+      "review_date": "2026-12-09",
+      "source_type": "Artist-written lesson",
+      "paraphrase": "He applied the same resistance-and-release model in both picking directions rather than relying on force.",
+      "attribution_status": "Artist-authored text or interview statements",
+      "rights_status": "original paraphrase and link only",
+      "confidence": "high for scoped text passage",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-ease",
+        "mind-sound"
+      ],
+      "original_atlas_exercise": "Compare a comfortable downstroke and upstroke on one open string.",
+      "exercise_attribution": "Original Atlas application; no attributed prescribed regimen",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass4-learn_diving-support-conflict",
+      "entry_id": "learn_diving",
+      "source_url": "https://www.premierguitar.com/digging-deeper-the-diving-board-effect",
+      "source_id": "source-946af9bd3d94",
+      "locator": "Left-hand section",
+      "review_date": "2026-12-09",
+      "source_type": "Artist-written lesson",
+      "paraphrase": "He recognized a conflict between using the fretting hand to support the guitar and needing it free to travel.",
+      "attribution_status": "Artist-authored text or interview statements",
+      "rights_status": "original paraphrase and link only",
+      "confidence": "high for scoped text passage",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-ease",
+        "mind-curiosity"
+      ],
+      "original_atlas_exercise": "With the instrument securely supported, observe a small comfortable position change.",
+      "exercise_attribution": "Original Atlas application; no attributed prescribed regimen",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass4-learn_diving-fretting-release",
+      "entry_id": "learn_diving",
+      "source_url": "https://www.premierguitar.com/digging-deeper-the-diving-board-effect",
+      "source_id": "source-946af9bd3d94",
+      "locator": "Fretting experiment and release paragraphs",
+      "review_date": "2026-12-09",
+      "source_type": "Artist-written lesson",
+      "paraphrase": "He investigated how string resistance affects release of a fretted note, not only the pressure used to sound it.",
+      "attribution_status": "Artist-authored text or interview statements",
+      "rights_status": "original paraphrase and link only",
+      "confidence": "high for scoped text passage",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-ease",
+        "mind-sound"
+      ],
+      "original_atlas_exercise": "Observe how a comfortable fretted note ends when the finger releases.",
+      "exercise_attribution": "Original Atlas application; no attributed prescribed regimen",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass4-learn_diving-trajectory",
+      "entry_id": "learn_diving",
+      "source_url": "https://www.premierguitar.com/digging-deeper-the-diving-board-effect",
+      "source_id": "source-946af9bd3d94",
+      "locator": "Final arm movement and scale discussion",
+      "review_date": "2026-12-09",
+      "source_type": "Artist-written lesson",
+      "paraphrase": "He practiced the path of a position change before adding actual fretted pitches, then let sound guide the result.",
+      "attribution_status": "Artist-authored text or interview statements",
+      "rights_status": "original paraphrase and link only",
+      "confidence": "high for scoped text passage",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-ease",
+        "mind-line"
+      ],
+      "original_atlas_exercise": "Without forcing reach, imagine a comfortable movement between nearby positions before playing.",
+      "exercise_attribution": "Original Atlas application; no attributed prescribed regimen",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass4-sf2000-study-crossings",
+      "entry_id": "sf2000",
+      "source_url": "https://www.sfchronicle.com/bayarea/article/an-old-soul-twelve-year-old-julian-lage-will-3240386.php",
+      "source_id": null,
+      "locator": "Reported daily studies and Lage's response",
+      "review_date": "2026-12-09",
+      "source_type": "Contemporaneous profile; artist statements and reporter observations",
+      "paraphrase": "A contemporary profile documents study across jazz harmony, Debussy, tabla and bluegrass at age twelve; he valued the varied techniques each required.",
+      "attribution_status": "Contemporary report and artist statements",
+      "rights_status": "original paraphrase and link only",
+      "confidence": "high for scoped text passage",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-curiosity",
+        "mind-permission"
+      ],
+      "original_atlas_exercise": null,
+      "exercise_attribution": "Original Atlas application; no attributed prescribed regimen",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass4-sf2000-expression-first",
+      "entry_id": "sf2000",
+      "source_url": "https://www.sfchronicle.com/bayarea/article/an-old-soul-twelve-year-old-julian-lage-will-3240386.php",
+      "source_id": null,
+      "locator": "Early blues learning and performance remarks",
+      "review_date": "2026-12-09",
+      "source_type": "Contemporaneous profile; artist statements and reporter observations",
+      "paraphrase": "He described improvisation as an early route into expression, with technique developing in its service; he did not aim to display each day's drills onstage.",
+      "attribution_status": "Contemporary report and artist statements",
+      "rights_status": "original paraphrase and link only",
+      "confidence": "high for scoped text passage",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-purpose",
+        "mind-permission"
+      ],
+      "original_atlas_exercise": null,
+      "exercise_attribution": "Original Atlas application; no attributed prescribed regimen",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass4-acquaro2015-single-note",
+      "entry_id": "acquaro2015",
+      "source_url": "https://acquaro.com/2015/10/08/julian-lage-an-interview/",
+      "source_id": null,
+      "locator": "World’s Fair and abandoned recording discussion",
+      "review_date": "2026-12-09",
+      "source_type": "First-person interview",
+      "paraphrase": "His solo project moved toward leaving room for a single sound instead of supplying every ensemble function.",
+      "attribution_status": "Artist-authored text or interview statements",
+      "rights_status": "original paraphrase and link only",
+      "confidence": "high for scoped text passage",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-space",
+        "mind-voices"
+      ],
+      "original_atlas_exercise": "Play one original unaccompanied phrase and notice what is already communicated.",
+      "exercise_attribution": "Original Atlas application; no attributed prescribed regimen",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass4-acquaro2015-open-score",
+      "entry_id": "acquaro2015",
+      "source_url": "https://acquaro.com/2015/10/08/julian-lage-an-interview/",
+      "source_id": null,
+      "locator": "Nels Cline duo repertoire discussion",
+      "review_date": "2026-12-09",
+      "source_type": "First-person interview",
+      "paraphrase": "Short phrases and broad directions can become shared compositional anchors for improvisers.",
+      "attribution_status": "Artist-authored text or interview statements",
+      "rights_status": "original paraphrase and link only",
+      "confidence": "high for scoped text passage",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-constraints",
+        "mind-conversation"
+      ],
+      "original_atlas_exercise": "Give a collaborator one original motif and invite a response.",
+      "exercise_attribution": "Original Atlas application; no attributed prescribed regimen",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass4-acquaro2015-instrument-specific",
+      "entry_id": "acquaro2015",
+      "source_url": "https://acquaro.com/2015/10/08/julian-lage-an-interview/",
+      "source_id": null,
+      "locator": "Opening discussion of electric trio",
+      "review_date": "2026-12-09",
+      "source_type": "First-person interview",
+      "paraphrase": "He wanted to explore what the electric guitar could uniquely do rather than simply recreate his acoustic sound.",
+      "attribution_status": "Artist-authored text or interview statements",
+      "rights_status": "original paraphrase and link only",
+      "confidence": "high for scoped text passage",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-sound",
+        "mind-permission"
+      ],
+      "original_atlas_exercise": null,
+      "exercise_attribution": "Original Atlas application; no attributed prescribed regimen",
+      "sonic_validation": "not_auditioned"
     }
   ],
   "source_inventory": [
@@ -9611,19 +9865,19 @@
       "queue": 44
     },
     "after": {
-      "entries": 98,
-      "claims": 182,
+      "entries": 100,
+      "claims": 192,
       "queue": 50
     },
     "new_receipt_status_counts": {
-      "specific_text_claim_reviewed": 14,
+      "specific_text_claim_reviewed": 24,
       "publisher_hosted_transcript_reviewed_no_playback": 9,
       "publisher_video_transcript_reviewed_no_playback": 5,
       "attendee_report_reviewed_primary_verification_pending": 5
     },
     "all_receipt_status_counts": {
       "prior_text_receipt": 25,
-      "specific_text_claim_reviewed": 94,
+      "specific_text_claim_reviewed": 104,
       "text_corroborated_timestamp_pending": 2,
       "automatic_transcript_reviewed_no_playback": 4,
       "publisher_video_transcript_reviewed_no_playback": 15,
@@ -9633,7 +9887,7 @@
       "attendee_report_reviewed_primary_verification_pending": 5
     },
     "entry_status_counts": {
-      "specific_text_claim_reviewed": 56,
+      "specific_text_claim_reviewed": 58,
       "metadata_only_reviewed": 26,
       "automatic_transcript_reviewed_no_playback": 2,
       "publisher_video_transcript_reviewed_no_playback": 3,
@@ -9655,7 +9909,8 @@
       "Chasing Frets: show catalog confirms three episodes; no audio transcript",
       "Wong Notes: dependent published excerpt, no full episode",
       "ArtistShare: public catalog only, completed paid lesson",
-      "2017 TIJC: attendee report; not primary transcript"
+      "2017 TIJC: attendee report; not primary transcript",
+      "2012 artist-authored Diving Board full text rereviewed; 2000 Chronicle and 2015 Acquaro historical interviews reviewed"
     ]
   }
 }
