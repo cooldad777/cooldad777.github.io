@@ -1,5 +1,5 @@
 {
-  "schema_version": 4,
+  "schema_version": 5,
   "baseline_commit": "912b8db52a42e4ebc2c97b78c7b62d2f79ef68e4",
   "baseline_version": "4.0.0",
   "scope": "Public primary-source discovery and editorial synthesis. Imported entries are inherited, not independently reverified in Stage 01.",
@@ -14,7 +14,9 @@
     "stage_02_deep_total_receipts": 112,
     "stage_02_deep_new_receipts": 87,
     "stage_02_pass3_total_entries": 89,
-    "stage_02_pass3_total_claims": 149
+    "stage_02_pass3_total_claims": 149,
+    "stage_02_pass4_total_entries": 98,
+    "stage_02_pass4_total_claims": 182
   },
   "entries": [
     {
@@ -667,8 +669,20 @@
       "sonic_validation": "not_auditioned",
       "reviewed_on": "2026-12-09",
       "verified_claim_ids": [
-        "claim-read_davids"
-      ]
+        "claim-read_davids",
+        "pass4-read_davids-theory-language",
+        "pass4-read_davids-known-basics",
+        "pass4-read_davids-touchstone",
+        "pass4-read_davids-avoidance",
+        "pass4-read_davids-realistic-performance",
+        "pass4-read_davids-audience",
+        "pass4-read_davids-song-led",
+        "pass4-read_davids-intonation"
+      ],
+      "aliases": [
+        "https://www.youtube.com/watch?v=c5l7DlGTUcQ"
+      ],
+      "review_note": "Publisher's companion article reviewed by section; full video transcript not accessible, no timestamp claimed."
     },
     {
       "id": "listen_wong",
@@ -711,7 +725,9 @@
       "locator": "Publisher episode page only; audio not reviewed",
       "rights_status": "link_only_pending_review",
       "sonic_validation": "not_auditioned",
-      "reviewed_on": "2026-12-09"
+      "reviewed_on": "2026-12-09",
+      "duration": "28 min",
+      "review_note": "Show catalog confirms three adjacent Lage episodes; no transcript of twelve items available, no reconstructed list."
     },
     {
       "id": "watch_beato",
@@ -733,7 +749,8 @@
       "rights_status": "link_only_pending_review",
       "sonic_validation": "not_auditioned",
       "reviewed_on": "2026-12-09",
-      "review_basis": "Exa read returned video title and date only; transcript unavailable."
+      "review_basis": "Exa read returned video title and date only; transcript unavailable.",
+      "review_note": "Original YouTube URL fetched, title/shell only; no transcript admitted."
     },
     {
       "id": "listen_fj453",
@@ -756,7 +773,8 @@
       "rights_status": "link_only_pending_review",
       "sonic_validation": "not_auditioned",
       "reviewed_on": "2026-12-09",
-      "review_basis": "Publisher episode page https://www.fretboardjournal.com/podcasts/podcast-453-julian-lage/ confirms scope and March 2024; alias of video, no audio."
+      "review_basis": "Publisher episode page https://www.fretboardjournal.com/podcasts/podcast-453-julian-lage/ confirms scope and March 2024; alias of video, no audio.",
+      "review_note": "Original video shell only; original publisher page accessible as metadata."
     },
     {
       "id": "official_masterclass",
@@ -1173,7 +1191,8 @@
       ],
       "locator": "Automatic transcript around 12:03; corroborated by MusicRadar Oct 31 2024",
       "rights_status": "short original paraphrase; source link only; no transcript/notation reproduction",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "review_note": "Both prior claims text-corroborated by MusicRadar excerpt; source episode remains transcript-only, timestamps unverified."
     },
     {
       "id": "norah_2026",
@@ -1603,10 +1622,14 @@
       "source_id": null,
       "prior_reviewed_on": null,
       "themes": [],
-      "status": "metadata_only_reviewed",
+      "status": "specific_text_claim_reviewed",
       "reviewed_on": "2026-12-09",
       "locator": "Publisher excerpt located; original episode playback pending; no new claim admitted.",
-      "dependent_on": "listen_wong"
+      "dependent_on": "listen_wong",
+      "verified_claim_ids": [
+        "pass4-gw_wong_excerpt-release",
+        "pass4-gw_wong_excerpt-signal"
+      ]
     },
     {
       "id": "blog_intro2009",
@@ -1848,7 +1871,7 @@
       "id": "sixty2024",
       "title": "Sixty Scales and the Truth #06",
       "url": "https://www.youtube.com/watch?v=_hsTW1Gypew",
-      "date": null,
+      "date": "2024-06-18",
       "publisher": "Sixty Scales and the Truth",
       "type": "Video metadata only",
       "source_id": null,
@@ -1858,7 +1881,60 @@
       "reviewed_on": "2026-12-09",
       "locator": "Video metadata only",
       "rights_status": "link_only_pending_review",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "duration": "42:52",
+      "chapter_markers": [
+        {
+          "time": "02:08",
+          "topic": "Musical voice",
+          "status": "Publisher description indexed by Exa; not playback checked"
+        },
+        {
+          "time": "08:47",
+          "topic": "Lessons and tone",
+          "status": "Publisher description indexed by Exa; not playback checked"
+        },
+        {
+          "time": "09:48",
+          "topic": "Physical resonance",
+          "status": "Publisher description indexed by Exa; not playback checked"
+        },
+        {
+          "time": "11:05",
+          "topic": "Risk and mistakes",
+          "status": "Publisher description indexed by Exa; not playback checked"
+        },
+        {
+          "time": "15:03",
+          "topic": "Gary Burton",
+          "status": "Publisher description indexed by Exa; not playback checked"
+        },
+        {
+          "time": "17:13",
+          "topic": "Jim Hall and mentors",
+          "status": "Publisher description indexed by Exa; not playback checked"
+        },
+        {
+          "time": "18:53",
+          "topic": "Teaching and learning",
+          "status": "Publisher description indexed by Exa; not playback checked"
+        },
+        {
+          "time": "22:12",
+          "topic": "Boredom and focus",
+          "status": "Publisher description indexed by Exa; not playback checked"
+        },
+        {
+          "time": "35:05",
+          "topic": "Questioning assumptions",
+          "status": "Publisher description indexed by Exa; not playback checked"
+        },
+        {
+          "time": "39:41",
+          "topic": "Pauses",
+          "status": "Publisher description indexed by Exa; not playback checked"
+        }
+      ]
     },
     {
       "id": "celli2026",
@@ -1906,7 +1982,207 @@
       "reviewed_on": "2026-12-09",
       "locator": "Previously discovered publisher video; full transcript unavailable, no playback",
       "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned",
+      "chapter_markers": [
+        {
+          "time": "00:40",
+          "topic": "Physicality",
+          "status": "third-party mirror of video description; not playback checked"
+        },
+        {
+          "time": "01:30",
+          "topic": "Alexander Technique",
+          "status": "third-party mirror of video description; not playback checked"
+        },
+        {
+          "time": "08:50",
+          "topic": "Physical difficulties",
+          "status": "third-party mirror of video description; not playback checked"
+        }
+      ],
+      "chapter_source": "https://comohacermusica.com/better-guitar-playing-injury-prevention-with-julian-lage-sound-advice/",
+      "review_note": "Exa retried original URL, returned YouTube shell only; no transcript. No detailed teaching admitted."
+    },
+    {
+      "id": "bja538",
+      "title": "Julian Lage on World's Fair, Playing Solo and the Art of Interpretation",
+      "url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "date": "2026-09-16",
+      "publisher": "Bluegrass Jam Along",
+      "type": "Publisher-hosted transcript; generic speaker labels",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "publisher_hosted_transcript_reviewed_no_playback",
+      "reviewed_on": "2026-12-09",
+      "locator": "Publisher-hosted transcript; generic speaker labels",
+      "rights_status": "link only; no source text or media reproduced",
+      "sonic_validation": "not_auditioned",
+      "verified_claim_ids": [
+        "pass4-bja538-solo-space",
+        "pass4-bja538-solo-responsibility",
+        "pass4-bja538-nonhierarchical-time",
+        "pass4-bja538-counterpoint",
+        "pass4-bja538-two-axes",
+        "pass4-bja538-interpret-own",
+        "pass4-bja538-transcription-snapshot",
+        "pass4-bja538-interpretation",
+        "pass4-bja538-resonant-environment"
+      ]
+    },
+    {
+      "id": "ag2015session",
+      "title": "Acoustic Guitar Sessions Presents Julian Lage",
+      "url": "https://www.youtube.com/watch?v=GoLK4Gq3wMA",
+      "date": "2015-02-06",
+      "publisher": "Acoustic Guitar Magazine",
+      "type": "Publisher video indexed transcript",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "publisher_video_transcript_reviewed_no_playback",
+      "reviewed_on": "2026-12-09",
+      "locator": "Publisher video indexed transcript",
+      "rights_status": "link only; no source text or media reproduced",
+      "sonic_validation": "not_auditioned",
+      "verified_claim_ids": [
+        "pass4-ag2015session-trust",
+        "pass4-ag2015session-instrument-feedback",
+        "pass4-ag2015session-constraints",
+        "pass4-ag2015session-voice",
+        "pass4-ag2015session-melody-first"
+      ]
+    },
+    {
+      "id": "vg2015",
+      "title": "Julian Lage — World’s Fair interview",
+      "url": "https://www.vintageguitar.com/22798/julian-lage-2/",
+      "date": "2015-04",
+      "publisher": "Vintage Guitar",
+      "type": "First-person print interview",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "specific_text_claim_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "First-person print interview",
+      "rights_status": "link only; no source text or media reproduced",
+      "sonic_validation": "not_auditioned",
+      "verified_claim_ids": [
+        "pass4-vg2015-squeaks",
+        "pass4-vg2015-musical-intention",
+        "pass4-vg2015-rest",
+        "pass4-vg2015-implication"
+      ]
+    },
+    {
+      "id": "tijc2017",
+      "title": "10 Things I Learned From the Julian Lage TIJC 2017 Workshop",
+      "url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
+      "date": "2017",
+      "publisher": "Az Samad",
+      "type": "Firsthand attendee's retrospective notes, not verbatim transcript",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "attendee_report_reviewed_primary_verification_pending",
+      "reviewed_on": "2026-12-09",
+      "locator": "Firsthand attendee's retrospective notes, not verbatim transcript",
+      "rights_status": "link only; no source text or media reproduced",
+      "sonic_validation": "not_auditioned",
+      "verified_claim_ids": [
+        "pass4-tijc2017-pick-grip",
+        "pass4-tijc2017-picking-cycle",
+        "pass4-tijc2017-movement-scale",
+        "pass4-tijc2017-etudes-breath",
+        "pass4-tijc2017-setlist"
+      ]
+    },
+    {
+      "id": "cf_mentorship",
+      "title": "Mentorship and Apprenticeship",
+      "url": "https://podcasts.apple.com/us/podcast/mentorship-and-apprenticeship/id1517135449?i=1000504073473",
+      "date": "2021-01-01",
+      "publisher": "Chasing Frets / Apple Podcasts",
+      "type": "Show catalog metadata; 23 min",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "metadata_only_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Show catalog metadata; 23 min",
+      "rights_status": "link only; no source text or media reproduced",
       "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "cf_fate",
+      "title": "Fate or Hard Work … and Maybe a Little Luck?",
+      "url": "https://podcasts.apple.com/us/podcast/fate-or-hard-work-and-maybe-a-little-luck/id1517135449?i=1000503850977",
+      "date": "2020-12-30",
+      "publisher": "Chasing Frets / Apple Podcasts",
+      "type": "Show catalog metadata; 29 min",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "metadata_only_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Show catalog metadata; 29 min",
+      "rights_status": "link only; no source text or media reproduced",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "artistshare2010",
+      "title": "ArtistShare: Autumn Leaves lesson project",
+      "url": "https://www.artistshare.com/projects/experience/143/242/1",
+      "date": "2010-12-31",
+      "publisher": "ArtistShare",
+      "type": "Completed commercial lesson project; content not accessed",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "metadata_only_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Completed commercial lesson project; content not accessed",
+      "rights_status": "link only; no source text or media reproduced",
+      "sonic_validation": "not_auditioned",
+      "review_note": "Completion date, not original publication date. Paid participant offer marked sold out; no restricted lesson accessed."
+    },
+    {
+      "id": "dad_artist",
+      "title": "D’Addario Julian Lage artist profile",
+      "url": "https://www.daddario.com/pages/artists/julian-lage",
+      "date": null,
+      "publisher": "D’Addario",
+      "type": "Manufacturer artist page; commercial context",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "metadata_only_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Manufacturer artist page; commercial context",
+      "rights_status": "link only; no source text or media reproduced",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "mr_broken_excerpt",
+      "title": "MusicRadar: Julian Lage on mapping the neck",
+      "url": "https://www.musicradar.com/tutorials/guitar-lessons-techniques/there-are-so-many-hurdles-guitar-players-get-into-that-are-attributed-to-knowing-30-percent-of-the-neck-just-map-it-out-it-takes-a-week-julian-lage-unlocks-the-secret-of-mastering-guitar",
+      "date": "2024-10-31",
+      "publisher": "MusicRadar",
+      "type": "Published quotation excerpt of Broken Record; dependent source",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "specific_text_claim_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Published quotation excerpt of Broken Record; dependent source",
+      "rights_status": "link only; no source text or media reproduced",
+      "sonic_validation": "not_auditioned",
+      "dependent_on": "broken_record",
+      "supports_claim_ids": [
+        "deep-broken_record-map-neck",
+        "deep-broken_record-touchstone"
+      ]
     }
   ],
   "discovery_queue": [
@@ -1958,7 +2234,8 @@
       "title": "Acoustic Guitar Sessions",
       "url": "https://www.youtube.com/watch?v=GoLK4Gq3wMA",
       "note": "Publisher video; 2015 interview",
-      "status": "discovery_only"
+      "status": "reconciled_to_entry",
+      "reconciled_entry_id": "ag2015session"
     },
     {
       "id": "no_guitar_safe",
@@ -2057,7 +2334,8 @@
       "title": "Paul Davids full interview",
       "url": "https://www.youtube.com/watch?v=c5l7DlGTUcQ",
       "note": "Original video; full transcript unavailable. Link to existing publisher text read_davids.",
-      "status": "discovery_only"
+      "status": "media_alias_full_transcript_pending",
+      "reconciled_entry_id": "read_davids"
     },
     {
       "id": "wintergrass",
@@ -2087,7 +2365,8 @@
       "title": "MusicRadar summary of Broken Record interview",
       "url": "https://www.musicradar.com/tutorials/guitar-lessons-techniques/there-are-so-many-hurdles-guitar-players-get-into-that-are-attributed-to-knowing-30-percent-of-the-neck-just-map-it-out-it-takes-a-week-julian-lage-unlocks-the-secret-of-mastering-guitar",
       "note": "Text corroboration for map-neck and touchstone claims; not independent interview.",
-      "status": "discovery_only"
+      "status": "reconciled_to_entry",
+      "reconciled_entry_id": "mr_broken_excerpt"
     },
     {
       "id": "wpkn",
@@ -2230,6 +2509,48 @@
       "url": "https://www.allaboutjazz.com/musicians/julian-lage/",
       "status": "archive_partial",
       "note": "Search results only; full pagination pending."
+    },
+    {
+      "id": "tijc_etudes",
+      "title": "Four 2010 etudes cited by 2017 workshop attendee",
+      "url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
+      "note": "Find creator-authorized uploads; no sheet music or transcriptions admitted.",
+      "status": "discovery_only"
+    },
+    {
+      "id": "artistshare_other",
+      "title": "ArtistShare historical paid lessons",
+      "url": "https://www.artistshare.com/projects/experience/143/242/1",
+      "note": "Public offer only; do not bypass access.",
+      "status": "discovery_only"
+    },
+    {
+      "id": "chasing_catalog",
+      "title": "Chasing Frets episode catalog",
+      "url": "https://podcasts.apple.com/us/podcast/chasing-frets/id1517135449",
+      "note": "Three adjacent Julian episodes found; 91-episode catalog not exhaustively enumerated.",
+      "status": "discovery_only"
+    },
+    {
+      "id": "bja_transcript_audio",
+      "title": "Bluegrass Jam Along episode 538 audio verification",
+      "url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "note": "31:22 duration; generic speaker IDs and text time markers need checking.",
+      "status": "discovery_only"
+    },
+    {
+      "id": "dad_guitar_power",
+      "title": "D’Addario Guitar Power video",
+      "url": "https://www.daddario.com/pages/artists/julian-lage",
+      "note": "Embedded video on artist page; playback pending.",
+      "status": "discovery_only"
+    },
+    {
+      "id": "2018_observations",
+      "title": "12 Observations of the Guitar masterclass material",
+      "url": "https://www.guitarworld.com/news/julian-lage-shares-live-atlantic-limited-from-savannah-music-festival",
+      "note": "Publisher promotion confirms participant-exclusive piece; do not use unattributed uploaded document as authorized teaching.",
+      "status": "discovery_only"
     }
   ],
   "required_fields_for_new_claims": [
@@ -3644,15 +3965,24 @@
       "paraphrase": "Learn pitch locations across the neck directly; missing locations can constrain musical options. His suggested time frame is not a guarantee.",
       "attribution_status": "speaker attribution inferred from transcript context; check audio before publication",
       "rights_status": "short original paraphrase; source link only; no transcript/notation reproduction",
-      "confidence": "provisional; review original and rights before promoting",
-      "evidence_status": "automatic_transcript_reviewed_no_playback",
+      "confidence": "supported by published quotation; exact transcript timing and audio remain pending",
+      "evidence_status": "text_corroborated_timestamp_pending",
       "related_concept_ids": [
         "mind-intuition",
         "mind-line"
       ],
       "original_atlas_exercise": "Find every C in a small fretboard region, then expand the region.",
       "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "prior_evidence_status": "automatic_transcript_reviewed_no_playback",
+      "corroboration": [
+        {
+          "entry_id": "mr_broken_excerpt",
+          "url": "https://www.musicradar.com/tutorials/guitar-lessons-techniques/there-are-so-many-hurdles-guitar-players-get-into-that-are-attributed-to-knowing-30-percent-of-the-neck-just-map-it-out-it-takes-a-week-julian-lage-unlocks-the-secret-of-mastering-guitar",
+          "locator": "Published interview quotations, neck mapping and C-major touchstone paragraphs",
+          "relationship": "Dependent excerpt of same interview; confirms textual wording, not independent event or timing"
+        }
+      ]
     },
     {
       "claim_id": "deep-broken_record-touchstone",
@@ -3665,15 +3995,24 @@
       "paraphrase": "Return to a comfortable familiar chord as a benchmark while exploring a difficult passage, observing breath, ease and sound.",
       "attribution_status": "speaker attribution inferred from transcript context; check audio before publication",
       "rights_status": "short original paraphrase; source link only; no transcript/notation reproduction",
-      "confidence": "provisional; review original and rights before promoting",
-      "evidence_status": "automatic_transcript_reviewed_no_playback",
+      "confidence": "supported by published quotation; exact transcript timing and audio remain pending",
+      "evidence_status": "text_corroborated_timestamp_pending",
       "related_concept_ids": [
         "mind-ease",
         "mind-curiosity"
       ],
       "original_atlas_exercise": "Alternate an easy familiar chord and a slightly less familiar gesture.",
       "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "prior_evidence_status": "automatic_transcript_reviewed_no_playback",
+      "corroboration": [
+        {
+          "entry_id": "mr_broken_excerpt",
+          "url": "https://www.musicradar.com/tutorials/guitar-lessons-techniques/there-are-so-many-hurdles-guitar-players-get-into-that-are-attributed-to-knowing-30-percent-of-the-neck-just-map-it-out-it-takes-a-week-julian-lage-unlocks-the-secret-of-mastering-guitar",
+          "locator": "Published interview quotations, neck mapping and C-major touchstone paragraphs",
+          "relationship": "Dependent excerpt of same interview; confirms textual wording, not independent event or timing"
+        }
+      ]
     },
     {
       "claim_id": "deep-norah_2026-renewal",
@@ -5353,6 +5692,709 @@
       ],
       "original_atlas_exercise": null,
       "exercise_attribution": "Original Atlas application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass4-read_davids-theory-language",
+      "entry_id": "read_davids",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "source_id": "source-8284487b612d",
+      "locator": "Theory vs. Feel, Shared Language section",
+      "review_date": "2026-12-09",
+      "source_type": "Interview / lesson",
+      "paraphrase": "Theory is useful for communicating musical choices; he finds it especially useful in composition rather than as continuous internal commentary while improvising.",
+      "attribution_status": "artist statements in published text",
+      "rights_status": "link plus original paraphrase; no verbatim transcript, tabs or audio reproduction",
+      "confidence": "high for scoped textual claim",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-intuition",
+        "mind-purpose"
+      ],
+      "original_atlas_exercise": "Describe an original chord sequence to a friend, then play without narrating it.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass4-read_davids-known-basics",
+      "entry_id": "read_davids",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "source_id": "source-8284487b612d",
+      "locator": "Knowing vs. Overthinking section",
+      "review_date": "2026-12-09",
+      "source_type": "Interview / lesson",
+      "paraphrase": "He advocates settling learnable fundamentals so attention becomes available for music.",
+      "attribution_status": "artist statements in published text",
+      "rights_status": "link plus original paraphrase; no verbatim transcript, tabs or audio reproduction",
+      "confidence": "high for scoped textual claim",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-intuition",
+        "mind-curiosity"
+      ],
+      "original_atlas_exercise": "Identify one pitch-location question, resolve it, and apply it to a phrase.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass4-read_davids-touchstone",
+      "entry_id": "read_davids",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "source_id": "source-8284487b612d",
+      "locator": "Blueprint of Mastery section",
+      "review_date": "2026-12-09",
+      "source_type": "Interview / lesson",
+      "paraphrase": "A familiar effortless chord serves as a personal reference when working on unfamiliar material.",
+      "attribution_status": "artist statements in published text",
+      "rights_status": "link plus original paraphrase; no verbatim transcript, tabs or audio reproduction",
+      "confidence": "high for scoped textual claim",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-ease",
+        "mind-curiosity"
+      ],
+      "original_atlas_exercise": "Compare one comfortable chord with a new, easy movement.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass4-read_davids-avoidance",
+      "entry_id": "read_davids",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "source_id": "source-8284487b612d",
+      "locator": "Danger of Avoiding Your True Self section",
+      "review_date": "2026-12-09",
+      "source_type": "Interview / lesson",
+      "paraphrase": "Excessive avoidance can absorb attention that could otherwise support expression.",
+      "attribution_status": "artist statements in published text",
+      "rights_status": "link plus original paraphrase; no verbatim transcript, tabs or audio reproduction",
+      "confidence": "high for scoped textual claim",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-permission",
+        "mind-mistakes"
+      ],
+      "original_atlas_exercise": "Try one unfamiliar but comfortable note location; observe rather than judge.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass4-read_davids-realistic-performance",
+      "entry_id": "read_davids",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "source_id": "source-8284487b612d",
+      "locator": "Unrealistic Expectation section; David Gorman attribution",
+      "review_date": "2026-12-09",
+      "source_type": "Interview / lesson",
+      "paraphrase": "He questions expecting performance to exceed one's accumulated experience; aim to play with the resources available today.",
+      "attribution_status": "artist statements in published text",
+      "rights_status": "link plus original paraphrase; no verbatim transcript, tabs or audio reproduction",
+      "confidence": "high for scoped textual claim",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-permission",
+        "mind-purpose"
+      ],
+      "original_atlas_exercise": "Set a realistic musical intention for one short take.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass4-read_davids-audience",
+      "entry_id": "read_davids",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "source_id": "source-8284487b612d",
+      "locator": "Audience’s Job vs. Your Job section; Ron Browning attribution",
+      "review_date": "2026-12-09",
+      "source_type": "Interview / lesson",
+      "paraphrase": "He credits Browning with encouraging clear delivery of musical material while allowing listeners their own emotional interpretations.",
+      "attribution_status": "artist statements in published text",
+      "rights_status": "link plus original paraphrase; no verbatim transcript, tabs or audio reproduction",
+      "confidence": "high for scoped textual claim",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-conversation",
+        "mind-purpose"
+      ],
+      "original_atlas_exercise": null,
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass4-read_davids-song-led",
+      "entry_id": "read_davids",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "source_id": "source-8284487b612d",
+      "locator": "Learning Songs section",
+      "review_date": "2026-12-09",
+      "source_type": "Interview / lesson",
+      "paraphrase": "A loved song can reveal which theoretical and technical skills are worth learning next.",
+      "attribution_status": "artist statements in published text",
+      "rights_status": "link plus original paraphrase; no verbatim transcript, tabs or audio reproduction",
+      "confidence": "high for scoped textual claim",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-song",
+        "mind-curiosity"
+      ],
+      "original_atlas_exercise": "Choose one musical question arising from a song you love.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass4-read_davids-intonation",
+      "entry_id": "read_davids",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "source_id": "source-8284487b612d",
+      "locator": "Intonation as Expression section",
+      "review_date": "2026-12-09",
+      "source_type": "Interview / lesson",
+      "paraphrase": "Pitch inflection can participate in harmonic ambiguity rather than being separate from expression.",
+      "attribution_status": "artist statements in published text",
+      "rights_status": "link plus original paraphrase; no verbatim transcript, tabs or audio reproduction",
+      "confidence": "high for scoped textual claim",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-sound",
+        "mind-line"
+      ],
+      "original_atlas_exercise": "On one comfortable note, compare subtle pitch inflection with a stable pitch; avoid strain.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass4-gw_wong_excerpt-release",
+      "entry_id": "gw_wong_excerpt",
+      "source_url": "https://www.guitarworld.com/news/julian-lage-effects-pedals-cory-wong",
+      "source_id": null,
+      "locator": "Quoted interview excerpt; paragraphs on movement away from notes",
+      "review_date": "2026-12-09",
+      "source_type": "Excerpt of Wong Notes interview; dependent source",
+      "paraphrase": "He considers how movement after a note shapes its perceived space, as well as movement toward it.",
+      "attribution_status": "artist quotation in dependent published excerpt",
+      "rights_status": "link plus original paraphrase; no verbatim transcript, tabs or audio reproduction",
+      "confidence": "high for scoped textual claim",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-ease",
+        "mind-space",
+        "mind-sound"
+      ],
+      "original_atlas_exercise": "Compare how two comfortable releases affect note duration.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass4-gw_wong_excerpt-signal",
+      "entry_id": "gw_wong_excerpt",
+      "source_url": "https://www.guitarworld.com/news/julian-lage-effects-pedals-cory-wong",
+      "source_id": null,
+      "locator": "Quoted interview excerpt; pedal connection paragraphs",
+      "review_date": "2026-12-09",
+      "source_type": "Excerpt of Wong Notes interview; dependent source",
+      "paraphrase": "He describes certain effects as complicating the tactile feedback he relies upon, a personal preference rather than a prohibition.",
+      "attribution_status": "artist quotation in dependent published excerpt",
+      "rights_status": "link plus original paraphrase; no verbatim transcript, tabs or audio reproduction",
+      "confidence": "high for scoped textual claim",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-sound",
+        "mind-ease"
+      ],
+      "original_atlas_exercise": "At a safe volume compare a simple and processed setting you already have.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass4-vg2015-squeaks",
+      "entry_id": "vg2015",
+      "source_url": "https://www.vintageguitar.com/22798/julian-lage-2/",
+      "source_id": null,
+      "locator": "Question on finger squeaks",
+      "review_date": "2026-12-09",
+      "source_type": "First-person print interview",
+      "paraphrase": "He accepts incidental string sounds and recalls light fretting contact during position changes.",
+      "attribution_status": "artist statements in published text",
+      "rights_status": "link plus original paraphrase; no verbatim transcript, tabs or audio reproduction",
+      "confidence": "high for scoped textual claim",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-ease",
+        "mind-sound"
+      ],
+      "original_atlas_exercise": "Move between comfortable notes and listen to the transition itself.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass4-vg2015-musical-intention",
+      "entry_id": "vg2015",
+      "source_url": "https://www.vintageguitar.com/22798/julian-lage-2/",
+      "source_id": null,
+      "locator": "Question on top tips",
+      "review_date": "2026-12-09",
+      "source_type": "First-person print interview",
+      "paraphrase": "He asks whether his actual sound corresponds to the music he wants to make.",
+      "attribution_status": "artist statements in published text",
+      "rights_status": "link plus original paraphrase; no verbatim transcript, tabs or audio reproduction",
+      "confidence": "high for scoped textual claim",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-purpose",
+        "mind-curiosity"
+      ],
+      "original_atlas_exercise": "Name one desired musical quality before playing.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass4-vg2015-rest",
+      "entry_id": "vg2015",
+      "source_url": "https://www.vintageguitar.com/22798/julian-lage-2/",
+      "source_id": null,
+      "locator": "Question on top tips, closing paragraph",
+      "review_date": "2026-12-09",
+      "source_type": "First-person print interview",
+      "paraphrase": "He values development away from the instrument and stopping to rest when playing feels wrong or painful.",
+      "attribution_status": "artist statements in published text",
+      "rights_status": "link plus original paraphrase; no verbatim transcript, tabs or audio reproduction",
+      "confidence": "high for scoped textual claim",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-ease",
+        "mind-permission"
+      ],
+      "original_atlas_exercise": "Schedule a listening-only break when useful; stop if pain occurs.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass4-vg2015-implication",
+      "entry_id": "vg2015",
+      "source_url": "https://www.vintageguitar.com/22798/julian-lage-2/",
+      "source_id": null,
+      "locator": "Segovia discussion",
+      "review_date": "2026-12-09",
+      "source_type": "First-person print interview",
+      "paraphrase": "Solo guitar can suggest musical parts without literally sounding all of them.",
+      "attribution_status": "artist statements in published text",
+      "rights_status": "link plus original paraphrase; no verbatim transcript, tabs or audio reproduction",
+      "confidence": "high for scoped textual claim",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-voices",
+        "mind-space"
+      ],
+      "original_atlas_exercise": "Play an original melody and imagine rather than supply its bass.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass4-bja538-solo-space",
+      "entry_id": "bja538",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "source_id": null,
+      "locator": "08:01–10:42; transcript speaker 03 answer",
+      "review_date": "2026-12-09",
+      "source_type": "Publisher-hosted transcript; generic speaker labels",
+      "paraphrase": "He abandoned the expectation that solo guitar must imitate a complete ensemble, discovering expressive value in omission.",
+      "attribution_status": "speaker attribution inferred from interview context; audio not verified",
+      "rights_status": "link plus original paraphrase; no verbatim transcript, tabs or audio reproduction",
+      "confidence": "provisional until primary playback and attribution checked",
+      "evidence_status": "publisher_hosted_transcript_reviewed_no_playback",
+      "related_concept_ids": [
+        "mind-space",
+        "mind-purpose"
+      ],
+      "original_atlas_exercise": "Try an original melody without adding accompaniment.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
+      "sonic_validation": "not_auditioned",
+      "timestamp_status": "publisher transcript turn boundaries; not independently playback verified"
+    },
+    {
+      "claim_id": "pass4-bja538-solo-responsibility",
+      "entry_id": "bja538",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "source_id": null,
+      "locator": "08:01–10:42; later portion of same answer",
+      "review_date": "2026-12-09",
+      "source_type": "Publisher-hosted transcript; generic speaker labels",
+      "paraphrase": "Solo playing encouraged trust in his judgment while recognizing ensemble interdependence.",
+      "attribution_status": "speaker attribution inferred from interview context; audio not verified",
+      "rights_status": "link plus original paraphrase; no verbatim transcript, tabs or audio reproduction",
+      "confidence": "provisional until primary playback and attribution checked",
+      "evidence_status": "publisher_hosted_transcript_reviewed_no_playback",
+      "related_concept_ids": [
+        "mind-permission",
+        "mind-people"
+      ],
+      "original_atlas_exercise": null,
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
+      "sonic_validation": "not_auditioned",
+      "timestamp_status": "publisher transcript turn boundaries; not independently playback verified"
+    },
+    {
+      "claim_id": "pass4-bja538-nonhierarchical-time",
+      "entry_id": "bja538",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "source_id": null,
+      "locator": "11:18–13:29; Kottke and Joseph Spence discussion",
+      "review_date": "2026-12-09",
+      "source_type": "Publisher-hosted transcript; generic speaker labels",
+      "paraphrase": "Low notes need not dominate rhythmic propulsion; attention can shift among voices.",
+      "attribution_status": "speaker attribution inferred from interview context; audio not verified",
+      "rights_status": "link plus original paraphrase; no verbatim transcript, tabs or audio reproduction",
+      "confidence": "provisional until primary playback and attribution checked",
+      "evidence_status": "publisher_hosted_transcript_reviewed_no_playback",
+      "related_concept_ids": [
+        "mind-voices",
+        "mind-pulse"
+      ],
+      "original_atlas_exercise": "Listen to an authorized solo recording and follow whichever voice provides momentum.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
+      "sonic_validation": "not_auditioned",
+      "timestamp_status": "publisher transcript turn boundaries; not independently playback verified"
+    },
+    {
+      "claim_id": "pass4-bja538-counterpoint",
+      "entry_id": "bja538",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "source_id": null,
+      "locator": "14:09–14:57",
+      "review_date": "2026-12-09",
+      "source_type": "Publisher-hosted transcript; generic speaker labels",
+      "paraphrase": "Independent lines can gain meaning by diverging, disappearing and returning.",
+      "attribution_status": "speaker attribution inferred from interview context; audio not verified",
+      "rights_status": "link plus original paraphrase; no verbatim transcript, tabs or audio reproduction",
+      "confidence": "provisional until primary playback and attribution checked",
+      "evidence_status": "publisher_hosted_transcript_reviewed_no_playback",
+      "related_concept_ids": [
+        "mind-voices",
+        "mind-space"
+      ],
+      "original_atlas_exercise": "Write two short original lines and omit one temporarily.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
+      "sonic_validation": "not_auditioned",
+      "timestamp_status": "publisher transcript turn boundaries; not independently playback verified"
+    },
+    {
+      "claim_id": "pass4-bja538-two-axes",
+      "entry_id": "bja538",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "source_id": null,
+      "locator": "15:17–17:56",
+      "review_date": "2026-12-09",
+      "source_type": "Publisher-hosted transcript; generic speaker labels",
+      "paraphrase": "He describes the guitar as organized along two axes, with many timbral choices within even a simple chord.",
+      "attribution_status": "speaker attribution inferred from interview context; audio not verified",
+      "rights_status": "link plus original paraphrase; no verbatim transcript, tabs or audio reproduction",
+      "confidence": "provisional until primary playback and attribution checked",
+      "evidence_status": "publisher_hosted_transcript_reviewed_no_playback",
+      "related_concept_ids": [
+        "mind-intuition",
+        "mind-sound"
+      ],
+      "original_atlas_exercise": "Compare a comfortable note in two locations.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
+      "sonic_validation": "not_auditioned",
+      "timestamp_status": "publisher transcript turn boundaries; not independently playback verified"
+    },
+    {
+      "claim_id": "pass4-bja538-interpret-own",
+      "entry_id": "bja538",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "source_id": null,
+      "locator": "18:11–20:12",
+      "review_date": "2026-12-09",
+      "source_type": "Publisher-hosted transcript; generic speaker labels",
+      "paraphrase": "He discarded early takes when unfinished composition displaced interpretation; completed material deserved attention as music.",
+      "attribution_status": "speaker attribution inferred from interview context; audio not verified",
+      "rights_status": "link plus original paraphrase; no verbatim transcript, tabs or audio reproduction",
+      "confidence": "provisional until primary playback and attribution checked",
+      "evidence_status": "publisher_hosted_transcript_reviewed_no_playback",
+      "related_concept_ids": [
+        "mind-purpose",
+        "mind-constraints"
+      ],
+      "original_atlas_exercise": "Finish a tiny original piece, then return later to interpret it.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
+      "sonic_validation": "not_auditioned",
+      "timestamp_status": "publisher transcript turn boundaries; not independently playback verified"
+    },
+    {
+      "claim_id": "pass4-bja538-transcription-snapshot",
+      "entry_id": "bja538",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "source_id": null,
+      "locator": "20:33–21:55",
+      "review_date": "2026-12-09",
+      "source_type": "Publisher-hosted transcript; generic speaker labels",
+      "paraphrase": "He distinguishes a transcription of one recorded performance from the underlying tune, which can continue evolving.",
+      "attribution_status": "speaker attribution inferred from interview context; audio not verified",
+      "rights_status": "link plus original paraphrase; no verbatim transcript, tabs or audio reproduction",
+      "confidence": "provisional until primary playback and attribution checked",
+      "evidence_status": "publisher_hosted_transcript_reviewed_no_playback",
+      "related_concept_ids": [
+        "mind-song",
+        "mind-permission"
+      ],
+      "original_atlas_exercise": "Play two interpretations of your own melody.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
+      "sonic_validation": "not_auditioned",
+      "timestamp_status": "publisher transcript turn boundaries; not independently playback verified"
+    },
+    {
+      "claim_id": "pass4-bja538-interpretation",
+      "entry_id": "bja538",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "source_id": null,
+      "locator": "22:34–24:14",
+      "review_date": "2026-12-09",
+      "source_type": "Publisher-hosted transcript; generic speaker labels",
+      "paraphrase": "A successful interpretation does not exhaust a song's possible presentations.",
+      "attribution_status": "speaker attribution inferred from interview context; audio not verified",
+      "rights_status": "link plus original paraphrase; no verbatim transcript, tabs or audio reproduction",
+      "confidence": "provisional until primary playback and attribution checked",
+      "evidence_status": "publisher_hosted_transcript_reviewed_no_playback",
+      "related_concept_ids": [
+        "mind-song",
+        "mind-curiosity"
+      ],
+      "original_atlas_exercise": "Revisit an original piece with a different pace or texture.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
+      "sonic_validation": "not_auditioned",
+      "timestamp_status": "publisher transcript turn boundaries; not independently playback verified"
+    },
+    {
+      "claim_id": "pass4-bja538-resonant-environment",
+      "entry_id": "bja538",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "source_id": null,
+      "locator": "27:52–28:59",
+      "review_date": "2026-12-09",
+      "source_type": "Publisher-hosted transcript; generic speaker labels",
+      "paraphrase": "He thinks of amplification and the room as extensions of acoustic resonance.",
+      "attribution_status": "speaker attribution inferred from interview context; audio not verified",
+      "rights_status": "link plus original paraphrase; no verbatim transcript, tabs or audio reproduction",
+      "confidence": "provisional until primary playback and attribution checked",
+      "evidence_status": "publisher_hosted_transcript_reviewed_no_playback",
+      "related_concept_ids": [
+        "mind-sound",
+        "mind-conversation"
+      ],
+      "original_atlas_exercise": "Listen for how a comfortable guitar sound changes in two rooms.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
+      "sonic_validation": "not_auditioned",
+      "timestamp_status": "publisher transcript turn boundaries; not independently playback verified"
+    },
+    {
+      "claim_id": "pass4-ag2015session-trust",
+      "entry_id": "ag2015session",
+      "source_url": "https://www.youtube.com/watch?v=GoLK4Gq3wMA",
+      "source_id": null,
+      "locator": "Opening interview, delicate-touch question and Juanito Pascual anecdote",
+      "review_date": "2026-12-09",
+      "source_type": "Publisher video indexed transcript",
+      "paraphrase": "He associates unnecessary force with doubting the string's response, while recognizing musical contexts that call for stronger attack.",
+      "attribution_status": "indexed transcript, speaker context; audio not verified",
+      "rights_status": "link plus original paraphrase; no verbatim transcript, tabs or audio reproduction",
+      "confidence": "provisional until primary playback and attribution checked",
+      "evidence_status": "publisher_video_transcript_reviewed_no_playback",
+      "related_concept_ids": [
+        "mind-ease",
+        "mind-sound"
+      ],
+      "original_atlas_exercise": "Notice the response to a gentle note without assuming quiet is always better.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass4-ag2015session-instrument-feedback",
+      "entry_id": "ag2015session",
+      "source_url": "https://www.youtube.com/watch?v=GoLK4Gq3wMA",
+      "source_id": null,
+      "locator": "Waterloo guitar discussion",
+      "review_date": "2026-12-09",
+      "source_type": "Publisher video indexed transcript",
+      "paraphrase": "He values an instrument that reveals excessive effort and rewards responsive movement.",
+      "attribution_status": "indexed transcript, speaker context; audio not verified",
+      "rights_status": "link plus original paraphrase; no verbatim transcript, tabs or audio reproduction",
+      "confidence": "provisional until primary playback and attribution checked",
+      "evidence_status": "publisher_video_transcript_reviewed_no_playback",
+      "related_concept_ids": [
+        "mind-sound",
+        "mind-ease"
+      ],
+      "original_atlas_exercise": "At comfortable dynamics, observe how your own instrument responds.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass4-ag2015session-constraints",
+      "entry_id": "ag2015session",
+      "source_url": "https://www.youtube.com/watch?v=GoLK4Gq3wMA",
+      "source_id": null,
+      "locator": "World’s Fair title and recording parameters discussion",
+      "review_date": "2026-12-09",
+      "source_type": "Publisher video indexed transcript",
+      "paraphrase": "He chose a single acoustic instrument and limited tuning options to focus composition.",
+      "attribution_status": "indexed transcript, speaker context; audio not verified",
+      "rights_status": "link plus original paraphrase; no verbatim transcript, tabs or audio reproduction",
+      "confidence": "provisional until primary playback and attribution checked",
+      "evidence_status": "publisher_video_transcript_reviewed_no_playback",
+      "related_concept_ids": [
+        "mind-constraints",
+        "mind-purpose"
+      ],
+      "original_atlas_exercise": "Compose a short original piece with one chosen limitation.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass4-ag2015session-voice",
+      "entry_id": "ag2015session",
+      "source_url": "https://www.youtube.com/watch?v=GoLK4Gq3wMA",
+      "source_id": null,
+      "locator": "Question on developing an individual voice",
+      "review_date": "2026-12-09",
+      "source_type": "Publisher video indexed transcript",
+      "paraphrase": "He regards a musician’s distinctive sound as already present in their relationship with influences, then refined through experience.",
+      "attribution_status": "indexed transcript, speaker context; audio not verified",
+      "rights_status": "link plus original paraphrase; no verbatim transcript, tabs or audio reproduction",
+      "confidence": "provisional until primary playback and attribution checked",
+      "evidence_status": "publisher_video_transcript_reviewed_no_playback",
+      "related_concept_ids": [
+        "mind-permission",
+        "mind-curiosity"
+      ],
+      "original_atlas_exercise": "Identify a musical quality you genuinely enjoy and explore it.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass4-ag2015session-melody-first",
+      "entry_id": "ag2015session",
+      "source_url": "https://www.youtube.com/watch?v=GoLK4Gq3wMA",
+      "source_id": null,
+      "locator": "Closing question about interpreting Freight Train",
+      "review_date": "2026-12-09",
+      "source_type": "Publisher video indexed transcript",
+      "paraphrase": "He learned the tune straightforwardly before developing his own variations, evaluating additions against the melody’s appeal.",
+      "attribution_status": "indexed transcript, speaker context; audio not verified",
+      "rights_status": "link plus original paraphrase; no verbatim transcript, tabs or audio reproduction",
+      "confidence": "provisional until primary playback and attribution checked",
+      "evidence_status": "publisher_video_transcript_reviewed_no_playback",
+      "related_concept_ids": [
+        "mind-song",
+        "mind-voices"
+      ],
+      "original_atlas_exercise": "Learn or write a simple melody, then add only one variation.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass4-tijc2017-pick-grip",
+      "entry_id": "tijc2017",
+      "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
+      "source_id": null,
+      "locator": "Attendee's numbered point 4",
+      "review_date": "2026-12-09",
+      "source_type": "Firsthand attendee's retrospective notes, not verbatim transcript",
+      "paraphrase": "Samad reports that Lage did not prescribe a single pick grip, acknowledging individual anatomy.",
+      "attribution_status": "attendee recollection; not direct attribution",
+      "rights_status": "link plus original paraphrase; no verbatim transcript, tabs or audio reproduction",
+      "confidence": "provisional until primary playback and attribution checked",
+      "evidence_status": "attendee_report_reviewed_primary_verification_pending",
+      "related_concept_ids": [
+        "mind-ease",
+        "mind-permission"
+      ],
+      "original_atlas_exercise": null,
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass4-tijc2017-picking-cycle",
+      "entry_id": "tijc2017",
+      "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
+      "source_id": null,
+      "locator": "Attendee's point 5",
+      "review_date": "2026-12-09",
+      "source_type": "Firsthand attendee's retrospective notes, not verbatim transcript",
+      "paraphrase": "Samad reports a three-part account of picking: preparation, stroke and follow-through, with emphasis on continuity.",
+      "attribution_status": "attendee recollection; not direct attribution",
+      "rights_status": "link plus original paraphrase; no verbatim transcript, tabs or audio reproduction",
+      "confidence": "provisional until primary playback and attribution checked",
+      "evidence_status": "attendee_report_reviewed_primary_verification_pending",
+      "related_concept_ids": [
+        "mind-ease",
+        "mind-sound"
+      ],
+      "original_atlas_exercise": "Observe the movement after one gentle stroke; avoid exaggerated or forced motion.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass4-tijc2017-movement-scale",
+      "entry_id": "tijc2017",
+      "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
+      "source_id": null,
+      "locator": "Attendee's point 7",
+      "review_date": "2026-12-09",
+      "source_type": "Firsthand attendee's retrospective notes, not verbatim transcript",
+      "paraphrase": "The attendee recalls Lage reframing string-crossing distances relative to the body's ordinary movement range.",
+      "attribution_status": "attendee recollection; not direct attribution",
+      "rights_status": "link plus original paraphrase; no verbatim transcript, tabs or audio reproduction",
+      "confidence": "provisional until primary playback and attribution checked",
+      "evidence_status": "attendee_report_reviewed_primary_verification_pending",
+      "related_concept_ids": [
+        "mind-ease",
+        "mind-intuition"
+      ],
+      "original_atlas_exercise": null,
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass4-tijc2017-etudes-breath",
+      "entry_id": "tijc2017",
+      "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
+      "source_id": null,
+      "locator": "Attendee's point 8",
+      "review_date": "2026-12-09",
+      "source_type": "Firsthand attendee's retrospective notes, not verbatim transcript",
+      "paraphrase": "Samad recalls four composed etudes as a context for attending to breathing while playing demanding material.",
+      "attribution_status": "attendee recollection; not direct attribution",
+      "rights_status": "link plus original paraphrase; no verbatim transcript, tabs or audio reproduction",
+      "confidence": "provisional until primary playback and attribution checked",
+      "evidence_status": "attendee_report_reviewed_primary_verification_pending",
+      "related_concept_ids": [
+        "mind-ease",
+        "mind-curiosity"
+      ],
+      "original_atlas_exercise": "Notice ordinary breathing while playing a short easy phrase; do not impose a breathing rhythm.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass4-tijc2017-setlist",
+      "entry_id": "tijc2017",
+      "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
+      "source_id": null,
+      "locator": "Attendee's point 10",
+      "review_date": "2026-12-09",
+      "source_type": "Firsthand attendee's retrospective notes, not verbatim transcript",
+      "paraphrase": "Samad reports that Lage considers sequence and contrast when choosing a set, including giving listeners time to understand a musical language.",
+      "attribution_status": "attendee recollection; not direct attribution",
+      "rights_status": "link plus original paraphrase; no verbatim transcript, tabs or audio reproduction",
+      "confidence": "provisional until primary playback and attribution checked",
+      "evidence_status": "attendee_report_reviewed_primary_verification_pending",
+      "related_concept_ids": [
+        "mind-purpose",
+        "mind-conversation"
+      ],
+      "original_atlas_exercise": "Choose an order for three original short ideas and consider why each follows the last.",
+      "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
       "sonic_validation": "not_auditioned"
     }
   ],
@@ -8560,5 +9602,60 @@
     "coverage": "Expanded targeted research and bounded archive enumeration, not exhaustive worldwide catalog.",
     "no_playback": true,
     "notes": "36 Exa requested search-result slots across six queries; web searches and fetches supplemented. 5 concept-link defects repaired (3 empty link sets, 2 incomplete mappings). Same archive URLs may identify distinct dated posts; do not deduplicate by URL alone."
+  },
+  "stage_02_pass4": {
+    "date": "2026-12-09",
+    "before": {
+      "entries": 89,
+      "claims": 149,
+      "queue": 44
+    },
+    "after": {
+      "entries": 98,
+      "claims": 182,
+      "queue": 50
+    },
+    "new_receipt_status_counts": {
+      "specific_text_claim_reviewed": 14,
+      "publisher_hosted_transcript_reviewed_no_playback": 9,
+      "publisher_video_transcript_reviewed_no_playback": 5,
+      "attendee_report_reviewed_primary_verification_pending": 5
+    },
+    "all_receipt_status_counts": {
+      "prior_text_receipt": 25,
+      "specific_text_claim_reviewed": 94,
+      "text_corroborated_timestamp_pending": 2,
+      "automatic_transcript_reviewed_no_playback": 4,
+      "publisher_video_transcript_reviewed_no_playback": 15,
+      "transcript_text_reviewed_rights_and_timestamp_pending": 21,
+      "indexed_text_reviewed_authorship_pending": 7,
+      "publisher_hosted_transcript_reviewed_no_playback": 9,
+      "attendee_report_reviewed_primary_verification_pending": 5
+    },
+    "entry_status_counts": {
+      "specific_text_claim_reviewed": 56,
+      "metadata_only_reviewed": 26,
+      "automatic_transcript_reviewed_no_playback": 2,
+      "publisher_video_transcript_reviewed_no_playback": 3,
+      "transcript_text_reviewed_rights_and_timestamp_pending": 2,
+      "indexed_text_reviewed_authorship_pending": 7,
+      "publisher_hosted_transcript_reviewed_no_playback": 1,
+      "attendee_report_reviewed_primary_verification_pending": 1
+    },
+    "promoted_text_only": [
+      "deep-broken_record-map-neck",
+      "deep-broken_record-touchstone"
+    ],
+    "coverage": "Targeted long-form transcript/metadata pass, not exhaustive. No independent audio audition; no exact playback timestamps certified. No unauthorized course or manuscript copies used.",
+    "attempts": [
+      "D’Addario physical technique original, Paul Davids, Rick Beato, Fretboard Journal 453: YouTube shell only from indexed fetch",
+      "Sixty Scales: publisher chapter description, no transcript",
+      "Acoustic Guitar Sessions 2015: indexed transcript to end",
+      "Bluegrass Jam Along: publisher page and scoped transcript passages, generic speaker IDs",
+      "Chasing Frets: show catalog confirms three episodes; no audio transcript",
+      "Wong Notes: dependent published excerpt, no full episode",
+      "ArtistShare: public catalog only, completed paid lesson",
+      "2017 TIJC: attendee report; not primary transcript"
+    ]
   }
 }
