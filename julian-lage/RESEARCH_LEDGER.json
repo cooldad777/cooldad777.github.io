@@ -2955,7 +2955,16 @@
       ],
       "original_atlas_exercise": "Speak a sentence, then echo its pacing on one note.",
       "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "2021 interview, The Art of Emulating Speech, lines 103–109",
+        "note": "Lage discusses using public speeches and his own recorded speaking rhythm to develop guitar phrases.",
+        "date": "2026-12-10",
+        "source_url": "https://www.premierguitar.com/artists/julian-lage-interview",
+        "prior_grade": "prior_text_receipt",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "claim-read_twang",
@@ -2975,7 +2984,16 @@
       ],
       "original_atlas_exercise": "Sing and tap a familiar rhythm before playing.",
       "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "2016 interview lines 103–112, 147–155",
+        "note": "Explicit integrated guitar/amplifier concept and rhythm practice by tapping and singing away from guitar; closes Pass VI partial.",
+        "date": "2026-12-10",
+        "source_url": "https://www.premierguitar.com/artists/guitarists/julian-lage-surrender-to-the-twang",
+        "prior_grade": "prior_text_receipt",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "claim-read_limitations",
@@ -3015,7 +3033,16 @@
       ],
       "original_atlas_exercise": "Listen to the decay and spaces in a solo guitar recording.",
       "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "October 2026 Fretboard Journal lines 25–36",
+        "note": "Songbook foreword excerpt explicitly distinguishes solo space and time; article interview adds narrative arc. Foreword excerpt dependent on songbook.",
+        "date": "2026-12-10",
+        "source_url": "https://www.fretboardjournal.com/features/revisiting-worlds-fair-with-julian-lage/",
+        "prior_grade": "prior_text_receipt",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "claim-read_davids",
@@ -3221,7 +3248,16 @@
       ],
       "original_atlas_exercise": null,
       "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "Thompson archive introduction lines 20–23",
+        "note": "Teacher's own site states training and qualification and Burton connection; body is a republication, not an independent second article.",
+        "date": "2026-12-10",
+        "source_url": "https://www.easeofbeing.com/digging-deeper-the-diving-board-effect",
+        "prior_grade": "prior_text_receipt",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "claim-knkx_true",
@@ -3347,7 +3383,16 @@
       ],
       "original_atlas_exercise": "Try a phrase with sparse and dense versions; choose by musical purpose.",
       "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "Guitar World June 16 2026 lines 210–218",
+        "note": "Lage specifically identifies Jim Hall's command of space/time, admires Julian Bream, and says withholding relevant skill can fail music; closes Pass VI partial. Misattributed unrelated pull quote excluded.",
+        "date": "2026-12-10",
+        "source_url": "https://www.guitarworld.com/artists/guitarists/julian-lage-and-al-di-meola-in-conversation",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "deep-gw_dimeola-practice-change",
@@ -3515,7 +3560,16 @@
       ],
       "original_atlas_exercise": "Play one unaccompanied melody without adding chords.",
       "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "partial",
+        "locator": "Guitar Player April 3 2024 lines 195–200",
+        "note": "Artist discusses solo attention and space; single-note completeness also editorial description; retain partial until full relevant direct answer reread.",
+        "date": "2026-12-10",
+        "source_url": "https://www.guitarplayer.com/players/julian-lage-speak-to-me",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "deep-relix_2018-old-habits",
@@ -3535,7 +3589,16 @@
       ],
       "original_atlas_exercise": "Observe one habitual gesture without forcing a correction.",
       "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "Relix April 12 2018 lines 55–57",
+        "note": "Personal retrospective on childhood posture habits and changing body; not advice for injury treatment.",
+        "date": "2026-12-10",
+        "source_url": "https://relix.com/features/detail/spotlight_julian_lage",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "deep-aaj_2009-receive-influences",
@@ -3556,7 +3619,16 @@
       ],
       "original_atlas_exercise": "Listen across two traditions and note one shared musical quality.",
       "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "All About Jazz March 23 2009 lines 59–65",
+        "note": "Describes absorbing broad music rather than consciously combining genres by formula.",
+        "date": "2026-12-10",
+        "source_url": "https://www.allaboutjazz.com/julian-lage-stepping-into-the-limelight-julian-lage-by-rj-deluke",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "deep-oregon_2015-technical-context",
@@ -3577,7 +3649,16 @@
       ],
       "original_atlas_exercise": "Read an easy original line twice at different comfortable dynamics.",
       "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "Oregon Music News Feb 24 2015 lines 125–128",
+        "note": "Practice of sight reading and alternate picking across dynamics aimed at collaborating.",
+        "date": "2026-12-10",
+        "source_url": "https://www.oregonmusicnews.com/2015-02-24-julian-lage-now-hot-new-major-guitar-voice-portland-jazz-festival-qa",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "deep-oregon_2015-repeat-arrangement",
@@ -3598,7 +3679,16 @@
       ],
       "original_atlas_exercise": "Repeat the same original phrase while keeping articulation and rhythm consistent.",
       "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "Oregon Music News lines 128–131",
+        "note": "Repeating arrangements well can be difficult and worthwhile; variation not required every time.",
+        "date": "2026-12-10",
+        "source_url": "https://www.oregonmusicnews.com/2015-02-24-julian-lage-now-hot-new-major-guitar-voice-portland-jazz-festival-qa",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "deep-read_eldridge-tone-hearing",
@@ -3640,7 +3730,16 @@
       ],
       "original_atlas_exercise": "In a duo, compare matching and contrasting registers.",
       "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "2013 Fretboard Journal lines 38–43",
+        "note": "Lage compares his 000-18's middle to Eldridge's D-28 lows and highs; subjective orchestration, not frequency measurement.",
+        "date": "2026-12-10",
+        "source_url": "https://www.fretboardjournal.com/features/interview-chris-eldridge-and-julian-lage/",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "deep-read_kqed_nels-trust",
@@ -3671,7 +3770,7 @@
       "locator": "Question about playing with Eric Harland",
       "review_date": "2026-12-09",
       "source_type": "Interview",
-      "paraphrase": "A guitarist's role can shift from textural support to melody as the ensemble develops a connected set.",
+      "paraphrase": "In describing Eric Harland's ensemble, Lage says his guitar role can shift from textural support to melody as a connected set develops.",
       "attribution_status": "artist answer / first-person account; scoped passage",
       "rights_status": "short original paraphrase; source link only; no transcript/notation reproduction",
       "confidence": "high for scoped text claim",
@@ -3682,7 +3781,12 @@
       ],
       "original_atlas_exercise": "Listen to a recording and track when the guitar’s role changes.",
       "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "prior_paraphrase_pass7": "A guitarist's role can shift from textural support to melody as the ensemble develops a connected set.",
+      "pass7_reconciliation": {
+        "source": "STAGE_02_PASS_06_AUDIT.json",
+        "scope": "Clarify named ensemble; no evidence-grade promotion."
+      }
     },
     {
       "claim_id": "deep-read_grammy_speak-instrument-role",
@@ -3703,7 +3807,16 @@
       ],
       "original_atlas_exercise": "Compare the same original phrase in two comfortable registers and consider accompaniment.",
       "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "GRAMMY interview March 8 2024 lines 78–98",
+        "note": "Acoustic/electric changes alter ensemble touch and decisions, including wind instrumentation.",
+        "date": "2026-12-10",
+        "source_url": "https://www.grammy.com/news/julian-lage-interview-new-album-speak-to-me/",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "deep-read_grammy_speak-omission-song",
@@ -3724,7 +3837,16 @@
       ],
       "original_atlas_exercise": "Give a partner a melody without dictating their part.",
       "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "GRAMMY lines 101–112",
+        "note": "Charlie Watts beat inspired melody initially removed from session; Joe Henry invited spontaneous ensemble take.",
+        "date": "2026-12-10",
+        "source_url": "https://www.grammy.com/news/julian-lage-interview-new-album-speak-to-me/",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "deep-read_age30-quarter-note",
@@ -3744,7 +3866,16 @@
       ],
       "original_atlas_exercise": "Improvise an original quarter-note line over a simple pulse.",
       "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "Acoustic Guitar Feb 24 2018 lines 145–147",
+        "note": "Journalist eyewitness account of pianist improving synchronization after quarter-note constraint; not generalized experiment.",
+        "date": "2026-12-10",
+        "source_url": "https://acousticguitar.com/julian-lage-at-30-a-visit-in-san-francisco-with-the-jazz-guitar-phenomenon/",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "deep-read_age30-responsive-guitar",
@@ -3786,7 +3917,16 @@
       ],
       "original_atlas_exercise": "On a licensed recording, focus on the accompaniment instead of the lead.",
       "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "DownBeat March 7 2023 lines 16–20",
+        "note": "Lage praises Charlie Christian's interactive rhythmic accompaniment as well as phrasing; listening reference, not direct teacher.",
+        "date": "2026-12-10",
+        "source_url": "https://downbeat.com/news/detail/blindfold-test-julian-lage",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "deep-read_blindfold-register-rule",
@@ -3807,7 +3947,16 @@
       ],
       "original_atlas_exercise": "Explore a low phrase while a partner accompanies, with attention to space.",
       "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "DownBeat lines 30–35",
+        "note": "Jim Hall example challenges a blanket rule forbidding low register with bassist; not a blanket instruction to play low.",
+        "date": "2026-12-10",
+        "source_url": "https://downbeat.com/news/detail/blindfold-test-julian-lage",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "deep-read_blindfold-orchestration",
@@ -3828,7 +3977,16 @@
       ],
       "original_atlas_exercise": "Record a short original part and add a second part that supports rather than competes.",
       "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "DownBeat lines 38–54",
+        "note": "Lage praises Nels Cline's overdubbing while retaining the main voice, based also on personal collaboration.",
+        "date": "2026-12-10",
+        "source_url": "https://downbeat.com/news/detail/blindfold-test-julian-lage",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "deep-read_davis_dialogue-judgment",
@@ -3849,7 +4007,16 @@
       ],
       "original_atlas_exercise": "Continue after an unexpected sound and notice what the response contributes.",
       "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "Jazz Speaks lines 9–11",
+        "note": "Lage distinguishes ongoing judgment from stifling critique, describing response to awkward events.",
+        "date": "2026-12-10",
+        "source_url": "https://celery-begonia-cm23.squarespace.com/jazz-speaks/in-constant-conversation-kris-davis-and-julian-lage-speak",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "deep-read_davis_dialogue-recording",
@@ -3870,7 +4037,16 @@
       ],
       "original_atlas_exercise": "Listen back with a collaborator and identify one joint decision.",
       "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "Jazz Speaks lines 24–32",
+        "note": "Lage appreciates making decisions together with Kris Davis, which can reduce isolation.",
+        "date": "2026-12-10",
+        "source_url": "https://celery-begonia-cm23.squarespace.com/jazz-speaks/in-constant-conversation-kris-davis-and-julian-lage-speak",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "deep-read_davis_dialogue-identity",
@@ -3890,7 +4066,16 @@
       ],
       "original_atlas_exercise": "Compare his 2009 and 2019 self-descriptions without assuming a contradiction must be resolved.",
       "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "Jazz Speaks lines 53–55",
+        "note": "Identifies himself with jazz guitar and Jim Hall lineage, contrasting earlier deflection; time-specific self-description.",
+        "date": "2026-12-10",
+        "source_url": "https://celery-begonia-cm23.squarespace.com/jazz-speaks/in-constant-conversation-kris-davis-and-julian-lage-speak",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "deep-read_ama-listen",
@@ -4037,7 +4222,16 @@
       ],
       "original_atlas_exercise": "Write down one thing that remains interesting even when progress feels slow.",
       "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "Official AMA author reply lines 1161–1168",
+        "note": "Plateaus described as normal personal experience; asks how to avoid self-punishment.",
+        "date": "2026-12-10",
+        "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "deep-read_ama-blues-to-jazz",
@@ -4058,7 +4252,16 @@
       ],
       "original_atlas_exercise": "Choose a recording you love and play one simple response.",
       "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "Official AMA author reply lines 1177–1185",
+        "note": "Suggests playing along with beloved records or Mark Levine theory book for academic study.",
+        "date": "2026-12-10",
+        "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "deep-read_ama-thumb-and-polyphony",
@@ -4079,7 +4282,16 @@
       ],
       "original_atlas_exercise": "Try two easy independent voices without forcing the hand.",
       "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "Official AMA author reply lines 1194–1204",
+        "note": "Relates arm mobility to thumb agility and suggests existing multivoice repertoire; no clinical claim.",
+        "date": "2026-12-10",
+        "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "deep-freshair_2016-grip-belief",
@@ -4995,7 +5207,16 @@
       ],
       "original_atlas_exercise": "Listen for how a soloist changes in response to another player.",
       "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "JazzTimes Django section lines 47–53",
+        "note": "Lage relates virtuosity to human gesture and describes drummer interaction.",
+        "date": "2026-12-10",
+        "source_url": "https://www.jazztimes.com/features/lists/before-after-with-julian-lage/",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "deep-read_before_after-frisell-integration",
@@ -5016,7 +5237,16 @@
       ],
       "original_atlas_exercise": "Compare ensemble balance at two comfortable playing levels.",
       "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "JazzTimes Frisell/Hersch section lines 54–58",
+        "note": "Electric guitar as chamber-like participant and explicit respect without copying identity.",
+        "date": "2026-12-10",
+        "source_url": "https://www.jazztimes.com/features/lists/before-after-with-julian-lage/",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "deep-read_before_after-hall-counterpoint",
@@ -5037,7 +5267,16 @@
       ],
       "original_atlas_exercise": "Accompany an original melody with fewer notes and assess whether the arrangement remains complete.",
       "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "partial",
+        "locator": "JazzTimes Rollins section lines 59–63",
+        "note": "Complementary musical roles confirmed; specific economical comping clause not yet reread.",
+        "date": "2026-12-10",
+        "source_url": "https://www.jazztimes.com/features/lists/before-after-with-julian-lage/",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "deep-read_before_after-khan-tuning",
@@ -5079,7 +5318,16 @@
       ],
       "original_atlas_exercise": "At a safe listening level, compare your perception of touch with a simple and a more processed signal path.",
       "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "2023 Rig Rundown publisher text lines 88–93, 109–114",
+        "note": "Lage describes feeling disconnected by extra signal layers and an amp that feels responsive at lower volume. Article includes a separate reused 2021 quotation; not independent evidence for speech.",
+        "date": "2026-12-10",
+        "source_url": "https://www.premierguitar.com/videos/rig-rundown/julian-lage",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "pass3-ottawa2009-bach-picking",
@@ -5333,7 +5581,16 @@
       ],
       "original_atlas_exercise": null,
       "exercise_attribution": "Original Atlas application, not attributed to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "CapitalBop Sept 10 2013 lines 45–48",
+        "note": "Burton treated Lage with respect rather than as a child; Lage uses Burton's example when leading groups.",
+        "date": "2026-12-10",
+        "source_url": "https://www.capitalbop.com/interview-gary-burton-julian-lage-the-legend-and-his-famous-protege-answer-five-questions/",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "pass3-capitalbop2013-exploration",
@@ -5354,7 +5611,16 @@
       ],
       "original_atlas_exercise": "Replace one harsh assessment with a concrete musical question.",
       "exercise_attribution": "Original Atlas application, not attributed to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "CapitalBop lines 54–57",
+        "note": "Lage contrasts self-protection with exploration and emphasizes empathy through shared struggles.",
+        "date": "2026-12-10",
+        "source_url": "https://www.capitalbop.com/interview-gary-burton-julian-lage-the-legend-and-his-famous-protege-answer-five-questions/",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "pass3-capitalbop2013-cross-listening",
@@ -5438,7 +5704,16 @@
       ],
       "original_atlas_exercise": "Explore one question together with another guitarist.",
       "exercise_attribution": "Original Atlas application, not attributed to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "Oregon Music News April 19 2017 lines 73–78",
+        "note": "Informal practice with Eldridge developed into research-like duo collaboration.",
+        "date": "2026-12-10",
+        "source_url": "https://www.oregonmusicnews.com/julian-lage-profile",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "pass3-oregon2017-artistic-care",
@@ -5628,7 +5903,16 @@
       ],
       "original_atlas_exercise": "Tap a simple original shuffle while singing a contrasting rhythm.",
       "exercise_attribution": "Original Atlas application, not attributed to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "MusicRadar March 4 2024 lines 231–234",
+        "note": "Individual shuffle feels; Northern Shuffle combines shuffle with freer melody.",
+        "date": "2026-12-10",
+        "source_url": "https://www.musicradar.com/news/julian-lage-speak-to-me-interview",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "pass3-mr2024-punctuation",
@@ -5650,7 +5934,16 @@
       ],
       "original_atlas_exercise": "Speak an original sentence, then play a phrase with similar punctuation.",
       "exercise_attribution": "Original Atlas application, not attributed to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "MusicRadar lines 243–261",
+        "note": "Phrasing through silence, accents, register and pace; context is central.",
+        "date": "2026-12-10",
+        "source_url": "https://www.musicradar.com/news/julian-lage-speak-to-me-interview",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "pass3-mr2024-sound-forward",
@@ -5671,7 +5964,16 @@
       ],
       "original_atlas_exercise": null,
       "exercise_attribution": "Original Atlas application, not attributed to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "MusicRadar lines 203–209",
+        "note": "Sound-first aspiration, engineer Mark Goodell and players enable quiet guitar to lead or recede.",
+        "date": "2026-12-10",
+        "source_url": "https://www.musicradar.com/news/julian-lage-speak-to-me-interview",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "pass3-mr2024-orchestration",
@@ -5692,7 +5994,16 @@
       ],
       "original_atlas_exercise": "Play an original melody for a collaborator without dictating an accompaniment.",
       "exercise_attribution": "Original Atlas application, not attributed to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "MusicRadar lines 270–280",
+        "note": "Joe Henry's invitation to play melody and allow others to contribute; specific song uncertain in this interview, GRAMMY identifies Omission separately.",
+        "date": "2026-12-10",
+        "source_url": "https://www.musicradar.com/news/julian-lage-speak-to-me-interview",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "pass3-mr2024-jeffbeck",
@@ -5713,7 +6024,16 @@
       ],
       "original_atlas_exercise": null,
       "exercise_attribution": "Original Atlas application, not attributed to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "MusicRadar lines 282–285",
+        "note": "Explicitly never met Beck; influence by listening/admiration only.",
+        "date": "2026-12-10",
+        "source_url": "https://www.musicradar.com/news/julian-lage-speak-to-me-interview",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "pass3-ej2025-world-instrument",
@@ -5734,7 +6054,16 @@
       ],
       "original_atlas_exercise": null,
       "exercise_attribution": "Original Atlas application, not attributed to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "Everything Jazz Feb 27 2025 lines 80–83",
+        "note": "Lage describes movement and touch across styles; article's age at 2000 Grammys conflicts with contemporary profile, exclude that metadata.",
+        "date": "2026-12-10",
+        "source_url": "https://www.everythingjazz.com/story/julian-lage-the-shape-shifter/",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "pass3-ej2025-room-solo",
@@ -5755,7 +6084,16 @@
       ],
       "original_atlas_exercise": "Listen to a solo performance and notice its sense of space.",
       "exercise_attribution": "Original Atlas application, not attributed to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "Everything Jazz lines 85–87",
+        "note": "Solo performance described as interaction with audience and room.",
+        "date": "2026-12-10",
+        "source_url": "https://www.everythingjazz.com/story/julian-lage-the-shape-shifter/",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "pass3-thirdstory2021-speech-weight",
@@ -5776,7 +6114,16 @@
       ],
       "original_atlas_exercise": "Play a short original phrase as though addressing another person.",
       "exercise_attribution": "Original Atlas application, not attributed to Lage",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "Third Story June 13 2021 show notes lines 23–24",
+        "note": "Publisher includes direct brief quote linking playing to speaking to listener; no audio checked.",
+        "date": "2026-12-10",
+        "source_url": "https://www.third-story.com/listen/julianlage",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "pass3-blog_intro2009-purpose",
@@ -6479,7 +6826,16 @@
       ],
       "original_atlas_exercise": null,
       "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "report_supported_hold",
+        "locator": "Az Samad Jan 31 2017 lines 23–28, 43–45",
+        "note": "Attendee's account supports flexible grip report; author explicitly paraphrases memory/notes; retain hold.",
+        "date": "2026-12-10",
+        "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
+        "prior_grade": "attendee_report_reviewed_primary_verification_pending",
+        "prior_publication_gate": "hold_attributed_teaching_pending_verification"
+      }
     },
     {
       "claim_id": "pass4-tijc2017-picking-cycle",
@@ -6500,7 +6856,16 @@
       ],
       "original_atlas_exercise": "Observe the movement after one gentle stroke; avoid exaggerated or forced motion.",
       "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "report_supported_hold",
+        "locator": "Az Samad lines 49–56",
+        "note": "Three stages and continuous movement described by attendee; retain primary-verification hold.",
+        "date": "2026-12-10",
+        "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
+        "prior_grade": "attendee_report_reviewed_primary_verification_pending",
+        "prior_publication_gate": "hold_attributed_teaching_pending_verification"
+      }
     },
     {
       "claim_id": "pass4-tijc2017-movement-scale",
@@ -6521,7 +6886,16 @@
       ],
       "original_atlas_exercise": null,
       "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "report_supported_hold",
+        "locator": "Az Samad lines 69–71",
+        "note": "Attendee describes reframing string crossing distance; retain hold.",
+        "date": "2026-12-10",
+        "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
+        "prior_grade": "attendee_report_reviewed_primary_verification_pending",
+        "prior_publication_gate": "hold_attributed_teaching_pending_verification"
+      }
     },
     {
       "claim_id": "pass4-tijc2017-etudes-breath",
@@ -6542,7 +6916,16 @@
       ],
       "original_atlas_exercise": "Notice ordinary breathing while playing a short easy phrase; do not impose a breathing rhythm.",
       "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "report_supported_hold",
+        "locator": "Az Samad lines 72–81",
+        "note": "Attendee says four etudes used for breath awareness; retain hold and avoid prescribed breath exercise.",
+        "date": "2026-12-10",
+        "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
+        "prior_grade": "attendee_report_reviewed_primary_verification_pending",
+        "prior_publication_gate": "hold_attributed_teaching_pending_verification"
+      }
     },
     {
       "claim_id": "pass4-tijc2017-setlist",
@@ -6563,7 +6946,16 @@
       ],
       "original_atlas_exercise": "Choose an order for three original short ideas and consider why each follows the last.",
       "exercise_attribution": "Original Atlas application; not a prescribed Lage exercise",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "report_supported_hold",
+        "locator": "Az Samad lines 86–87",
+        "note": "Sequence and contrast confirmed; claim's listener acclimatization component not fully reread; retain hold.",
+        "date": "2026-12-10",
+        "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
+        "prior_grade": "attendee_report_reviewed_primary_verification_pending",
+        "prior_publication_gate": "hold_attributed_teaching_pending_verification"
+      }
     },
     {
       "claim_id": "pass4-learn_diving-anticipation",
@@ -6689,7 +7081,16 @@
       ],
       "original_atlas_exercise": null,
       "exercise_attribution": "Original Atlas application; no attributed prescribed regimen",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "SF Chronicle June 1 2000 lines 145–153",
+        "note": "Contemporary coverage and artist comment verify cross-tradition study at age twelve.",
+        "date": "2026-12-10",
+        "source_url": "https://www.sfchronicle.com/bayarea/article/an-old-soul-twelve-year-old-julian-lage-will-3240386.php",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "pass4-sf2000-expression-first",
@@ -6710,7 +7111,16 @@
       ],
       "original_atlas_exercise": null,
       "exercise_attribution": "Original Atlas application; no attributed prescribed regimen",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "SF Chronicle lines 162–164",
+        "note": "Lage describes improvisation and expression preceding technique; no mandate for every learner.",
+        "date": "2026-12-10",
+        "source_url": "https://www.sfchronicle.com/bayarea/article/an-old-soul-twelve-year-old-julian-lage-will-3240386.php",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "pass4-acquaro2015-single-note",
@@ -6731,7 +7141,16 @@
       ],
       "original_atlas_exercise": "Play one original unaccompanied phrase and notice what is already communicated.",
       "exercise_attribution": "Original Atlas application; no attributed prescribed regimen",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "Paul Acquaro Oct 8 2015 lines 39–42",
+        "note": "Solo record shifted from filling all roles toward allowing one note to carry attention.",
+        "date": "2026-12-10",
+        "source_url": "https://acquaro.com/2015/10/08/julian-lage-an-interview/",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "pass4-acquaro2015-open-score",
@@ -6773,7 +7192,16 @@
       ],
       "original_atlas_exercise": null,
       "exercise_attribution": "Original Atlas application; no attributed prescribed regimen",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "Paul Acquaro lines 34–38",
+        "note": "Lage explicitly seeks electric guitar's distinctive capabilities.",
+        "date": "2026-12-10",
+        "source_url": "https://acquaro.com/2015/10/08/julian-lage-an-interview/",
+        "prior_grade": "specific_text_claim_reviewed",
+        "prior_publication_gate": "eligible_for_editorial_review_not_rights_cleared"
+      }
     },
     {
       "claim_id": "pass5-learn_three_dimensions-inner-line",
@@ -10674,5 +11102,24 @@
       "publisher_hosted_transcript_reviewed_no_playback": 1,
       "attendee_report_reviewed_primary_verification_pending": 1
     }
+  },
+  "stage_02_pass7": {
+    "date": "2026-12-10",
+    "summary": {
+      "target": 127,
+      "reviewed": 47,
+      "fully_supported": 40,
+      "partially_supported": 2,
+      "attendee_report_reviewed_hold": 5,
+      "unreviewed": 80,
+      "remaining_not_closed": 87,
+      "pass6_partials_closed": 2,
+      "provisional_gates_changed": 0,
+      "timestamp_gates_changed": 0
+    },
+    "prior_audit": "STAGE_02_PASS_06_AUDIT.json",
+    "audit_file": "STAGE_02_PASS_07_AUDIT.json",
+    "scope": "Bounded written-source reconciliation; all earlier grades retained, no new claims or exercises.",
+    "verdict": "HOLD"
   }
 }
