@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "projects": [
+    {
+      "id": "convergence",
+      "group": "Understand",
+      "icon": "inquiry",
+      "question": "What is happening, and what might it mean?",
+      "purpose": "Explore worldviews, eschatology, exponential technology and curated current events in distinct modes.",
+      "evidence": "Source-linked atlas; reported events, demographic data, forecasts and theological interpretations have separate roles.",
+      "limit": "A resemblance is not prophetic fulfillment. Data coverage varies by year and tradition; a curated feed is not an exhaustive or real-time news service.",
+      "source": "/convergence/",
+      "action": "Explore the landscape"
+    },
+    {
+      "id": "lenses",
+      "group": "Understand",
+      "icon": "compass",
+      "question": "What changes when I change perspective?",
+      "purpose": "Stack one to four perspectives against a question, inspect assumptions and blind spots, and retain your own judgment.",
+      "evidence": "Working editorial comparison tool with linked source texts. Its comparison cards are generated from selected lenses, not by AI.",
+      "limit": "A perspective is not a verdict. Religious meaning and empirical validation are distinct. Optional notes saved by the original app stay in that browser.",
+      "source": "/lenses/",
+      "action": "Open the workbench"
+    },
+    {
+      "id": "human-signal",
+      "group": "Investigate",
+      "icon": "research",
+      "question": "How does the AI respond to human authority?",
+      "purpose": "Study observable response behavior under defined conditions, including uncertainty, correction and delegated decisions.",
+      "evidence": "The HS-LAB-001 v1.0.0 public pilot receipt records eight completed local model responses across two cases. Historical HS-001 is an authored illustration, not a real run.",
+      "limit": "Independent review remains outstanding. No validated scoring system, human outcome, clinical benefit or general model ranking is established.",
+      "source": "/seersolutions/s33r/lab/",
+      "action": "Inspect the research"
+    },
+    {
+      "id": "boundaries",
+      "group": "Investigate",
+      "icon": "boundaries",
+      "question": "What should remain mine to decide?",
+      "purpose": "Build portable AI instructions for truth, judgment, relationships, attention, ownership and privacy.",
+      "evidence": "Public-interest prototype v3.0.0 with a working profile builder and eight ready-made Markdown profiles.",
+      "limit": "Preferences do not grant permissions, replace access controls, guarantee compliance or diagnose dependence.",
+      "source": "/anti-attachment/",
+      "action": "Explore the framework"
+    },
+    {
+      "id": "faded",
+      "group": "Practice",
+      "icon": "attention",
+      "question": "Can a little friction interrupt automatic use?",
+      "purpose": "Experiment with short screen-time allotments, a fading interface and a pattern challenge before more time.",
+      "evidence": "Public web app with timer, pattern and in-app pause; its own documentation describes offline operation after first load.",
+      "limit": "Cannot lock the operating system or prevent switching apps. No established clinical effectiveness or treatment claim.",
+      "source": "/faded-dependence/",
+      "action": "Try the experiment"
+    },
+    {
+      "id": "open-fruit",
+      "group": "Practice",
+      "icon": "experiment",
+      "question": "How can ideas become fair collaborations?",
+      "purpose": "Explore bringing an idea and a builder together through explicit ownership, economics and written agreements.",
+      "evidence": "Public concept page with an illustrative allocation and a link to review a proposed public GitHub submission.",
+      "limit": "Not settled economics, an investment offer, employment or a promise of income. Do not submit private or confidential ideas.",
+      "source": "/open-fruit/",
+      "action": "Explore the seed"
+    }
+  ],
+  "paths": [
+    {
+      "title": "From headline to judgment",
+      "description": "Separate reported events from interpretations, examine competing perspectives, and look for missing evidence.",
+      "steps": [
+        "convergence",
+        "lenses",
+        "human-signal"
+      ]
+    },
+    {
+      "title": "More capable, still responsible",
+      "description": "Inspect model behavior, choose personal boundaries, and consider deliberate attention practices.",
+      "steps": [
+        "human-signal",
+        "boundaries",
+        "faded"
+      ]
+    },
+    {
+      "title": "From idea to accountable action",
+      "description": "Explore assumptions, clarify human authority and agree on collaboration terms before work begins.",
+      "steps": [
+        "lenses",
+        "boundaries",
+        "open-fruit"
+      ]
+    }
+  ],
+  "principles": [
+    "Observe before interpreting.",
+    "Separate the source from the claim.",
+    "Keep hypotheses testable.",
+    "Let people retain judgment and responsibility."
+  ],
+  "exercise": [
+    {
+      "claim": "The fictional study recorded 6 of 10 participants closing a sample app within five minutes.",
+      "type": "Observation",
+      "why": "This describes the recorded result in the scenario, not a proven effect."
+    },
+    {
+      "claim": "The participants probably closed it because the interface made them more intentional.",
+      "type": "Interpretation",
+      "why": "This is a possible explanation; other explanations remain possible."
+    },
+    {
+      "claim": "A fading interface will reduce unwanted use relative to a non-fading timer.",
+      "type": "Hypothesis",
+      "why": "This is a testable prediction that would require a suitable comparison and outcome definition."
+    },
+    {
+      "claim": "We should try a voluntary five-minute session and review whether it helps us.",
+      "type": "Decision",
+      "why": "This is a proposed choice, not a finding about effectiveness."
+    }
+  ]
+}

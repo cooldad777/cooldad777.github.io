@@ -160,9 +160,9 @@
     {
       "a": "convergence",
       "b": "lenses",
-      "kind": "thematic",
+      "kind": "documented",
       "label": "Perspective and evidence",
-      "reason": "Both compare perspectives while distinguishing assumptions, sources and conclusions.",
+      "reason": "Convergence explicitly directs visitors to Lenses as its complementary free-form perspective workbench. Lenses links back to the worldview atlas.",
       "sources": [
         "/convergence/",
         "/lenses/"
@@ -374,6 +374,38 @@
       "kind": "Documented project reference",
       "label": "Explore formation and grace",
       "href": "/grounded/#scale"
+    }
+  ],
+  "inquiryLinks": [
+    {
+      "project": "convergence",
+      "href": "/inquiry/#convergence",
+      "label": "Evidence, limitations and related experiments"
+    },
+    {
+      "project": "lenses",
+      "href": "/inquiry/#lenses",
+      "label": "Evidence, limitations and related experiments"
+    },
+    {
+      "project": "human-signal",
+      "href": "/inquiry/#human-signal",
+      "label": "Evidence, limitations and related experiments"
+    },
+    {
+      "project": "boundaries",
+      "href": "/inquiry/#boundaries",
+      "label": "Evidence, limitations and related experiments"
+    },
+    {
+      "project": "faded",
+      "href": "/inquiry/#faded",
+      "label": "Evidence, limitations and related experiments"
+    },
+    {
+      "project": "open-fruit",
+      "href": "/inquiry/#open-fruit",
+      "label": "Evidence, limitations and related experiments"
     }
   ]
 }
