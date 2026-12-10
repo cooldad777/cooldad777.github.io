@@ -1,0 +1,1569 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-09",
+  "baseline_commit": "55763fb8702ae1fa196eb949d963aecb12109395",
+  "scope": "All 192 baseline receipts structural validation; selected 15 source groups reread for factual support; remaining receipts retain inherited grades.",
+  "checks": [
+    "unique ids",
+    "entry link",
+    "source URL equality",
+    "source inventory reference if present",
+    "entry backlink",
+    "nonempty locator and paraphrase",
+    "valid conceptual links"
+  ],
+  "summary": {
+    "date": "2026-12-09",
+    "baseline": "55763fb8702ae1fa196eb949d963aecb12109395",
+    "original_receipts": 192,
+    "structural_checks_pass": 192,
+    "fresh_prior_receipts_checked": 37,
+    "new_receipts": 16,
+    "new_text_receipts": 14,
+    "new_provisional_receipts": 2,
+    "total_receipts": 208,
+    "source_passes": 15,
+    "full_evidence_revalidation": false,
+    "blocker": "No full source-by-source replay for all receipts; inaccessible audio and rights/authorship remain unresolved. Fresh passage recheck distinct from inherited evidence grades.",
+    "audit_file": "STAGE_02_PASS_05_AUDIT.json",
+    "graph_file": "MUSICAL_KNOWLEDGE_GRAPH.json"
+  },
+  "records": [
+    {
+      "claim_id": "claim-learn_three_dimensions",
+      "entry_id": "learn_three_dimensions",
+      "structural": "pass",
+      "fresh_source_review": "source passage supports scoped paraphrase",
+      "existing_evidence_status": "prior_text_receipt",
+      "note": null
+    },
+    {
+      "claim_id": "claim-learn_comping",
+      "entry_id": "learn_comping",
+      "structural": "pass",
+      "fresh_source_review": "source passage supports scoped paraphrase",
+      "existing_evidence_status": "prior_text_receipt",
+      "note": null
+    },
+    {
+      "claim_id": "claim-learn_lines",
+      "entry_id": "learn_lines",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "prior_text_receipt",
+      "note": null
+    },
+    {
+      "claim_id": "claim-learn_voicings",
+      "entry_id": "learn_voicings",
+      "structural": "pass",
+      "fresh_source_review": "source passage supports scoped paraphrase",
+      "existing_evidence_status": "prior_text_receipt",
+      "note": "Confirmed general concept; source includes acoustical explanation of octave doubling that should not be adopted as physical fact without separate scientific verification."
+    },
+    {
+      "claim_id": "claim-learn_diving",
+      "entry_id": "learn_diving",
+      "structural": "pass",
+      "fresh_source_review": "source passage supports scoped paraphrase",
+      "existing_evidence_status": "prior_text_receipt",
+      "note": null
+    },
+    {
+      "claim_id": "claim-learn_polyrhythm",
+      "entry_id": "learn_polyrhythm",
+      "structural": "pass",
+      "fresh_source_review": "source passage supports scoped paraphrase",
+      "existing_evidence_status": "prior_text_receipt",
+      "note": "Confirmed as quarter-note anchor and subdivisions; the article explicitly describes resetting with quarter notes."
+    },
+    {
+      "claim_id": "claim-learn_quiet",
+      "entry_id": "learn_quiet",
+      "structural": "pass",
+      "fresh_source_review": "source passage supports scoped paraphrase",
+      "existing_evidence_status": "prior_text_receipt",
+      "note": null
+    },
+    {
+      "claim_id": "claim-learn_acoustic_tone",
+      "entry_id": "learn_acoustic_tone",
+      "structural": "pass",
+      "fresh_source_review": "source passage supports scoped paraphrase",
+      "existing_evidence_status": "prior_text_receipt",
+      "note": "Publisher credits Debi Adams; no clinical efficacy claim inferred."
+    },
+    {
+      "claim_id": "claim-learn_dimension",
+      "entry_id": "learn_dimension",
+      "structural": "pass",
+      "fresh_source_review": "source passage supports scoped paraphrase",
+      "existing_evidence_status": "prior_text_receipt",
+      "note": null
+    },
+    {
+      "claim_id": "claim-learn_southpaw",
+      "entry_id": "learn_southpaw",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "prior_text_receipt",
+      "note": null
+    },
+    {
+      "claim_id": "claim-read_transmitting",
+      "entry_id": "read_transmitting",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "prior_text_receipt",
+      "note": null
+    },
+    {
+      "claim_id": "claim-read_twang",
+      "entry_id": "read_twang",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "prior_text_receipt",
+      "note": null
+    },
+    {
+      "claim_id": "claim-read_limitations",
+      "entry_id": "read_limitations",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "prior_text_receipt",
+      "note": null
+    },
+    {
+      "claim_id": "claim-read_worldsfair_return",
+      "entry_id": "read_worldsfair_return",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "prior_text_receipt",
+      "note": null
+    },
+    {
+      "claim_id": "claim-read_davids",
+      "entry_id": "read_davids",
+      "structural": "pass",
+      "fresh_source_review": "source passage supports scoped paraphrase",
+      "existing_evidence_status": "prior_text_receipt",
+      "note": null
+    },
+    {
+      "claim_id": "claim-gw_ramble",
+      "entry_id": "gw_ramble",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "prior_text_receipt",
+      "note": null
+    },
+    {
+      "claim_id": "claim-gw_atlantic",
+      "entry_id": "gw_atlantic",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "prior_text_receipt",
+      "note": null
+    },
+    {
+      "claim_id": "claim-gw_ensemble",
+      "entry_id": "gw_ensemble",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "prior_text_receipt",
+      "note": null
+    },
+    {
+      "claim_id": "claim-gw_free",
+      "entry_id": "gw_free",
+      "structural": "pass",
+      "fresh_source_review": "source passage supports scoped paraphrase",
+      "existing_evidence_status": "prior_text_receipt",
+      "note": null
+    },
+    {
+      "claim_id": "claim-gw_splendor",
+      "entry_id": "gw_splendor",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "prior_text_receipt",
+      "note": null
+    },
+    {
+      "claim_id": "claim-gw_range",
+      "entry_id": "gw_range",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "prior_text_receipt",
+      "note": null
+    },
+    {
+      "claim_id": "claim-gw_wordsmith",
+      "entry_id": "gw_wordsmith",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "prior_text_receipt",
+      "note": null
+    },
+    {
+      "claim_id": "claim-freshair_2016",
+      "entry_id": "freshair_2016",
+      "structural": "pass",
+      "fresh_source_review": "source passage supports scoped paraphrase",
+      "existing_evidence_status": "prior_text_receipt",
+      "note": "Confirmed both father's use of pauses and guitar support history. Transcript caveat: publisher says audio authoritative."
+    },
+    {
+      "claim_id": "claim-thompson_qual",
+      "entry_id": "thompson_qual",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "prior_text_receipt",
+      "note": null
+    },
+    {
+      "claim_id": "claim-knkx_true",
+      "entry_id": "knkx_true",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "prior_text_receipt",
+      "note": null
+    },
+    {
+      "claim_id": "deep-gp_improv-plan-solo",
+      "entry_id": "gp_improv",
+      "structural": "pass",
+      "fresh_source_review": "source passage supports scoped paraphrase",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-gp_improv-omit",
+      "entry_id": "gp_improv",
+      "structural": "pass",
+      "fresh_source_review": "source passage supports scoped paraphrase",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-gp_improv-interdependence",
+      "entry_id": "gp_improv",
+      "structural": "pass",
+      "fresh_source_review": "source passage supports scoped paraphrase",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-gp_improv-composer",
+      "entry_id": "gp_improv",
+      "structural": "pass",
+      "fresh_source_review": "source passage supports scoped paraphrase",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-gw_dimeola-virtuosity",
+      "entry_id": "gw_dimeola",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-gw_dimeola-practice-change",
+      "entry_id": "gw_dimeola",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-ej_scenes-enough-writing",
+      "entry_id": "ej_scenes",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-ej_scenes-self-appreciation",
+      "entry_id": "ej_scenes",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-ej_scenes-community",
+      "entry_id": "ej_scenes",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-jazz_eigsti-environment",
+      "entry_id": "jazz_eigsti",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-jazz_eigsti-spontaneous-composition",
+      "entry_id": "jazz_eigsti",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-gp_acoustic-acoustic-loudness",
+      "entry_id": "gp_acoustic",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-gp_acoustic-solo-complete",
+      "entry_id": "gp_acoustic",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-relix_2018-old-habits",
+      "entry_id": "relix_2018",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-aaj_2009-receive-influences",
+      "entry_id": "aaj_2009",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-oregon_2015-technical-context",
+      "entry_id": "oregon_2015",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-oregon_2015-repeat-arrangement",
+      "entry_id": "oregon_2015",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-read_eldridge-tone-hearing",
+      "entry_id": "read_eldridge",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-read_eldridge-complement",
+      "entry_id": "read_eldridge",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-read_kqed_nels-trust",
+      "entry_id": "read_kqed_nels",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-read_kqed_nels-texture",
+      "entry_id": "read_kqed_nels",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-read_grammy_speak-instrument-role",
+      "entry_id": "read_grammy_speak",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-read_grammy_speak-omission-song",
+      "entry_id": "read_grammy_speak",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-read_age30-quarter-note",
+      "entry_id": "read_age30",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-read_age30-responsive-guitar",
+      "entry_id": "read_age30",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-read_blindfold-accompaniment",
+      "entry_id": "read_blindfold",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-read_blindfold-register-rule",
+      "entry_id": "read_blindfold",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-read_blindfold-orchestration",
+      "entry_id": "read_blindfold",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-read_davis_dialogue-judgment",
+      "entry_id": "read_davis_dialogue",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-read_davis_dialogue-recording",
+      "entry_id": "read_davis_dialogue",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-read_davis_dialogue-identity",
+      "entry_id": "read_davis_dialogue",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-read_ama-listen",
+      "entry_id": "read_ama",
+      "structural": "pass",
+      "fresh_source_review": "source passage supports scoped paraphrase",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-read_ama-practice-short",
+      "entry_id": "read_ama",
+      "structural": "pass",
+      "fresh_source_review": "source passage supports scoped paraphrase",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-read_ama-inner-critic",
+      "entry_id": "read_ama",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-read_ama-caricature",
+      "entry_id": "read_ama",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-read_ama-kimock",
+      "entry_id": "read_ama",
+      "structural": "pass",
+      "fresh_source_review": "source passage supports scoped paraphrase",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-read_ama-swing",
+      "entry_id": "read_ama",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-read_ama-plateau",
+      "entry_id": "read_ama",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-read_ama-blues-to-jazz",
+      "entry_id": "read_ama",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-read_ama-thumb-and-polyphony",
+      "entry_id": "read_ama",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-freshair_2016-grip-belief",
+      "entry_id": "freshair_2016",
+      "structural": "pass",
+      "fresh_source_review": "source passage supports scoped paraphrase",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": "Confirmed recollection; no recommendation to copy recovery procedures."
+    },
+    {
+      "claim_id": "deep-freshair_2016-teachers",
+      "entry_id": "freshair_2016",
+      "structural": "pass",
+      "fresh_source_review": "source passage supports scoped paraphrase",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-broken_record-map-neck",
+      "entry_id": "broken_record",
+      "structural": "pass",
+      "fresh_source_review": "supported by reread transcript; playback pending",
+      "existing_evidence_status": "text_corroborated_timestamp_pending",
+      "note": "Refined transcript locator 11:22–12:27, rather than only 12:03; no guarantee of a week."
+    },
+    {
+      "claim_id": "deep-broken_record-touchstone",
+      "entry_id": "broken_record",
+      "structural": "pass",
+      "fresh_source_review": "supported by reread transcript; playback pending",
+      "existing_evidence_status": "text_corroborated_timestamp_pending",
+      "note": "Refined transcript locator 13:09–14:26 (additional discussion 15:10–15:31)."
+    },
+    {
+      "claim_id": "deep-norah_2026-renewal",
+      "entry_id": "norah_2026",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "automatic_transcript_reviewed_no_playback",
+      "note": null
+    },
+    {
+      "claim_id": "deep-norah_2026-guitars-teachers",
+      "entry_id": "norah_2026",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "automatic_transcript_reviewed_no_playback",
+      "note": null
+    },
+    {
+      "claim_id": "deep-norah_2026-detune-story",
+      "entry_id": "norah_2026",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "automatic_transcript_reviewed_no_playback",
+      "note": null
+    },
+    {
+      "claim_id": "deep-norah_2026-tuning-care",
+      "entry_id": "norah_2026",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "automatic_transcript_reviewed_no_playback",
+      "note": null
+    },
+    {
+      "claim_id": "deep-dad_improv-agenda",
+      "entry_id": "dad_improv",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "publisher_video_transcript_reviewed_no_playback",
+      "note": null
+    },
+    {
+      "claim_id": "deep-dad_improv-pause",
+      "entry_id": "dad_improv",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "publisher_video_transcript_reviewed_no_playback",
+      "note": null
+    },
+    {
+      "claim_id": "deep-dad_improv-continue",
+      "entry_id": "dad_improv",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "publisher_video_transcript_reviewed_no_playback",
+      "note": null
+    },
+    {
+      "claim_id": "deep-dad_improv-bigger-beat",
+      "entry_id": "dad_improv",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "publisher_video_transcript_reviewed_no_playback",
+      "note": null
+    },
+    {
+      "claim_id": "deep-dad_improv-sparse-click",
+      "entry_id": "dad_improv",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "publisher_video_transcript_reviewed_no_playback",
+      "note": null
+    },
+    {
+      "claim_id": "deep-groundup_2026-write-challenge",
+      "entry_id": "groundup_2026",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "note": null
+    },
+    {
+      "claim_id": "deep-groundup_2026-time-free",
+      "entry_id": "groundup_2026",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "note": null
+    },
+    {
+      "claim_id": "deep-groundup_2026-speed-motive",
+      "entry_id": "groundup_2026",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "note": null
+    },
+    {
+      "claim_id": "deep-groundup_2026-beat-placement",
+      "entry_id": "groundup_2026",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "note": null
+    },
+    {
+      "claim_id": "deep-groundup_2026-blues-love",
+      "entry_id": "groundup_2026",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "note": null
+    },
+    {
+      "claim_id": "deep-groundup_2026-practice-categories",
+      "entry_id": "groundup_2026",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "note": null
+    },
+    {
+      "claim_id": "deep-groundup_2026-play-diagnose",
+      "entry_id": "groundup_2026",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "note": null
+    },
+    {
+      "claim_id": "deep-groundup_2026-versions",
+      "entry_id": "groundup_2026",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "note": null
+    },
+    {
+      "claim_id": "deep-groundup_2026-terms",
+      "entry_id": "groundup_2026",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "note": null
+    },
+    {
+      "claim_id": "deep-groundup_2026-teachers",
+      "entry_id": "groundup_2026",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "note": null
+    },
+    {
+      "claim_id": "deep-groundup_2026-compose-record",
+      "entry_id": "groundup_2026",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "note": null
+    },
+    {
+      "claim_id": "deep-dennis_workshop-arrangements",
+      "entry_id": "dennis_workshop",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "note": null
+    },
+    {
+      "claim_id": "deep-dennis_workshop-register-map",
+      "entry_id": "dennis_workshop",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "note": null
+    },
+    {
+      "claim_id": "deep-dennis_workshop-pivot",
+      "entry_id": "dennis_workshop",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "note": null
+    },
+    {
+      "claim_id": "deep-dennis_workshop-voicing-choice",
+      "entry_id": "dennis_workshop",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "note": null
+    },
+    {
+      "claim_id": "deep-dennis_workshop-rhythm-first",
+      "entry_id": "dennis_workshop",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "note": null
+    },
+    {
+      "claim_id": "deep-dennis_workshop-gesture",
+      "entry_id": "dennis_workshop",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "note": null
+    },
+    {
+      "claim_id": "deep-dennis_workshop-movement",
+      "entry_id": "dennis_workshop",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "note": null
+    },
+    {
+      "claim_id": "deep-dennis_workshop-endpoints",
+      "entry_id": "dennis_workshop",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "note": null
+    },
+    {
+      "claim_id": "deep-dennis_workshop-hands",
+      "entry_id": "dennis_workshop",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "note": null
+    },
+    {
+      "claim_id": "deep-dennis_workshop-pick",
+      "entry_id": "dennis_workshop",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "note": null
+    },
+    {
+      "claim_id": "deep-dad_story-father",
+      "entry_id": "dad_story",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "publisher_video_transcript_reviewed_no_playback",
+      "note": null
+    },
+    {
+      "claim_id": "deep-dad_story-burton",
+      "entry_id": "dad_story",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "publisher_video_transcript_reviewed_no_playback",
+      "note": null
+    },
+    {
+      "claim_id": "deep-dad_story-adapt",
+      "entry_id": "dad_story",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "publisher_video_transcript_reviewed_no_playback",
+      "note": null
+    },
+    {
+      "claim_id": "deep-dad_story-dynamic-asymmetry",
+      "entry_id": "dad_story",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "publisher_video_transcript_reviewed_no_playback",
+      "note": null
+    },
+    {
+      "claim_id": "deep-dad_story-gear-context",
+      "entry_id": "dad_story",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "publisher_video_transcript_reviewed_no_playback",
+      "note": null
+    },
+    {
+      "claim_id": "deep-blog_solo-solo-environment",
+      "entry_id": "blog_solo",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "indexed_text_reviewed_authorship_pending",
+      "note": null
+    },
+    {
+      "claim_id": "deep-blog_etude-etude-project",
+      "entry_id": "blog_etude",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "indexed_text_reviewed_authorship_pending",
+      "note": null
+    },
+    {
+      "claim_id": "deep-blog_rehearsal-recompose",
+      "entry_id": "blog_rehearsal",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "indexed_text_reviewed_authorship_pending",
+      "note": null
+    },
+    {
+      "claim_id": "deep-read_before_after-django-gesture",
+      "entry_id": "read_before_after",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-read_before_after-frisell-integration",
+      "entry_id": "read_before_after",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-read_before_after-hall-counterpoint",
+      "entry_id": "read_before_after",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-read_before_after-khan-tuning",
+      "entry_id": "read_before_after",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "deep-watch_rig-signal-connection",
+      "entry_id": "watch_rig",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass3-ottawa2009-bach-picking",
+      "entry_id": "ottawa2009",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass3-ottawa2009-alexander-2009",
+      "entry_id": "ottawa2009",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass3-ottawa2009-desert-island",
+      "entry_id": "ottawa2009",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass3-berklee2009-burton-leadership",
+      "entry_id": "berklee2009",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass3-berklee2009-research-student",
+      "entry_id": "berklee2009",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass3-flatpick2012-grismans-role",
+      "entry_id": "flatpick2012",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass3-flatpick2012-fiddle-variation",
+      "entry_id": "flatpick2012",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass3-flatpick2012-collective",
+      "entry_id": "flatpick2012",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass3-flatpick2012-mozart-assignment",
+      "entry_id": "flatpick2012",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass3-flatpick2012-seasonal-practice",
+      "entry_id": "flatpick2012",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass3-flatpick2012-poise",
+      "entry_id": "flatpick2012",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass3-capitalbop2013-colleague",
+      "entry_id": "capitalbop2013",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass3-capitalbop2013-exploration",
+      "entry_id": "capitalbop2013",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass3-capitalbop2013-cross-listening",
+      "entry_id": "capitalbop2013",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass3-flagpole2014-let-expire",
+      "entry_id": "flagpole2014",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass3-flagpole2014-individual-blueprint",
+      "entry_id": "flagpole2014",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass3-oregon2017-duo-research",
+      "entry_id": "oregon2017",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass3-oregon2017-artistic-care",
+      "entry_id": "oregon2017",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass3-analogue2018-electric-touch",
+      "entry_id": "analogue2018",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass3-analogue2018-register-rethink",
+      "entry_id": "analogue2018",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass3-analogue2018-album-purpose",
+      "entry_id": "analogue2018",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass3-mr2018-breath",
+      "entry_id": "mr2018",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass3-mr2018-metronome-kaye",
+      "entry_id": "mr2018",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass3-mr2018-recording-variable",
+      "entry_id": "mr2018",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass3-mr2018-balance",
+      "entry_id": "mr2018",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass3-mr2024-shuffle",
+      "entry_id": "mr2024",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass3-mr2024-punctuation",
+      "entry_id": "mr2024",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass3-mr2024-sound-forward",
+      "entry_id": "mr2024",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass3-mr2024-orchestration",
+      "entry_id": "mr2024",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass3-mr2024-jeffbeck",
+      "entry_id": "mr2024",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass3-ej2025-world-instrument",
+      "entry_id": "ej2025",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass3-ej2025-room-solo",
+      "entry_id": "ej2025",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass3-thirdstory2021-speech-weight",
+      "entry_id": "thirdstory2021",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass3-blog_intro2009-purpose",
+      "entry_id": "blog_intro2009",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "indexed_text_reviewed_authorship_pending",
+      "note": null
+    },
+    {
+      "claim_id": "pass3-blog_showing2009-teacher-reading",
+      "entry_id": "blog_showing2009",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "indexed_text_reviewed_authorship_pending",
+      "note": null
+    },
+    {
+      "claim_id": "pass3-blog_swap2010-learning-by-listening",
+      "entry_id": "blog_swap2010",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "indexed_text_reviewed_authorship_pending",
+      "note": null
+    },
+    {
+      "claim_id": "pass3-blog_dance2010-anticipate-movement",
+      "entry_id": "blog_dance2010",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "indexed_text_reviewed_authorship_pending",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-read_davids-theory-language",
+      "entry_id": "read_davids",
+      "structural": "pass",
+      "fresh_source_review": "source passage supports scoped paraphrase",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-read_davids-known-basics",
+      "entry_id": "read_davids",
+      "structural": "pass",
+      "fresh_source_review": "source passage supports scoped paraphrase",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-read_davids-touchstone",
+      "entry_id": "read_davids",
+      "structural": "pass",
+      "fresh_source_review": "source passage supports scoped paraphrase",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": "Companion article presents this concept; do not count a publisher summary as an independently auditioned interview."
+    },
+    {
+      "claim_id": "pass4-read_davids-avoidance",
+      "entry_id": "read_davids",
+      "structural": "pass",
+      "fresh_source_review": "source passage supports scoped paraphrase",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-read_davids-realistic-performance",
+      "entry_id": "read_davids",
+      "structural": "pass",
+      "fresh_source_review": "source passage supports scoped paraphrase",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-read_davids-audience",
+      "entry_id": "read_davids",
+      "structural": "pass",
+      "fresh_source_review": "source passage supports scoped paraphrase",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-read_davids-song-led",
+      "entry_id": "read_davids",
+      "structural": "pass",
+      "fresh_source_review": "source passage supports scoped paraphrase",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-read_davids-intonation",
+      "entry_id": "read_davids",
+      "structural": "pass",
+      "fresh_source_review": "source passage supports scoped paraphrase",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-gw_wong_excerpt-release",
+      "entry_id": "gw_wong_excerpt",
+      "structural": "pass",
+      "fresh_source_review": "source passage supports scoped paraphrase",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-gw_wong_excerpt-signal",
+      "entry_id": "gw_wong_excerpt",
+      "structural": "pass",
+      "fresh_source_review": "source passage supports scoped paraphrase",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-vg2015-squeaks",
+      "entry_id": "vg2015",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-vg2015-musical-intention",
+      "entry_id": "vg2015",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-vg2015-rest",
+      "entry_id": "vg2015",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-vg2015-implication",
+      "entry_id": "vg2015",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-bja538-solo-space",
+      "entry_id": "bja538",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "publisher_hosted_transcript_reviewed_no_playback",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-bja538-solo-responsibility",
+      "entry_id": "bja538",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "publisher_hosted_transcript_reviewed_no_playback",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-bja538-nonhierarchical-time",
+      "entry_id": "bja538",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "publisher_hosted_transcript_reviewed_no_playback",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-bja538-counterpoint",
+      "entry_id": "bja538",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "publisher_hosted_transcript_reviewed_no_playback",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-bja538-two-axes",
+      "entry_id": "bja538",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "publisher_hosted_transcript_reviewed_no_playback",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-bja538-interpret-own",
+      "entry_id": "bja538",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "publisher_hosted_transcript_reviewed_no_playback",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-bja538-transcription-snapshot",
+      "entry_id": "bja538",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "publisher_hosted_transcript_reviewed_no_playback",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-bja538-interpretation",
+      "entry_id": "bja538",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "publisher_hosted_transcript_reviewed_no_playback",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-bja538-resonant-environment",
+      "entry_id": "bja538",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "publisher_hosted_transcript_reviewed_no_playback",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-ag2015session-trust",
+      "entry_id": "ag2015session",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "publisher_video_transcript_reviewed_no_playback",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-ag2015session-instrument-feedback",
+      "entry_id": "ag2015session",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "publisher_video_transcript_reviewed_no_playback",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-ag2015session-constraints",
+      "entry_id": "ag2015session",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "publisher_video_transcript_reviewed_no_playback",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-ag2015session-voice",
+      "entry_id": "ag2015session",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "publisher_video_transcript_reviewed_no_playback",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-ag2015session-melody-first",
+      "entry_id": "ag2015session",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "publisher_video_transcript_reviewed_no_playback",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-tijc2017-pick-grip",
+      "entry_id": "tijc2017",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "attendee_report_reviewed_primary_verification_pending",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-tijc2017-picking-cycle",
+      "entry_id": "tijc2017",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "attendee_report_reviewed_primary_verification_pending",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-tijc2017-movement-scale",
+      "entry_id": "tijc2017",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "attendee_report_reviewed_primary_verification_pending",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-tijc2017-etudes-breath",
+      "entry_id": "tijc2017",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "attendee_report_reviewed_primary_verification_pending",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-tijc2017-setlist",
+      "entry_id": "tijc2017",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "attendee_report_reviewed_primary_verification_pending",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-learn_diving-anticipation",
+      "entry_id": "learn_diving",
+      "structural": "pass",
+      "fresh_source_review": "source passage supports scoped paraphrase",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-learn_diving-both-strokes",
+      "entry_id": "learn_diving",
+      "structural": "pass",
+      "fresh_source_review": "source passage supports scoped paraphrase",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-learn_diving-support-conflict",
+      "entry_id": "learn_diving",
+      "structural": "pass",
+      "fresh_source_review": "source passage supports scoped paraphrase",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-learn_diving-fretting-release",
+      "entry_id": "learn_diving",
+      "structural": "pass",
+      "fresh_source_review": "source passage supports scoped paraphrase",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-learn_diving-trajectory",
+      "entry_id": "learn_diving",
+      "structural": "pass",
+      "fresh_source_review": "source passage supports scoped paraphrase",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-sf2000-study-crossings",
+      "entry_id": "sf2000",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-sf2000-expression-first",
+      "entry_id": "sf2000",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-acquaro2015-single-note",
+      "entry_id": "acquaro2015",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-acquaro2015-open-score",
+      "entry_id": "acquaro2015",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    },
+    {
+      "claim_id": "pass4-acquaro2015-instrument-specific",
+      "entry_id": "acquaro2015",
+      "structural": "pass",
+      "fresh_source_review": "not independently reread this pass",
+      "existing_evidence_status": "specific_text_claim_reviewed",
+      "note": null
+    }
+  ]
+}
