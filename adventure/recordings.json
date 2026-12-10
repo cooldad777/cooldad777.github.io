@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "tracks": [
+    {
+      "id": "r6onrqdJAts",
+      "title": "Chris Stapleton x Julian Lage Improv",
+      "label": "Featured take",
+      "format": "Long-form",
+      "description": "The existing featured performance, named for its musical influences. Ryan's improvisation; no claim of collaboration or original composition of any underlying material.",
+      "url": "https://www.youtube.com/watch?v=r6onrqdJAts",
+      "embed": true
+    },
+    {
+      "id": "Ql-mrxlZDVQ",
+      "title": "close enough to leave alone",
+      "label": "Short take",
+      "format": "Short",
+      "description": "A short performance presented under its existing public title.",
+      "url": "https://www.youtube.com/shorts/Ql-mrxlZDVQ",
+      "embed": true
+    },
+    {
+      "id": "ypYQ-DM2KRs",
+      "title": "a half step away from something that fits",
+      "label": "Short take",
+      "format": "Short",
+      "description": "A short performance. The display title preserves the existing site's understated wording.",
+      "url": "https://www.youtube.com/shorts/ypYQ-DM2KRs",
+      "embed": true
+    },
+    {
+      "id": "XN8xSP-kY8Y",
+      "title": "Day and Age [-ish]",
+      "label": "Interpretation",
+      "format": "Long-form",
+      "description": "A previously public Adventure Within performance referencing Julian Lage's Day and Age. Linked to the original upload, not reproduced or claimed as a Ryan See composition.",
+      "url": "https://www.youtube.com/watch?v=XN8xSP-kY8Y",
+      "embed": false
+    }
+  ],
+  "policy": "Only previously public creator uploads with verified metadata; no private recordings, copied audio, lyrics, backing tracks, scores or downloads. Titles and listening prompts are not audio analysis."
+}

@@ -92,7 +92,7 @@
   {
     "name": "Adventure Within",
     "category": "Music",
-    "description": "Original improvisational guitar. Follow the sound, see where it goes.",
+    "description": "A personal listening room for improvisational guitar, public performances, musical influences and original creative exercises.",
     "href": "/adventure/index.html",
     "status": "Music",
     "realm": "music",
@@ -101,10 +101,12 @@
     "topics": [
       "guitar",
       "improvisation",
-      "creativity"
+      "creativity",
+      "listening"
     ],
     "influences": [
-      "Julian Lage"
+      "Julian Lage",
+      "Chris Stapleton"
     ],
     "featured": false
   },
