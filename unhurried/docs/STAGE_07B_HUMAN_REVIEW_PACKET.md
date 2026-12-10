@@ -1,0 +1,30 @@
+# Unhurried — human theological and editorial review packet
+2026-12-09 | Stage 7B | Reviewer copy; no endorsement implied
+## Purpose and scope
+Unhurried is an independent, Christ-centered guide to life with God informed by Dallas Willard, not a ministry publication, commentary on all his writings, or a replacement for Scripture, church, pastoral counsel or professional care. The AI-assisted editorial text must be reviewed by a human. The owner has not authorized outreach or publication. This packet is a review aid, not a request already sent.
+## Suggested review sequence
+1. Begin with the homepage, About, Start Here, Whole Person and all twelve Words That Matter entries. Read the actual rendered text and source notes, not just this summary.
+2. Read the primary source passages below alongside Scripture in context, using the reviewer's preferred Bible translation. Mark each claim supported, revise, or hold. Confirm the proposed wording is a reasonable interpretation rather than a direct quotation or universal theological assertion.
+3. Review the 84 daily entries in twelve weekly groups; each day has a core teaching, two source options, practice, reflection and editorial word/dimension links. Check the referenced source actually supports the claim, and distinguish a catalog description from having read/watched the full work. Review the remaining 28-day path, practices, study-route and catalog summaries separately.
+4. Review rights with the owner: catalog titles versus substantive quotations; unmarked close paraphrase; Bible translations; external direct audio/video players versus ordinary source links. Ask a qualified rights reviewer where uncertainty remains. Do not contact rights holders without owner approval.
+## Twelve foundational entries
+| Entry | Primary source to read | Scripture context / decision to verify |
+|---|---|---|
+| Grace | How Does the Disciple Live?; Live Life to the Full | Eph 2:8–10; 1 Cor 15:10. Keep salvation by grace and action in response to grace distinct from merit. |
+| Kingdom | The Craftiness of Christ; The Gospel of the Kingdom and Spiritual Formation | Mark 1:14–15; Matt 6:9–10,33. Present availability through Christ does not exhaust future consummation or promise immunity from suffering. |
+| Disciple | How Does the Disciple Live? | Luke 6:46–49; Matt 28:18–20. Learning obedience to Jesus, not devotion to Willard. |
+| Faith | Primary Questions for Theologians; How Does the Disciple Live? | Mark 9:24; Heb 11. Trust and action are not manufactured certainty or a guarantee of desired outcomes. |
+| Eternal life | Measuring What Matters (Willard's contribution) | John 17:3; 5:24; 11:25–26. Present relationship with God and future resurrection; distinguish speaker. |
+| Heart/will | Engaging the Will in Personal Transformation; Spiritual Formation and the Work of the Counselor | Mark 12:29–31; Prov 4:23. Willard's grouping is an interpretive model; biblical heart/spirit not universal synonyms, human spirit distinct from Holy Spirit. |
+| Soul | The Good Question | Ps 23:3; Mark 12:30. Integration is Willard's philosophical account; not equating soul with whole person or a clinical claim. |
+| Righteousness | The Need, Vision and Strategy of Growing in Christlikeness | Matt 5:20–30 and Rom 3:21–26. Inward formation does not replace justification or exhaust the word's uses. Avoid anti-Jewish caricature in handling Pharisees. |
+| Love | Economic Wisdom and Human Flourishing, Well-Being in Human Relationships | Mark 12:29–31; John 13:34–35; 1 Cor 13. Seek another's genuine good; do not imply enabling harm or remaining unsafe. |
+| Discipline | Live Life to the Full | 1 Tim 4:7–8; John 15:5. Practices under grace, not spiritual status or power over God. |
+| Repentance | The Gospel of the Kingdom and Spiritual Formation, section 03 | Mark 1:15; Luke 3:8. Reconsideration and changed direction; not regret alone or a word-root proof. |
+| Freedom | Why Bother With Discipleship? | John 8:31–36; Gal 5:1,13. Release from sin and growing capacity for good; not unrestricted autonomy. |
+The Stage 2 foundation and Stage 4 lexicon contain exact source URLs and locators. Stage 7B retrieved fourteen primary-source pages; substantive sections confirmed the main ideas above, except the supplemental Restoration of the Soul locator was not resolved. The Good Question directly supports the soul/person distinction. The Greek headwords are conventional brief glosses, not comprehensive semantic or historical claims. English word histories separate from Greek etymology; held historical derivations remain held. Scripture references are editorial contextual guides, not complete exegesis.
+## Whole Person and sensitive applications
+Review six dimensions: thought/feeling grouped within mind; will/heart/human spirit central to choice but insufficient alone; body; social relationships; soul as integrative, nonphysical dimension. Compare Counselor, Engaging the Will, The Human Body and Spiritual Growth, and The Good Question. Ensure diagram remains illustrative and not anatomical or causal. Review exercises for people who experience illness, trauma, abuse, disability or caregiving; never treat silence, discipline, forgiveness, or reconciliation as a requirement to tolerate harm or replace appropriate support. AI and technology applications are contemporary editorial interpretations.
+## Reviewer return form
+For each entry or week record: route/ID; decision (supported / revise / hold); precise phrase; biblical/source locator; suggested correction; reason. In addition, answer: Is Jesus clearly central? Are grace and effort distinguished? Are Scripture contexts and Willard's interpretations clearly separated? Are all direct quotations and licensed assets accounted for? Are unsafe or overstated applications present? Are unresolved rights and link issues acceptable to address before release? 
+Record reviewer name/role and date only with consent. A signed approval is not claimed. Release remains HOLD until the owner reviews the outstanding register and the appropriate reviewers address it. No automatic publication.
