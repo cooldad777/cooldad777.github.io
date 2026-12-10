@@ -1,0 +1,4158 @@
+{
+  "date": "2026-12-10",
+  "verdict": "HOLD",
+  "summary": {
+    "target": 127,
+    "reviewed": 47,
+    "fully_supported": 40,
+    "partially_supported": 2,
+    "attendee_report_reviewed_hold": 5,
+    "unreviewed": 80,
+    "remaining_not_closed": 87,
+    "pass6_partials_closed": 2,
+    "provisional_gates_changed": 0,
+    "timestamp_gates_changed": 0
+  },
+  "checks": {
+    "baseline": true,
+    "target_count": true,
+    "unique_reviews": true,
+    "claims_preserved": true,
+    "entries_preserved": true,
+    "source_inventory": true,
+    "discovery_queue": true,
+    "source_backlinks": true,
+    "claim_provenance": true,
+    "exercises_preserved": true,
+    "graph_links": true,
+    "principle_edges": true,
+    "technique_edges": true,
+    "prerequisites": true,
+    "modules_preserved": true,
+    "lineage": true,
+    "gates_unchanged": true,
+    "provisional_count": true,
+    "timing_count": true
+  },
+  "scope": "47 claim-level reviews; no playback, no independent second-agent signoff; not exhaustive",
+  "baseline": {
+    "ledger": "8432e84d99cd35807eb879039c75a422255f6635",
+    "graph": "adc9f577935bd279e82483b79b97ae3d1eedf615",
+    "audit": "21d9c4c6ba21ae0d7e1ffee5680d2d6a0a49a368"
+  },
+  "reconciled": {
+    "ledger": "bd9a710f0b48193c497f3676b61d30f977fb7729",
+    "graph": "2949ab10698ae3871924980195c171ed0f8b895e"
+  },
+  "protected_before": {
+    "main": "e1835e54e5e92e46ff7fa5b450650a71060aa88f",
+    "research": "e1835e54e5e92e46ff7fa5b450650a71060aa88f",
+    "stage3": "7f0d100bc5507d9a1282b7cff6a5e284ce78d60f"
+  },
+  "records": [
+    {
+      "claim_id": "claim-learn_three_dimensions",
+      "entry_id": "learn_three_dimensions",
+      "source_url": "https://www.premierguitar.com/digging-deeper-learning-tunes-in-three-dimensions",
+      "prior_grade": "prior_text_receipt",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "claim-learn_comping",
+      "entry_id": "learn_comping",
+      "source_url": "https://www.premierguitar.com/digging-deeper-bridging-the-comping-gap",
+      "prior_grade": "prior_text_receipt",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "claim-learn_lines",
+      "entry_id": "learn_lines",
+      "source_url": "https://www.premierguitar.com/lessons/digging-deeper-let-your-line-shine",
+      "prior_grade": "prior_text_receipt",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "supported",
+        "locator": "Article Fig. 1–2 discussion, lines 89–97",
+        "note": "Nonsequential scale exploration, multiple fingerings and directional melodic lines; positions remain useful rather than prohibited."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "claim-learn_voicings",
+      "entry_id": "learn_voicings",
+      "source_url": "https://www.premierguitar.com/digging-deeper-creative-chord-construction",
+      "prior_grade": "prior_text_receipt",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "claim-learn_diving",
+      "entry_id": "learn_diving",
+      "source_url": "https://www.premierguitar.com/digging-deeper-the-diving-board-effect",
+      "prior_grade": "prior_text_receipt",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "claim-learn_polyrhythm",
+      "entry_id": "learn_polyrhythm",
+      "source_url": "https://www.premierguitar.com/digging-deeper-polyrhythmic-fundamentals",
+      "prior_grade": "prior_text_receipt",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "claim-learn_quiet",
+      "entry_id": "learn_quiet",
+      "source_url": "https://acousticguitar.com/5-minute-lesson-practice-warm-up-tips-by-julian-lage/",
+      "prior_grade": "prior_text_receipt",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "claim-learn_acoustic_tone",
+      "entry_id": "learn_acoustic_tone",
+      "source_url": "https://acousticguitar.com/5-minute-lesson-julian-lage-teaches-you-how-to-get-great-acoustic-guitar-tone/",
+      "prior_grade": "prior_text_receipt",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "claim-learn_dimension",
+      "entry_id": "learn_dimension",
+      "source_url": "https://acousticguitar.com/5-minute-lesson-julian-lage-teaches-how-to-add-dimension-to-your-playing/",
+      "prior_grade": "prior_text_receipt",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "claim-learn_southpaw",
+      "entry_id": "learn_southpaw",
+      "source_url": "https://acousticguitar.com/julian-lage-on-how-to-play-his-position-shifting-guitar-bass-duet-double-southpaw/",
+      "prior_grade": "prior_text_receipt",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "supported",
+        "locator": "July/Aug 2023 interview, lines 84–89",
+        "note": "Forearm-led shifting is an artist recommendation in context; drummer Elvin Jones is the stated inspiration. No universal medical inference."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "claim-read_transmitting",
+      "entry_id": "read_transmitting",
+      "source_url": "https://www.premierguitar.com/artists/julian-lage-interview",
+      "prior_grade": "prior_text_receipt",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "2021 interview, The Art of Emulating Speech, lines 103–109",
+        "note": "Lage discusses using public speeches and his own recorded speaking rhythm to develop guitar phrases.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "claim-read_twang",
+      "entry_id": "read_twang",
+      "source_url": "https://www.premierguitar.com/artists/guitarists/julian-lage-surrender-to-the-twang",
+      "prior_grade": "prior_text_receipt",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "partial",
+        "locator": "Sophia Rosoff discussion, lines 147–160",
+        "note": "Tapping and singing away from guitar verified; signal-system clause not revalidated in this pass."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "2016 interview lines 103–112, 147–155",
+        "note": "Explicit integrated guitar/amplifier concept and rhythm practice by tapping and singing away from guitar; closes Pass VI partial.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "claim-read_limitations",
+      "entry_id": "read_limitations",
+      "source_url": "https://www.premierguitar.com/features/artist-features/julian-lage-the-art-of-limitations",
+      "prior_grade": "prior_text_receipt",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "supported",
+        "locator": "Jan 27 2026, opening narrative lines 88–89; Surrender to the Twang lines 118–141 as separate corroboration",
+        "note": "Timed creation and demo recording precede later selection; time limit is a personal constraint, not a prescription."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "claim-read_worldsfair_return",
+      "entry_id": "read_worldsfair_return",
+      "source_url": "https://www.fretboardjournal.com/features/revisiting-worlds-fair-with-julian-lage/",
+      "prior_grade": "prior_text_receipt",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "October 2026 Fretboard Journal lines 25–36",
+        "note": "Songbook foreword excerpt explicitly distinguishes solo space and time; article interview adds narrative arc. Foreword excerpt dependent on songbook.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "claim-read_davids",
+      "entry_id": "read_davids",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "prior_grade": "prior_text_receipt",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "claim-gw_ramble",
+      "entry_id": "gw_ramble",
+      "source_url": "https://www.guitarworld.com/lessons/riffing-in-68-and-how-to-play-the-ramble",
+      "prior_grade": "prior_text_receipt",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "supported",
+        "locator": "Artist column Figs. 1–3 discussion, lines 135–141",
+        "note": "Recurring motif transfers from guitar to bass; melody uses different subdivisions."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "claim-gw_atlantic",
+      "entry_id": "gw_atlantic",
+      "source_url": "https://www.guitarworld.com/lessons/thematic-development-and-how-to-play-atlantic-limited",
+      "prior_grade": "prior_text_receipt",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "supported",
+        "locator": "Artist column Figs. 2–5 discussion, lines 138–148",
+        "note": "Fragmented melody, ostinato, rests and gradually developed form."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "claim-gw_ensemble",
+      "entry_id": "gw_ensemble",
+      "source_url": "https://www.guitarworld.com/lessons/ensemble-oriented-composing-and-how-to-play-atlantic-limited",
+      "prior_grade": "prior_text_receipt",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "supported",
+        "locator": "Artist column Figs. 3–5 discussion, lines 148–157",
+        "note": "Melody-only response constraint and the effectiveness of stopping; text, not independent sound analysis."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "claim-gw_free",
+      "entry_id": "gw_free",
+      "source_url": "https://www.guitarworld.com/lessons/how-free-exploration-can-inspire-new-compositional-creations",
+      "prior_grade": "prior_text_receipt",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "claim-gw_splendor",
+      "entry_id": "gw_splendor",
+      "source_url": "https://www.guitarworld.com/lessons/get-creative-with-your-compositions",
+      "prior_grade": "prior_text_receipt",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "supported",
+        "locator": "Artist column lines 134–151",
+        "note": "Groove as shared starting point, multiple composition versions and selected ensemble form."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "claim-gw_range",
+      "entry_id": "gw_range",
+      "source_url": "https://www.guitarworld.com/lessons/learn-to-explore-the-guitars-range-with-these-wide-reaching-jazz-licks",
+      "prior_grade": "prior_text_receipt",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "supported",
+        "locator": "Artist column lines 252–264 and 281",
+        "note": "Different instrument responses prompted rethinking register; lower/upper range examples are contextual choices."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "claim-gw_wordsmith",
+      "entry_id": "gw_wordsmith",
+      "source_url": "https://www.guitarworld.com/lessons/learn-how-to-build-solo-guitar-based-compositions",
+      "prior_grade": "prior_text_receipt",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "supported",
+        "locator": "Artist column Figs. 2–4 discussion, lines 148–159",
+        "note": "Solo coherence through interacting melody, bass, rhythm and harmony; not a demand to play all roles simultaneously."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "claim-freshair_2016",
+      "entry_id": "freshair_2016",
+      "source_url": "https://freshairarchive.org/segments/jazz-guitarist-julian-lage-arclight-and-shifting-musical-genres",
+      "prior_grade": "prior_text_receipt",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "claim-thompson_qual",
+      "entry_id": "thompson_qual",
+      "source_url": "https://www.easeofbeing.com/digging-deeper-the-diving-board-effect",
+      "prior_grade": "prior_text_receipt",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "Thompson archive introduction lines 20–23",
+        "note": "Teacher's own site states training and qualification and Burton connection; body is a republication, not an independent second article.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "claim-knkx_true",
+      "entry_id": "knkx_true",
+      "source_url": "https://www.knkx.org/podcast/studio-session-shorts/2026-10-06/guitarist-composer-julian-lage",
+      "prior_grade": "prior_text_receipt",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "supported",
+        "locator": "Oct 6 2026 page, lines 286–304",
+        "note": "2022 visit republished; personal sound and distributed orchestration explicitly described."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-gp_improv-plan-solo",
+      "entry_id": "gp_improv",
+      "source_url": "https://www.guitarplayer.com/lessons/julian-lage-shares-his-advice-for-improvisation",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-gp_improv-omit",
+      "entry_id": "gp_improv",
+      "source_url": "https://www.guitarplayer.com/lessons/julian-lage-shares-his-advice-for-improvisation",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-gp_improv-interdependence",
+      "entry_id": "gp_improv",
+      "source_url": "https://www.guitarplayer.com/lessons/julian-lage-shares-his-advice-for-improvisation",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-gp_improv-composer",
+      "entry_id": "gp_improv",
+      "source_url": "https://www.guitarplayer.com/lessons/julian-lage-shares-his-advice-for-improvisation",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-gw_dimeola-virtuosity",
+      "entry_id": "gw_dimeola",
+      "source_url": "https://www.guitarworld.com/artists/guitarists/julian-lage-and-al-di-meola-in-conversation",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "partial",
+        "locator": "June 16 2026 dialogue, lines 195–216",
+        "note": "Lage explicitly endorses using available skill in service of music; the space/time wording not fully revalidated here. Speaker labels in body override erroneous pull quote at lines 184–187."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "Guitar World June 16 2026 lines 210–218",
+        "note": "Lage specifically identifies Jim Hall's command of space/time, admires Julian Bream, and says withholding relevant skill can fail music; closes Pass VI partial. Misattributed unrelated pull quote excluded.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "deep-gw_dimeola-practice-change",
+      "entry_id": "gw_dimeola",
+      "source_url": "https://www.guitarworld.com/artists/guitarists/julian-lage-and-al-di-meola-in-conversation",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "supported",
+        "locator": "Same dialogue lines 222–228",
+        "note": "First-person practice change and context-specific exception verified; no extended-session prescription."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-ej_scenes-enough-writing",
+      "entry_id": "ej_scenes",
+      "source_url": "https://www.everythingjazz.com/story/julian-lage-on-scenes-from-above-i-feel-like-im-at-the-beginning/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "supported",
+        "locator": "Jan 28 2026 Q&A, lines 84–91",
+        "note": "Writing leaves room for collaboration; Opal is a specific example favoring the written cycle."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-ej_scenes-self-appreciation",
+      "entry_id": "ej_scenes",
+      "source_url": "https://www.everythingjazz.com/story/julian-lage-on-scenes-from-above-i-feel-like-im-at-the-beginning/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "supported",
+        "locator": "Same Q&A lines 98–99",
+        "note": "He changed his view of self-criticism after hearing musicians appreciate their own playing."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-ej_scenes-community",
+      "entry_id": "ej_scenes",
+      "source_url": "https://www.everythingjazz.com/story/julian-lage-on-scenes-from-above-i-feel-like-im-at-the-beginning/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "supported",
+        "locator": "Same Q&A lines 93–97",
+        "note": "Improvisation has structured traditions and community context."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-jazz_eigsti-environment",
+      "entry_id": "jazz_eigsti",
+      "source_url": "https://www.jazz.com/features-and-interviews/2009-1-9-a-conversation-with-taylor-eigsti-and-julian-lage",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-jazz_eigsti-spontaneous-composition",
+      "entry_id": "jazz_eigsti",
+      "source_url": "https://www.jazz.com/features-and-interviews/2009-1-9-a-conversation-with-taylor-eigsti-and-julian-lage",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-gp_acoustic-acoustic-loudness",
+      "entry_id": "gp_acoustic",
+      "source_url": "https://www.guitarplayer.com/players/julian-lage-speak-to-me",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-gp_acoustic-solo-complete",
+      "entry_id": "gp_acoustic",
+      "source_url": "https://www.guitarplayer.com/players/julian-lage-speak-to-me",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "partial",
+        "locator": "Guitar Player April 3 2024 lines 195–200",
+        "note": "Artist discusses solo attention and space; single-note completeness also editorial description; retain partial until full relevant direct answer reread.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "deep-relix_2018-old-habits",
+      "entry_id": "relix_2018",
+      "source_url": "https://relix.com/features/detail/spotlight_julian_lage",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "Relix April 12 2018 lines 55–57",
+        "note": "Personal retrospective on childhood posture habits and changing body; not advice for injury treatment.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "deep-aaj_2009-receive-influences",
+      "entry_id": "aaj_2009",
+      "source_url": "https://www.allaboutjazz.com/julian-lage-stepping-into-the-limelight-julian-lage-by-rj-deluke",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "All About Jazz March 23 2009 lines 59–65",
+        "note": "Describes absorbing broad music rather than consciously combining genres by formula.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "deep-oregon_2015-technical-context",
+      "entry_id": "oregon_2015",
+      "source_url": "https://www.oregonmusicnews.com/2015-02-24-julian-lage-now-hot-new-major-guitar-voice-portland-jazz-festival-qa",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "Oregon Music News Feb 24 2015 lines 125–128",
+        "note": "Practice of sight reading and alternate picking across dynamics aimed at collaborating.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "deep-oregon_2015-repeat-arrangement",
+      "entry_id": "oregon_2015",
+      "source_url": "https://www.oregonmusicnews.com/2015-02-24-julian-lage-now-hot-new-major-guitar-voice-portland-jazz-festival-qa",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "Oregon Music News lines 128–131",
+        "note": "Repeating arrangements well can be difficult and worthwhile; variation not required every time.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "deep-read_eldridge-tone-hearing",
+      "entry_id": "read_eldridge",
+      "source_url": "https://www.fretboardjournal.com/features/interview-chris-eldridge-and-julian-lage/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "supported",
+        "locator": "Aug 2013 interview, Lage answer lines 73–78",
+        "note": "Shorter solo windows constrain development; internally unheard ideas can alter his attack."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-read_eldridge-complement",
+      "entry_id": "read_eldridge",
+      "source_url": "https://www.fretboardjournal.com/features/interview-chris-eldridge-and-julian-lage/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "2013 Fretboard Journal lines 38–43",
+        "note": "Lage compares his 000-18's middle to Eldridge's D-28 lows and highs; subjective orchestration, not frequency measurement.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "deep-read_kqed_nels-trust",
+      "entry_id": "read_kqed_nels",
+      "source_url": "https://www.kqed.org/arts/10314475/ugly-sounds-beautiful-sounds-and-everything-in-between-a-talk-with-guitarist-julian-lage",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "supported",
+        "locator": "Jan 18 2015 interview, lines 145–153",
+        "note": "Trust and recovery from unexpected outcomes are described specifically in his Cline collaboration."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-read_kqed_nels-texture",
+      "entry_id": "read_kqed_nels",
+      "source_url": "https://www.kqed.org/arts/10314475/ugly-sounds-beautiful-sounds-and-everything-in-between-a-talk-with-guitarist-julian-lage",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "supported",
+        "locator": "Same interview, lines 156–158",
+        "note": "The role shift is specifically about Eric Harland’s band, not necessarily Cline; preserve claim ID and clarify ensemble."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-read_grammy_speak-instrument-role",
+      "entry_id": "read_grammy_speak",
+      "source_url": "https://www.grammy.com/news/julian-lage-interview-new-album-speak-to-me/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "GRAMMY interview March 8 2024 lines 78–98",
+        "note": "Acoustic/electric changes alter ensemble touch and decisions, including wind instrumentation.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "deep-read_grammy_speak-omission-song",
+      "entry_id": "read_grammy_speak",
+      "source_url": "https://www.grammy.com/news/julian-lage-interview-new-album-speak-to-me/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "GRAMMY lines 101–112",
+        "note": "Charlie Watts beat inspired melody initially removed from session; Joe Henry invited spontaneous ensemble take.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "deep-read_age30-quarter-note",
+      "entry_id": "read_age30",
+      "source_url": "https://acousticguitar.com/julian-lage-at-30-a-visit-in-san-francisco-with-the-jazz-guitar-phenomenon/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "Acoustic Guitar Feb 24 2018 lines 145–147",
+        "note": "Journalist eyewitness account of pianist improving synchronization after quarter-note constraint; not generalized experiment.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "deep-read_age30-responsive-guitar",
+      "entry_id": "read_age30",
+      "source_url": "https://acousticguitar.com/julian-lage-at-30-a-visit-in-san-francisco-with-the-jazz-guitar-phenomenon/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-read_blindfold-accompaniment",
+      "entry_id": "read_blindfold",
+      "source_url": "https://downbeat.com/news/detail/blindfold-test-julian-lage",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "DownBeat March 7 2023 lines 16–20",
+        "note": "Lage praises Charlie Christian's interactive rhythmic accompaniment as well as phrasing; listening reference, not direct teacher.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "deep-read_blindfold-register-rule",
+      "entry_id": "read_blindfold",
+      "source_url": "https://downbeat.com/news/detail/blindfold-test-julian-lage",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "DownBeat lines 30–35",
+        "note": "Jim Hall example challenges a blanket rule forbidding low register with bassist; not a blanket instruction to play low.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "deep-read_blindfold-orchestration",
+      "entry_id": "read_blindfold",
+      "source_url": "https://downbeat.com/news/detail/blindfold-test-julian-lage",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "DownBeat lines 38–54",
+        "note": "Lage praises Nels Cline's overdubbing while retaining the main voice, based also on personal collaboration.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "deep-read_davis_dialogue-judgment",
+      "entry_id": "read_davis_dialogue",
+      "source_url": "https://celery-begonia-cm23.squarespace.com/jazz-speaks/in-constant-conversation-kris-davis-and-julian-lage-speak",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "Jazz Speaks lines 9–11",
+        "note": "Lage distinguishes ongoing judgment from stifling critique, describing response to awkward events.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "deep-read_davis_dialogue-recording",
+      "entry_id": "read_davis_dialogue",
+      "source_url": "https://celery-begonia-cm23.squarespace.com/jazz-speaks/in-constant-conversation-kris-davis-and-julian-lage-speak",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "Jazz Speaks lines 24–32",
+        "note": "Lage appreciates making decisions together with Kris Davis, which can reduce isolation.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "deep-read_davis_dialogue-identity",
+      "entry_id": "read_davis_dialogue",
+      "source_url": "https://celery-begonia-cm23.squarespace.com/jazz-speaks/in-constant-conversation-kris-davis-and-julian-lage-speak",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "Jazz Speaks lines 53–55",
+        "note": "Identifies himself with jazz guitar and Jim Hall lineage, contrasting earlier deflection; time-specific self-description.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "deep-read_ama-listen",
+      "entry_id": "read_ama",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-read_ama-practice-short",
+      "entry_id": "read_ama",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-read_ama-inner-critic",
+      "entry_id": "read_ama",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-read_ama-caricature",
+      "entry_id": "read_ama",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-read_ama-kimock",
+      "entry_id": "read_ama",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-read_ama-swing",
+      "entry_id": "read_ama",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-read_ama-plateau",
+      "entry_id": "read_ama",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "Official AMA author reply lines 1161–1168",
+        "note": "Plateaus described as normal personal experience; asks how to avoid self-punishment.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "deep-read_ama-blues-to-jazz",
+      "entry_id": "read_ama",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "Official AMA author reply lines 1177–1185",
+        "note": "Suggests playing along with beloved records or Mark Levine theory book for academic study.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "deep-read_ama-thumb-and-polyphony",
+      "entry_id": "read_ama",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "Official AMA author reply lines 1194–1204",
+        "note": "Relates arm mobility to thumb agility and suggests existing multivoice repertoire; no clinical claim.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "deep-freshair_2016-grip-belief",
+      "entry_id": "freshair_2016",
+      "source_url": "https://freshairarchive.org/segments/jazz-guitarist-julian-lage-arclight-and-shifting-musical-genres",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-freshair_2016-teachers",
+      "entry_id": "freshair_2016",
+      "source_url": "https://freshairarchive.org/segments/jazz-guitarist-julian-lage-arclight-and-shifting-musical-genres",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-broken_record-map-neck",
+      "entry_id": "broken_record",
+      "source_url": "https://www.iheart.com/podcast/1297-broken-record-with-rick-r-28643863/episode/julian-lagedon-was-232508212/",
+      "prior_grade": "text_corroborated_timestamp_pending",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": true,
+      "pass6_review": {
+        "status": "timing_pending",
+        "locator": "Publisher automatic transcript Speaker 2 11:22–12:27, lines 293–315",
+        "note": "Pitch geography confirmed textually; stated learning duration is not an outcome guarantee. No playback."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-broken_record-touchstone",
+      "entry_id": "broken_record",
+      "source_url": "https://www.iheart.com/podcast/1297-broken-record-with-rick-r-28643863/episode/julian-lagedon-was-232508212/",
+      "prior_grade": "text_corroborated_timestamp_pending",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": true,
+      "pass6_review": {
+        "status": "timing_pending",
+        "locator": "Speaker 2 13:09–14:26 and 15:10–15:31, lines 332–399",
+        "note": "Familiar gesture as subjective comparison for tone, breath and ease. Not a validated mastery measure. No playback."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-norah_2026-renewal",
+      "entry_id": "norah_2026",
+      "source_url": "https://www.iheart.com/podcast/1119-norah-jones-is-playing-al-102152218/episode/julian-lage-320722443/",
+      "prior_grade": "automatic_transcript_reviewed_no_playback",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-norah_2026-guitars-teachers",
+      "entry_id": "norah_2026",
+      "source_url": "https://www.iheart.com/podcast/1119-norah-jones-is-playing-al-102152218/episode/julian-lage-320722443/",
+      "prior_grade": "automatic_transcript_reviewed_no_playback",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-norah_2026-detune-story",
+      "entry_id": "norah_2026",
+      "source_url": "https://www.iheart.com/podcast/1119-norah-jones-is-playing-al-102152218/episode/julian-lage-320722443/",
+      "prior_grade": "automatic_transcript_reviewed_no_playback",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-norah_2026-tuning-care",
+      "entry_id": "norah_2026",
+      "source_url": "https://www.iheart.com/podcast/1119-norah-jones-is-playing-al-102152218/episode/julian-lage-320722443/",
+      "prior_grade": "automatic_transcript_reviewed_no_playback",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-dad_improv-agenda",
+      "entry_id": "dad_improv",
+      "source_url": "https://www.youtube.com/watch?v=ImAJx_SfwMA",
+      "prior_grade": "publisher_video_transcript_reviewed_no_playback",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-dad_improv-pause",
+      "entry_id": "dad_improv",
+      "source_url": "https://www.youtube.com/watch?v=ImAJx_SfwMA",
+      "prior_grade": "publisher_video_transcript_reviewed_no_playback",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-dad_improv-continue",
+      "entry_id": "dad_improv",
+      "source_url": "https://www.youtube.com/watch?v=ImAJx_SfwMA",
+      "prior_grade": "publisher_video_transcript_reviewed_no_playback",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-dad_improv-bigger-beat",
+      "entry_id": "dad_improv",
+      "source_url": "https://www.youtube.com/watch?v=ImAJx_SfwMA",
+      "prior_grade": "publisher_video_transcript_reviewed_no_playback",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-dad_improv-sparse-click",
+      "entry_id": "dad_improv",
+      "source_url": "https://www.youtube.com/watch?v=ImAJx_SfwMA",
+      "prior_grade": "publisher_video_transcript_reviewed_no_playback",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-groundup_2026-write-challenge",
+      "entry_id": "groundup_2026",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "prior_grade": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-groundup_2026-time-free",
+      "entry_id": "groundup_2026",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "prior_grade": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-groundup_2026-speed-motive",
+      "entry_id": "groundup_2026",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "prior_grade": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-groundup_2026-beat-placement",
+      "entry_id": "groundup_2026",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "prior_grade": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-groundup_2026-blues-love",
+      "entry_id": "groundup_2026",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "prior_grade": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-groundup_2026-practice-categories",
+      "entry_id": "groundup_2026",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "prior_grade": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-groundup_2026-play-diagnose",
+      "entry_id": "groundup_2026",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "prior_grade": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-groundup_2026-versions",
+      "entry_id": "groundup_2026",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "prior_grade": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-groundup_2026-terms",
+      "entry_id": "groundup_2026",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "prior_grade": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-groundup_2026-teachers",
+      "entry_id": "groundup_2026",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "prior_grade": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-groundup_2026-compose-record",
+      "entry_id": "groundup_2026",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "prior_grade": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-dennis_workshop-arrangements",
+      "entry_id": "dennis_workshop",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "prior_grade": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-dennis_workshop-register-map",
+      "entry_id": "dennis_workshop",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "prior_grade": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-dennis_workshop-pivot",
+      "entry_id": "dennis_workshop",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "prior_grade": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-dennis_workshop-voicing-choice",
+      "entry_id": "dennis_workshop",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "prior_grade": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-dennis_workshop-rhythm-first",
+      "entry_id": "dennis_workshop",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "prior_grade": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-dennis_workshop-gesture",
+      "entry_id": "dennis_workshop",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "prior_grade": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-dennis_workshop-movement",
+      "entry_id": "dennis_workshop",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "prior_grade": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-dennis_workshop-endpoints",
+      "entry_id": "dennis_workshop",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "prior_grade": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-dennis_workshop-hands",
+      "entry_id": "dennis_workshop",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "prior_grade": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-dennis_workshop-pick",
+      "entry_id": "dennis_workshop",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "prior_grade": "transcript_text_reviewed_rights_and_timestamp_pending",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-dad_story-father",
+      "entry_id": "dad_story",
+      "source_url": "https://www.youtube.com/watch?v=fX98RkM14vU",
+      "prior_grade": "publisher_video_transcript_reviewed_no_playback",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-dad_story-burton",
+      "entry_id": "dad_story",
+      "source_url": "https://www.youtube.com/watch?v=fX98RkM14vU",
+      "prior_grade": "publisher_video_transcript_reviewed_no_playback",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-dad_story-adapt",
+      "entry_id": "dad_story",
+      "source_url": "https://www.youtube.com/watch?v=fX98RkM14vU",
+      "prior_grade": "publisher_video_transcript_reviewed_no_playback",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-dad_story-dynamic-asymmetry",
+      "entry_id": "dad_story",
+      "source_url": "https://www.youtube.com/watch?v=fX98RkM14vU",
+      "prior_grade": "publisher_video_transcript_reviewed_no_playback",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-dad_story-gear-context",
+      "entry_id": "dad_story",
+      "source_url": "https://www.youtube.com/watch?v=fX98RkM14vU",
+      "prior_grade": "publisher_video_transcript_reviewed_no_playback",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-blog_solo-solo-environment",
+      "entry_id": "blog_solo",
+      "source_url": "http://julianlage.blogspot.com/2009/12/i-want-to-get-better-at-playing-solo.html",
+      "prior_grade": "indexed_text_reviewed_authorship_pending",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-blog_etude-etude-project",
+      "entry_id": "blog_etude",
+      "source_url": "http://julianlage.blogspot.com/2010/06/guitar-etude-series-etude-1.html",
+      "prior_grade": "indexed_text_reviewed_authorship_pending",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-blog_rehearsal-recompose",
+      "entry_id": "blog_rehearsal",
+      "source_url": "http://julianlage.blogspot.com/2009/12/rehearsal-with-dan-blake-in-sf.html",
+      "prior_grade": "indexed_text_reviewed_authorship_pending",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-read_before_after-django-gesture",
+      "entry_id": "read_before_after",
+      "source_url": "https://www.jazztimes.com/features/lists/before-after-with-julian-lage/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "JazzTimes Django section lines 47–53",
+        "note": "Lage relates virtuosity to human gesture and describes drummer interaction.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "deep-read_before_after-frisell-integration",
+      "entry_id": "read_before_after",
+      "source_url": "https://www.jazztimes.com/features/lists/before-after-with-julian-lage/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "JazzTimes Frisell/Hersch section lines 54–58",
+        "note": "Electric guitar as chamber-like participant and explicit respect without copying identity.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "deep-read_before_after-hall-counterpoint",
+      "entry_id": "read_before_after",
+      "source_url": "https://www.jazztimes.com/features/lists/before-after-with-julian-lage/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "partial",
+        "locator": "JazzTimes Rollins section lines 59–63",
+        "note": "Complementary musical roles confirmed; specific economical comping clause not yet reread.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "deep-read_before_after-khan-tuning",
+      "entry_id": "read_before_after",
+      "source_url": "https://www.jazztimes.com/features/lists/before-after-with-julian-lage/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "deep-watch_rig-signal-connection",
+      "entry_id": "watch_rig",
+      "source_url": "https://www.premierguitar.com/videos/rig-rundown/julian-lage",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "2023 Rig Rundown publisher text lines 88–93, 109–114",
+        "note": "Lage describes feeling disconnected by extra signal layers and an amp that feels responsive at lower volume. Article includes a separate reused 2021 quotation; not independent evidence for speech.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "pass3-ottawa2009-bach-picking",
+      "entry_id": "ottawa2009",
+      "source_url": "https://ottawacitizen.com/entertainment/jazzblog/take-five-julian-lage",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass3-ottawa2009-alexander-2009",
+      "entry_id": "ottawa2009",
+      "source_url": "https://ottawacitizen.com/entertainment/jazzblog/take-five-julian-lage",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass3-ottawa2009-desert-island",
+      "entry_id": "ottawa2009",
+      "source_url": "https://ottawacitizen.com/entertainment/jazzblog/take-five-julian-lage",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass3-berklee2009-burton-leadership",
+      "entry_id": "berklee2009",
+      "source_url": "https://www.berklee.edu/news/alumni-profile-julian-lage-08",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass3-berklee2009-research-student",
+      "entry_id": "berklee2009",
+      "source_url": "https://www.berklee.edu/news/alumni-profile-julian-lage-08",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass3-flatpick2012-grismans-role",
+      "entry_id": "flatpick2012",
+      "source_url": "https://www.flatpick.com/v/vspfiles/downloadables/Vol_16_No_3.pdf#page=27",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass3-flatpick2012-fiddle-variation",
+      "entry_id": "flatpick2012",
+      "source_url": "https://www.flatpick.com/v/vspfiles/downloadables/Vol_16_No_3.pdf#page=27",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass3-flatpick2012-collective",
+      "entry_id": "flatpick2012",
+      "source_url": "https://www.flatpick.com/v/vspfiles/downloadables/Vol_16_No_3.pdf#page=27",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass3-flatpick2012-mozart-assignment",
+      "entry_id": "flatpick2012",
+      "source_url": "https://www.flatpick.com/v/vspfiles/downloadables/Vol_16_No_3.pdf#page=27",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass3-flatpick2012-seasonal-practice",
+      "entry_id": "flatpick2012",
+      "source_url": "https://www.flatpick.com/v/vspfiles/downloadables/Vol_16_No_3.pdf#page=27",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass3-flatpick2012-poise",
+      "entry_id": "flatpick2012",
+      "source_url": "https://www.flatpick.com/v/vspfiles/downloadables/Vol_16_No_3.pdf#page=27",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass3-capitalbop2013-colleague",
+      "entry_id": "capitalbop2013",
+      "source_url": "https://www.capitalbop.com/interview-gary-burton-julian-lage-the-legend-and-his-famous-protege-answer-five-questions/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "CapitalBop Sept 10 2013 lines 45–48",
+        "note": "Burton treated Lage with respect rather than as a child; Lage uses Burton's example when leading groups.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "pass3-capitalbop2013-exploration",
+      "entry_id": "capitalbop2013",
+      "source_url": "https://www.capitalbop.com/interview-gary-burton-julian-lage-the-legend-and-his-famous-protege-answer-five-questions/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "CapitalBop lines 54–57",
+        "note": "Lage contrasts self-protection with exploration and emphasizes empathy through shared struggles.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "pass3-capitalbop2013-cross-listening",
+      "entry_id": "capitalbop2013",
+      "source_url": "https://www.capitalbop.com/interview-gary-burton-julian-lage-the-legend-and-his-famous-protege-answer-five-questions/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "supported",
+        "locator": "Sep 10 2013 interview, lines 62–69",
+        "note": "Lage names Lefty Frizzell and Manuella Blackburn and describes Burton’s openness."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass3-flagpole2014-let-expire",
+      "entry_id": "flagpole2014",
+      "source_url": "https://flagpole.com/music/music-features/2014/10/22/julian-lage-on-collaboration-in-the-new-age-of-guitar/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "supported",
+        "locator": "Oct 22 2014 interview, lines 90–91",
+        "note": "A technique may be useful in one project and unnecessary in another."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass3-flagpole2014-individual-blueprint",
+      "entry_id": "flagpole2014",
+      "source_url": "https://flagpole.com/music/music-features/2014/10/22/julian-lage-on-collaboration-in-the-new-age-of-guitar/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "supported",
+        "locator": "Same interview lines 103–104",
+        "note": "Individual players discover differing possibilities."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass3-oregon2017-duo-research",
+      "entry_id": "oregon2017",
+      "source_url": "https://www.oregonmusicnews.com/julian-lage-profile",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "Oregon Music News April 19 2017 lines 73–78",
+        "note": "Informal practice with Eldridge developed into research-like duo collaboration.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "pass3-oregon2017-artistic-care",
+      "entry_id": "oregon2017",
+      "source_url": "https://www.oregonmusicnews.com/julian-lage-profile",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass3-analogue2018-electric-touch",
+      "entry_id": "analogue2018",
+      "source_url": "https://analogue.io/interviews/julian-lage",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass3-analogue2018-register-rethink",
+      "entry_id": "analogue2018",
+      "source_url": "https://analogue.io/interviews/julian-lage",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass3-analogue2018-album-purpose",
+      "entry_id": "analogue2018",
+      "source_url": "https://analogue.io/interviews/julian-lage",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass3-mr2018-breath",
+      "entry_id": "mr2018",
+      "source_url": "https://www.musicradar.com/news/10-questions-for-julian-lage-a-lot-of-tension-and-related-issues-can-be-connected-to-how-we-breathe-as-guitarists",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "supported",
+        "locator": "June 25 2018 Q10 lines 200–203",
+        "note": "Personal history of breath holding and comfortable breathing; not clinical advice."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass3-mr2018-metronome-kaye",
+      "entry_id": "mr2018",
+      "source_url": "https://www.musicradar.com/news/10-questions-for-julian-lage-a-lot-of-tension-and-related-issues-can-be-connected-to-how-we-breathe-as-guitarists",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "supported",
+        "locator": "Q5 lines 182–183",
+        "note": "Carol Kaye example makes click feel like a musical partner."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass3-mr2018-recording-variable",
+      "entry_id": "mr2018",
+      "source_url": "https://www.musicradar.com/news/10-questions-for-julian-lage-a-lot-of-tension-and-related-issues-can-be-connected-to-how-we-breathe-as-guitarists",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "supported",
+        "locator": "Q6 lines 185–187",
+        "note": "Recording and playing may each contribute to perceived tone."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass3-mr2018-balance",
+      "entry_id": "mr2018",
+      "source_url": "https://www.musicradar.com/news/10-questions-for-julian-lage-a-lot-of-tension-and-related-issues-can-be-connected-to-how-we-breathe-as-guitarists",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "supported",
+        "locator": "Q8–9 lines 194–198",
+        "note": "Other interests and ongoing goals of groove, accompaniment and solo narrative."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass3-mr2024-shuffle",
+      "entry_id": "mr2024",
+      "source_url": "https://www.musicradar.com/news/julian-lage-speak-to-me-interview",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "MusicRadar March 4 2024 lines 231–234",
+        "note": "Individual shuffle feels; Northern Shuffle combines shuffle with freer melody.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "pass3-mr2024-punctuation",
+      "entry_id": "mr2024",
+      "source_url": "https://www.musicradar.com/news/julian-lage-speak-to-me-interview",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "MusicRadar lines 243–261",
+        "note": "Phrasing through silence, accents, register and pace; context is central.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "pass3-mr2024-sound-forward",
+      "entry_id": "mr2024",
+      "source_url": "https://www.musicradar.com/news/julian-lage-speak-to-me-interview",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "MusicRadar lines 203–209",
+        "note": "Sound-first aspiration, engineer Mark Goodell and players enable quiet guitar to lead or recede.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "pass3-mr2024-orchestration",
+      "entry_id": "mr2024",
+      "source_url": "https://www.musicradar.com/news/julian-lage-speak-to-me-interview",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "MusicRadar lines 270–280",
+        "note": "Joe Henry's invitation to play melody and allow others to contribute; specific song uncertain in this interview, GRAMMY identifies Omission separately.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "pass3-mr2024-jeffbeck",
+      "entry_id": "mr2024",
+      "source_url": "https://www.musicradar.com/news/julian-lage-speak-to-me-interview",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "MusicRadar lines 282–285",
+        "note": "Explicitly never met Beck; influence by listening/admiration only.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "pass3-ej2025-world-instrument",
+      "entry_id": "ej2025",
+      "source_url": "https://www.everythingjazz.com/story/julian-lage-the-shape-shifter/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "Everything Jazz Feb 27 2025 lines 80–83",
+        "note": "Lage describes movement and touch across styles; article's age at 2000 Grammys conflicts with contemporary profile, exclude that metadata.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "pass3-ej2025-room-solo",
+      "entry_id": "ej2025",
+      "source_url": "https://www.everythingjazz.com/story/julian-lage-the-shape-shifter/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "Everything Jazz lines 85–87",
+        "note": "Solo performance described as interaction with audience and room.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "pass3-thirdstory2021-speech-weight",
+      "entry_id": "thirdstory2021",
+      "source_url": "https://www.third-story.com/listen/julianlage",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "Third Story June 13 2021 show notes lines 23–24",
+        "note": "Publisher includes direct brief quote linking playing to speaking to listener; no audio checked.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "pass3-blog_intro2009-purpose",
+      "entry_id": "blog_intro2009",
+      "source_url": "http://julianlage.blogspot.com/2009/",
+      "prior_grade": "indexed_text_reviewed_authorship_pending",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass3-blog_showing2009-teacher-reading",
+      "entry_id": "blog_showing2009",
+      "source_url": "http://julianlage.blogspot.com/2009/",
+      "prior_grade": "indexed_text_reviewed_authorship_pending",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass3-blog_swap2010-learning-by-listening",
+      "entry_id": "blog_swap2010",
+      "source_url": "http://julianlage.blogspot.com/2010/",
+      "prior_grade": "indexed_text_reviewed_authorship_pending",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass3-blog_dance2010-anticipate-movement",
+      "entry_id": "blog_dance2010",
+      "source_url": "http://julianlage.blogspot.com/2010/",
+      "prior_grade": "indexed_text_reviewed_authorship_pending",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass4-read_davids-theory-language",
+      "entry_id": "read_davids",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass4-read_davids-known-basics",
+      "entry_id": "read_davids",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass4-read_davids-touchstone",
+      "entry_id": "read_davids",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass4-read_davids-avoidance",
+      "entry_id": "read_davids",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass4-read_davids-realistic-performance",
+      "entry_id": "read_davids",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass4-read_davids-audience",
+      "entry_id": "read_davids",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass4-read_davids-song-led",
+      "entry_id": "read_davids",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass4-read_davids-intonation",
+      "entry_id": "read_davids",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass4-gw_wong_excerpt-release",
+      "entry_id": "gw_wong_excerpt",
+      "source_url": "https://www.guitarworld.com/news/julian-lage-effects-pedals-cory-wong",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass4-gw_wong_excerpt-signal",
+      "entry_id": "gw_wong_excerpt",
+      "source_url": "https://www.guitarworld.com/news/julian-lage-effects-pedals-cory-wong",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass4-vg2015-squeaks",
+      "entry_id": "vg2015",
+      "source_url": "https://www.vintageguitar.com/22798/julian-lage-2/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "supported",
+        "locator": "April 2015 interview lines 55–56",
+        "note": "Incidental squeaks tolerated; light touch specifically remembered in shifts."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass4-vg2015-musical-intention",
+      "entry_id": "vg2015",
+      "source_url": "https://www.vintageguitar.com/22798/julian-lage-2/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "supported",
+        "locator": "Same interview lines 59–61",
+        "note": "Compares current musical output with desired sound."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass4-vg2015-rest",
+      "entry_id": "vg2015",
+      "source_url": "https://www.vintageguitar.com/22798/julian-lage-2/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "supported",
+        "locator": "Same interview lines 59–61",
+        "note": "Rest when discomfort occurs and development away from instrument; no medical claim."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass4-vg2015-implication",
+      "entry_id": "vg2015",
+      "source_url": "https://www.vintageguitar.com/22798/julian-lage-2/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "supported",
+        "locator": "Same interview lines 49–50",
+        "note": "Segovia cited as example of implied musical parts without literal completeness."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass4-bja538-solo-space",
+      "entry_id": "bja538",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "prior_grade": "publisher_hosted_transcript_reviewed_no_playback",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass4-bja538-solo-responsibility",
+      "entry_id": "bja538",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "prior_grade": "publisher_hosted_transcript_reviewed_no_playback",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass4-bja538-nonhierarchical-time",
+      "entry_id": "bja538",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "prior_grade": "publisher_hosted_transcript_reviewed_no_playback",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass4-bja538-counterpoint",
+      "entry_id": "bja538",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "prior_grade": "publisher_hosted_transcript_reviewed_no_playback",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass4-bja538-two-axes",
+      "entry_id": "bja538",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "prior_grade": "publisher_hosted_transcript_reviewed_no_playback",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass4-bja538-interpret-own",
+      "entry_id": "bja538",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "prior_grade": "publisher_hosted_transcript_reviewed_no_playback",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass4-bja538-transcription-snapshot",
+      "entry_id": "bja538",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "prior_grade": "publisher_hosted_transcript_reviewed_no_playback",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass4-bja538-interpretation",
+      "entry_id": "bja538",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "prior_grade": "publisher_hosted_transcript_reviewed_no_playback",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass4-bja538-resonant-environment",
+      "entry_id": "bja538",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "prior_grade": "publisher_hosted_transcript_reviewed_no_playback",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass4-ag2015session-trust",
+      "entry_id": "ag2015session",
+      "source_url": "https://www.youtube.com/watch?v=GoLK4Gq3wMA",
+      "prior_grade": "publisher_video_transcript_reviewed_no_playback",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass4-ag2015session-instrument-feedback",
+      "entry_id": "ag2015session",
+      "source_url": "https://www.youtube.com/watch?v=GoLK4Gq3wMA",
+      "prior_grade": "publisher_video_transcript_reviewed_no_playback",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass4-ag2015session-constraints",
+      "entry_id": "ag2015session",
+      "source_url": "https://www.youtube.com/watch?v=GoLK4Gq3wMA",
+      "prior_grade": "publisher_video_transcript_reviewed_no_playback",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass4-ag2015session-voice",
+      "entry_id": "ag2015session",
+      "source_url": "https://www.youtube.com/watch?v=GoLK4Gq3wMA",
+      "prior_grade": "publisher_video_transcript_reviewed_no_playback",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass4-ag2015session-melody-first",
+      "entry_id": "ag2015session",
+      "source_url": "https://www.youtube.com/watch?v=GoLK4Gq3wMA",
+      "prior_grade": "publisher_video_transcript_reviewed_no_playback",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass4-tijc2017-pick-grip",
+      "entry_id": "tijc2017",
+      "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
+      "prior_grade": "attendee_report_reviewed_primary_verification_pending",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "report_supported_hold",
+        "locator": "Az Samad Jan 31 2017 lines 23–28, 43–45",
+        "note": "Attendee's account supports flexible grip report; author explicitly paraphrases memory/notes; retain hold.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "pass4-tijc2017-picking-cycle",
+      "entry_id": "tijc2017",
+      "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
+      "prior_grade": "attendee_report_reviewed_primary_verification_pending",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "report_supported_hold",
+        "locator": "Az Samad lines 49–56",
+        "note": "Three stages and continuous movement described by attendee; retain primary-verification hold.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "pass4-tijc2017-movement-scale",
+      "entry_id": "tijc2017",
+      "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
+      "prior_grade": "attendee_report_reviewed_primary_verification_pending",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "report_supported_hold",
+        "locator": "Az Samad lines 69–71",
+        "note": "Attendee describes reframing string crossing distance; retain hold.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "pass4-tijc2017-etudes-breath",
+      "entry_id": "tijc2017",
+      "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
+      "prior_grade": "attendee_report_reviewed_primary_verification_pending",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "report_supported_hold",
+        "locator": "Az Samad lines 72–81",
+        "note": "Attendee says four etudes used for breath awareness; retain hold and avoid prescribed breath exercise.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "pass4-tijc2017-setlist",
+      "entry_id": "tijc2017",
+      "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
+      "prior_grade": "attendee_report_reviewed_primary_verification_pending",
+      "pass5_unread": true,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "report_supported_hold",
+        "locator": "Az Samad lines 86–87",
+        "note": "Sequence and contrast confirmed; claim's listener acclimatization component not fully reread; retain hold.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "pass4-learn_diving-anticipation",
+      "entry_id": "learn_diving",
+      "source_url": "https://www.premierguitar.com/digging-deeper-the-diving-board-effect",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass4-learn_diving-both-strokes",
+      "entry_id": "learn_diving",
+      "source_url": "https://www.premierguitar.com/digging-deeper-the-diving-board-effect",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass4-learn_diving-support-conflict",
+      "entry_id": "learn_diving",
+      "source_url": "https://www.premierguitar.com/digging-deeper-the-diving-board-effect",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass4-learn_diving-fretting-release",
+      "entry_id": "learn_diving",
+      "source_url": "https://www.premierguitar.com/digging-deeper-the-diving-board-effect",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass4-learn_diving-trajectory",
+      "entry_id": "learn_diving",
+      "source_url": "https://www.premierguitar.com/digging-deeper-the-diving-board-effect",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass4-sf2000-study-crossings",
+      "entry_id": "sf2000",
+      "source_url": "https://www.sfchronicle.com/bayarea/article/an-old-soul-twelve-year-old-julian-lage-will-3240386.php",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "SF Chronicle June 1 2000 lines 145–153",
+        "note": "Contemporary coverage and artist comment verify cross-tradition study at age twelve.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "pass4-sf2000-expression-first",
+      "entry_id": "sf2000",
+      "source_url": "https://www.sfchronicle.com/bayarea/article/an-old-soul-twelve-year-old-julian-lage-will-3240386.php",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "SF Chronicle lines 162–164",
+        "note": "Lage describes improvisation and expression preceding technique; no mandate for every learner.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "pass4-acquaro2015-single-note",
+      "entry_id": "acquaro2015",
+      "source_url": "https://acquaro.com/2015/10/08/julian-lage-an-interview/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "Paul Acquaro Oct 8 2015 lines 39–42",
+        "note": "Solo record shifted from filling all roles toward allowing one note to carry attention.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "pass4-acquaro2015-open-score",
+      "entry_id": "acquaro2015",
+      "source_url": "https://acquaro.com/2015/10/08/julian-lage-an-interview/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "not_freshly_reviewed",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass4-acquaro2015-instrument-specific",
+      "entry_id": "acquaro2015",
+      "source_url": "https://acquaro.com/2015/10/08/julian-lage-an-interview/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": true,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "supported",
+        "locator": "Paul Acquaro lines 34–38",
+        "note": "Lage explicitly seeks electric guitar's distinctive capabilities.",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "pass5-learn_three_dimensions-inner-line",
+      "entry_id": "learn_three_dimensions",
+      "source_url": "https://www.premierguitar.com/digging-deeper-learning-tunes-in-three-dimensions",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass5-learn_comping-phrase-architecture",
+      "entry_id": "learn_comping",
+      "source_url": "https://www.premierguitar.com/digging-deeper-bridging-the-comping-gap",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass5-learn_comping-density",
+      "entry_id": "learn_comping",
+      "source_url": "https://www.premierguitar.com/digging-deeper-bridging-the-comping-gap",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass5-learn_voicings-one-note-motion",
+      "entry_id": "learn_voicings",
+      "source_url": "https://www.premierguitar.com/digging-deeper-creative-chord-construction",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass5-learn_voicings-kimock-octaves",
+      "entry_id": "learn_voicings",
+      "source_url": "https://www.premierguitar.com/digging-deeper-creative-chord-construction",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass5-learn_polyrhythm-predict-pulse",
+      "entry_id": "learn_polyrhythm",
+      "source_url": "https://www.premierguitar.com/digging-deeper-polyrhythmic-fundamentals",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass5-learn_polyrhythm-accent-cycle",
+      "entry_id": "learn_polyrhythm",
+      "source_url": "https://www.premierguitar.com/digging-deeper-polyrhythmic-fundamentals",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass5-gw_free-emergent-tonality",
+      "entry_id": "gw_free",
+      "source_url": "https://www.guitarworld.com/lessons/how-free-exploration-can-inspire-new-compositional-creations",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass5-learn_dimension-bass-under-line",
+      "entry_id": "learn_dimension",
+      "source_url": "https://acousticguitar.com/5-minute-lesson-julian-lage-teaches-how-to-add-dimension-to-your-playing/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass5-learn_quiet-rut-improv",
+      "entry_id": "learn_quiet",
+      "source_url": "https://acousticguitar.com/5-minute-lesson-practice-warm-up-tips-by-julian-lage/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass5-read_ama-standards-return",
+      "entry_id": "read_ama",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass5-read_ama-timing-test",
+      "entry_id": "read_ama",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass5-read_ama-lead-sheets",
+      "entry_id": "read_ama",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass5-read_davids-pause-investigation",
+      "entry_id": "read_davids",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass5-broken_record-adapt-instrument",
+      "entry_id": "broken_record",
+      "source_url": "https://www.iheart.com/podcast/1297-broken-record-with-rick-r-28643863/episode/julian-lagedon-was-232508212/",
+      "prior_grade": "automatic_transcript_reviewed_no_playback",
+      "pass5_unread": false,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "provisional_reread",
+        "locator": "Speaker 2 50:31–50:54 and 53:09–53:53, lines 1219–1232 and 1286–1305",
+        "note": "Artist describes adapting to instrument response as personal interest, not universal rule. Auto transcript only."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass5-broken_record-position-rotation",
+      "entry_id": "broken_record",
+      "source_url": "https://www.iheart.com/podcast/1297-broken-record-with-rick-r-28643863/episode/julian-lagedon-was-232508212/",
+      "prior_grade": "automatic_transcript_reviewed_no_playback",
+      "pass5_unread": false,
+      "provisional": true,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "provisional_reread",
+        "locator": "Speaker 2 55:02–55:22, lines 1330–1343",
+        "note": "Changing melody position is a deliberate exploratory challenge. Auto transcript only."
+      },
+      "publication_gate": "hold_attributed_teaching_pending_verification",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass5-harrison2019_public-ornament",
+      "entry_id": "harrison2019_public",
+      "source_url": "https://joelharrison.substack.com/p/my-interview-with-julian-lage",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass5-harrison2019_public-composition-gap",
+      "entry_id": "harrison2019_public",
+      "source_url": "https://joelharrison.substack.com/p/my-interview-with-julian-lage",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass5-harrison2019_public-standards-writing",
+      "entry_id": "harrison2019_public",
+      "source_url": "https://joelharrison.substack.com/p/my-interview-with-julian-lage",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass5-harrison2019_public-tradition",
+      "entry_id": "harrison2019_public",
+      "source_url": "https://joelharrison.substack.com/p/my-interview-with-julian-lage",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass5-mergner2025-cline-freedom",
+      "entry_id": "mergner2025",
+      "source_url": "https://leemergner.substack.com/p/julian-lage-a-guitar-has-to-get-you",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass5-mergner2025-roeder-composition",
+      "entry_id": "mergner2025",
+      "source_url": "https://leemergner.substack.com/p/julian-lage-a-guitar-has-to-get-you",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass5-mergner2025-glaspy-editor",
+      "entry_id": "mergner2025",
+      "source_url": "https://leemergner.substack.com/p/julian-lage-a-guitar-has-to-get-you",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass5-mergner2025-instrument-curiosity",
+      "entry_id": "mergner2025",
+      "source_url": "https://leemergner.substack.com/p/julian-lage-a-guitar-has-to-get-you",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass5-gp_scenes2026-ensemble-pivot",
+      "entry_id": "gp_scenes2026",
+      "source_url": "https://www.guitarplayer.com/music/julian-lage-on-his-latest-album-scenes-from-above",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass5-gp_scenes2026-opal-form",
+      "entry_id": "gp_scenes2026",
+      "source_url": "https://www.guitarplayer.com/music/julian-lage-on-his-latest-album-scenes-from-above",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass5-gp_scenes2026-talking-drum",
+      "entry_id": "gp_scenes2026",
+      "source_url": "https://www.guitarplayer.com/music/julian-lage-on-his-latest-album-scenes-from-above",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    },
+    {
+      "claim_id": "pass5-gp_scenes2026-ocala",
+      "entry_id": "gp_scenes2026",
+      "source_url": "https://www.guitarplayer.com/music/julian-lage-on-his-latest-album-scenes-from-above",
+      "prior_grade": "specific_text_claim_reviewed",
+      "pass5_unread": false,
+      "provisional": false,
+      "timing_pending": false,
+      "pass6_review": {
+        "status": "not_freshly_reviewed",
+        "note": "Prior grade retained; no new passage certification."
+      },
+      "publication_gate": "eligible_for_editorial_review_not_rights_cleared",
+      "pass7_review": {
+        "status": "outside_pass7_target",
+        "note": "No grade change."
+      }
+    }
+  ],
+  "access_limitations": [
+    "Berklee alumni profile, Analogue, Ottawa Citizen and Flatpick PDF not accessible in web reader; PDF not analyzed.",
+    "Video receipts remain untouched; no playback or authorized transcript verified in this continuation.",
+    "Jazz.com restored page labeled rewritten summary by retrieval; original interview fidelity unresolved.",
+    "Other unreviewed sources remain in target queue; no assumption of completeness."
+  ],
+  "contradictions": [
+    "Everything Jazz 2025 says age 15 at 2000 Grammys; contemporaneous SF Chronicle establishes age 12. Exclude age 15 in metadata.",
+    "Guitar World pull quote attribution warning from Pass VI retained; body identifies Di Meola.",
+    "Rig Rundown reuses 2021 speech quote; Thompson republishes Diving Board body; Fretboard Journal quotes songbook foreword; none adds independent corroboration to the repeated material."
+  ],
+  "lineage_notes": [
+    "Jeff Beck admired and never met; Charlie Christian and Django are listening references, not direct instructors.",
+    "Tommy Thompson's own introduction establishes teacher qualification report; not an independently verified licensing credential.",
+    "Jim Hall is explicitly identified as lineage in Jazz Speaks; Julian Bream admired as virtuosity reference in joint interview. No new lineage edges asserted in this pass."
+  ]
+}
