@@ -1,0 +1,13 @@
+(()=>{'use strict';
+const skins=['forest','aurora','light','dark'];
+function setSkin(s,save){if(!skins.includes(s))s='forest';document.documentElement.dataset.skin=s;document.querySelectorAll('[data-skin-choice]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.skinChoice===s)));const theme=document.querySelector('meta[name=theme-color]');if(theme)theme.content={forest:'#f8f9f5',aurora:'#111e32',light:'#fcfaf5',dark:'#11171c'}[s];if(save)try{localStorage.setItem('seer-skin',s)}catch(e){}}
+setSkin(document.documentElement.dataset.skin||'forest',false);
+document.querySelectorAll('[data-skin-choice]').forEach(b=>b.addEventListener('click',()=>setSkin(b.dataset.skinChoice,true)));
+const result=document.getElementById('galaxy-results'),count=document.getElementById('galaxy-count'),buttons=[...document.querySelectorAll('[data-realm]')];
+if(!result||!count)return;
+let projects=[],selected='all';
+const labels={all:'All worlds',work:'Work',faith:'Faith',music:'Music',inquiry:'Inquiry',research:'Research',experiments:'Experiments',resilience:'Resilience'};
+function render(){const visible=selected==='all'?projects:projects.filter(p=>p.realm===selected);result.replaceChildren();const heading=document.createElement('p');heading.className='realm-title';heading.textContent=labels[selected]+' · '+visible.length+' public '+(visible.length===1?'project':'projects');result.append(heading);visible.forEach(p=>{const a=document.createElement('a');a.className='galaxy-project';a.href=p.href;const strong=document.createElement('strong');strong.textContent=p.name+' ↗';const desc=document.createElement('small');desc.textContent=p.description;a.append(strong,desc);result.append(a)});result.scrollTop=0;}
+buttons.forEach(b=>b.addEventListener('click',()=>{selected=b.dataset.realm;buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));window.dispatchEvent(new CustomEvent('seer:realm',{detail:selected}));if(projects.length)render()}));
+fetch('/assets/projects.json').then(r=>{if(!r.ok)throw Error('Registry unavailable');return r.json()}).then(data=>{if(!Array.isArray(data)||!data.every(p=>typeof p.name==='string'&&typeof p.href==='string'&&p.href.startsWith('/')&&!p.href.startsWith('//')&&typeof p.description==='string'&&labels[p.realm]))throw Error('Invalid registry');projects=data;count.textContent=projects.length+' public projects';render()}).catch(()=>{count.textContent='Project directory unavailable';result.textContent='The project registry could not load. ';const a=document.createElement('a');a.href='/portfolio/';a.textContent='Browse the full collection ↗';result.append(a)});
+})();

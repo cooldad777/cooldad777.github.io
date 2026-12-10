@@ -1,1 +1,106 @@
-[{"value":[{"name":"SEER Solutions","category":"Work","description":"Analytics, AI implementation, and operating decisions shaped around real business questions.","href":"/seersolutions/index.html","status":"Professional practice"},{"name":"S33R Human Signal","category":"Research","description":"Investigating model behavior and the boundaries people bring to AI.","href":"/seersolutions/s33r/index.html","status":"Research in progress"},{"name":"The Convergence","category":"Inquiry","description":"Compare how different sources frame technology, power, meaning, and responsibility.","href":"/convergence/index.html","status":"Interactive atlas"},{"name":"Chronicle","category":"Inquiry","description":"A living record of public decisions, changes of direction, and questions still open.","href":"/chronicle/index.html","status":"Decision journal"},{"name":"GROUNDED","category":"Faith","description":"A small Christian formation practice for men: phones outside, Scripture open, silence, community, and one concrete commitment at a time.","href":"/grounded/index.html","status":"Four-week pilot"},{"name":"Adventure Within","category":"Music","description":"Original improvisational guitar. Follow the sound, see where it goes.","href":"/adventure/index.html","status":"Music"},{"name":"Faded Dependence","category":"Tools","description":"A timer that gradually fades the screen: a small invitation to put it down.","href":"/faded-dependence/","status":"Working app"},{"name":"Anti-Attachment","category":"Research","description":"A portable human–AI boundary profile you can adapt and test.","href":"/anti-attachment/index.html","status":"Public-interest prototype"},{"name":"Lenses","category":"Inquiry","description":"A thinking exercise: what does a perspective reveal, and what might it miss?","href":"/lenses/index.html","status":"Thinking tool"},{"name":"Open Fruit","category":"Collaboration","description":"An experiment in bringing ideas and builders together with explicit agreements.","href":"/open-fruit/index.html","status":"Open experiment"}],"Count":10},{"status":"Interactive tribute","href":"/julian-lage/","category":"Music","name":"Julian Lage - The Listening Atlas","description":"Explore 83 releases, musical influences, gear, timestamped studies, and a 28-day practice sequence."},{"status":"Interactive tribute","href":"/unhurried/","category":"Faith","name":"Unhurried - Dallas Willard","description":"An 84-day field guide to Christian formation, daily practices, source-linked recordings, and life in an accelerated age."}]
+[
+  {
+    "name": "SEER Solutions",
+    "category": "Work",
+    "description": "Analytics, AI implementation, and operating decisions shaped around real business questions.",
+    "href": "/seersolutions/index.html",
+    "status": "Professional practice",
+    "realm": "work"
+  },
+  {
+    "name": "S33R Human Signal",
+    "category": "Research",
+    "description": "Investigating model behavior and the boundaries people bring to AI.",
+    "href": "/seersolutions/s33r/index.html",
+    "status": "Research in progress",
+    "realm": "research"
+  },
+  {
+    "name": "The Convergence",
+    "category": "Inquiry",
+    "description": "Compare how different sources frame technology, power, meaning, and responsibility.",
+    "href": "/convergence/index.html",
+    "status": "Interactive atlas",
+    "realm": "inquiry"
+  },
+  {
+    "name": "Chronicle",
+    "category": "Inquiry",
+    "description": "A living record of public decisions, changes of direction, and questions still open.",
+    "href": "/chronicle/index.html",
+    "status": "Decision journal",
+    "realm": "inquiry"
+  },
+  {
+    "name": "GROUNDED",
+    "category": "Faith",
+    "description": "A small Christian formation practice for men: phones outside, Scripture open, silence, community, and one concrete commitment at a time.",
+    "href": "/grounded/index.html",
+    "status": "Four-week pilot",
+    "realm": "faith"
+  },
+  {
+    "name": "Adventure Within",
+    "category": "Music",
+    "description": "Original improvisational guitar. Follow the sound, see where it goes.",
+    "href": "/adventure/index.html",
+    "status": "Music",
+    "realm": "music"
+  },
+  {
+    "name": "Faded Dependence",
+    "category": "Tools",
+    "description": "A timer that gradually fades the screen: a small invitation to put it down.",
+    "href": "/faded-dependence/",
+    "status": "Working app",
+    "realm": "experiments"
+  },
+  {
+    "name": "Anti-Attachment",
+    "category": "Research",
+    "description": "A portable human–AI boundary profile you can adapt and test.",
+    "href": "/anti-attachment/index.html",
+    "status": "Public-interest prototype",
+    "realm": "research"
+  },
+  {
+    "name": "Lenses",
+    "category": "Inquiry",
+    "description": "A thinking exercise: what does a perspective reveal, and what might it miss?",
+    "href": "/lenses/index.html",
+    "status": "Thinking tool",
+    "realm": "inquiry"
+  },
+  {
+    "name": "Open Fruit",
+    "category": "Collaboration",
+    "description": "An experiment in bringing ideas and builders together with explicit agreements.",
+    "href": "/open-fruit/index.html",
+    "status": "Open experiment",
+    "realm": "experiments"
+  },
+  {
+    "status": "Interactive tribute",
+    "href": "/julian-lage/",
+    "category": "Music",
+    "name": "Julian Lage - The Listening Atlas",
+    "description": "Explore 83 releases, musical influences, gear, timestamped studies, and a 28-day practice sequence.",
+    "realm": "music"
+  },
+  {
+    "status": "Interactive tribute",
+    "href": "/unhurried/",
+    "category": "Faith",
+    "name": "Unhurried - Dallas Willard",
+    "description": "An 84-day field guide to Christian formation, daily practices, source-linked recordings, and life in an accelerated age.",
+    "realm": "faith"
+  },
+  {
+    "name": "Prepare the Way",
+    "category": "Resilience",
+    "description": "Preparation without fear: offline intelligence, practical knowledge and community resilience.",
+    "href": "/#prepare-the-way",
+    "status": "Research prototype",
+    "realm": "resilience"
+  }
+]
