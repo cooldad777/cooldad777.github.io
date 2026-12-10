@@ -1,0 +1,3625 @@
+{
+  "date": "2026-12-09",
+  "inventoryCount": 620,
+  "observedCount": 52,
+  "unprobedCount": 568,
+  "headSample": {
+    "attempted": 18,
+    "http200": 17,
+    "timeout": 1,
+    "method": "HEAD, redirect follow, 4s timeout; public resources only, no playback or download"
+  },
+  "observations": [
+    {
+      "url": "https://billmounce.com/greek-dictionary/agape",
+      "observations": [
+        "search-indexed lexical/word-history evidence; direct opening may be unavailable"
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://billmounce.com/greek-dictionary/aionios",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://billmounce.com/greek-dictionary/basileia",
+      "observations": [
+        "search-indexed lexical/word-history evidence; direct opening may be unavailable"
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://billmounce.com/greek-dictionary/charis",
+      "observations": [
+        "search-indexed lexical/word-history evidence; direct opening may be unavailable"
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://billmounce.com/greek-dictionary/dikaiosyne",
+      "observations": [
+        "search-indexed lexical/word-history evidence; direct opening may be unavailable"
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://billmounce.com/greek-dictionary/gymnazo",
+      "observations": [
+        "search-indexed lexical/word-history evidence; direct opening may be unavailable"
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://billmounce.com/greek-dictionary/kardia",
+      "observations": [
+        "search-indexed lexical/word-history evidence; direct opening may be unavailable"
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://billmounce.com/greek-dictionary/mathetes",
+      "observations": [
+        "web page retrieved"
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://billmounce.com/greek-dictionary/metanoeo",
+      "observations": [
+        "search-indexed lexical/word-history evidence; direct opening may be unavailable"
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://billmounce.com/greek-dictionary/pistis",
+      "observations": [
+        "search-indexed lexical/word-history evidence; direct opening may be unavailable"
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://billmounce.com/greek-dictionary/pneuma",
+      "observations": [
+        "web page retrieved"
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://billmounce.com/greek-dictionary/psyche",
+      "observations": [
+        "search-indexed lexical/word-history evidence; direct opening may be unavailable"
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://billmounce.com/greek-dictionary/zoe",
+      "observations": [
+        "search-indexed lexical/word-history evidence; direct opening may be unavailable"
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://books.google.com/books/about/Logic_and_the_Objectivity_of_Knowledge.html?id=mmEOAAAAIAAJ",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Dallas_Willard.jpg",
+      "observations": [
+        "web page retrieved"
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://conversatio.org/classroom-series/renovation-of-the-heart-putting-on-the-character-of-christ/",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://conversatio.org/the-gospel-of-the-kingdom-and-spiritual-formation/",
+      "observations": [
+        "web page retrieved"
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://cooldad777.github.io/unhurried/",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://cooldad777.github.io/unhurried/assets/share-card.jpg",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/2.0/",
+      "observations": [
+        "web page retrieved"
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/about-dallas",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/first-time-visitors",
+      "observations": [
+        "web page retrieved"
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/a-christian-mysticism",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/a-crucial-error-in-epistemology",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/a-divine-conspirator",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/a-heart-felt-word-to-pastors-and-leaders",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/a-realist-analysis-of-the-relationship-between-logic-and-experience",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/against-nominalism",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/apologetics-glossary",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/apologetics-in-action",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/apologetics-in-the-manner-of-jesus",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/apprentices-the",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/ask-the-smart-man",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/attaining-objectivity-phenomenological-reduction-and-the-private-language-argument",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/battling-with-the-secular-intellects",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/becoming-the-kinds-of-leaders-who-can-do-the-job",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/being-a-christian-in-a-pluralistic-society",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/being-valiant-for-truth-today-the-christian-college-in-a-post-christian-world",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/beyond-pornography",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/blind-science-vs-blind-faith-some-thoughts-on-breaking-the-deadlock",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/can-wisdom-be-taught",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/choose-silence",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/christ-centered-piety",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/comments-on-bettina-bergos-paper-what-is-levinas-doing",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/comments-on-oppenheimer-and-zaltas-on-the-logic-of-the-ontological-argument",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/comments-on-papers-by-nelson-slife-reber-and-richardson",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/comments-on-smith-and-talmy",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/concerning-phenomenology-trans-of-adolf-reinachs-ueber-phaenomenologie",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/conduct-theory-and-the-prospects-of-moral-philosophy",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/craftiness-of-christ-the-the-directors-cut",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/degradation-of-logical-form",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/disappearance-of-moral-knowledge-and-its-recovery-by-christ-followers",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/disappearance-of-moral-knowledge-symposium-1-summary",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/disappearance-of-moral-knowledge-symposium-2-summary",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/downsizing-sin",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/dr-willards-diagnosis",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/economic-wisdom-and-human-flourishing",
+      "observations": [
+        "web page retrieved"
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/energy-joy-taking-gods-keys",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/engaging-the-will-in-personal-transformation",
+      "observations": [
+        "web page retrieved"
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/ethical-foundations-for-leadership",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/ethical-knowledge-in-the-university-before-g-e-moore",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/failure-of-evangelical-political-involvement-in-the-area-of-moral-transformation-the",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/finding-the-noema",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/for-lack-of-intentionality",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/foreword-apprenticeship-with-jesus",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/foreword-choose-the-life",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/foreword-christianity-in-the-academy",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/foreword-falling-for-god",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/foreword-hope-beyond-your-tears",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/foreword-how-i-lost-my-mind-and-found-my-heart",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/foreword-i-told-me-so-self-deception-and-the-christian-life",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/foreword-invitation-to-solitude-and-silence",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/foreword-invitation-to-the-jesus-life",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/foreword-renovation-of-the-church-what-happens-when-a-seeker-church-discovers-spiritual-formation",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/foreword-room-of-marvels",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/foreword-scripture-by-heart",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/foreword-spiritual-formation-as-if-the-church-mattered",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/foreword-the-gift-of-work",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/foreword-the-secret-of-guidance",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/foreword-the-wedge-of-truth",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/foreword-whole-life-transformation",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/fulfilling-the-promise-of-the-new-life",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/getting-love-right",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/getting-the-elephant-out-of-the-sanctuary",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/going-deeper",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/good-question-the",
+      "observations": [
+        "web page retrieved"
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/gray-areas-and-integrity",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/happy-graduation-from-amoral-university-professor-willards-advice-to-graduates",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/historical-and-philosophical-foundations-of-phenomenology",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/how-concepts-relate-the-mind-to-its-objects-the-gods-eye-view-vindicated",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/how-do-we-assess-spiritual-growth",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/how-does-the-disciple-live",
+      "observations": [
+        "web page retrieved"
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/how-naturalism-makes-knowledge-of-knowledge-impossible-and-thereby-destroys-the-possibility-of-a-rational-moral-existence-for-humanity",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/how-reason-can-survive-the-modern-university-the-moral-foundations-of-rationality",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/how-to-get-the-urgent-off-your-back",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/how-to-make-professional-ethics-ethics",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/humes-remarks-about-monkish-virtues",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/husserls-critique-of-extensional-logic-a-logic-that-does-not-understand-itself",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/idaho-springs-inquiries-concerning-spiritual-formation",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/intentionality-and-the-substance-of-the-self",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/international-forum-on-christian-higher-education-character-and-curriculum",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/international-forum-on-christian-higher-education-graduating-good-people",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/international-forum-on-christian-higher-education-measuring-matters-of-the-heart",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/introduction-life-without-lack",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/introduction-teresa-of-avila-selections-from-the-interior-castle",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/introduction-the-post-evangelical",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/is-derridas-view-of-ideal-being-rationally-defensible",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/jesus-as-logician-and-apologist",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/jesus-the-logician",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/knowing-how-to-acknowledge-god",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/knowing-whats-true-doing-whats-good",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/knowledge",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/knowledge-and-naturalism",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/language-being-god-and-the-three-stages-of-theistic-evidence",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/leadership-and-spiritual-formation",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/liberation-through-sensuality-cinematic-moral-vision-in-an-age-of-feeling",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/live-life-to-the-full",
+      "observations": [
+        "web page retrieved"
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/living-in-the-depths-of-life-with-god",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/living-in-the-vision-of-god",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/looking-like-jesus-divine-resources-for-a-changed-life-are-always-available",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/marks-of-a-profession-the",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/marriage-and-divorce",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/marys-reception-of-gods-gift",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/materialism-personality-or-what-physics-cant-do",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/measuring-what-matters",
+      "observations": [
+        "web page retrieved"
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/mereological-essentialism-restricted",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/moral-rights-moral-responsibility-and-the-contemporary-failure-of-moral-knowledge",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/my-journey-to-and-beyond-tenure-in-a-secular-university",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/naturalisms-incapacity-to-capture-the-good-will",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/need-vision-and-strategy-of-growing-in-christlikeness",
+      "observations": [
+        "web page retrieved"
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/no-pluralism-in-moral-matters",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/non-reductive-and-non-eliminative-physicalism",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/notes-for-two-talks-on-intelligent-design-evolution-and-the-purpose-of-education",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/observations-on-current-leadership-issues-in-higher-education",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/on-the-texture-and-substance-of-the-human-soul",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/on-what-to-make-of-the-republic-book-1",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/p2",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/p3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/p4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/p5",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/p6",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/p7",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/personal-soul-care",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/phenomenological-tendencies-in-british-moral-theory",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/phenomenology-and-metaphysics",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/predication-as-originary-violence-a-phenomenological-critique-of-derridas-view-of-intentionality",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/preface-life-without-lack",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/preface-painting-as-a-pastime",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/preface-the-allure-of-gentleness",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/preface-the-disappearance-of-moral-knowledge",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/preface-until-christ-is-formed-in-you",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/primary-questions-for-theologians",
+      "observations": [
+        "web page retrieved"
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/professions-and-the-public-interest-in-american-life",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/q-a-with-dallas-willard",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/realism-sustained-interpreting-husserls-progression-into-idealism",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/reductionism-a-response-to-professor-ellis",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/reflections-on-dawkins-the-blind-watchmaker",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/renewed-for-mission",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/resisting-the-twinkie",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/rethinking-evangelism",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/review-a-critical-study-of-husserl-and-intentionality",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/review-back-to-things-in-themselves-by-joseph-seifert",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/review-husserls-position-in-the-school-of-brentano-by-robin-d-rollinger",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/review-phenomenology-and-analysis-edited-by-arkadiusz-chrudzimski-and-wolfgang-huemer",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/review-theories-of-judgment-by-wayne-m-martin",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/servants-of-truth",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/some-elements-of-economic-wisdom-to-be-addressed-by-christian-ministry",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/spiritual-disciplines-and-means-of-grace-contrast-or-continuum",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/spiritual-disciplines-spiritual-formation-and-the-restoration-of-the-soul",
+      "observations": [
+        "web page retrieved"
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/spiritual-formation-and-the-work-of-the-counselor",
+      "observations": [
+        "web page retrieved"
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/spiritual-formation-in-christ-a-perspective-on-what-it-is-and-how-it-might-be-done",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/spiritual-formation-what-it-is-and-how-it-is-done",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/spirituality-going-beyond-the-limits",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/spirituality-made-hard",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/stepping-into-community",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/subversive-interview-part-1",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/subversive-interview-part-2",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/subversive-interview-part-3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/techniques-without-transformation",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/the-absurdity-of-thinking-in-language",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/the-basics-of-blessing",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/the-bible-the-university-and-the-god-who-hides",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/the-business-of-business",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/the-call-to-think-for-god",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/the-case-against-quines-case-for-psychologism",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/the-craftiness-of-christ",
+      "observations": [
+        "web page retrieved"
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/the-current-disappearance-of-moral-knowledge",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/the-disappearance-of-moral-knowledge-in-the-20th-century",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/the-good-person-a-matter-of-the-heart",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/the-human-body-and-spiritual-growth",
+      "observations": [
+        "web page retrieved"
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/the-integrity-of-the-mental-act-husserlian-reflections-on-a-fregian-problem",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/the-key-to-the-keys-of-the-kingdom",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/the-making-of-a-christian",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/the-redemption-of-reason",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/the-significance-of-husserls-logical-investigations",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/the-spirit-of-galileo",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/the-stone-cut-out-without-hands",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/the-theory-of-wholes-and-parts-and-husserls-explication-of-the-possibility-of-knowledge-in-the-logical-investigations",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/the-unhinging-of-the-american-mind-derrida-as-pretext",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/the-universitys-responsibility-for-moral-guidance",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/toward-a-phenomenology-for-the-correspondence-theory-of-truth",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/truth-can-we-do-without-it",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/utilitarianism-and-phenomenology",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/vision-of-martin-luther-king-jr",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/where-is-moral-knowledge",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/who-is-your-teacher",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/who-needs-brentano-the-wasteland-of-philosophy-without-its-past",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/wholes-parts-and-the-objectivity-of-knowledge",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/why-bother-with-discipleship",
+      "observations": [
+        "web page retrieved"
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/why-husserl-never-became-an-idealist",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/why-is-everyone-so-angry",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/why-it-matters-if-you-are-moral",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/why-it-matters-whether-there-is-a-higher-law-or-not",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/why-semantic-ascent-fails",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/wide-awake-rousing-drowsy-christians-from-spiritual-slumber",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/articles/world-well-won-husserls-epistemic-realism-one-hundred-years-later",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/a-call-to-kingdom-community-everything-in-common",
+      "observations": [
+        {
+          "url": "https://dwillard.org/resources/audio/a-call-to-kingdom-community-everything-in-common",
+          "status": 200,
+          "finalUrl": "https://dwillard.org/resources/audio/a-call-to-kingdom-community-everything-in-common",
+          "contentType": "text/html; charset=UTF-8"
+        }
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/a-womans-prerogative-in-christ",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/abundant-life-in-christ-jesus",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/apologetics-in-the-manner-of-jesus",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/apprenticed-to-jesus-in-the-21st-century",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/are-you-really-going-to-die",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/being-disciples-in-hollywood",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/beyond-personality-a-celebration-of-mere-christianity",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/bringing-truth-to-life",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/catalyst-west-interview-john-ortberg",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/christ-in-the-marketplace",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/christian-spirituality-and-soul-lecture-series",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/confidence-in-god",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/death-and-transfiguration-into-a-newness-of-life",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/disappearance-of-moral-knowledge-20th-century",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/disciple-disciplines-triumphant-life",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/divine-conspiracy-teaching-series",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/doing-what-jesus-did",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/eating-the-flesh-and-drinking-the-blood-of-jesus",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/eps-apologetics-conference-2011",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/essentials-of-kingdom-living",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/exactly-why-the-local-church-is-the-hope-of-the-world",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/faith-virtue-and-knowledge",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/finding-the-kingdom-of-god",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/following-christ",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/for-such-a-time-as-this",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/fredrikson-lecture-series",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/from-forgiveness-to-blessing",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/guidelines-for-life-in-the-kingdom-of-god",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/hearing-the-voice-of-god",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/hearing-the-voice-of-god-conference",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/in-search-of-truth",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/incarnation-and-celebration-audio",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/is-there-a-human-nature",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/jesus-as-teenager",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/kern-pastors-character-conference",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/kingdom-living-conference-2004",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/kingdom-living-its-a-wonderful-life",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/kklas-frank-pastore-show",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/knowledge-for-life",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/learning-to-live-an-eternal-life-now-conference",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/let-a-woman-be-silent-drawn-into-the-depths-2",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/life-without-lack-series",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/living-in-the-divine-conversation-and-character",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/living-in-the-kingdom-of-god",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/living-the-eternal-life-now",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/living-with-god-today",
+      "observations": [
+        {
+          "url": "https://dwillard.org/resources/audio/living-with-god-today",
+          "status": 200,
+          "finalUrl": "https://dwillard.org/resources/audio/living-with-god-today",
+          "contentType": "text/html; charset=UTF-8"
+        }
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/lsu-veritas-forum-2008",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/michael-john-cusick-interview",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/moral-education-in-the-academy-optional-or-necessary",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/national-faculty-leadership-conference",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/national-spirit-filled-conference",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/nietzsche-vs-jesus-christ",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/ontology-of-knowledge-course",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/p2",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/p3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/p4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/pain-and-suffering",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/parabolic-teaching-about-christs-kingdom",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/pastoral-leadership-in-the-new-millennium",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/pornography-and-spiritual-formation",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/preparing-for-racial-reconciliation",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/redemption-of-reason-conference",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/reigning-in-life-through-one-christ-jesus",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/renovare-conference-wichita-1989",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/revive-your-soul-conference",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/series-on-acts",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/sexual-desire-and-spiritual-formation",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/spiritual-formation-in-the-academy",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/spiritual-renewal-conference",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/spirituality-and-ministry-australia",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/spirituality-and-mission-african-enterprise",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/symposium-on-worship",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/taking-the-kingdom-of-god-to-the-world-of-business-and-government-today",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/the-cross-and-discipleship",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/the-heart-of-worship",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/the-human-contribution-to-holiness",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/the-kingdom-of-god-teaching-series",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/the-moral-significance-of-the-academic-life",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/the-omission-from-the-great-commission-and-how-to-fix-it",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/the-soul-as-a-factor-in-mental-and-physical-health",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/the-soul-sermon-series",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/training-for-reigning",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/true-spirituality-conference",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/truth",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/using-the-keys-to-the-kingdom",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/v-i-m-renovation-of-the-heart",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/walking-in-the-character-and-power-of-god",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/welcoming-the-kingdom-in-our-midst",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/what-if-we-never-die",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/whats-good-about-good-friday-audio",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/audio/worldview-and-christian-faith",
+      "observations": [
+        {
+          "url": "https://dwillard.org/resources/audio/worldview-and-christian-faith",
+          "status": 200,
+          "finalUrl": "https://dwillard.org/resources/audio/worldview-and-christian-faith",
+          "contentType": "text/html; charset=UTF-8"
+        }
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/books",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/books/about-the-books",
+      "observations": [
+        {
+          "url": "https://dwillard.org/resources/books/about-the-books",
+          "status": "unverified",
+          "reason": "TimeoutError"
+        }
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/books/called-to-business",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/books/disappearance-of-moral-knowledge",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/books/divine-conspiracy",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/books/divine-conspiracy-continued",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/books/early-writings-in-the-philosophy-of-logic-and-mathematics",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/books/great-omission",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/books/hearing-god",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/books/knowing-christ-today",
+      "observations": [
+        {
+          "url": "https://dwillard.org/resources/books/knowing-christ-today",
+          "status": 200,
+          "finalUrl": "https://dwillard.org/resources/books/knowing-christ-today",
+          "contentType": "text/html; charset=UTF-8"
+        }
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/books/life-without-lack",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/books/living-in-christs-presence",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/books/philosophy-of-arithmetic",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/books/renewing-the-christian-mind",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/books/renovation-of-the-heart",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/books/spirit-of-the-disciplines",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/books/the-allure-of-gentleness",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/books/the-scandal-of-the-kingdom",
+      "observations": [
+        {
+          "url": "https://dwillard.org/resources/books/the-scandal-of-the-kingdom",
+          "status": 200,
+          "finalUrl": "https://dwillard.org/resources/books/the-scandal-of-the-kingdom",
+          "contentType": "text/html; charset=UTF-8"
+        }
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/expanding-books/divine-conspiracy-study-guide",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/a-call-to-kingdom-community",
+      "observations": [
+        {
+          "url": "https://dwillard.org/resources/video/a-call-to-kingdom-community",
+          "status": 200,
+          "finalUrl": "https://dwillard.org/resources/video/a-call-to-kingdom-community",
+          "contentType": "text/html; charset=UTF-8"
+        }
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/a-call-to-silence",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/a-heart-felt-word-to-pastors-and-leaders",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/an-invitation-to-a-with-god-life-in-jesus",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/authentic-leader-series",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/being-saved-what-is-it-like",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/beyond-belief",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/beyond-personality-a-celebration-of-mere-christianity",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/brokenness-101",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/catalyst-west-interview-with-john-ortberg",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/dallas-willard-are-reason-and-spirituality-compatible",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/dwm-celebrates-20-years-of-renovation-of-the-heart",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/fathers-and-sons",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/for-such-a-time-as-this",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/from-forgiveness-to-blessing-series",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/gods-presence-and-hearing-god-q-a",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/healing-the-heart-and-life",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/hearing-god-in-real-life",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/hearing-god-small-group-curriculum",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/holy-living",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/human-contribution-to-holiness",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/incarnation-and-celebration",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/kern-pastors-character-conference-2",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/kingdom-living-wonderful-life",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/knowledge-of-christ-in-todays-world",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/life-in-the-spirit",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/life-today-interviews-on-the-divine-conspiracy",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/living-eternally-in-the-moment-westmont-commencement",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/living-in-christs-presence-knowing-christ",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/living-in-christs-presence-q-a-with-dallas-willard-and-john-ortberg",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/living-in-divine-conversation-renovare-2010",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/love-your-neighbor-workshop",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/ministry-in-the-character-and-power-of-god",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/nature-and-necessity-of-worldviews",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/p2",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/p3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/pastor-to-pastor-conversations",
+      "observations": [
+        {
+          "url": "https://dwillard.org/resources/video/pastor-to-pastor-conversations",
+          "status": 200,
+          "finalUrl": "https://dwillard.org/resources/video/pastor-to-pastor-conversations",
+          "contentType": "text/html; charset=UTF-8"
+        }
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/planning-for-spiritual-formation-in-the-local-church",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/progressing-in-the-blessed-life-in-christ",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/reigning-in-life-through-christ",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/renovar%C3%A9-institute-series-2010",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/school-of-kingdom-living-preview-video",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/scripture-and-ministry-interview",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/sermon-on-the-mount-be-ye-perfect",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/shaping-our-inner-world",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/spiritual-formation-as-a-natural-part-of-salvation",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/tabletalk",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/taking-theology-and-spiritual-disciplines-into-the-marketplace",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/the-disappearance-of-moral-knowledge-lectures",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/the-disappearance-of-moral-knowledge-symposium-2019",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/the-divine-conspiracy-lectures",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/the-genius-of-jesus",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/the-influence-of-cs-lewis",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/the-meaning-of-meaning",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/the-moral-significance-of-the-academic-life",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/the-soul-as-a-factor-in-mental-and-physical-health",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/the-soul-sermon-video-series",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/the-with-god-life",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/transformed-by-the-renewing-of-the-mind-and-scripture",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/truth-in-trouble",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/what-does-it-mean-to-be-human",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/what-if-we-never-die",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/what-is-spiritual-formation-and-how-is-it-done",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/what-skepticism-is-good-for",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/whats-good-about-good-friday",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/where-was-god-on-9-11",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/why-science-and-religion-must-conflict",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/why-the-world-is-a-perfectly-safe-place-for-you",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/willard-hildebrand-colloquium-2023",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/willard-memorial-service",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/willard-wisdom-business-work-and-the-kingdom",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.org/resources/video/willard-wisdom-spiritual-disciplines",
+      "observations": [
+        {
+          "url": "https://dwillard.org/resources/video/willard-wisdom-spiritual-disciplines",
+          "status": 200,
+          "finalUrl": "https://dwillard.org/resources/video/willard-wisdom-spiritual-disciplines",
+          "contentType": "text/html; charset=UTF-8"
+        }
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/1981-Disciple-Disciplines-TriumphantLife-01.mp3",
+      "observations": [
+        {
+          "url": "https://dwillard.s3.amazonaws.com/1981-Disciple-Disciplines-TriumphantLife-01.mp3",
+          "status": 200,
+          "finalUrl": "https://dwillard.s3.amazonaws.com/1981-Disciple-Disciplines-TriumphantLife-01.mp3",
+          "contentType": "audio/mp3"
+        }
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/1981-Disciple-Disciplines-TriumphantLife-02.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/1981-Disciple-Disciplines-TriumphantLife-03.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/1981-Disciple-Disciplines-TriumphantLife-04.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/1981-Disciple-Disciplines-TriumphantLife-05.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/1981-Disciple-Disciplines-TriumphantLife-06.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/1981-Disciple-Disciplines-TriumphantLife-07.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/1981-Disciple-Disciplines-TriumphantLife-08.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/1981-Disciple-Disciplines-TriumphantLife-09.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/1981-Disciple-Disciplines-TriumphantLife-10.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/1981-Disciple-Disciplines-TriumphantLife-11.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/LWL1_God_In_Himself1.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/LWL2_God_in_Himself2.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/LWL3_Why_There_Are_People_on_Earth.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/LWL4_Why_Such_Lack_and_Evil.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/LWL5_Trust_in_God_Key_to_Life.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/LWL6_Trust_and_Death_to_Self.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/LWL7_Sufficiency_Completed_in_Agape.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/LWL8_Through_One_Day_With_Jesus.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/1990-Apologetics-in-the-Manner-of-Jesus/1-of-5-Apologetics-as-a-Fundamental-NT-Min/01-Apologetics-as-a-Fund-NT-Min.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/1990-Apologetics-in-the-Manner-of-Jesus/2-of-5-Lifting-Doubts-about-God-and-Material-World/02-Lifting-Doubts-about-God-and-Mater-World.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/1990-Apologetics-in-the-Manner-of-Jesus/3-of-5-Lifting-Doubts-Comm-between-God-and-Man/03-Lifting-Doubts-about-Comm-God-and-Man.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/1990-Apologetics-in-the-Manner-of-Jesus/4-of-5-Lifting-Doubts-Living-and-Acting-with-God/04-Lifting-Doubts-about-Living-witth-God.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/1990-Apologetics-in-the-Manner-of-Jesus/5-Apologetics-in-Manner-of-Jesus-Final-Q-and-A/05-Apologtcs-in-Manner-of-Jesus-Q-and-A.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/1991-Christ-in-the-Marketplace/1-of-3-Walking-in-the-Yoke-with-Jesus-Today/01-Walking-in-the-Yoke-with-Jesus-Today.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/1991-Christ-in-the-Marketplace/2-of-3-Called-to-the-Keeping-of-the-Heart/02-Called-to-the-Keeping-of-the-Heart.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/1991-Christ-in-the-Marketplace/3-of-3-Called-to-the-Gift-of-the-Kingdom/03-Called-to-the-Gift-of-the-Kingdom.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/1993-Hearing-the-Voice-of-God-African-Enterprise/1-of-8-The-Life-We-Are-Given-in-Christ/01-The-Life-We-Are-Given-in-Christ.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/1993-Hearing-the-Voice-of-God-African-Enterprise/2-of-8-The-Things-That-Are-Above/02-The-Things-That-Are-Above.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/1993-Hearing-the-Voice-of-God-African-Enterprise/3-of-8-The-%E2%80%9CStill-Small-Voice%E2%80%9D-and-its-Rivals/03-The-Still-Small-Voice-and-its-Rivals.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/1993-Hearing-the-Voice-of-God-African-Enterprise/4-of-8-Learning-How-to-Reliably-Recognize-the-Voice-of-God-in-Your-Soul/04-Learning-How-to-Reliably-Recognize-the-Voice-of-God.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/1993-Hearing-the-Voice-of-God-African-Enterprise/5-of-8-Does-God-Speak-Today/05-Does-God-Speak-Today.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/1993-Hearing-the-Voice-of-God-African-Enterprise/6-of-8-The-Kind-of-Person-God-Speaks-To/06-The-Kind-of-Person-God-Speaks.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/1993-Hearing-the-Voice-of-God-African-Enterprise/7-of-8-Life-Beyond-Guidance/07-Life-Beyond-Guidance.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/1993-Hearing-the-Voice-of-God-African-Enterprise/8-of-8-Christ%E2%80%99s-Community-Power-in-Holiness-Is-for-Now/08-Christs-Community-Power-in-Holiness.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/1999-Kingdom-Living-Its-a-Wonderful-Life/1-of-6-Living-in-the-Kingdom-of-God-is-Walking/Kingdom-Living-Session-1-Walking-in-the-Character-and-Power-of-God.mp4",
+      "observations": [
+        {
+          "url": "https://dwillard.s3.amazonaws.com/Talks/1999-Kingdom-Living-Its-a-Wonderful-Life/1-of-6-Living-in-the-Kingdom-of-God-is-Walking/Kingdom-Living-Session-1-Walking-in-the-Character-and-Power-of-God.mp4",
+          "status": 200,
+          "finalUrl": "https://dwillard.s3.amazonaws.com/Talks/1999-Kingdom-Living-Its-a-Wonderful-Life/1-of-6-Living-in-the-Kingdom-of-God-is-Walking/Kingdom-Living-Session-1-Walking-in-the-Character-and-Power-of-God.mp4",
+          "contentType": "video/mp4"
+        }
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/1999-Kingdom-Living-Its-a-Wonderful-Life/2-of-6-Kingdom-of-God-as-Basis-for-Death-to-Self/Dallas-Willard-Kingdom-Living-Session-2-Part-1-The-Kingdom-of-God-as-the-Basis-of-Death-to-Self.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/1999-Kingdom-Living-Its-a-Wonderful-Life/2-of-6-Kingdom-of-God-as-Basis-for-Death-to-Self/Dallas-Willard-Kingdom-Living-Session-2-Part-2-The-Kingdom-of-God-as-the-Basis-of-Death-to-Self.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/1999-Kingdom-Living-Its-a-Wonderful-Life/2-of-6-Kingdom-of-God-as-Basis-for-Death-to-Self/Dallas-Willard-Kingdom-Living-Session-2-Part-3-The-Kingdom-of-God-as-the-Basis-for-Death-to-Self.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/1999-Kingdom-Living-Its-a-Wonderful-Life/3-of-6-How-to-Be-in-the-World-But-Not-of-It/Dallas-Willard-Kingdom-Living-Session-3-Part-1-How-to-Be-in-the-World-but-Not-of-the-World.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/1999-Kingdom-Living-Its-a-Wonderful-Life/3-of-6-How-to-Be-in-the-World-But-Not-of-It/Dallas-Willard-Kingdom-Living-Session-3-Part-2-How-to-Be-in-the-World-but-Not-of-It.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/1999-Kingdom-Living-Its-a-Wonderful-Life/4-of-6-New-Kind-of-Human-Life-and-Its-Community/Dallas-Willard-Kingdom-Living-Session-4-Part-1-The-New-Kind-of-Human-life-and-Its-Community.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/1999-Kingdom-Living-Its-a-Wonderful-Life/4-of-6-New-Kind-of-Human-Life-and-Its-Community/Dallas-Willard-Kingdom-Living-Session-4-Part-2-The-New-Kind-of-Human-Life-and-Its-Community.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/1999-Kingdom-Living-Its-a-Wonderful-Life/4-of-6-New-Kind-of-Human-Life-and-Its-Community/Dallas-Willard-Kingdom-Living-Session-4-Part-3-The-New-Kind-of-Human-Life-and-Its-Community.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/1999-Kingdom-Living-Its-a-Wonderful-Life/5-of-6-Learning-Love/Dallas-Willard-Kingdom-Living-Session-5-Part-1-Learning-Kingdom-Love.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/1999-Kingdom-Living-Its-a-Wonderful-Life/5-of-6-Learning-Love/Dallas-Willard-Kingdom-Living-Session-5-Part-2-Learning-Kingdom-Love.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/1999-Kingdom-Living-Its-a-Wonderful-Life/6-of-6-Word-of-the-Kingdom-as-a-Life-Force/Dallas-Willard-Kingdom-Living-Session-6-The-Word-of-the-Kingdom-as-a-Life-Force.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2002-V.I.M.-Renovation-of-the-Heart/1-of-3-Vision/01-Vision.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2002-V.I.M.-Renovation-of-the-Heart/2-of-3-Intention/02-Intention.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2002-V.I.M.-Renovation-of-the-Heart/3-of-3-Means/03-Means.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2003-Taking-the-Kingdom-of-God-to-the-World-of-Business/01-Taking-the-Kingdom-of-God-to-the-World-of-Business-and-Governmen.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2004-Apprenticed-to-Jesus-in-the-21st-Century/1-of-7-Jesus%E2%80%99-Gift-of-Eternal-Life-Now-in-the-Kingdom-of-Heaven/01-Jesus-Gift-of-Eternal-Life-Now.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2004-Apprenticed-to-Jesus-in-the-21st-Century/2-of-7-Interview-and-Talk-Back-with-Dallas-Willard/02-Interview-and-Talk-Back-with-Dallas-Willard.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2004-Apprenticed-to-Jesus-in-the-21st-Century/3-of-7-Christ%E2%80%99s-Call-to-Apprenticeship-Discipleship-Then-and-Now/03-Christs-Call-to-Apprenticeship.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2004-Apprenticed-to-Jesus-in-the-21st-Century/4-of-7-The-Three-Dimensions-of-Apprenticeship-to-Jesus-Christ/04-The-Three-Dimensions-of-Apprenticeship-to-Jesus-Christ.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2004-Apprenticed-to-Jesus-in-the-21st-Century/5-of-7-The-One-and-Only-Mark-of-the-Apprentice/05-The-One-and-Only-Mark-of-the-Apprentice.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2004-Apprenticed-to-Jesus-in-the-21st-Century/6-of-7-The-Depth-of-Character-of-the-Mature-Student-of-Jesus-Christ/06-Depth-of-Character-of-the-Mature-Student-of-Jesus.mp3",
+      "observations": [
+        {
+          "url": "https://dwillard.s3.amazonaws.com/Talks/2004-Apprenticed-to-Jesus-in-the-21st-Century/6-of-7-The-Depth-of-Character-of-the-Mature-Student-of-Jesus-Christ/06-Depth-of-Character-of-the-Mature-Student-of-Jesus.mp3",
+          "status": 200,
+          "finalUrl": "https://dwillard.s3.amazonaws.com/Talks/2004-Apprenticed-to-Jesus-in-the-21st-Century/6-of-7-The-Depth-of-Character-of-the-Mature-Student-of-Jesus-Christ/06-Depth-of-Character-of-the-Mature-Student-of-Jesus.mp3",
+          "contentType": "audio/mpeg"
+        }
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2004-Apprenticed-to-Jesus-in-the-21st-Century/7-of-7-Going-Public-with-Apprenticeship-to-Jesus-Christ/07-Going-Public-with-Apprenticeship-to-Jesus-Christ.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2004-Divine-Conspiracy-Teaching-Series/01-of-16-Jesus-and-Culture/01-Jesus-and-Culture.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2004-Divine-Conspiracy-Teaching-Series/02-of-16-Human-Nature/02-Human-Nature.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2004-Divine-Conspiracy-Teaching-Series/03-of-16-Q-A-Knowledge-Will/02-Q-A-Knowledge-Will.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2004-Divine-Conspiracy-Teaching-Series/04-of-16-God-and-His-Kingdom/03-God-and-His-Kingdom.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2004-Divine-Conspiracy-Teaching-Series/05-of-16-The-Kingdom-Gospel/04-The-Kingdom-Gospel.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2004-Divine-Conspiracy-Teaching-Series/06-of-16-Salvation-Confusion/05-Salvation-Confusion.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2004-Divine-Conspiracy-Teaching-Series/07-of-16-Kingdom-Salvation/06-Kingdom-Salvation.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2004-Divine-Conspiracy-Teaching-Series/08-of-16-Q-A-Discipleship/06-Q-A-Discipleship.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2004-Divine-Conspiracy-Teaching-Series/09-of-16-The-Beatitudes/07-The-Beatitudes.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2004-Divine-Conspiracy-Teaching-Series/10-of-16-Transformation/08-Transformation.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2004-Divine-Conspiracy-Teaching-Series/11-of-16-Church-Communities/09-Church-Communities.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2004-Divine-Conspiracy-Teaching-Series/12-of-16-Q-A-Formation/09-Q-A-Formation.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2004-Divine-Conspiracy-Teaching-Series/13-of-16-Kingdom-Living/10-Kingdom-Living.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2004-Divine-Conspiracy-Teaching-Series/14-of-16-Living-Without-Anger/11-Living-Without-Anger.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2004-Divine-Conspiracy-Teaching-Series/15-of-16-Prayer/12-Prayer.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2004-Divine-Conspiracy-Teaching-Series/16-of-16-Q-A-Prayer/12-Q-A-Prayer.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2010-Catalyst-West-Interview-with-John-Ortberg/1-of-1-Interview/Catalyst-West-2010-Interview-With-John-Ortberg-13-Jul-2024.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2010-Living-With-God-Today/01-of-10-Living-%E2%80%9CWith-God%E2%80%9D-Eternal-Living-Now/01-Living-With-God-Eternal-Livin.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2010-Living-With-God-Today/02-of-10-The-Light-of-the-Knowledge-of-the-Glory-of-God-in-the-Face-of-Jesus-Christ/02-The-Light-of-the-Knowledge-of.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2010-Living-With-God-Today/03-of-10-Why-God-Is-Not-Obvious-and-Must-Be-Sought/03-Why-God-Is-Not-Obvious-and-Mu.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2010-Living-With-God-Today/04-of-10-Growth-in-Goodness-and-Power-through-Transformation-of-the-Essential-Aspects-of-the-Person/04-Growth-in-Goodness-and-Power.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2010-Living-With-God-Today/05-of-10-The-Torn-Human-Condition-and-the-Bondage-of-Evil/05-The-Torn-Human-Condition-and.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2010-Living-With-God-Today/06-of-10-The-Radical-Surgery-and-All-Consuming-Blessing-of-Discipleship/06-The-Radical-Surgery-and-All-C.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2010-Living-With-God-Today/07-of-10-How-to-Love-Your-Neighbor-as-Yourself/07-How-to-Love-Your-Neighbor-as.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2010-Living-With-God-Today/08-of-10-The-Secret-of-the-Easy-Yoke/08-The-Secret-of-the-Easy-Yoke-T.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2010-Living-With-God-Today/09-of-10-What-to-Do-%E2%80%9CIn-Church%E2%80%9D/09-What-to-Do-In-Church-Eternal.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2010-Living-With-God-Today/10-of-10-Spending-a-Day-with-Jesus/10-Spending-a-Day-with-Jesus-8-A.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2010-The-Human-Contribution-to-Holiness/01-of-19-What-Does-Holiness-Look-Like-Shorn-of-its-Legalistic-Expressions-1-Human-Side-of-Holiness-session-1/Dallas-Willard-Denver-Seminary-1-The-Human-Side-of-Holiness-Part-1.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2010-The-Human-Contribution-to-Holiness/02-of-19-What-Does-Holiness-Look-Like-Shorn-of-its-Legalistic-Expressions-2-Human-Side-of-Holiness-session-2/Dallas-Willard-Denver-Seminary-2-The-Human-Side-of-Holiness-Part-2.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2010-The-Human-Contribution-to-Holiness/03-of-19-Considering-the-Whole-Person-Heart-Soul-Mind-Strength-and-Neighbor-The-Human-Side-of-Holiness-3/Dallas-Willard-Denver-Seminary-3-The-Human-Side-of-Holiness-Part-3.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2010-The-Human-Contribution-to-Holiness/04-of-19-Taking-1-Corinthians-13-Seriously-Intending-to-Do-It-1/04-Taking-1-Corinthians-13-Seriously-Intending-to-Do-It-1-v3.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2010-The-Human-Contribution-to-Holiness/05-of-19-Taking-1-Corinthians-13-Seriously-Intending-to-Do-It-2-Love-as-Life-1/Dallas-Willard-Denver-Seminary-4-Love-as-Life-Part-1.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2010-The-Human-Contribution-to-Holiness/06-of-19-Taking-1-Corinthians-13-Seriously-Intending-to-Do-It-3-Love-as-Life-2/Dallas-Willard-Denver-Seminary-5-Love-as-Life-Part-2.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2010-The-Human-Contribution-to-Holiness/07-of-19-Salvation-in-Christ-is-a-Life-Eternal-Living-Now-The-Reality-of-Spirit-Visible-and-Invisible/Dallas-Willard-Denver-Seminary-6-The-Reality-of-Spirit-Visible-and-Invisible.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2010-The-Human-Contribution-to-Holiness/08-of-19-Human-Effort-Human-Character-and-Divine-Grace-Why-Grace-Requires-Effort-1-Gospel-Great-Commission-and-the-Beatitudes/Dallas-Willard-Denver-Seminary-7-The-Gospel-the-Great-Commission-the-Beatitudes.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2010-The-Human-Contribution-to-Holiness/09-of-19-Human-Effort-Human-Character-and-Divine-Grace-Why-Grace-Requires-Effort-2-Soul-Rest-Transformation-and-the-Mind-and-Body/Dallas-Willard-Denver-Seminary-8-Soul-Rest-Transformation-and-the-Mind-and-Body.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2010-The-Human-Contribution-to-Holiness/10-of-19-Human-Effort-Human-Character-and-Divine-Grace-Why-Grace-Requires-Effort-3-Fndtns-Holy-Character/Dallas-Willard-Denver-Seminary-9-Foundations-for-Character_-Fruit-Discipleship-Spir.-Disc.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2010-The-Human-Contribution-to-Holiness/11-of-19-Place-of-%E2%80%9CDisciplines%E2%80%9D-in-Christian-Discipleship-and-Spiritual-Formation-1/11-Place-of-Disciplines-in-Christian-Discipleship-and-Spiritual-Form-1.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2010-The-Human-Contribution-to-Holiness/12-of-19-Place-of-%E2%80%9CDisciplines%E2%80%9D-in-Christian-Discipleship-and-Spiritual-Formation-2-Rltnshp-of-Mind-and-Spirit/Dallas-Willard-Denver-Seminary-10-Relationship-of-Mind-and-Spirit.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2010-The-Human-Contribution-to-Holiness/13-of-19-Transformation-of-the-Mind-Thoughts-and-Feelings-1-Will-and-Discipleship/Dallas-Willard-Denver-Seminary-11-The-Will-and-Discipleship.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2010-The-Human-Contribution-to-Holiness/14-of-19-Transformation-of-the-Mind-Thoughts-and-Feelings-2-Disciplines/Dallas-Willard-Denver-Seminary-12-Disciplines.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2010-The-Human-Contribution-to-Holiness/15-of-19-Sermon-on-the-Mount-1-Dscplns-and-What-We-Can-Learn/Dallas-Willard-Denver-Seminary-13-The-Disciplines-and-What-We-Can-Learn-from-Them.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2010-The-Human-Contribution-to-Holiness/16-of-19-Sermon-on-the-Mount-2-Life-and-Transformation-of-the-Heart/Dallas-Willard-Denver-Seminary-14-Life-and-Transformation-of-and-from-the-Heart.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2010-The-Human-Contribution-to-Holiness/17-of-19-Three-Paths-of-Christian-Progress-Chance-Discipline-and-Indirection/Dallas-Willard-Denver-Seminary-15-Chance-Discipline-and-Indirection.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2010-The-Human-Contribution-to-Holiness/18-of-19-Christian-Discipleship-and-Mission-to-the-World-Churches-and-World-Leadership-Knwldg-Grace-and-Dscplns/Dallas-Willard-Denver-Seminary-16-Knowledge-Grace-and-Disciplines.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2010-The-Human-Contribution-to-Holiness/19-of-19-What-Is-the-Local-Congregation-For-Discipleship-and-the-Local-Congregation/Dallas-Willard-Denver-Seminary-17-Discipleship-and-the-Local-Congregation.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2011-Living-in-the-Divine-Conversation-Character-Renovar%C3%A9-Inst-Denver/01-of-13-Making-Theology-of-the-Disciplines-Practical/1-Making-Theology-of-the-Disciplines-Practical.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2011-Living-in-the-Divine-Conversation-Character-Renovar%C3%A9-Inst-Denver/02-of-13-History-and-Meaning-of-the-Disciplines/2-History-and-Meaning-of-the-Disciplines.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2011-Living-in-the-Divine-Conversation-Character-Renovar%C3%A9-Inst-Denver/03-of-13-The-Fruit-of-the-Spirit-as-the-Framework-of-Eternal-Living/3-The-Fruit-of-the-Spirit-as-the-Framework-of-Eternal-Living.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2011-Living-in-the-Divine-Conversation-Character-Renovar%C3%A9-Inst-Denver/04-of-13-Attention-to-Christology-and-Atonement/4-Attention-to-Christology-and-Atonement.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2011-Living-in-the-Divine-Conversation-Character-Renovar%C3%A9-Inst-Denver/05-of-13-Knowing-Christ-Today-I-The-Importance-of-Knowledge/5-Knowing-Christ-Today-I-Importance-of-Knowledge.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2011-Living-in-the-Divine-Conversation-Character-Renovar%C3%A9-Inst-Denver/06-of-13-Knowing-Christ-Today-II-The-Importance-of-Knowledge/6-Knowing-Christ-Today-II-Importance-of-Knowledge.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2011-Living-in-the-Divine-Conversation-Character-Renovar%C3%A9-Inst-Denver/07-of-13-You-Were-Created-for-Intimate-Friendship-with-God/7-You-Were-Created-for-Intimate-Friendship-with-God.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2011-Living-in-the-Divine-Conversation-Character-Renovar%C3%A9-Inst-Denver/08-of-13-What-Hearing-God-is-Not/8-What-Hearing-God-is-Not.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2011-Living-in-the-Divine-Conversation-Character-Renovar%C3%A9-Inst-Denver/09-of-13-Trinitarian-Fellowship/09-Trinitarian-Fellowship.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2011-Living-in-the-Divine-Conversation-Character-Renovar%C3%A9-Inst-Denver/10-of-13-The-Still-Small-Voice-and-Its-Rivals/10-The-Still-Small-Voice-and-Its-Rivals.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2011-Living-in-the-Divine-Conversation-Character-Renovar%C3%A9-Inst-Denver/11-of-13-Q-A-with-Dallas-Willard-and-John-Ortberg/11-Q-A-Dallas-and-John-Hearing-God-and-the-Kingdom-of-God.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2011-Living-in-the-Divine-Conversation-Character-Renovar%C3%A9-Inst-Denver/12-of-13-Q-A-Dallas-Willard-and-Richard-Foster/12-Q-A-Dallas-Willard-and-Richard-Foster.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2011-Living-in-the-Divine-Conversation-Character-Renovar%C3%A9-Inst-Denver/13-of-13-Tabletalk-with-Dallas-Willard-Richard-Foster-and-John-Ortberg/13-Tabletalk-with-Dallas-Willard-Richard-Foster-and-John-Ortberg.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2011-Renovar%C3%A9-Institute-Denver-Cohort-Session-Two/01-of-13-Making-Theology-of-the-Disciplines-Practical/1-Making-Theology-Of-The-Disciplines-Practical.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2011-Renovar%C3%A9-Institute-Denver-Cohort-Session-Two/03-of-13-The-Fruit-of-the-Spirit-as-the-Framework-of-Eternal-Living/3-The-Fruit-of-the-Spirit-as-the-Framework-of-Eternal-Living.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2011-Renovar%C3%A9-Institute-Denver-Cohort-Session-Two/04-of-13-Attention-to-Christology-and-Atonement/4-Attention-To-Christology-And-Atonement.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2011-Renovar%C3%A9-Institute-Denver-Cohort-Session-Two/05-of-13-Knowing-Christ-Today-I/5-Knowing-Christ-Today-I-The-Importance-Of-Knowledge%E2%80%94Not-Just-Faith.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2011-Renovar%C3%A9-Institute-Denver-Cohort-Session-Two/06-of-13-Knowing-Christ-Today-II-The-Importance-of-Knowledge/6-Knowing-Christ-Today-2-The-Importance-Of-Knowledge.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2011-Renovar%C3%A9-Institute-Denver-Cohort-Session-Two/13-of-13-Tabletalk-with-Dallas-Willard-Richard-Foster-and-John-Ortberg/13-Tabletalk-With-Dallas-Willard-Richard-Foster-And-John-Ortberg.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2013-Knowing-Christ-Today-ConferenceDVD-Living-in-Christs-Presence/1-of-7-How-to-Live-Well/Dallas-Willard-How-to-Live-Well-Eternal-Life-Begins-Now.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2013-Knowing-Christ-Today-ConferenceDVD-Living-in-Christs-Presence/3-of-7-How-to-Step-into-the-Kingdom-and-Live-There/Dallas-Willard-How-to-Step-into-the-Kingdom-and-Live-There.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2013-Knowing-Christ-Today-ConferenceDVD-Living-in-Christs-Presence/5-of-7-Understanding-the-Person/05-Understanding-The-Person-COMPRESSED.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Talks/2013-Knowing-Christ-Today-ConferenceDVD-Living-in-Christs-Presence/7-of-7-Blessing/Living-In-Christs-Presence-Talk-7-13-Jul-2024-v2.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/The-Soul1-Introduction_to_Your_Soul.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/The-Soul2-Sufficiency_of_God_to_Your_Soul.mp3",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/The-Soul3-Prayer-A_Working_Relationship_with_God.mp3",
+      "observations": [
+        {
+          "url": "https://dwillard.s3.amazonaws.com/The-Soul3-Prayer-A_Working_Relationship_with_God.mp3",
+          "status": 200,
+          "finalUrl": "https://dwillard.s3.amazonaws.com/The-Soul3-Prayer-A_Working_Relationship_with_God.mp3",
+          "contentType": "audio/mp3"
+        }
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-3B-Out-of-the-Furnace-of-Feeling-Escaping-the-Tyranny-of-Feeling.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Can-I-practice-a-spiritual-discipline-in-five-minutes.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Can-you-explain-the-discipline-of-frugality.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Can-you-talk-about-celebration-worship-and-submission.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Can-you-talk-about-when-to-break-a-fast.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Discipleship-Legalism-and-Obedience.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Do-you-recommend-Eastern-meditation.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Healing-the-Heart-1A-HOW-OUR-HEARTS-AND-LIVES-ARE-BROKEN-THE-PROMISE-OF-HEALING.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Healing-the-Heart-1B-How-Our-Hearts-and-Lives-Are-Broken-the-Promise-of-Healing.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Healing-the-Heart-2A-UNDERSTANDING-THE-WILL-AND-THE-MIND.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Healing-the-Heart-2B-UNDERSTANDING-THE-WILL-AND-MIND-THE-CENTER-OF-BROKENNESS.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Healing-the-Heart-3A-OUT-OF-THE-FURNACE-OF-FEELING.mp4",
+      "observations": [
+        {
+          "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Healing-the-Heart-3A-OUT-OF-THE-FURNACE-OF-FEELING.mp4",
+          "status": 200,
+          "finalUrl": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Healing-the-Heart-3A-OUT-OF-THE-FURNACE-OF-FEELING.mp4",
+          "contentType": "video/mp4"
+        }
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Healing-the-Heart-4A-THE-BROKEN-BODY-AND-ITS-SOCIAL-WORLD.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Healing-the-Heart-4B-THE-BROKEN-BODY-AND-ITS-SOCIAL-WORLD.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Healing-the-Heart-5A-HEALING-THE-SOUL.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Healing-the-Heart-5B-HEALING-THE-SOUL.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Healing-the-Heart-6A-Living-Wholeness-of-Life-in-the-Kingdom-and-Power-of-God.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Healing-the-Heart-6B-LIVING-WHOLENESS-OF-LIFE-IN-THE-KINGDOM-AND-POWER-OF-GOD.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Hearing-God-1_-Created-for-Intimate-Friendship-with-God.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Hearing-God-2_-What-Hearing-God-Is-Not.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Hearing-God-3_-Trinitarian-Fellowship_-The-Word-The-Spirit-and-Life-Together.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Hearing-God-4_-The-Still-Small-Voice-and-its-Rivals.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Hearing-God-Curriculum_-Session-2.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Hey-Dallas-What-is-the-biggest-problem-in-practicing-spiritual-disciplines.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-History-and-Meaning-of-the-Disciplines-St.-Malos-2.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-How-to-prevent-the-spiritual-disciplines-from-becoming-ends-in-themselves.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Is-forgiveness-a-discipline.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Knowledge-of-Christ-1-How-People-Perish-for-Lack-of-Knowledge.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Knowledge-of-Christ-2-Knowledge-of-God-Today.-How-It-Is-Possible.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Knowledge-of-Christ-3-Understanding-the-Opposition-to-Knowledge-of-Christ-Today.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Knowledge-of-Christ-4-The-Bible-as-Indispensable-Source-of-Knowledge.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Knowledge-of-Christ-5-Reason-in-Human-Life-and-Religion.-The-Redemption-of-Reason.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Knowledge-of-Christ-6-Moral-Goodness-and-the-Degradation-of-Morality-by-Desire.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Knowledge-of-Christ-7-Life-Spiritual-Life_-The-Spiritual-Non-Spiritual-Person.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Knowledge-of-Christ-8-The-Mission-of-Christs-People-on-Earth.-And-Beyond.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Knowledge-of-Christ-QA-1.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Knowledge-of-Christ-QA-2.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-QA-with-John-Ortberg-and-Dallas_-Hearing-God-in-the-Context-of-the-Kingdom-of-God.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-QA-with-Richard-Foster-Dallas_-Hearing-God-as-a-Life.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Small-Group-Curriculum_-Hearing-God-Session-1.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Small-Group-Curriculum_-Session-3.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Small-Group-Curriculum_-Session-4.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Small-Group-Curriculum_-Session-5.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Small-Group-Curriculum_-Session-6.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Tabletalk_-A-Friend-of-God-and-Frank-Laubach.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Tabletalk_-Fellowship-with-the-Trinity.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Tabletalk_-George-Fox-and-Hearing-God-as-a-Life.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Tabletalk_-Julian-of-Norwich-and-the-Trinity.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Tabletalk_-Thomas-Kelly-and-Being-Distracted-Bored-or-at-Peace.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-Tabletalk_-What-Does-it-NOT-Mean-to-Hear-God.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-What-role-do-spiritual-experiences-have-in-formation.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Dallas-Willard-What-should-I-plan-to-do-when-practicing-solitude.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Divine-Conspiracy-1-Jesus-and-Culture.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Divine-Conspiracy-10-Kingdom-Living.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Divine-Conspiracy-11-Living-without-Anger.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Divine-Conspiracy-12-The-Non-Condemning-Community-Of-Prayer.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Divine-Conspiracy-2-What-Is-a-Human-Being.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Divine-Conspiracy-3-Ministry-in-the-Kingdom-of-God.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Divine-Conspiracy-4-Kingdom-Gospel.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Divine-Conspiracy-5-Salvation-Confusion.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Divine-Conspiracy-6-Kingdom-Salvation.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Divine-Conspiracy-7-The-Beatitudes.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Divine-Conspiracy-8-Transformation.mp4",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/video/Divine-Conspiracy-9-Church-Communities.mp4",
+      "observations": [
+        {
+          "url": "https://dwillard.s3.amazonaws.com/video/Divine-Conspiracy-9-Church-Communities.mp4",
+          "status": 200,
+          "finalUrl": "https://dwillard.s3.amazonaws.com/video/Divine-Conspiracy-9-Church-Communities.mp4",
+          "contentType": "video/mp4"
+        }
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://dwillard.s3.amazonaws.com/Willard-Definitions.pdf",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Caslon+Display&display=swap",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://janjohnson.org/renovation-of-the-heart-in-daily-practice-retreats/",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://janjohnson.org/shop/hearing-god-through-the-year/",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://renovare.org/articles/empowered-by-god-to-do-what-we-want",
+      "observations": [
+        {
+          "url": "https://renovare.org/articles/empowered-by-god-to-do-what-we-want",
+          "status": 200,
+          "finalUrl": "https://renovare.org/articles/empowered-by-god-to-do-what-we-want",
+          "contentType": "text/html; charset=UTF-8"
+        }
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://renovare.org/articles/goodness-from-the-depths-of-our-beings",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://renovare.org/articles/interview-dallas-willard-renovation-of-the-heart",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://renovare.org/articles/living-in-the-kingdom",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://renovare.org/articles/of-mice-and-men-and-solitude",
+      "observations": [
+        {
+          "url": "https://renovare.org/articles/of-mice-and-men-and-solitude",
+          "status": 200,
+          "finalUrl": "https://renovare.org/articles/of-mice-and-men-and-solitude",
+          "contentType": "text/html; charset=UTF-8"
+        }
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://renovare.org/articles/off-to-work-we-go",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://renovare.org/articles/the-grandest-prayer-of-all",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://renovare.org/books/revolution-of-character",
+      "observations": [
+        {
+          "url": "https://renovare.org/books/revolution-of-character",
+          "status": 200,
+          "finalUrl": "https://renovare.org/books/revolution-of-character",
+          "contentType": "text/html; charset=UTF-8"
+        }
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://s3-us-west-1.amazonaws.com/dwillard/Willard-Vitae.pdf",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://www.etymonline.com/word/disciple",
+      "observations": [
+        "web page retrieved"
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://www.etymonline.com/word/discipline",
+      "observations": [
+        "web page retrieved"
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://www.etymonline.com/word/grace",
+      "observations": [
+        "search-indexed lexical/word-history evidence; direct opening may be unavailable"
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://www.etymonline.com/word/repent",
+      "observations": [
+        "web page retrieved"
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://www.ivpress.com/hearing-god-through-the-year",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://www.ivpress.com/Media/Default/Discussion-Guides/3585-leadersguide.pdf",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://www.studylight.org/lexicons/eng/greek/1657.html",
+      "observations": [
+        "search-indexed lexical/word-history evidence; direct opening may be unavailable"
+      ],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://www.taylorfrancis.com/books/oa-mono/10.4324/9780429491764/disappearance-moral-knowledge-dallas-willard-steven-porter-aaron-preston-gregg-ten-elshof",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    },
+    {
+      "url": "https://www.tyndale.com/p/renovation-of-the-heart-in-daily-practice/9781576838099",
+      "observations": [],
+      "notProof": "Not permission, exact attribution, playback, or enduring availability."
+    }
+  ],
+  "markedQuoteReview": [
+    {
+      "locator": "RESEARCH/with-god-series/sessions/with-god-series-01/title",
+      "sha256": "eb8445d4927cff18a7abb1bb415a2c293332e4d6e6a39c7ef9f006e982f56d1e",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "RESEARCH/with-god-series/sessions/with-god-series-09/title",
+      "sha256": "3421600048fdbc79d9333f5ec43cd0b94bac8907c2468a844675543abcdce1ab",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "RESEARCH/human-contribution/sessions/human-contribution-11/title",
+      "sha256": "10851b8121235625aa32a447fe5cec5446b044f1539dcf0f2fb956768386bfe6",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "RESEARCH/human-contribution/sessions/human-contribution-12/title",
+      "sha256": "10851b8121235625aa32a447fe5cec5446b044f1539dcf0f2fb956768386bfe6",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "RESEARCH/hearing-god-audio-series/sessions/hearing-god-audio-series-03/title",
+      "sha256": "18477f32a688b18df5fb9483d740cc41bef25bc25044d13da76e4d8a705f3b9c",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "RESEARCH/soul-audio-series/sessions/soul-audio-series-01/title",
+      "sha256": "8c6ea027256e532ab0ae1b9fd57727d5da9eb75bc128736f8cb905268e4dce9d",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "RESEARCH/disciple-disciplines-series/sessions/disciple-disciplines-series-01/title",
+      "sha256": "2b4852fcfe71818719ffa119a3f9de77ce246e31180e75a60a955913ad31aa48",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "RESEARCH/disciple-disciplines-series/sessions/disciple-disciplines-series-02/title",
+      "sha256": "1044a4c056d0d685bf4f09174d2bc136137765d62916779fadcacf006a99ffac",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "RESEARCH/with-god-series-01/title",
+      "sha256": "eb8445d4927cff18a7abb1bb415a2c293332e4d6e6a39c7ef9f006e982f56d1e",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "RESEARCH/with-god-series-09/title",
+      "sha256": "3421600048fdbc79d9333f5ec43cd0b94bac8907c2468a844675543abcdce1ab",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "RESEARCH/hearing-god-audio-series-03/title",
+      "sha256": "18477f32a688b18df5fb9483d740cc41bef25bc25044d13da76e4d8a705f3b9c",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "RESEARCH/soul-audio-series-01/title",
+      "sha256": "8c6ea027256e532ab0ae1b9fd57727d5da9eb75bc128736f8cb905268e4dce9d",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "RESEARCH/disciple-disciplines-series-01/title",
+      "sha256": "2b4852fcfe71818719ffa119a3f9de77ce246e31180e75a60a955913ad31aa48",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "RESEARCH/disciple-disciplines-series-02/title",
+      "sha256": "1044a4c056d0d685bf4f09174d2bc136137765d62916779fadcacf006a99ffac",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "RESEARCH/human-contribution-11/title",
+      "sha256": "10851b8121235625aa32a447fe5cec5446b044f1539dcf0f2fb956768386bfe6",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "RESEARCH/human-contribution-12/title",
+      "sha256": "10851b8121235625aa32a447fe5cec5446b044f1539dcf0f2fb956768386bfe6",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "ATLAS/collections/with-god-series/sessions/with-god-series-01/title",
+      "sha256": "eb8445d4927cff18a7abb1bb415a2c293332e4d6e6a39c7ef9f006e982f56d1e",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "ATLAS/collections/with-god-series/sessions/with-god-series-09/title",
+      "sha256": "3421600048fdbc79d9333f5ec43cd0b94bac8907c2468a844675543abcdce1ab",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "ATLAS/collections/hearing-god-audio-series/sessions/hearing-god-audio-series-03/title",
+      "sha256": "18477f32a688b18df5fb9483d740cc41bef25bc25044d13da76e4d8a705f3b9c",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "ATLAS/collections/soul-audio-series/sessions/soul-audio-series-01/title",
+      "sha256": "8c6ea027256e532ab0ae1b9fd57727d5da9eb75bc128736f8cb905268e4dce9d",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "ATLAS/collections/disciple-disciplines-series/sessions/disciple-disciplines-series-01/title",
+      "sha256": "2b4852fcfe71818719ffa119a3f9de77ce246e31180e75a60a955913ad31aa48",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "ATLAS/collections/disciple-disciplines-series/sessions/disciple-disciplines-series-02/title",
+      "sha256": "1044a4c056d0d685bf4f09174d2bc136137765d62916779fadcacf006a99ffac",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "ATLAS/collections/human-contribution/sessions/human-contribution-11/title",
+      "sha256": "10851b8121235625aa32a447fe5cec5446b044f1539dcf0f2fb956768386bfe6",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "ATLAS/collections/human-contribution/sessions/human-contribution-12/title",
+      "sha256": "10851b8121235625aa32a447fe5cec5446b044f1539dcf0f2fb956768386bfe6",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "ATLAS/sessions/with-god-series-01/title",
+      "sha256": "eb8445d4927cff18a7abb1bb415a2c293332e4d6e6a39c7ef9f006e982f56d1e",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "ATLAS/sessions/with-god-series-09/title",
+      "sha256": "3421600048fdbc79d9333f5ec43cd0b94bac8907c2468a844675543abcdce1ab",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "ATLAS/sessions/hearing-god-audio-series-03/title",
+      "sha256": "18477f32a688b18df5fb9483d740cc41bef25bc25044d13da76e4d8a705f3b9c",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "ATLAS/sessions/soul-audio-series-01/title",
+      "sha256": "8c6ea027256e532ab0ae1b9fd57727d5da9eb75bc128736f8cb905268e4dce9d",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "ATLAS/sessions/disciple-disciplines-series-01/title",
+      "sha256": "2b4852fcfe71818719ffa119a3f9de77ce246e31180e75a60a955913ad31aa48",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "ATLAS/sessions/disciple-disciplines-series-02/title",
+      "sha256": "1044a4c056d0d685bf4f09174d2bc136137765d62916779fadcacf006a99ffac",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "ATLAS/sessions/human-contribution-11/title",
+      "sha256": "10851b8121235625aa32a447fe5cec5446b044f1539dcf0f2fb956768386bfe6",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "ATLAS/sessions/human-contribution-12/title",
+      "sha256": "10851b8121235625aa32a447fe5cec5446b044f1539dcf0f2fb956768386bfe6",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "ATLAS/resources/with-god-series/sessions/with-god-series-01/title",
+      "sha256": "eb8445d4927cff18a7abb1bb415a2c293332e4d6e6a39c7ef9f006e982f56d1e",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "ATLAS/resources/with-god-series/sessions/with-god-series-09/title",
+      "sha256": "3421600048fdbc79d9333f5ec43cd0b94bac8907c2468a844675543abcdce1ab",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "ATLAS/resources/hearing-god-audio-series/sessions/hearing-god-audio-series-03/title",
+      "sha256": "18477f32a688b18df5fb9483d740cc41bef25bc25044d13da76e4d8a705f3b9c",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "ATLAS/resources/soul-audio-series/sessions/soul-audio-series-01/title",
+      "sha256": "8c6ea027256e532ab0ae1b9fd57727d5da9eb75bc128736f8cb905268e4dce9d",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "ATLAS/resources/disciple-disciplines-series/sessions/disciple-disciplines-series-01/title",
+      "sha256": "2b4852fcfe71818719ffa119a3f9de77ce246e31180e75a60a955913ad31aa48",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "ATLAS/resources/disciple-disciplines-series/sessions/disciple-disciplines-series-02/title",
+      "sha256": "1044a4c056d0d685bf4f09174d2bc136137765d62916779fadcacf006a99ffac",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "ATLAS/resources/human-contribution/sessions/human-contribution-11/title",
+      "sha256": "10851b8121235625aa32a447fe5cec5446b044f1539dcf0f2fb956768386bfe6",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "ATLAS/resources/human-contribution/sessions/human-contribution-12/title",
+      "sha256": "10851b8121235625aa32a447fe5cec5446b044f1539dcf0f2fb956768386bfe6",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "ATLAS/resources/with-god-series-01/title",
+      "sha256": "eb8445d4927cff18a7abb1bb415a2c293332e4d6e6a39c7ef9f006e982f56d1e",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "ATLAS/resources/with-god-series-09/title",
+      "sha256": "3421600048fdbc79d9333f5ec43cd0b94bac8907c2468a844675543abcdce1ab",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "ATLAS/resources/hearing-god-audio-series-03/title",
+      "sha256": "18477f32a688b18df5fb9483d740cc41bef25bc25044d13da76e4d8a705f3b9c",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "ATLAS/resources/soul-audio-series-01/title",
+      "sha256": "8c6ea027256e532ab0ae1b9fd57727d5da9eb75bc128736f8cb905268e4dce9d",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "ATLAS/resources/disciple-disciplines-series-01/title",
+      "sha256": "2b4852fcfe71818719ffa119a3f9de77ce246e31180e75a60a955913ad31aa48",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "ATLAS/resources/disciple-disciplines-series-02/title",
+      "sha256": "1044a4c056d0d685bf4f09174d2bc136137765d62916779fadcacf006a99ffac",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "ATLAS/resources/human-contribution-11/title",
+      "sha256": "10851b8121235625aa32a447fe5cec5446b044f1539dcf0f2fb956768386bfe6",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "ATLAS/resources/human-contribution-12/title",
+      "sha256": "10851b8121235625aa32a447fe5cec5446b044f1539dcf0f2fb956768386bfe6",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "ATLAS/catalog/index-articles-humes-remarks-about-monkish-virtues/title",
+      "sha256": "44581c3ea9abeb730a5193a145a143dee1eca142dd7e486ca30f64bc9b78d446",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "ATLAS/catalog/index-articles-comments-on-bettina-bergos-paper-what-is-levinas-doing/title",
+      "sha256": "acf8f60ab4a21400e860c5953dbee4474079f8fe65fff78467043d1d26c63258",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "ATLAS/catalog/index-articles-comments-on-oppenheimer-and-zaltas-on-the-logic-of-the-ontological-argument/title",
+      "sha256": "4d2ba1dfde8ed3f95d1c46f33765f68bd51e731c2468515d594c7f6708eb9576",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "ATLAS/catalog/index-articles-craftiness-of-christ-the-the-directors-cut/title",
+      "sha256": "527d5ddef3a51e742b495ec7fb69954d4549a8c858d6475c29425126970b8cbd",
+      "classification": "catalog/session title metadata; not body quotation"
+    },
+    {
+      "locator": "app.js:41",
+      "sha256": "04d7ff620be4f0b0025531f04f27d4f819a13e504aad95f5cc8d32f93cc9d2e4",
+      "classification": "UI label or search example; not attributed teaching quotation"
+    },
+    {
+      "locator": "app.js:49",
+      "sha256": "583cc963d4c8dc0c248a0546c7cd1e3b882790a78ef27a4d74d9e7dc3319b4ca",
+      "classification": "UI label or search example; not attributed teaching quotation"
+    },
+    {
+      "locator": "app.js:53",
+      "sha256": "59aab5a9d09ff24db9f1e18b4a0169798f15a742e7fe29935ddc569e1a20e0ae",
+      "classification": "UI label or search example; not attributed teaching quotation"
+    },
+    {
+      "locator": "app.js:69",
+      "sha256": "cecb7bd9ba9d273fb157aa1ef311d9bf23232f66537f227120c797eac59c29a9",
+      "classification": "UI label or search example; not attributed teaching quotation"
+    },
+    {
+      "locator": "app.js:128",
+      "sha256": "e491ebe3a2be59fb7c9fb72dd90e5401bfbba14fbf729aacf1ec4aa09d1cfa79",
+      "classification": "UI label or search example; not attributed teaching quotation"
+    },
+    {
+      "locator": "app.js:128",
+      "sha256": "bb76adb676e7ab8a24aafaad0af485d6d046e4a296244942ccb5af61fa91b6aa",
+      "classification": "UI label or search example; not attributed teaching quotation"
+    },
+    {
+      "locator": "app.js:128",
+      "sha256": "776c112d3fe046fd6861c56253f025f0084f3a9f7136d16d1561b24b3d333e1d",
+      "classification": "UI label or search example; not attributed teaching quotation"
+    },
+    {
+      "locator": "index.html:24",
+      "sha256": "b4bd58d75120e720121354eb864bfb832630fc2a6fc0585521dbde452af51021",
+      "classification": "UI label or search example; not attributed teaching quotation"
+    },
+    {
+      "locator": "index.html:24",
+      "sha256": "f6fbecd04d868080661f1d064eebd7480a380cf08e85a7b41f5109f0ae8a55aa",
+      "classification": "UI label or search example; not attributed teaching quotation"
+    },
+    {
+      "locator": "index.html:24",
+      "sha256": "776c112d3fe046fd6861c56253f025f0084f3a9f7136d16d1561b24b3d333e1d",
+      "classification": "UI label or search example; not attributed teaching quotation"
+    },
+    {
+      "locator": "index.html:24",
+      "sha256": "2af951457e6dd50656a6a0ef7ca062f65043b4311694380c24b37a12bd2d9648",
+      "classification": "UI label or search example; not attributed teaching quotation"
+    }
+  ],
+  "limitation": "Mechanical scan cannot establish whether unmarked prose is independently paraphrased; title accuracy and rights of every media recording not established. Avoid mass requests to a nonprofit host; remaining links not probed."
+}
