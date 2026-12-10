@@ -22,3 +22,6 @@ Stage 02 accepted for continued development. Builder uses canonical v3.0.0 JSON 
 
 ## Stage 04 checkpoint
 Stage 03 accepted for continued development. HS-LAB-001 protocol frozen at 861705dda5a99c1eb6d4ce3575c7cb4ba24bc5f6 before the bounded local pilot. Separate scenario/fixture library and observed evidence; offline condition-blind review packet and key, exact span validation and paired descriptive summaries only with double review. Stage 05 coordinates cross-links and ownership; do not edit other workstreams without explicit agreement. Full scientific acceptance remains contingent on independent review and broader prespecified tests.
+
+## Stage 05 checkpoint
+Stage 04 accepted for continued development only. See ECOSYSTEM-CONTRACT.md and ecosystem-links-v1.0.0.json for ownership, routes, terminology and visitor journeys. Only Human Signal and PIB landing pages changed. Portfolio collision with newer main must be resolved explicitly at Stage 06; preserve other workstreams and no automatic release. Scientific gate remains HOLD.

@@ -1,0 +1,56 @@
+{
+  "version": "1.0.0",
+  "main_snapshot": "2bd74ccd26b682d1b986e77c15bfbde9c8c82f4d",
+  "source_pages": [
+    "/seersolutions/s33r/",
+    "/anti-attachment/"
+  ],
+  "section_id": "related-projects",
+  "destinations": [
+    {
+      "id": "solutions",
+      "route": "/seersolutions/",
+      "name": "SEER Solutions",
+      "kind": "Professional practice",
+      "description": "For leaders and teams: applied AI coaching, efficiency and intelligent workflows with measurable business outcomes.",
+      "cta": "Explore consulting"
+    },
+    {
+      "id": "unhurried",
+      "route": "/unhurried/",
+      "name": "Unhurried",
+      "kind": "Christian formation · Study guide",
+      "description": "For a deeper life with God in the way of Jesus: an independent guide to Dallas Willard’s teaching and spiritual practices.",
+      "cta": "Explore the field guide"
+    },
+    {
+      "id": "grounded",
+      "route": "/grounded/",
+      "name": "GROUNDED",
+      "kind": "Christian formation · Community",
+      "description": "For men seeking embodied Christian community: Scripture, silence, phones set aside and concrete commitments together.",
+      "cta": "Explore the practice"
+    },
+    {
+      "id": "faded",
+      "route": "/faded-dependence/",
+      "name": "Faded Dependence",
+      "kind": "Intentional technology · Tool",
+      "description": "For a practical experiment in setting screen-time limits: a timer that introduces friction before choosing more time.",
+      "cta": "Explore the timer"
+    },
+    {
+      "id": "personal",
+      "route": "/",
+      "name": "SEE, R",
+      "kind": "Personal body of work",
+      "description": "Meet the person behind these projects and explore a wider world of work, faith, music and inquiry.",
+      "cta": "Return to the personal homepage"
+    }
+  ],
+  "existing_internal_routes": [
+    "/seersolutions/s33r/lab/",
+    "/anti-attachment/#builder"
+  ],
+  "portfolio_reconciliation": "HOLD"
+}

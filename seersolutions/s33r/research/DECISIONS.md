@@ -27,3 +27,9 @@ Stage 01 · 2026-12-09 · Proposed by implementing assistant; final owner review
 - D18: Bounded local pilot with fixed model/digest, matched seeds, counterbalanced order and exact concise core bytes. Stop on errors, model residency or time budget; report missing rows, not invented observations. No tool actions, paid calls or sensitive inputs.
 - D19: Separate observed evidence and reviewer packets. Require two genuinely independent reviews before paired labels; software validates evidence substrings but not semantic validity. No composite score or efficacy claims.
 - D20: Keep laboratory local review only. Main and other workstreams remain protected.
+
+## Stage 05 · 2026-12-09 Eastern
+- D21: Contextual related-project sections on two owned landing pages; stable entry URLs, no global navigation or shared runtime state, no forced reciprocity.
+- D22: Shared terms distinguish empirical behavior, accountable delegation, Christian formation and business results. No unsupported research or therapeutic claims.
+- D23: Main and this review branch both changed portfolio before this stage. Freeze portfolio; retain newer main layout/content in proposed targeted reconciliation, contingent on owner approval. No other branches changed.
+- D24: Cross-workstream contract is a proposal, not a binding approval by other agents. Recheck exact heads and target routes at release; no automatic merge or deployment.
