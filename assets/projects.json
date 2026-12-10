@@ -6,16 +6,32 @@
     "href": "/seersolutions/index.html",
     "status": "Professional practice",
     "realm": "work",
-    "id": "solutions"
+    "id": "solutions",
+    "format": "Professional practice",
+    "topics": [
+      "AI",
+      "analytics",
+      "workflows"
+    ],
+    "influences": [],
+    "featured": true
   },
   {
     "name": "S33R Human Signal",
     "category": "Research",
-    "description": "Investigating model behavior and the boundaries people bring to AI.",
+    "description": "Independent research into observable AI behavior and the boundaries that help people retain judgment, freedom and responsibility.",
     "href": "/seersolutions/s33r/index.html",
     "status": "Research in progress",
     "realm": "research",
-    "id": "human-signal"
+    "id": "human-signal",
+    "format": "Research",
+    "topics": [
+      "AI",
+      "human agency",
+      "evidence"
+    ],
+    "influences": [],
+    "featured": true
   },
   {
     "name": "The Convergence",
@@ -24,7 +40,15 @@
     "href": "/convergence/index.html",
     "status": "Interactive atlas",
     "realm": "inquiry",
-    "id": "convergence"
+    "id": "convergence",
+    "format": "Interactive atlas",
+    "topics": [
+      "technology",
+      "discernment",
+      "worldviews"
+    ],
+    "influences": [],
+    "featured": false
   },
   {
     "name": "Chronicle",
@@ -33,7 +57,15 @@
     "href": "/chronicle/index.html",
     "status": "Decision journal",
     "realm": "inquiry",
-    "id": "chronicle"
+    "id": "chronicle",
+    "format": "Journal",
+    "topics": [
+      "reflection",
+      "evidence",
+      "discernment"
+    ],
+    "influences": [],
+    "featured": false
   },
   {
     "name": "GROUNDED",
@@ -42,7 +74,15 @@
     "href": "/grounded/index.html",
     "status": "Four-week pilot",
     "realm": "faith",
-    "id": "grounded"
+    "id": "grounded",
+    "format": "Practice",
+    "topics": [
+      "faith",
+      "attention",
+      "community"
+    ],
+    "influences": [],
+    "featured": true
   },
   {
     "name": "Adventure Within",
@@ -51,7 +91,17 @@
     "href": "/adventure/index.html",
     "status": "Music",
     "realm": "music",
-    "id": "adventure"
+    "id": "adventure",
+    "format": "Music",
+    "topics": [
+      "guitar",
+      "improvisation",
+      "creativity"
+    ],
+    "influences": [
+      "Julian Lage"
+    ],
+    "featured": false
   },
   {
     "name": "Faded Dependence",
@@ -60,16 +110,32 @@
     "href": "/faded-dependence/",
     "status": "Working app",
     "realm": "experiments",
-    "id": "faded"
+    "id": "faded",
+    "format": "Tool",
+    "topics": [
+      "attention",
+      "human agency",
+      "technology"
+    ],
+    "influences": [],
+    "featured": false
   },
   {
-    "name": "Anti-Attachment",
+    "name": "Personal Intelligence Boundaries",
     "category": "Research",
-    "description": "A portable human–AI boundary profile you can adapt and test.",
+    "description": "A portable AI boundary framework for truth, judgment, privacy, attention and real relationships (Anti-Attachment research).",
     "href": "/anti-attachment/index.html",
     "status": "Public-interest prototype",
     "realm": "research",
-    "id": "boundaries"
+    "id": "boundaries",
+    "format": "Tool",
+    "topics": [
+      "AI",
+      "human agency",
+      "evidence"
+    ],
+    "influences": [],
+    "featured": false
   },
   {
     "name": "Lenses",
@@ -78,7 +144,15 @@
     "href": "/lenses/index.html",
     "status": "Thinking tool",
     "realm": "inquiry",
-    "id": "lenses"
+    "id": "lenses",
+    "format": "Tool",
+    "topics": [
+      "discernment",
+      "evidence",
+      "worldviews"
+    ],
+    "influences": [],
+    "featured": false
   },
   {
     "name": "Open Fruit",
@@ -87,7 +161,15 @@
     "href": "/open-fruit/index.html",
     "status": "Open experiment",
     "realm": "experiments",
-    "id": "open-fruit"
+    "id": "open-fruit",
+    "format": "Experiment",
+    "topics": [
+      "collaboration",
+      "creativity",
+      "workflows"
+    ],
+    "influences": [],
+    "featured": false
   },
   {
     "status": "Interactive tribute",
@@ -96,7 +178,17 @@
     "name": "Julian Lage - The Listening Atlas",
     "description": "Explore 83 releases, musical influences, gear, timestamped studies, and a 28-day practice sequence.",
     "realm": "music",
-    "id": "lage"
+    "id": "lage",
+    "format": "Interactive tribute",
+    "topics": [
+      "guitar",
+      "improvisation",
+      "creativity"
+    ],
+    "influences": [
+      "Julian Lage"
+    ],
+    "featured": true
   },
   {
     "status": "Interactive tribute",
@@ -105,7 +197,17 @@
     "name": "Unhurried - Dallas Willard",
     "description": "An 84-day field guide to Christian formation, daily practices, source-linked recordings, and life in an accelerated age.",
     "realm": "faith",
-    "id": "willard"
+    "id": "willard",
+    "format": "Interactive tribute",
+    "topics": [
+      "faith",
+      "attention",
+      "formation"
+    ],
+    "influences": [
+      "Dallas Willard"
+    ],
+    "featured": true
   },
   {
     "name": "Prepare the Way",
@@ -114,6 +216,15 @@
     "href": "/#prepare-the-way",
     "status": "Active development",
     "realm": "resilience",
-    "id": "prepare"
+    "id": "prepare",
+    "format": "Research",
+    "topics": [
+      "AI",
+      "resilience",
+      "community",
+      "faith"
+    ],
+    "influences": [],
+    "featured": true
   }
 ]
