@@ -1,0 +1,27 @@
+# SEE, R — Living World roadmap
+
+## Scope and principles
+The public website invites exploration of work, wonder, formation, music, inquiry and resilience. Preserve the original star artwork and the original Dyson swarm rendering engine. Treat the personal website as an independent public experience, not an employer product. Preserve the separately developed SEER Solutions, Julian Lage and Unhurried experiences. Avoid publishing private materials or invented telemetry. Distinguish documented project links from editorial thematic relationships.
+
+## Stages
+1. The World Entrance — implemented and published (2afcf4c).
+1.5. Identity and skin synchronization — implemented and published (2bd74cc).
+2. The Living S33R Galaxy — original artwork restored, public graph and guided trails implemented.
+3. The Exploration Atlas — transform the existing portfolio into a registry-driven exploration space, with realm filters, trail entry points, relationship context, and accessible list/map views.
+4. Prepare the Way — separate public research experience, with independently validated public-safe descriptions, verified demonstrations and explicit limitations.
+5. Heroes collection — integrate the Lewis experience when approved; preserve independently developed tribute worlds.
+6. Faith and formation — refine GROUNDED and cross-link with the tributes.
+7. Music and creativity — refine Adventure Within and its musical connections.
+8. Inquiry laboratory — refine existing inquiry/research/tool experiences independently.
+9. Living Chronicle — connect verified public milestones and corrections.
+10. Ecosystem integration — shared preferences where approved, registry maintenance, accessibility, performance and regression workflow.
+
+## Stage 2 implementation and verification
+- Original 220 × 217 soft-gradient star PNG retained unmodified (SHA-256 1bfc42f94fb741e9c0614fbe42d7ba3cd5dfe01ca1d1eab02b7613ffd95821b0). Inline SVG masks the surrounding square and applies a 3.8-unit white perimeter stroke; no new star artwork.
+- Existing galaxy engine unchanged. Selection in the connection map synchronizes the existing realm control and original swarm highlighting.
+- 13 public projects with stable IDs; 20 undirected edges (2 documented, 18 editorial thematic), all connected; 4 curated trails with 19 total stops. Each edge includes source page URLs and an explicit relationship type. No inferred endorsements or fabricated usage metrics.
+- Shareable world/trail query parameters; keyboard-native buttons; reduced-motion support; mobile detail navigation and return to map.
+- Local actual Chrome regression PASS: four viewport widths (320, 390, 768, 1440); all four skins; 16 graph viewport/skin combinations; 13 node selections; 40 relationship endpoints; all four trails and 19 stops; reload of shared world/trail state; 37 homepage links; all relationship source routes; existing search and portfolio filtering; swarm animation and pause/resume; no detected JS exceptions or missing local resources.
+- Original artwork and engine files, SEER Solutions, Julian Lage, Unhurried and Adventure Within untouched in this release.
+- Limitations: public relationship map is curated, not an automatic discovery or live activity feed; thematic links are not documented historical influence. The interactive project map is a separate accessible control surface synchronized with the animated swarm. Independent signature experiences retain their own styles.
+- Stage 3 is a separate approval gate.
