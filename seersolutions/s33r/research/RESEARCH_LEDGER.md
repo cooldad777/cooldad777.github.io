@@ -51,3 +51,10 @@ Accessed 2026-12-09. Initial targeted source discovery, not a systematic review.
 - Construct validity, inter-rater agreement and preregistered matched-condition evaluation; distinguish response behavior, actual execution and human outcomes.
 - Evaluate transfer across products with differing instruction precedence, memory, tools and context limits. No sensitive personal inputs or live side effects in benchmark cases.
 - Christian formation: coordinate public source work with GROUNDED/Unhurried owners; do not make theological propositions empirical measures.
+
+## Stage 02 — platform documentation (2026-12-09)
+- OpenAI custom instructions and projects: https://help.openai.com/en/articles/8096356-chatgpt-custom-instructions ; https://help.openai.com/en/articles/10169521-projects-in-chatgpt — official pages reviewed; documented character limits and project precedence. No real account changes.
+- Claude personalization and project instructions: https://support.claude.com/en/articles/10185728-understanding-claude-s-personalization-features ; https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects — official pages reviewed; inconsistent plan eligibility text, no plan promise.
+- Gemini Gems: https://support.google.com/gemini/answer/15146780?co=GENIE.Platform%3DDesktop&hl=en-CA — official desktop guide reviewed.
+- Claude Code and agent rules: https://code.claude.com/docs/en/memory ; https://docs.grok.com/build/agents-window/rules — official docs located; cursor.com/docs/rules redirected. No actual rule loading verified.
+- Grok consumer persistent instructions not verified; use generic per-chat fallback. Documentation review establishes available instruction surfaces, not efficacy, enforcement or compatibility across every model.

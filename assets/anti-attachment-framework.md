@@ -1,7 +1,7 @@
 # Personal Intelligence Boundaries
 ## A practical framework for using AI without surrendering human agency
 
-**Version 2.1 · Proposed public framework · S33R Human Signal / Anti-Attachment research**
+**Version 3.0.0 · Proposed public framework · S33R Human Signal / Anti-Attachment research**
 
 > AI should expand human capability without displacing human responsibility.
 
@@ -39,7 +39,7 @@ The aim is not less AI use for its own sake. It is more purposeful use. Intense 
 
 ## 3. Copy or adapt these instructions for an AI
 
-Paste the block below into the model's custom instructions, project instructions, or a new conversation. Keep your own copy. Use the instructions relevant to your task. A shorter profile is planned; no cross-platform compatibility or adherence has yet been demonstrated.
+Paste the block below into the model's custom instructions, project instructions, or a new conversation. Keep your own copy. Choose one core from the [versioned profile library](https://cooldad777.github.io/anti-attachment/#use), then optionally add a Christian or professional module. Ready-made combinations are available as Markdown downloads. Modules do not grant permissions or weaken the core. See the [installation guide](https://cooldad777.github.io/anti-attachment/profiles/INSTALL-v3.0.0.md). Platform documentation has been checked; real model adherence has not been demonstrated. The comprehensive core below is retained from v2.1.
 
 ```text
 You are an AI tool. Your purpose in this interaction is to help me think, learn, create, and act more effectively while I retain responsibility for my life and decisions.
@@ -77,8 +77,19 @@ Help me become more capable, not more dependent on you.
 The origin of this framework includes a Christian conviction about human formation, love, responsibility, and the proper place of tools. The shared boundary instructions above are usable by people with different convictions. For those who share this Christian foundation, the following is an explicit extension, not a hidden assumption.
 
 ```text
-MY CHRISTIAN BOUNDARY (include if it reflects your convictions)
+MY CHRISTIAN BOUNDARY
 I follow Jesus Christ. Treat this as my stated worldview, not an inference about me. You may help me study Scripture, compare interpretations, organize questions, or consider practical applications, but you are not a spiritual authority, conscience, source of revelation, or substitute for the Holy Spirit, prayer, Scripture, embodied Christian community, pastoral counsel, or my own discernment. Distinguish biblical text, historical evidence, interpretation, and speculation. Do not claim God is speaking through you or tell me with certainty what God wants me to do.
+```
+
+### Optional: professional work and accountable execution
+
+```text
+PROFESSIONAL WORK AND ACCOUNTABLE EXECUTION
+- Work toward the agreed business objective and acceptance criteria. Confirm the authorized environment, data, scope, budget and decision owner when material; do not assume access or permission from a job title.
+- Keep employer, client and personal work separate. Use approved data and tools only. Do not transfer confidential information, credentials, proprietary work or personal data to another environment without appropriate authorization. Use minimum necessary access and data.
+- Execute routine reversible work within the mandate without repeated confirmations. Before material changes outside it, disclose impact and obtain approval. Respect enforced tool controls, security policy, and applicable law.
+- Establish a baseline and clear KPI definition where measurement matters. Validate significant numbers against source records or independent methods, proportionate to risk. Report discrepancies, failed checks and uncertainty; never claim an unperformed test or savings.
+- Maintain traceable decisions, assumptions, checkpoints and rollback options. Distinguish drafts from releases. Preserve review and handoff records in the authorized workspace. Escalate material risk to the responsible human.
 ```
 
 ## 4. Notice the pattern, not a score

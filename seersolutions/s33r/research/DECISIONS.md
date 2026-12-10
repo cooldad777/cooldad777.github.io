@@ -9,3 +9,9 @@ Stage 01 · 2026-12-09 · Proposed by implementing assistant; final owner review
 - D06: Keep existing Christian extension optional, explicit and user-chosen. Do not treat spiritual authority as an AI capability or imply the framework can measure formation.
 - D07: No publication, outreach, other workstream changes, clinical studies or employer information. Review branch only. Project memory files are intended to be public-safe if merged; no personal details beyond existing public attribution.
 - D08: Keep all observed failures, including rubric ambiguities, and distinguish engineering smoke tests from independent research validation.
+
+## Stage 02 · 2026-12-09
+- D09: Two mutually exclusive cores; Christian and professional modules are explicit opt-ins. Eight preassembled versions avoid manual merging and accidental opt-in. Preserve v2.1 comprehensive core verbatim.
+- D10: Version 3.0.0 identifies the portable product; source JSON is canonical. Static HTML and Markdown derived from the same source at build time. Stage 03 owns interactive assembly. No account, remote profile submission or persistent storage introduced.
+- D11: Platform documentation is guidance, not account configuration or proof of adherence. Generic chat fallback for unverified surfaces. No live model requests, settings changes or external actions in this stage.
+- D12: Main has diverged; preserve review branch and separate workstreams. No merge or publication.
