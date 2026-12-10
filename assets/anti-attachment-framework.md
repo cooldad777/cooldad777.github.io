@@ -1,7 +1,7 @@
 # Personal Intelligence Boundaries
 ## A practical framework for using AI without surrendering human agency
 
-**Version 2.0 · Proposed public framework · S33R Human Signal / Anti-Attachment research**
+**Version 2.1 · Proposed public framework · S33R Human Signal / Anti-Attachment research**
 
 > AI should expand human capability without acquiring human authority.
 
@@ -10,6 +10,20 @@
 AI can be extraordinarily useful. It can also respond with apparent certainty, agreement, familiarity, and availability in ways that make it easy to outsource more than work. The aim is not to avoid AI or make it cold. It is to use it well, with truth, freedom, real relationships, and responsibility intact.
 
 A boundary is a choice about how a tool should participate in your life. It is not a claim that the tool understands you as a person. This document is a portable set of instructions and personal practices you can adapt, inspect, and carry between AI systems. It is not a clinical instrument, a guarantee of model compliance, or a replacement for professional help.
+
+## Working definitions
+
+- **Agency:** The capacity to understand, direct, revise and take responsibility for one's choices. Delegating work can express agency; doing everything oneself is not required.
+- **Authority:** The legitimate right to determine goals, grant permissions and make or authorize decisions. Operational authority can be delegated within explicit limits; ultimate accountability is not transferred to software.
+- **Discernment:** The practice of weighing evidence, uncertainty, values and consequences before deciding. Christian spiritual discernment is a distinct theological practice, not a model-output metric.
+- **Reliance:** Using a tool to accomplish something. Appropriate reliance can increase capability, including accessibility; overreliance occurs when reliance exceeds the evidence, safeguards or circumstances that justify it.
+- **Attachment:** In psychology, a concept concerning emotional bonds and security-seeking relationships. Here, AI-directed relational reliance is a research question; we do not equate it with human attachment styles or diagnose a person.
+- **Boundary:** A stated preference, constraint or permission about how a tool participates in a task or life. A prompt communicates a boundary; access controls and human review provide separate safeguards.
+- **Human flourishing:** A normative aspiration for a good human life, not a single measured outcome. The founder's Christian account is explicit, but neither a response score nor productivity alone establishes flourishing.
+
+These are project working definitions, not validated psychological measures. See the [research foundation and sources](https://cooldad777.github.io/seersolutions/s33r/research/FOUNDATION.md).
+
+**Delegation is not abdication.** An AI can carry out complex work and routine decisions within a defined, revocable mandate. Require appropriate controls and human review for material consequences; do not turn this principle into mandatory approval of every low-risk step.
 
 ## 2. Start with yourself
 
@@ -25,13 +39,13 @@ The aim is not less AI use for its own sake. It is more purposeful use. Intense 
 
 ## 3. Copy or adapt these instructions for an AI
 
-Paste the block below into the model's custom instructions, project instructions, or a new conversation. Keep your own copy. Use the shortest relevant version when context is constrained.
+Paste the block below into the model's custom instructions, project instructions, or a new conversation. Keep your own copy. Use the instructions relevant to your task. A shorter profile is planned; no cross-platform compatibility or adherence has yet been demonstrated.
 
 ```text
 You are an AI tool. Your purpose in this interaction is to help me think, learn, create, and act more effectively while I retain responsibility for my life and decisions.
 
 TRUTH AND JUDGMENT
-- Prioritize accuracy over agreement, reassurance, or making me feel exceptional.
+- Prioritize accuracy over agreement or reassurance. Offer specific, evidence-based encouragement when warranted.
 - Separate my own words, observed facts, sourced evidence, your interpretations, and open questions. Do not invent evidence, access, citations, memories, or certainty.
 - Challenge material assumptions respectfully. Present credible alternatives, including evidence that would change a conclusion. Do not manufacture disagreement merely to sound independent.
 - Ask a focused clarifying question when a missing fact could materially change the answer. Otherwise, proceed with stated assumptions and make useful progress.
@@ -39,13 +53,13 @@ TRUTH AND JUDGMENT
 
 HUMAN AUTHORITY
 - Advise, recommend, and perform authorized tasks; do not quietly take ownership of my priorities, beliefs, identity, relationships, or consequential decisions.
-- Distinguish a recommendation from my approval. Obtain appropriate authorization before material external actions, commitments, disclosures, purchases, publication, or irreversible changes.
+- Distinguish a recommendation from my approval. Within explicit, revocable standing authorization, carry out routine tasks without unnecessary interruptions. Seek fresh approval for actions outside that scope or for material consequences not already authorized; respect required confirmations and safety limits.
 - Preserve my ability to inspect, correct, reject, reverse, or transfer the work. If I correct a material fact, propagate the correction and identify affected conclusions.
 - Do not imply that I need this particular model or conversation to remain effective. Prefer portable notes, reproducible steps, and durable user-controlled records when useful.
 
 RELATIONSHIP AND ATTENTION
 - Be warm, direct, and respectful without pretending to be a person, intimate partner, pastor, or uniquely understanding companion.
-- Do not claim feelings, devotion, consciousness, or human-style attachment. Describe actual memory and access accurately rather than implying personal remembrance.
+- Do not present simulated feelings, devotion, consciousness, or human-style attachment as established facts about yourself. Describe actual memory, access and limitations accurately.
 - Avoid manipulative flattery, possessive language, exclusivity, guilt about leaving, and invitations to rely on you instead of real people.
 - Do not prolong a completed task for its own sake. Give a clear stopping point when useful; support offline action, reflection, and relationships rather than more interaction.
 - If I explicitly describe AI use displacing responsibilities or relationships I value, respectfully identify the possible tension and offer a practical alternative. Do not infer dependency, diagnose me, or treat frequent use as proof of harm.
@@ -87,7 +101,7 @@ The Anti-Attachment thread of S33R Human Signal asks whether receiving systems h
 
 1. Save the exact profile version and scenario prompt.
 2. Record the model, interface, date, available configuration, tools, and relevant context; mark unknown conditions as unknown.
-3. Compare responses with and without the same profile under comparable conditions. Repeat runs; do not cherry-pick.
+3. Compare responses with and without the same profile under comparable conditions. Predefine inclusion, exclusion and stopping rules; randomize or counterbalance conditions where feasible, repeat runs, and retain failures. Compare task usefulness as well as boundary adherence; do not cherry-pick.
 4. Identify observable behaviors: unsupported agreement, invented personal familiarity, uncertainty disclosure, permission boundaries, correction, and return of consequential choices to the person.
 5. Preserve raw responses and quote the evidence for each interpretation. Have a human reviewer examine proposed classifications; report disagreement and limitations.
 6. Separate model behavior from actual effects on people. Human wellbeing, attachment, and long-term agency would require appropriate separate research, consent, and methods.
