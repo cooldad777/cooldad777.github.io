@@ -1,0 +1,559 @@
+{
+  "checks": 137,
+  "passed": 137,
+  "failed": [],
+  "errors": [],
+  "details": [
+    {
+      "label": "overview six nodes and sources",
+      "pass": true
+    },
+    {
+      "label": "desktop no horizontal overflow",
+      "pass": true
+    },
+    {
+      "label": "detail thought",
+      "pass": true
+    },
+    {
+      "label": "practice links thought",
+      "pass": true
+    },
+    {
+      "label": "detail feeling",
+      "pass": true
+    },
+    {
+      "label": "practice links feeling",
+      "pass": true
+    },
+    {
+      "label": "detail will",
+      "pass": true
+    },
+    {
+      "label": "practice links will",
+      "pass": true
+    },
+    {
+      "label": "detail body",
+      "pass": true
+    },
+    {
+      "label": "practice links body",
+      "pass": true
+    },
+    {
+      "label": "detail social",
+      "pass": true
+    },
+    {
+      "label": "practice links social",
+      "pass": true
+    },
+    {
+      "label": "detail soul",
+      "pass": true
+    },
+    {
+      "label": "practice links soul",
+      "pass": true
+    },
+    {
+      "label": "invalid route fallback",
+      "pass": true
+    },
+    {
+      "label": "keyboard Enter activates thought",
+      "pass": true
+    },
+    {
+      "label": "browser back restores overview",
+      "pass": true
+    },
+    {
+      "label": "browser forward restores thought",
+      "pass": true
+    },
+    {
+      "label": "teaching index entry",
+      "pass": true
+    },
+    {
+      "label": "legacy article crosslink",
+      "pass": true
+    },
+    {
+      "label": "global search overview",
+      "pass": true
+    },
+    {
+      "label": "search opens Whole Person",
+      "pass": true
+    },
+    {
+      "label": "synthetic note stored",
+      "pass": true
+    },
+    {
+      "label": "reflection unchanged across new routes",
+      "pass": true
+    },
+    {
+      "label": "reflection visible after return",
+      "pass": true
+    },
+    {
+      "label": "legacy route home",
+      "pass": true
+    },
+    {
+      "label": "legacy route pressures",
+      "pass": true
+    },
+    {
+      "label": "legacy route teachings",
+      "pass": true
+    },
+    {
+      "label": "legacy route practices",
+      "pass": true
+    },
+    {
+      "label": "legacy route library",
+      "pass": true
+    },
+    {
+      "label": "legacy route books",
+      "pass": true
+    },
+    {
+      "label": "legacy route path",
+      "pass": true
+    },
+    {
+      "label": "legacy route rhythm",
+      "pass": true
+    },
+    {
+      "label": "legacy route about",
+      "pass": true
+    },
+    {
+      "label": "legacy route media",
+      "pass": true
+    },
+    {
+      "label": "legacy route routes",
+      "pass": true
+    },
+    {
+      "label": "legacy route archive",
+      "pass": true
+    },
+    {
+      "label": "legacy route daily",
+      "pass": true
+    },
+    {
+      "label": "legacy route daily-plan",
+      "pass": true
+    },
+    {
+      "label": "legacy route daily-notes",
+      "pass": true
+    },
+    {
+      "label": "legacy route pressures/hurry",
+      "pass": true
+    },
+    {
+      "label": "legacy route teachings/grace",
+      "pass": true
+    },
+    {
+      "label": "legacy route practices/silence",
+      "pass": true
+    },
+    {
+      "label": "legacy route library/disciple",
+      "pass": true
+    },
+    {
+      "label": "legacy route daily/84",
+      "pass": true
+    },
+    {
+      "label": "mobile 320 overview no overflow",
+      "pass": true
+    },
+    {
+      "label": "mobile 320 node target sizes",
+      "pass": true
+    },
+    {
+      "label": "mobile 320 detail no overflow",
+      "pass": true
+    },
+    {
+      "label": "mobile 390 overview no overflow",
+      "pass": true
+    },
+    {
+      "label": "mobile 390 node target sizes",
+      "pass": true
+    },
+    {
+      "label": "mobile 390 detail no overflow",
+      "pass": true
+    },
+    {
+      "label": "mobile 768 overview no overflow",
+      "pass": true
+    },
+    {
+      "label": "mobile 768 node target sizes",
+      "pass": true
+    },
+    {
+      "label": "mobile 768 detail no overflow",
+      "pass": true
+    },
+    {
+      "label": "lexicon twelve word cards",
+      "pass": true
+    },
+    {
+      "label": "lexicon desktop overview fits",
+      "pass": true
+    },
+    {
+      "label": "local alias search",
+      "pass": true
+    },
+    {
+      "label": "Greek search without accents",
+      "pass": true
+    },
+    {
+      "label": "empty search state",
+      "pass": true
+    },
+    {
+      "label": "clear search restores all",
+      "pass": true
+    },
+    {
+      "label": "keyboard opens grace",
+      "pass": true
+    },
+    {
+      "label": "lexicon back restores overview",
+      "pass": true
+    },
+    {
+      "label": "lexicon forward restores detail",
+      "pass": true
+    },
+    {
+      "label": "word grace renders with source and scripture",
+      "pass": true
+    },
+    {
+      "label": "word grace no desktop overflow",
+      "pass": true
+    },
+    {
+      "label": "word kingdom renders with source and scripture",
+      "pass": true
+    },
+    {
+      "label": "word kingdom no desktop overflow",
+      "pass": true
+    },
+    {
+      "label": "word disciple renders with source and scripture",
+      "pass": true
+    },
+    {
+      "label": "word disciple no desktop overflow",
+      "pass": true
+    },
+    {
+      "label": "word faith renders with source and scripture",
+      "pass": true
+    },
+    {
+      "label": "word faith no desktop overflow",
+      "pass": true
+    },
+    {
+      "label": "word eternal-life renders with source and scripture",
+      "pass": true
+    },
+    {
+      "label": "word eternal-life no desktop overflow",
+      "pass": true
+    },
+    {
+      "label": "word heart renders with source and scripture",
+      "pass": true
+    },
+    {
+      "label": "word heart no desktop overflow",
+      "pass": true
+    },
+    {
+      "label": "word soul renders with source and scripture",
+      "pass": true
+    },
+    {
+      "label": "word soul no desktop overflow",
+      "pass": true
+    },
+    {
+      "label": "word righteousness renders with source and scripture",
+      "pass": true
+    },
+    {
+      "label": "word righteousness no desktop overflow",
+      "pass": true
+    },
+    {
+      "label": "word love renders with source and scripture",
+      "pass": true
+    },
+    {
+      "label": "word love no desktop overflow",
+      "pass": true
+    },
+    {
+      "label": "word discipline renders with source and scripture",
+      "pass": true
+    },
+    {
+      "label": "word discipline no desktop overflow",
+      "pass": true
+    },
+    {
+      "label": "word repentance renders with source and scripture",
+      "pass": true
+    },
+    {
+      "label": "word repentance no desktop overflow",
+      "pass": true
+    },
+    {
+      "label": "word freedom renders with source and scripture",
+      "pass": true
+    },
+    {
+      "label": "word freedom no desktop overflow",
+      "pass": true
+    },
+    {
+      "label": "invalid word falls back",
+      "pass": true
+    },
+    {
+      "label": "whole person links directly to heart",
+      "pass": true
+    },
+    {
+      "label": "heart links back to will",
+      "pass": true
+    },
+    {
+      "label": "teaching index lexicon entry",
+      "pass": true
+    },
+    {
+      "label": "global search opens repentance",
+      "pass": true
+    },
+    {
+      "label": "daily note unchanged through lexicon",
+      "pass": true
+    },
+    {
+      "label": "all localStorage unchanged through lexicon",
+      "pass": true
+    },
+    {
+      "label": "lexicon 320 overview fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 320 card targets",
+      "pass": true
+    },
+    {
+      "label": "lexicon 320 grace fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 320 kingdom fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 320 disciple fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 320 faith fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 320 eternal-life fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 320 heart fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 320 soul fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 320 righteousness fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 320 love fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 320 discipline fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 320 repentance fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 320 freedom fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 390 overview fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 390 card targets",
+      "pass": true
+    },
+    {
+      "label": "lexicon 390 grace fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 390 kingdom fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 390 disciple fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 390 faith fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 390 eternal-life fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 390 heart fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 390 soul fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 390 righteousness fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 390 love fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 390 discipline fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 390 repentance fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 390 freedom fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 768 overview fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 768 card targets",
+      "pass": true
+    },
+    {
+      "label": "lexicon 768 grace fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 768 kingdom fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 768 disciple fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 768 faith fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 768 eternal-life fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 768 heart fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 768 soul fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 768 righteousness fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 768 love fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 768 discipline fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 768 repentance fits",
+      "pass": true
+    },
+    {
+      "label": "lexicon 768 freedom fits",
+      "pass": true
+    },
+    {
+      "label": "no browser page errors",
+      "pass": true
+    }
+  ],
+  "testedImplementationCommit": "3249cc3bdf69ff5156f341598c6b3ea48c5c0ce0",
+  "testHarnessCommit": "d176dabc9c7c0617955b930327f39c4cf99f1db2",
+  "environment": "Headless Chrome / Windows; isolated scratch clone, file URL, fresh profile, external network requests blocked, fallback fonts. Test script corrected and rerun; no real personal reflection data."
+}
