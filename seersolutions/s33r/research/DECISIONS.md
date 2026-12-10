@@ -15,3 +15,9 @@ Stage 01 · 2026-12-09 · Proposed by implementing assistant; final owner review
 - D10: Version 3.0.0 identifies the portable product; source JSON is canonical. Static HTML and Markdown derived from the same source at build time. Stage 03 owns interactive assembly. No account, remote profile submission or persistent storage introduced.
 - D11: Platform documentation is guidance, not account configuration or proof of adherence. Generic chat fallback for unverified surfaces. No live model requests, settings changes or external actions in this stage.
 - D12: Main has diverged; preserve review branch and separate workstreams. No merge or publication.
+
+## Stage 03 · 2026-12-09
+- D13: Use one mobile-first inline builder ahead of explanatory content; retain eight static downloads as a fallback. No account or custom free text in this stage, minimizing sensitive input and contradictory instructions.
+- D14: Three optional bounded working preferences: concise answers, evidence visibility, resumable work. None changes authorization, safety or the core. Version 3.0.0 profile source unchanged; custom exports append a labeled preferences section. Preset filenames/content match Stage 02.
+- D15: Character limits are user-selected advisory budgets, not provider guarantees; no truncation. Local Blob export and clipboard only. No storage or telemetry. Reload/reset clears selections; browser and receiving AI policies are separate.
+- D16: Keep review branch isolated despite main divergence; no automatic merge or release.

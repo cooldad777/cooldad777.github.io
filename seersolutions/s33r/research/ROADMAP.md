@@ -16,3 +16,6 @@ Before each stage read FOUNDATION.md, RESEARCH_LEDGER.md, DECISIONS.md and last 
 
 ## Stage 02 checkpoint
 Stage 01 accepted for continued development by owner. Stage 02 product uses a canonical versioned JSON source, 2 core variants × 4 module combinations = 8 ready-made Markdown files. Stage 03 should reuse this source and rendering order, export locally, preserve exact text for preset combinations, and add optional user preferences only without contradicting the core or implying authority. No storage or telemetry by default; do not collect private profile content. Current main diverged due to other workstreams: do not merge/rebase here; reconcile on explicit release review.
+
+## Stage 03 checkpoint
+Stage 02 accepted for continued development. Builder uses canonical v3.0.0 JSON at runtime and preserves eight presets exactly. Three optional fixed working preferences are additive, not authority grants. Character budget is advisory, never truncates exports. No free text, persistence, telemetry or profile submission. Stage 04 owns the reproducible measurement protocol and model experiments; do not assume the builder establishes efficacy.
