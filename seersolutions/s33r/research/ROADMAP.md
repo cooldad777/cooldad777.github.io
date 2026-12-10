@@ -1,0 +1,15 @@
+# Human agency workstream — permanent roadmap
+Owner: Ryan See. Scope: S33R Human Signal and Personal Intelligence Boundaries. Branch: editorial/human-agency; review PR #18. Baseline for Stage 01: 87135d751fa54adad7b84df8aa429a6ce9261a00. Production is protected. Public-safe project notes only; no private chat transcripts, confidential or employer materials.
+
+## Stages
+| Stage | Deliverable | Acceptance gate |
+|---|---|---|
+| 01 | Intellectual foundation; version 2.1 corrections; evidence ledger, decisions, QA | Preserve historic data; distinguish norms/behavior/outcomes; working links, matching prompt; review before release. |
+| 02 | Portable profile product: concise, full, optional Christian and task-specific modules; adoption instructions | Clear precedence, version metadata, no contradictory instructions, coherent page/export, practical platform checks without claiming enforcement. |
+| 03 | Minimal personal boundary builder | Local-first, no account/telemetry or diagnostic scoring; keyboard/mobile, accurate export, privacy inspection. |
+| 04 | Human Signal reproducible research | Separate rubric dimensions, negative controls, paired comparisons, repeated conditions, independent reviewer agreement, transparent failures and limits; no real-world sensitive tasks. |
+| 05 | Ecosystem integration | Coordinate links with each workstream owner, preserve distinct missions; no edits outside scope without agreement. |
+| 06 | Independent review and release | Separate reviewer, adversarial/UX/accessibility/source checks; owner approves exact commit; verify deployment. |
+
+## Execution protocol
+Before each stage read FOUNDATION.md, RESEARCH_LEDGER.md, DECISIONS.md and last QA. Check current branch head and main; compare scope, do not overwrite others. Keep changes within anti-attachment/, assets/anti-attachment-framework.md, assets/human-agency.css, and seersolutions/s33r/. Portfolio was adjusted before Stage 01 and is frozen here; no edits to other workstreams, commercial pages or personal homepage. Never push to main without explicit release approval. GO authorizes the described stage only, not deployment. Record actual test commands/results, limitations, rollback commit, and next acceptance gate. Prefer small commits and clean worktrees. Avoid claiming independent reviewer validation when only author-run checks occurred. The next stage starts from the verified head, not from chat recall.
