@@ -1,0 +1,1765 @@
+{
+  "date": "2026-12-10",
+  "verdict": "HOLD_STAGE_02_EXIT",
+  "scope": "Static editorial acceptance only: all 101 receipt dispositions, 23 fresh publisher passage reviews in this session, and all 29 exercise design reviews. Prior Pass IX evidence inherited, not independently rereread. No live exercise or musician testing, rights approval, audio or deployment.",
+  "baseline": {
+    "ledger": "57c28344f8f9805e1e18982658a0667b6d959eaa",
+    "graph": "e8fff0d044e4627a337c6ee21c70c247118c9f7c",
+    "canon": "81d56e1eac3acaf9837e45610e366598c0dca321",
+    "manifest": "a1b2f077cb1d6460cdbfbec6d6a7ce27deebcd85"
+  },
+  "protected": {
+    "main": "e1835e54e5e92e46ff7fa5b450650a71060aa88f",
+    "research": "e1835e54e5e92e46ff7fa5b450650a71060aa88f",
+    "stage3": "7f0d100bc5507d9a1282b7cff6a5e284ce78d60f"
+  },
+  "summary": {
+    "working_canon": 101,
+    "desk_dispositions": 101,
+    "fresh_pass10": 23,
+    "remaining_67_fresh": 23,
+    "prior_pass9_fresh": 34,
+    "bounded_subset": 57,
+    "excluded_working": 44,
+    "archive_original": 119,
+    "archive_and_excluded": 163,
+    "exercises": 29,
+    "exercise_pass": 15,
+    "exercise_revise": 14,
+    "modules_with_subset": 29,
+    "previous_nine_freshened": 9,
+    "principles_with_subset": 16
+  },
+  "checks": {
+    "baseline": true,
+    "graph_hash": true,
+    "all_work": true,
+    "subset_valid": true,
+    "partition": true,
+    "exercises": true,
+    "prerequisite_dag": true,
+    "exercise_prerequisites": true,
+    "modules": true,
+    "principles": true,
+    "prior_nine": true,
+    "held_excluded": true,
+    "no_release": true,
+    "protected": true
+  },
+  "claim_dispositions": [
+    {
+      "claim_id": "claim-learn_lines",
+      "source_url": "https://www.premierguitar.com/lessons/digging-deeper-let-your-line-shine",
+      "decision": "pass9_review_inherited_internal_candidate",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-learn_southpaw",
+      "source_url": "https://acousticguitar.com/julian-lage-on-how-to-play-his-position-shifting-guitar-bass-duet-double-southpaw/",
+      "decision": "pass10_fresh_scoped_support",
+      "review": {
+        "date": "2026-12-10",
+        "locator": "84–89",
+        "note": "Supports forearm-led shifts and Elvin Jones inspiration; no universal mechanics or injury claim.",
+        "source_url": "https://acousticguitar.com/julian-lage-on-how-to-play-his-position-shifting-guitar-bass-duet-double-southpaw/"
+      },
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-read_transmitting",
+      "source_url": "https://www.premierguitar.com/artists/julian-lage-interview",
+      "decision": "pass9_review_inherited_internal_candidate",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-read_twang",
+      "source_url": "https://www.premierguitar.com/artists/guitarists/julian-lage-surrender-to-the-twang",
+      "decision": "pass10_fresh_scoped_support",
+      "review": {
+        "date": "2026-12-10",
+        "locator": "105–112; 147–151",
+        "note": "Integrated guitar and amp; rhythm internalization by tapping and singing, personal teaching experience.",
+        "source_url": "https://www.premierguitar.com/artists/guitarists/julian-lage-surrender-to-the-twang"
+      },
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-read_limitations",
+      "source_url": "https://www.premierguitar.com/features/artist-features/julian-lage-the-art-of-limitations",
+      "decision": "pass10_fresh_scoped_support",
+      "review": {
+        "date": "2026-12-10",
+        "locator": "88–98",
+        "note": "Timed drafting and deferred selection explicit; duration varies, no fixed target.",
+        "source_url": "https://www.premierguitar.com/features/artist-features/julian-lage-the-art-of-limitations"
+      },
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-read_worldsfair_return",
+      "source_url": "https://www.fretboardjournal.com/features/revisiting-worlds-fair-with-julian-lage/",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-gw_ramble",
+      "source_url": "https://www.guitarworld.com/lessons/riffing-in-68-and-how-to-play-the-ramble",
+      "decision": "pass10_fresh_scoped_support",
+      "review": {
+        "date": "2026-12-10",
+        "locator": "137–141",
+        "note": "Recurring motif transferred to bass; alternate subdivisions over 6/8. Does not specifically prescribe our twelve-pulse tapping.",
+        "source_url": "https://www.guitarworld.com/lessons/riffing-in-68-and-how-to-play-the-ramble"
+      },
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-gw_atlantic",
+      "source_url": "https://www.guitarworld.com/lessons/thematic-development-and-how-to-play-atlantic-limited",
+      "decision": "pass10_fresh_scoped_support",
+      "review": {
+        "date": "2026-12-10",
+        "locator": "134–142",
+        "note": "Recurring figure, fragments and purposeful spaces supported.",
+        "source_url": "https://www.guitarworld.com/lessons/thematic-development-and-how-to-play-atlantic-limited"
+      },
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-gw_ensemble",
+      "source_url": "https://www.guitarworld.com/lessons/ensemble-oriented-composing-and-how-to-play-atlantic-limited",
+      "decision": "pass9_review_inherited_internal_candidate",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-gw_splendor",
+      "source_url": "https://www.guitarworld.com/lessons/get-creative-with-your-compositions",
+      "decision": "pass10_fresh_scoped_support",
+      "review": {
+        "date": "2026-12-10",
+        "locator": "134–141,151",
+        "note": "Groove generated several variants; trio structure informs final choice.",
+        "source_url": "https://www.guitarworld.com/lessons/get-creative-with-your-compositions"
+      },
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-gw_range",
+      "source_url": "https://www.guitarworld.com/lessons/learn-to-explore-the-guitars-range-with-these-wide-reaching-jazz-licks",
+      "decision": "pass10_fresh_scoped_support",
+      "review": {
+        "date": "2026-12-10",
+        "locator": "253–264",
+        "note": "Changing instrument altered approach to low register; intentionally explores range.",
+        "source_url": "https://www.guitarworld.com/lessons/learn-to-explore-the-guitars-range-with-these-wide-reaching-jazz-licks"
+      },
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-gw_wordsmith",
+      "source_url": "https://www.guitarworld.com/lessons/learn-how-to-build-solo-guitar-based-compositions",
+      "decision": "pass10_fresh_scoped_support",
+      "review": {
+        "date": "2026-12-10",
+        "locator": "148–159",
+        "note": "Multiple functions can produce coherent solo piece; no mandate for all pieces.",
+        "source_url": "https://www.guitarworld.com/lessons/learn-how-to-build-solo-guitar-based-compositions"
+      },
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-thompson_qual",
+      "source_url": "https://www.easeofbeing.com/digging-deeper-the-diving-board-effect",
+      "decision": "pass9_review_inherited_internal_candidate",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-knkx_true",
+      "source_url": "https://www.knkx.org/podcast/studio-session-shorts/2026-10-06/guitarist-composer-julian-lage",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-gw_dimeola-virtuosity",
+      "source_url": "https://www.guitarworld.com/artists/guitarists/julian-lage-and-al-di-meola-in-conversation",
+      "decision": "pass9_review_inherited_internal_candidate",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-gw_dimeola-practice-change",
+      "source_url": "https://www.guitarworld.com/artists/guitarists/julian-lage-and-al-di-meola-in-conversation",
+      "decision": "pass9_review_inherited_internal_candidate",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-ej_scenes-enough-writing",
+      "source_url": "https://www.everythingjazz.com/story/julian-lage-on-scenes-from-above-i-feel-like-im-at-the-beginning/",
+      "decision": "pass10_fresh_scoped_support",
+      "review": {
+        "date": "2026-12-10",
+        "locator": "84–91",
+        "note": "Writing leaves space for musicians; Opal remained mostly written.",
+        "source_url": "https://www.everythingjazz.com/story/julian-lage-on-scenes-from-above-i-feel-like-im-at-the-beginning/"
+      },
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-ej_scenes-self-appreciation",
+      "source_url": "https://www.everythingjazz.com/story/julian-lage-on-scenes-from-above-i-feel-like-im-at-the-beginning/",
+      "decision": "pass10_fresh_scoped_support",
+      "review": {
+        "date": "2026-12-10",
+        "locator": "98–100",
+        "note": "First-person account of learning to appreciate playing; no clinical conclusion.",
+        "source_url": "https://www.everythingjazz.com/story/julian-lage-on-scenes-from-above-i-feel-like-im-at-the-beginning/"
+      },
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-ej_scenes-community",
+      "source_url": "https://www.everythingjazz.com/story/julian-lage-on-scenes-from-above-i-feel-like-im-at-the-beginning/",
+      "decision": "pass10_fresh_scoped_support",
+      "review": {
+        "date": "2026-12-10",
+        "locator": "93–97",
+        "note": "Improvisation has deep lineage, structure and community; not comprehensive history.",
+        "source_url": "https://www.everythingjazz.com/story/julian-lage-on-scenes-from-above-i-feel-like-im-at-the-beginning/"
+      },
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-gp_acoustic-acoustic-loudness",
+      "source_url": "https://www.guitarplayer.com/players/julian-lage-speak-to-me",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-gp_acoustic-solo-complete",
+      "source_url": "https://www.guitarplayer.com/players/julian-lage-speak-to-me",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-relix_2018-old-habits",
+      "source_url": "https://relix.com/features/detail/spotlight_julian_lage",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-aaj_2009-receive-influences",
+      "source_url": "https://www.allaboutjazz.com/julian-lage-stepping-into-the-limelight-julian-lage-by-rj-deluke",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-oregon_2015-technical-context",
+      "source_url": "https://www.oregonmusicnews.com/2015-02-24-julian-lage-now-hot-new-major-guitar-voice-portland-jazz-festival-qa",
+      "decision": "pass10_fresh_scoped_support",
+      "review": {
+        "date": "2026-12-10",
+        "locator": "125–128",
+        "note": "Sight reading and variable-volume alternate picking were context-specific preparation.",
+        "source_url": "https://www.oregonmusicnews.com/2015-02-24-julian-lage-now-hot-new-major-guitar-voice-portland-jazz-festival-qa"
+      },
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-oregon_2015-repeat-arrangement",
+      "source_url": "https://www.oregonmusicnews.com/2015-02-24-julian-lage-now-hot-new-major-guitar-voice-portland-jazz-festival-qa",
+      "decision": "pass10_fresh_scoped_support",
+      "review": {
+        "date": "2026-12-10",
+        "locator": "128–131",
+        "note": "Repeating arrangements faithfully is an acknowledged challenge; does not itself prescribe omission exercise.",
+        "source_url": "https://www.oregonmusicnews.com/2015-02-24-julian-lage-now-hot-new-major-guitar-voice-portland-jazz-festival-qa"
+      },
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_eldridge-tone-hearing",
+      "source_url": "https://www.fretboardjournal.com/features/interview-chris-eldridge-and-julian-lage/",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_eldridge-complement",
+      "source_url": "https://www.fretboardjournal.com/features/interview-chris-eldridge-and-julian-lage/",
+      "decision": "pass9_review_inherited_internal_candidate",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_kqed_nels-trust",
+      "source_url": "https://www.kqed.org/arts/10314475/ugly-sounds-beautiful-sounds-and-everything-in-between-a-talk-with-guitarist-julian-lage",
+      "decision": "pass10_fresh_scoped_support",
+      "review": {
+        "date": "2026-12-10",
+        "locator": "145–153",
+        "note": "Trust and adapting to surprising outcomes in Cline collaboration.",
+        "source_url": "https://www.kqed.org/arts/10314475/ugly-sounds-beautiful-sounds-and-everything-in-between-a-talk-with-guitarist-julian-lage"
+      },
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_kqed_nels-texture",
+      "source_url": "https://www.kqed.org/arts/10314475/ugly-sounds-beautiful-sounds-and-everything-in-between-a-talk-with-guitarist-julian-lage",
+      "decision": "pass10_fresh_scoped_support",
+      "review": {
+        "date": "2026-12-10",
+        "locator": "156–158",
+        "note": "Explicit Eric Harland band context, confirms earlier correction.",
+        "source_url": "https://www.kqed.org/arts/10314475/ugly-sounds-beautiful-sounds-and-everything-in-between-a-talk-with-guitarist-julian-lage"
+      },
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_grammy_speak-instrument-role",
+      "source_url": "https://www.grammy.com/news/julian-lage-interview-new-album-speak-to-me/",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_grammy_speak-omission-song",
+      "source_url": "https://www.grammy.com/news/julian-lage-interview-new-album-speak-to-me/",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_age30-quarter-note",
+      "source_url": "https://acousticguitar.com/julian-lage-at-30-a-visit-in-san-francisco-with-the-jazz-guitar-phenomenon/",
+      "decision": "pass10_fresh_scoped_support",
+      "review": {
+        "date": "2026-12-10",
+        "locator": "145–147",
+        "note": "Reporter observes pianist's improvement after quarter-note restriction; no proof of general efficacy or exact tap drill.",
+        "source_url": "https://acousticguitar.com/julian-lage-at-30-a-visit-in-san-francisco-with-the-jazz-guitar-phenomenon/"
+      },
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_age30-responsive-guitar",
+      "source_url": "https://acousticguitar.com/julian-lage-at-30-a-visit-in-san-francisco-with-the-jazz-guitar-phenomenon/",
+      "decision": "pass10_fresh_scoped_support",
+      "review": {
+        "date": "2026-12-10",
+        "locator": "125–128",
+        "note": "Reporter describes choosing responsive guitar after change in approach; no clinical causal inference.",
+        "source_url": "https://acousticguitar.com/julian-lage-at-30-a-visit-in-san-francisco-with-the-jazz-guitar-phenomenon/"
+      },
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_blindfold-accompaniment",
+      "source_url": "https://downbeat.com/news/detail/blindfold-test-julian-lage",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_blindfold-register-rule",
+      "source_url": "https://downbeat.com/news/detail/blindfold-test-julian-lage",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_blindfold-orchestration",
+      "source_url": "https://downbeat.com/news/detail/blindfold-test-julian-lage",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_davis_dialogue-judgment",
+      "source_url": "https://celery-begonia-cm23.squarespace.com/jazz-speaks/in-constant-conversation-kris-davis-and-julian-lage-speak",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_davis_dialogue-recording",
+      "source_url": "https://celery-begonia-cm23.squarespace.com/jazz-speaks/in-constant-conversation-kris-davis-and-julian-lage-speak",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_davis_dialogue-identity",
+      "source_url": "https://celery-begonia-cm23.squarespace.com/jazz-speaks/in-constant-conversation-kris-davis-and-julian-lage-speak",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_ama-inner-critic",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "decision": "pass9_review_inherited_internal_candidate",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_ama-caricature",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "decision": "pass9_review_inherited_internal_candidate",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_ama-swing",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "decision": "pass9_review_inherited_internal_candidate",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_ama-plateau",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "decision": "pass9_review_inherited_internal_candidate",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_ama-blues-to-jazz",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "decision": "pass9_review_inherited_internal_candidate",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_ama-thumb-and-polyphony",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "decision": "pass9_review_inherited_internal_candidate",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_before_after-django-gesture",
+      "source_url": "https://www.jazztimes.com/features/lists/before-after-with-julian-lage/",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_before_after-frisell-integration",
+      "source_url": "https://www.jazztimes.com/features/lists/before-after-with-julian-lage/",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_before_after-hall-counterpoint",
+      "source_url": "https://www.jazztimes.com/features/lists/before-after-with-julian-lage/",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_before_after-khan-tuning",
+      "source_url": "https://www.jazztimes.com/features/lists/before-after-with-julian-lage/",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-watch_rig-signal-connection",
+      "source_url": "https://www.premierguitar.com/videos/rig-rundown/julian-lage",
+      "decision": "pass10_fresh_scoped_support",
+      "review": {
+        "date": "2026-12-10",
+        "locator": "91–95,109–114",
+        "note": "Direct remarks on simple signal and low-volume responsiveness; separate reused 2021 speech quote is not independent.",
+        "source_url": "https://www.premierguitar.com/videos/rig-rundown/julian-lage"
+      },
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-berklee2009-burton-leadership",
+      "source_url": "https://www.berklee.edu/news/alumni-profile-julian-lage-08",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-berklee2009-research-student",
+      "source_url": "https://www.berklee.edu/news/alumni-profile-julian-lage-08",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-capitalbop2013-colleague",
+      "source_url": "https://www.capitalbop.com/interview-gary-burton-julian-lage-the-legend-and-his-famous-protege-answer-five-questions/",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-capitalbop2013-exploration",
+      "source_url": "https://www.capitalbop.com/interview-gary-burton-julian-lage-the-legend-and-his-famous-protege-answer-five-questions/",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-capitalbop2013-cross-listening",
+      "source_url": "https://www.capitalbop.com/interview-gary-burton-julian-lage-the-legend-and-his-famous-protege-answer-five-questions/",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-flagpole2014-let-expire",
+      "source_url": "https://flagpole.com/music/music-features/2014/10/22/julian-lage-on-collaboration-in-the-new-age-of-guitar/",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-flagpole2014-individual-blueprint",
+      "source_url": "https://flagpole.com/music/music-features/2014/10/22/julian-lage-on-collaboration-in-the-new-age-of-guitar/",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-oregon2017-duo-research",
+      "source_url": "https://www.oregonmusicnews.com/julian-lage-profile",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-oregon2017-artistic-care",
+      "source_url": "https://www.oregonmusicnews.com/julian-lage-profile",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-mr2018-breath",
+      "source_url": "https://www.musicradar.com/news/10-questions-for-julian-lage-a-lot-of-tension-and-related-issues-can-be-connected-to-how-we-breathe-as-guitarists",
+      "decision": "pass10_fresh_scoped_support",
+      "review": {
+        "date": "2026-12-10",
+        "locator": "200–203",
+        "note": "Personal retrospective; ordinary breathing and nonclinical scope.",
+        "source_url": "https://www.musicradar.com/news/10-questions-for-julian-lage-a-lot-of-tension-and-related-issues-can-be-connected-to-how-we-breathe-as-guitarists"
+      },
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-mr2018-metronome-kaye",
+      "source_url": "https://www.musicradar.com/news/10-questions-for-julian-lage-a-lot-of-tension-and-related-issues-can-be-connected-to-how-we-breathe-as-guitarists",
+      "decision": "pass10_fresh_scoped_support",
+      "review": {
+        "date": "2026-12-10",
+        "locator": "182–183",
+        "note": "Recorded Carol Kaye example of musical metronome practice; no claim of direct instruction.",
+        "source_url": "https://www.musicradar.com/news/10-questions-for-julian-lage-a-lot-of-tension-and-related-issues-can-be-connected-to-how-we-breathe-as-guitarists"
+      },
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-mr2018-recording-variable",
+      "source_url": "https://www.musicradar.com/news/10-questions-for-julian-lage-a-lot-of-tension-and-related-issues-can-be-connected-to-how-we-breathe-as-guitarists",
+      "decision": "pass10_fresh_scoped_support",
+      "review": {
+        "date": "2026-12-10",
+        "locator": "185–187",
+        "note": "Distinguishes recording and performance variables.",
+        "source_url": "https://www.musicradar.com/news/10-questions-for-julian-lage-a-lot-of-tension-and-related-issues-can-be-connected-to-how-we-breathe-as-guitarists"
+      },
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-mr2018-balance",
+      "source_url": "https://www.musicradar.com/news/10-questions-for-julian-lage-a-lot-of-tension-and-related-issues-can-be-connected-to-how-we-breathe-as-guitarists",
+      "decision": "pass10_fresh_scoped_support",
+      "review": {
+        "date": "2026-12-10",
+        "locator": "192–198",
+        "note": "Broader interests, time/groove/accompaniment and narrative goals.",
+        "source_url": "https://www.musicradar.com/news/10-questions-for-julian-lage-a-lot-of-tension-and-related-issues-can-be-connected-to-how-we-breathe-as-guitarists"
+      },
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-mr2024-shuffle",
+      "source_url": "https://www.musicradar.com/news/julian-lage-speak-to-me-interview",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-mr2024-punctuation",
+      "source_url": "https://www.musicradar.com/news/julian-lage-speak-to-me-interview",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-mr2024-sound-forward",
+      "source_url": "https://www.musicradar.com/news/julian-lage-speak-to-me-interview",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-mr2024-orchestration",
+      "source_url": "https://www.musicradar.com/news/julian-lage-speak-to-me-interview",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-mr2024-jeffbeck",
+      "source_url": "https://www.musicradar.com/news/julian-lage-speak-to-me-interview",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-ej2025-world-instrument",
+      "source_url": "https://www.everythingjazz.com/story/julian-lage-the-shape-shifter/",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-ej2025-room-solo",
+      "source_url": "https://www.everythingjazz.com/story/julian-lage-the-shape-shifter/",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-thirdstory2021-speech-weight",
+      "source_url": "https://www.third-story.com/listen/julianlage",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-vg2015-squeaks",
+      "source_url": "https://www.vintageguitar.com/22798/julian-lage-2/",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-vg2015-musical-intention",
+      "source_url": "https://www.vintageguitar.com/22798/julian-lage-2/",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-vg2015-rest",
+      "source_url": "https://www.vintageguitar.com/22798/julian-lage-2/",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-vg2015-implication",
+      "source_url": "https://www.vintageguitar.com/22798/julian-lage-2/",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-sf2000-study-crossings",
+      "source_url": "https://www.sfchronicle.com/bayarea/article/an-old-soul-twelve-year-old-julian-lage-will-3240386.php",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-sf2000-expression-first",
+      "source_url": "https://www.sfchronicle.com/bayarea/article/an-old-soul-twelve-year-old-julian-lage-will-3240386.php",
+      "decision": "pass10_fresh_scoped_support",
+      "review": {
+        "date": "2026-12-10",
+        "locator": "162–164",
+        "note": "At twelve described improvisation as early expressive pathway; historical personal account, no universal pedagogy.",
+        "source_url": "https://www.sfchronicle.com/bayarea/article/an-old-soul-twelve-year-old-julian-lage-will-3240386.php"
+      },
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-acquaro2015-single-note",
+      "source_url": "https://acquaro.com/2015/10/08/julian-lage-an-interview/",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-acquaro2015-open-score",
+      "source_url": "https://acquaro.com/2015/10/08/julian-lage-an-interview/",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-acquaro2015-instrument-specific",
+      "source_url": "https://acquaro.com/2015/10/08/julian-lage-an-interview/",
+      "decision": "exclude_from_bounded_subset_pending_reread",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-learn_quiet",
+      "source_url": "https://acousticguitar.com/5-minute-lesson-practice-warm-up-tips-by-julian-lage/",
+      "decision": "pass9_review_inherited_internal_candidate",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-learn_acoustic_tone",
+      "source_url": "https://acousticguitar.com/5-minute-lesson-julian-lage-teaches-you-how-to-get-great-acoustic-guitar-tone/",
+      "decision": "pass9_review_inherited_internal_candidate",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-learn_diving-both-strokes",
+      "source_url": "https://www.premierguitar.com/digging-deeper-the-diving-board-effect",
+      "decision": "pass9_review_inherited_internal_candidate",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-learn_diving-fretting-release",
+      "source_url": "https://www.premierguitar.com/digging-deeper-the-diving-board-effect",
+      "decision": "pass9_review_inherited_internal_candidate",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-read_davids-touchstone",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "decision": "pass9_review_inherited_internal_candidate",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-learn_three_dimensions",
+      "source_url": "https://www.premierguitar.com/digging-deeper-learning-tunes-in-three-dimensions",
+      "decision": "pass9_review_inherited_internal_candidate",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-read_davids-song-led",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "decision": "pass9_review_inherited_internal_candidate",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-learn_voicings",
+      "source_url": "https://www.premierguitar.com/digging-deeper-creative-chord-construction",
+      "decision": "pass9_review_inherited_internal_candidate",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-learn_voicings-one-note-motion",
+      "source_url": "https://www.premierguitar.com/digging-deeper-creative-chord-construction",
+      "decision": "pass9_review_inherited_internal_candidate",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-learn_voicings-kimock-octaves",
+      "source_url": "https://www.premierguitar.com/digging-deeper-creative-chord-construction",
+      "decision": "pass9_review_inherited_internal_candidate",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-learn_dimension",
+      "source_url": "https://acousticguitar.com/5-minute-lesson-julian-lage-teaches-how-to-add-dimension-to-your-playing/",
+      "decision": "pass9_review_inherited_internal_candidate",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-learn_comping-density",
+      "source_url": "https://www.premierguitar.com/digging-deeper-bridging-the-comping-gap",
+      "decision": "pass9_review_inherited_internal_candidate",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-gw_free",
+      "source_url": "https://www.guitarworld.com/lessons/how-free-exploration-can-inspire-new-compositional-creations",
+      "decision": "pass9_review_inherited_internal_candidate",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-gw_free-emergent-tonality",
+      "source_url": "https://www.guitarworld.com/lessons/how-free-exploration-can-inspire-new-compositional-creations",
+      "decision": "pass9_review_inherited_internal_candidate",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-learn_quiet-rut-improv",
+      "source_url": "https://acousticguitar.com/5-minute-lesson-practice-warm-up-tips-by-julian-lage/",
+      "decision": "pass9_review_inherited_internal_candidate",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-learn_comping",
+      "source_url": "https://www.premierguitar.com/digging-deeper-bridging-the-comping-gap",
+      "decision": "pass9_review_inherited_internal_candidate",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-learn_comping-phrase-architecture",
+      "source_url": "https://www.premierguitar.com/digging-deeper-bridging-the-comping-gap",
+      "decision": "pass9_review_inherited_internal_candidate",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_ama-practice-short",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "decision": "pass9_review_inherited_internal_candidate",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-read_davids",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "decision": "pass9_review_inherited_internal_candidate",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-read_davids-pause-investigation",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "decision": "pass9_review_inherited_internal_candidate",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-harrison2019_public-tradition",
+      "source_url": "https://joelharrison.substack.com/p/my-interview-with-julian-lage",
+      "decision": "pass9_review_inherited_internal_candidate",
+      "publication_authorized": false
+    }
+  ],
+  "exercise_reviews": [
+    {
+      "exercise_id": "exercise-notice",
+      "technique_id": "tech-notice",
+      "design_review": "revise",
+      "musical_usefulness": "Observation is useful; support is not demonstrated by breathing alone.",
+      "proposed_delivery_note": "Rest instrument comfortably; notice one easy note or imagine its onset. Do not alter posture to match an artist.",
+      "accessibility": "Optional listener path; no equipment purchase, forced posture, performance score or timed mastery.",
+      "originality": "Original editorial exercise as labeled; desk inspection only, not exhaustive similarity or rights clearance.",
+      "test_type": "static pedagogical review; no live playing, listening, or user testing",
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-quiet",
+      "technique_id": "tech-quiet",
+      "design_review": "pass",
+      "musical_usefulness": "Simple contrast and decay listening are accessible; no force or gear requirement.",
+      "proposed_delivery_note": "Optional listen-only comparison or hum quietly.",
+      "accessibility": "Optional listener path; no equipment purchase, forced posture, performance score or timed mastery.",
+      "originality": "Original editorial exercise as labeled; desk inspection only, not exhaustive similarity or rights clearance.",
+      "test_type": "static pedagogical review; no live playing, listening, or user testing",
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-pick",
+      "technique_id": "tech-pick",
+      "design_review": "pass",
+      "musical_usefulness": "Two gentle stroke directions isolate a manageable variable; no instruction to press hard.",
+      "proposed_delivery_note": "Try on one open string; if pain stop; listener hears onset/end without inferring mechanics.",
+      "accessibility": "Optional listener path; no equipment purchase, forced posture, performance score or timed mastery.",
+      "originality": "Original editorial exercise as labeled; desk inspection only, not exhaustive similarity or rights clearance.",
+      "test_type": "static pedagogical review; no live playing, listening, or user testing",
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-shift",
+      "technique_id": "tech-shift",
+      "design_review": "pass",
+      "musical_usefulness": "Nearby positions reduce difficulty; forearm guidance is source-contextual, not universal.",
+      "proposed_delivery_note": "Use two neighboring positions or one string; listener compare registers.",
+      "accessibility": "Optional listener path; no equipment purchase, forced posture, performance score or timed mastery.",
+      "originality": "Original editorial exercise as labeled; desk inspection only, not exhaustive similarity or rights clearance.",
+      "test_type": "static pedagogical review; no live playing, listening, or user testing",
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-touchstone",
+      "technique_id": "tech-touchstone",
+      "design_review": "revise",
+      "musical_usefulness": "Familiar reference is subjective and listener analogy is only editorial.",
+      "proposed_delivery_note": "Compare two comfortable gestures or two familiar sounds; no pass/fail body score.",
+      "accessibility": "Optional listener path; no equipment purchase, forced posture, performance score or timed mastery.",
+      "originality": "Original editorial exercise as labeled; desk inspection only, not exhaustive similarity or rights clearance.",
+      "test_type": "static pedagogical review; no live playing, listening, or user testing",
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-instrument",
+      "technique_id": "tech-instrument",
+      "design_review": "revise",
+      "musical_usefulness": "Settings comparison assumes amp and electricity; safe listening and no shopping needed.",
+      "proposed_delivery_note": "If no amp, compare two comfortable acoustic touches. Keep volume low and do not open equipment.",
+      "accessibility": "Optional listener path; no equipment purchase, forced posture, performance score or timed mastery.",
+      "originality": "Original editorial exercise as labeled; desk inspection only, not exhaustive similarity or rights clearance.",
+      "test_type": "static pedagogical review; no live playing, listening, or user testing",
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-resonance",
+      "technique_id": "tech-resonance",
+      "design_review": "pass",
+      "musical_usefulness": "Ordinary tuning and decay observation are appropriate; no tuning manipulation required.",
+      "proposed_delivery_note": "No retuning required; listen-only option.",
+      "accessibility": "Optional listener path; no equipment purchase, forced posture, performance score or timed mastery.",
+      "originality": "Original editorial exercise as labeled; desk inspection only, not exhaustive similarity or rights clearance.",
+      "test_type": "static pedagogical review; no live playing, listening, or user testing",
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-sing",
+      "technique_id": "tech-sing",
+      "design_review": "pass",
+      "musical_usefulness": "Original speech is low-barrier and avoids copying musical phrases.",
+      "proposed_delivery_note": "Tap, silently count, hum, or speak; use own sentence.",
+      "accessibility": "Optional listener path; no equipment purchase, forced posture, performance score or timed mastery.",
+      "originality": "Original editorial exercise as labeled; desk inspection only, not exhaustive similarity or rights clearance.",
+      "test_type": "static pedagogical review; no live playing, listening, or user testing",
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-pulse",
+      "technique_id": "tech-pulse",
+      "design_review": "revise",
+      "musical_usefulness": "Continuing after click stops is original general drill, not proven by pianist anecdote.",
+      "proposed_delivery_note": "Tap or silently follow a comfortable pulse; optionally pause click and restart; no timing score.",
+      "accessibility": "Optional listener path; no equipment purchase, forced posture, performance score or timed mastery.",
+      "originality": "Original editorial exercise as labeled; desk inspection only, not exhaustive similarity or rights clearance.",
+      "test_type": "static pedagogical review; no live playing, listening, or user testing",
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-subdivide",
+      "technique_id": "tech-subdivide",
+      "design_review": "revise",
+      "musical_usefulness": "Twelve pulses need explicit instructions; not a replication of The Ramble's notation.",
+      "proposed_delivery_note": "Tap 12 evenly spaced pulses. Accent every third, then every fourth; keep spacing unchanged; stop if confusing.",
+      "accessibility": "Optional listener path; no equipment purchase, forced posture, performance score or timed mastery.",
+      "originality": "Original editorial exercise as labeled; desk inspection only, not exhaustive similarity or rights clearance.",
+      "test_type": "static pedagogical review; no live playing, listening, or user testing",
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-space",
+      "technique_id": "tech-space",
+      "design_review": "pass",
+      "musical_usefulness": "Original short phrase and response directly fits broad space principle.",
+      "proposed_delivery_note": "Use two easy notes or listen to silence.",
+      "accessibility": "Optional listener path; no equipment purchase, forced posture, performance score or timed mastery.",
+      "originality": "Original editorial exercise as labeled; desk inspection only, not exhaustive similarity or rights clearance.",
+      "test_type": "static pedagogical review; no live playing, listening, or user testing",
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-map",
+      "technique_id": "tech-map",
+      "design_review": "revise",
+      "musical_usefulness": "Pitch class vs octave needs beginner definition; no full fretboard mastery supported.",
+      "proposed_delivery_note": "Find one note name with a tuner or chart; compare same pitch name at two octaves if comfortable. Same name does not mean same frequency.",
+      "accessibility": "Optional listener path; no equipment purchase, forced posture, performance score or timed mastery.",
+      "originality": "Original editorial exercise as labeled; desk inspection only, not exhaustive similarity or rights clearance.",
+      "test_type": "static pedagogical review; no live playing, listening, or user testing",
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-line",
+      "technique_id": "tech-line",
+      "design_review": "pass",
+      "musical_usefulness": "Endpoint constraint useful and original; not proven as exact Lage method.",
+      "proposed_delivery_note": "Choose two familiar pitches; use two paths or sing the paths.",
+      "accessibility": "Optional listener path; no equipment purchase, forced posture, performance score or timed mastery.",
+      "originality": "Original editorial exercise as labeled; desk inspection only, not exhaustive similarity or rights clearance.",
+      "test_type": "static pedagogical review; no live playing, listening, or user testing",
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-song",
+      "technique_id": "tech-song",
+      "design_review": "revise",
+      "musical_usefulness": "Title overstates whole-song learning; activity only investigates melody and pulse.",
+      "proposed_delivery_note": "Start with one phrase of an original or lawfully learned melody, then notice its return and pulse; not full song mastery.",
+      "accessibility": "Optional listener path; no equipment purchase, forced posture, performance score or timed mastery.",
+      "originality": "Original editorial exercise as labeled; desk inspection only, not exhaustive similarity or rights clearance.",
+      "test_type": "static pedagogical review; no live playing, listening, or user testing",
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-outer-voices",
+      "technique_id": "tech-outer-voices",
+      "design_review": "pass",
+      "musical_usefulness": "Interdependence of melody and bass fits cited source; stretching explicitly avoided.",
+      "proposed_delivery_note": "Use separated notes or two recorded original parts if needed.",
+      "accessibility": "Optional listener path; no equipment purchase, forced posture, performance score or timed mastery.",
+      "originality": "Original editorial exercise as labeled; desk inspection only, not exhaustive similarity or rights clearance.",
+      "test_type": "static pedagogical review; no live playing, listening, or user testing",
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-inner-voice",
+      "technique_id": "tech-inner-voice",
+      "design_review": "revise",
+      "musical_usefulness": "Original instruction could exceed beginner polyphony; clarify two-note answer sequentially or with partner.",
+      "proposed_delivery_note": "Play a held note and a two-note answer sequentially first; add simultaneous line only if comfortable.",
+      "accessibility": "Optional listener path; no equipment purchase, forced posture, performance score or timed mastery.",
+      "originality": "Original editorial exercise as labeled; desk inspection only, not exhaustive similarity or rights clearance.",
+      "test_type": "static pedagogical review; no live playing, listening, or user testing",
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-voicing",
+      "technique_id": "tech-voicing",
+      "design_review": "pass",
+      "musical_usefulness": "One-note change is a tractable original exercise, not copying published figures.",
+      "proposed_delivery_note": "Use two-note voicing if full chord difficult; omit acoustical cancellation claim.",
+      "accessibility": "Optional listener path; no equipment purchase, forced posture, performance score or timed mastery.",
+      "originality": "Original editorial exercise as labeled; desk inspection only, not exhaustive similarity or rights clearance.",
+      "test_type": "static pedagogical review; no live playing, listening, or user testing",
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-dynamics",
+      "technique_id": "tech-dynamics",
+      "design_review": "revise",
+      "musical_usefulness": "Two simultaneous dynamic levels can be difficult and held-note decay complicates comparison.",
+      "proposed_delivery_note": "Compare two simple voices in sequence first; try combined contrast only if comfortable; listen for relative emphasis.",
+      "accessibility": "Optional listener path; no equipment purchase, forced posture, performance score or timed mastery.",
+      "originality": "Original editorial exercise as labeled; desk inspection only, not exhaustive similarity or rights clearance.",
+      "test_type": "static pedagogical review; no live playing, listening, or user testing",
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-form",
+      "technique_id": "tech-form",
+      "design_review": "pass",
+      "musical_usefulness": "Choose phrase length without imposing performance metrics.",
+      "proposed_delivery_note": "Use one breath-length phrase or one bar; listener notice boundary.",
+      "accessibility": "Optional listener path; no equipment purchase, forced posture, performance score or timed mastery.",
+      "originality": "Original editorial exercise as labeled; desk inspection only, not exhaustive similarity or rights clearance.",
+      "test_type": "static pedagogical review; no live playing, listening, or user testing",
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-variation",
+      "technique_id": "tech-variation",
+      "design_review": "pass",
+      "musical_usefulness": "Plain then changed melody fits original exploration; faithful repetition is complementary.",
+      "proposed_delivery_note": "Change or omit one note of an original phrase; no rankings.",
+      "accessibility": "Optional listener path; no equipment purchase, forced posture, performance score or timed mastery.",
+      "originality": "Original editorial exercise as labeled; desk inspection only, not exhaustive similarity or rights clearance.",
+      "test_type": "static pedagogical review; no live playing, listening, or user testing",
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-free",
+      "technique_id": "tech-free",
+      "design_review": "revise",
+      "musical_usefulness": "Recording optional; avoid collecting personal recordings without consent.",
+      "proposed_delivery_note": "Play or hum briefly; optionally record locally with consent, or remember one idea.",
+      "accessibility": "Optional listener path; no equipment purchase, forced posture, performance score or timed mastery.",
+      "originality": "Original editorial exercise as labeled; desk inspection only, not exhaustive similarity or rights clearance.",
+      "test_type": "static pedagogical review; no live playing, listening, or user testing",
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-compose",
+      "technique_id": "tech-compose",
+      "design_review": "pass",
+      "musical_usefulness": "Constraint and delayed evaluation are well scoped.",
+      "proposed_delivery_note": "Use a tiny original idea, two versions, no timer required.",
+      "accessibility": "Optional listener path; no equipment purchase, forced posture, performance score or timed mastery.",
+      "originality": "Original editorial exercise as labeled; desk inspection only, not exhaustive similarity or rights clearance.",
+      "test_type": "static pedagogical review; no live playing, listening, or user testing",
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-arrange",
+      "technique_id": "tech-arrange",
+      "design_review": "revise",
+      "musical_usefulness": "Needs a partner; offer solo and listener alternatives.",
+      "proposed_delivery_note": "Use a partner with consent, or record two original parts locally, or imagine a second role.",
+      "accessibility": "Optional listener path; no equipment purchase, forced posture, performance score or timed mastery.",
+      "originality": "Original editorial exercise as labeled; desk inspection only, not exhaustive similarity or rights clearance.",
+      "test_type": "static pedagogical review; no live playing, listening, or user testing",
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-comp",
+      "technique_id": "tech-comp",
+      "design_review": "revise",
+      "musical_usefulness": "Partner requirement; listener alternative is useful but solo participation possible.",
+      "proposed_delivery_note": "Answer one of your own phrases after a pause or use partner; no backing-track copying.",
+      "accessibility": "Optional listener path; no equipment purchase, forced posture, performance score or timed mastery.",
+      "originality": "Original editorial exercise as labeled; desk inspection only, not exhaustive similarity or rights clearance.",
+      "test_type": "static pedagogical review; no live playing, listening, or user testing",
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-respond",
+      "technique_id": "tech-respond",
+      "design_review": "pass",
+      "musical_usefulness": "Distinguishes unexpected events from inherently desirable mistakes.",
+      "proposed_delivery_note": "If nothing unexpected occurs, intentionally vary one note in an original phrase.",
+      "accessibility": "Optional listener path; no equipment purchase, forced posture, performance score or timed mastery.",
+      "originality": "Original editorial exercise as labeled; desk inspection only, not exhaustive similarity or rights clearance.",
+      "test_type": "static pedagogical review; no live playing, listening, or user testing",
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-reflect",
+      "technique_id": "tech-reflect",
+      "design_review": "pass",
+      "musical_usefulness": "Writing optional for accessibility; no scoring or clinical treatment.",
+      "proposed_delivery_note": "Speak, type, or privately note one observation; no recording required.",
+      "accessibility": "Optional listener path; no equipment purchase, forced posture, performance score or timed mastery.",
+      "originality": "Original editorial exercise as labeled; desk inspection only, not exhaustive similarity or rights clearance.",
+      "test_type": "static pedagogical review; no live playing, listening, or user testing",
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-voice",
+      "technique_id": "tech-voice",
+      "design_review": "pass",
+      "musical_usefulness": "Adopt abstract qualities rather than protected riffs; original expression encouraged.",
+      "proposed_delivery_note": "Choose a quality such as space or accent, not a specific copied melody.",
+      "accessibility": "Optional listener path; no equipment purchase, forced posture, performance score or timed mastery.",
+      "originality": "Original editorial exercise as labeled; desk inspection only, not exhaustive similarity or rights clearance.",
+      "test_type": "static pedagogical review; no live playing, listening, or user testing",
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-performance",
+      "technique_id": "tech-performance",
+      "design_review": "revise",
+      "musical_usefulness": "Playing for another person should be voluntary; no access assumption.",
+      "proposed_delivery_note": "Play privately or for willing listener; no uploading or audience obligation.",
+      "accessibility": "Optional listener path; no equipment purchase, forced posture, performance score or timed mastery.",
+      "originality": "Original editorial exercise as labeled; desk inspection only, not exhaustive similarity or rights clearance.",
+      "test_type": "static pedagogical review; no live playing, listening, or user testing",
+      "publication_authorized": false
+    },
+    {
+      "exercise_id": "exercise-tradition",
+      "technique_id": "tech-tradition",
+      "design_review": "revise",
+      "musical_usefulness": "Too broad without independent historical material; avoid reducing blues or jazz to a stylistic technique.",
+      "proposed_delivery_note": "Use a sourced history and authorized recording; identify artist, place, community and context before making an original response. Historical curator review required.",
+      "accessibility": "Optional listener path; no equipment purchase, forced posture, performance score or timed mastery.",
+      "originality": "Original editorial exercise as labeled; desk inspection only, not exhaustive similarity or rights clearance.",
+      "test_type": "static pedagogical review; no live playing, listening, or user testing",
+      "publication_authorized": false
+    }
+  ],
+  "module_coverage": [
+    {
+      "id": "tech-notice",
+      "title": "Notice anticipation and support",
+      "prior_pass9": [],
+      "pass10": [
+        "pass3-mr2018-breath"
+      ],
+      "subset": [
+        "pass3-mr2018-breath"
+      ],
+      "exercise_status": "revise",
+      "scope": "Scoped anchors, not full curriculum validation."
+    },
+    {
+      "id": "tech-quiet",
+      "title": "Quiet touch and resonance",
+      "prior_pass9": [
+        "claim-learn_quiet",
+        "claim-learn_acoustic_tone"
+      ],
+      "pass10": [],
+      "subset": [
+        "claim-learn_quiet",
+        "claim-learn_acoustic_tone"
+      ],
+      "exercise_status": "pass",
+      "scope": "Scoped anchors, not full curriculum validation."
+    },
+    {
+      "id": "tech-pick",
+      "title": "String resistance and release",
+      "prior_pass9": [
+        "pass4-learn_diving-both-strokes",
+        "pass4-learn_diving-fretting-release"
+      ],
+      "pass10": [],
+      "subset": [
+        "pass4-learn_diving-both-strokes",
+        "pass4-learn_diving-fretting-release"
+      ],
+      "exercise_status": "pass",
+      "scope": "Scoped anchors, not full curriculum validation."
+    },
+    {
+      "id": "tech-shift",
+      "title": "Travel rather than reach",
+      "prior_pass9": [],
+      "pass10": [
+        "claim-learn_southpaw"
+      ],
+      "subset": [
+        "claim-learn_southpaw"
+      ],
+      "exercise_status": "pass",
+      "scope": "Scoped anchors, not full curriculum validation."
+    },
+    {
+      "id": "tech-touchstone",
+      "title": "A familiar reference",
+      "prior_pass9": [
+        "pass4-read_davids-touchstone"
+      ],
+      "pass10": [],
+      "subset": [
+        "pass4-read_davids-touchstone"
+      ],
+      "exercise_status": "revise",
+      "scope": "Scoped anchors, not full curriculum validation."
+    },
+    {
+      "id": "tech-instrument",
+      "title": "Instrument and amplifier feedback",
+      "prior_pass9": [],
+      "pass10": [
+        "deep-watch_rig-signal-connection"
+      ],
+      "subset": [
+        "deep-watch_rig-signal-connection"
+      ],
+      "exercise_status": "revise",
+      "scope": "Scoped anchors, not full curriculum validation."
+    },
+    {
+      "id": "tech-resonance",
+      "title": "Tuning, resonance and timbre",
+      "prior_pass9": [
+        "claim-learn_acoustic_tone"
+      ],
+      "pass10": [],
+      "subset": [
+        "claim-learn_acoustic_tone"
+      ],
+      "exercise_status": "pass",
+      "scope": "Scoped anchors, not full curriculum validation."
+    },
+    {
+      "id": "tech-sing",
+      "title": "Speech and melody away from guitar",
+      "prior_pass9": [
+        "claim-read_transmitting"
+      ],
+      "pass10": [
+        "claim-read_twang"
+      ],
+      "subset": [
+        "claim-read_transmitting",
+        "claim-read_twang"
+      ],
+      "exercise_status": "pass",
+      "scope": "Scoped anchors, not full curriculum validation."
+    },
+    {
+      "id": "tech-pulse",
+      "title": "Steady pulse and anticipation",
+      "prior_pass9": [],
+      "pass10": [
+        "deep-read_age30-quarter-note"
+      ],
+      "subset": [
+        "deep-read_age30-quarter-note"
+      ],
+      "exercise_status": "revise",
+      "scope": "One observed student event; general pulse activity is editorial."
+    },
+    {
+      "id": "tech-subdivide",
+      "title": "Subdivision and shifting accents",
+      "prior_pass9": [],
+      "pass10": [
+        "claim-gw_ramble"
+      ],
+      "subset": [
+        "claim-gw_ramble"
+      ],
+      "exercise_status": "revise",
+      "scope": "Scoped anchors, not full curriculum validation."
+    },
+    {
+      "id": "tech-space",
+      "title": "Silence and note endings",
+      "prior_pass9": [
+        "pass5-read_davids-pause-investigation"
+      ],
+      "pass10": [
+        "claim-gw_atlantic"
+      ],
+      "subset": [
+        "claim-gw_atlantic",
+        "pass5-read_davids-pause-investigation"
+      ],
+      "exercise_status": "pass",
+      "scope": "Scoped anchors, not full curriculum validation."
+    },
+    {
+      "id": "tech-map",
+      "title": "Pitch geography and octave distinction",
+      "prior_pass9": [
+        "claim-learn_lines"
+      ],
+      "pass10": [],
+      "subset": [
+        "claim-learn_lines"
+      ],
+      "exercise_status": "revise",
+      "scope": "Directional fingering evidence only; octave lesson explicitly Atlas editorial."
+    },
+    {
+      "id": "tech-line",
+      "title": "Melodic endpoints and alternate paths",
+      "prior_pass9": [
+        "claim-learn_lines"
+      ],
+      "pass10": [
+        "claim-gw_range"
+      ],
+      "subset": [
+        "claim-learn_lines",
+        "claim-gw_range"
+      ],
+      "exercise_status": "pass",
+      "scope": "Scoped anchors, not full curriculum validation."
+    },
+    {
+      "id": "tech-song",
+      "title": "Learn a song as a whole",
+      "prior_pass9": [
+        "claim-learn_three_dimensions",
+        "pass4-read_davids-song-led"
+      ],
+      "pass10": [],
+      "subset": [
+        "claim-learn_three_dimensions",
+        "pass4-read_davids-song-led"
+      ],
+      "exercise_status": "revise",
+      "scope": "Scoped anchors, not full curriculum validation."
+    },
+    {
+      "id": "tech-outer-voices",
+      "title": "Melody and bass independence",
+      "prior_pass9": [
+        "claim-learn_three_dimensions"
+      ],
+      "pass10": [
+        "claim-gw_wordsmith"
+      ],
+      "subset": [
+        "claim-learn_three_dimensions",
+        "claim-gw_wordsmith"
+      ],
+      "exercise_status": "pass",
+      "scope": "Scoped anchors, not full curriculum validation."
+    },
+    {
+      "id": "tech-inner-voice",
+      "title": "Moving inner lines and counterpoint",
+      "prior_pass9": [
+        "claim-learn_dimension"
+      ],
+      "pass10": [],
+      "subset": [
+        "claim-learn_dimension"
+      ],
+      "exercise_status": "revise",
+      "scope": "Scoped anchors, not full curriculum validation."
+    },
+    {
+      "id": "tech-voicing",
+      "title": "Voicing as melodic motion",
+      "prior_pass9": [
+        "claim-learn_voicings",
+        "pass5-learn_voicings-one-note-motion",
+        "pass5-learn_voicings-kimock-octaves"
+      ],
+      "pass10": [],
+      "subset": [
+        "claim-learn_voicings",
+        "pass5-learn_voicings-one-note-motion",
+        "pass5-learn_voicings-kimock-octaves"
+      ],
+      "exercise_status": "pass",
+      "scope": "Scoped anchors, not full curriculum validation."
+    },
+    {
+      "id": "tech-dynamics",
+      "title": "Density and dynamic hierarchy",
+      "prior_pass9": [
+        "claim-learn_dimension",
+        "pass5-learn_comping-density"
+      ],
+      "pass10": [],
+      "subset": [
+        "claim-learn_dimension",
+        "pass5-learn_comping-density"
+      ],
+      "exercise_status": "revise",
+      "scope": "Scoped anchors, not full curriculum validation."
+    },
+    {
+      "id": "tech-form",
+      "title": "Phrase architecture and solo boundaries",
+      "prior_pass9": [
+        "pass5-learn_comping-phrase-architecture"
+      ],
+      "pass10": [
+        "claim-gw_atlantic"
+      ],
+      "subset": [
+        "pass5-learn_comping-phrase-architecture",
+        "claim-gw_atlantic"
+      ],
+      "exercise_status": "pass",
+      "scope": "Scoped anchors, not full curriculum validation."
+    },
+    {
+      "id": "tech-variation",
+      "title": "Interpretation by variation and omission",
+      "prior_pass9": [],
+      "pass10": [
+        "deep-oregon_2015-repeat-arrangement"
+      ],
+      "subset": [
+        "deep-oregon_2015-repeat-arrangement"
+      ],
+      "exercise_status": "pass",
+      "scope": "Scoped anchors, not full curriculum validation."
+    },
+    {
+      "id": "tech-free",
+      "title": "Free exploration and emergent ideas",
+      "prior_pass9": [
+        "claim-gw_free",
+        "pass5-gw_free-emergent-tonality",
+        "pass5-learn_quiet-rut-improv"
+      ],
+      "pass10": [],
+      "subset": [
+        "claim-gw_free",
+        "pass5-gw_free-emergent-tonality",
+        "pass5-learn_quiet-rut-improv"
+      ],
+      "exercise_status": "revise",
+      "scope": "Scoped anchors, not full curriculum validation."
+    },
+    {
+      "id": "tech-compose",
+      "title": "Composition as an inquiry",
+      "prior_pass9": [],
+      "pass10": [
+        "claim-read_limitations"
+      ],
+      "subset": [
+        "claim-read_limitations"
+      ],
+      "exercise_status": "pass",
+      "scope": "Scoped anchors, not full curriculum validation."
+    },
+    {
+      "id": "tech-arrange",
+      "title": "Orchestration for a particular context",
+      "prior_pass9": [
+        "claim-gw_ensemble"
+      ],
+      "pass10": [],
+      "subset": [
+        "claim-gw_ensemble"
+      ],
+      "exercise_status": "revise",
+      "scope": "Scoped anchors, not full curriculum validation."
+    },
+    {
+      "id": "tech-comp",
+      "title": "Accompaniment as conversation",
+      "prior_pass9": [
+        "claim-learn_comping",
+        "pass5-learn_comping-phrase-architecture"
+      ],
+      "pass10": [],
+      "subset": [
+        "claim-learn_comping",
+        "pass5-learn_comping-phrase-architecture"
+      ],
+      "exercise_status": "revise",
+      "scope": "Scoped anchors, not full curriculum validation."
+    },
+    {
+      "id": "tech-respond",
+      "title": "Respond to unexpected events",
+      "prior_pass9": [],
+      "pass10": [
+        "deep-read_kqed_nels-trust"
+      ],
+      "subset": [
+        "deep-read_kqed_nels-trust"
+      ],
+      "exercise_status": "pass",
+      "scope": "Scoped anchors, not full curriculum validation."
+    },
+    {
+      "id": "tech-reflect",
+      "title": "Intention, recording and reflection",
+      "prior_pass9": [
+        "deep-read_ama-practice-short",
+        "claim-read_davids",
+        "pass5-read_davids-pause-investigation"
+      ],
+      "pass10": [],
+      "subset": [
+        "deep-read_ama-practice-short",
+        "claim-read_davids",
+        "pass5-read_davids-pause-investigation"
+      ],
+      "exercise_status": "pass",
+      "scope": "Scoped anchors, not full curriculum validation."
+    },
+    {
+      "id": "tech-voice",
+      "title": "Influence without self-erasure",
+      "prior_pass9": [
+        "deep-read_ama-caricature"
+      ],
+      "pass10": [],
+      "subset": [
+        "deep-read_ama-caricature"
+      ],
+      "exercise_status": "pass",
+      "scope": "Scoped anchors, not full curriculum validation."
+    },
+    {
+      "id": "tech-performance",
+      "title": "Communication rather than display",
+      "prior_pass9": [],
+      "pass10": [
+        "pass4-sf2000-expression-first"
+      ],
+      "subset": [
+        "pass4-sf2000-expression-first"
+      ],
+      "exercise_status": "revise",
+      "scope": "Scoped anchors, not full curriculum validation."
+    },
+    {
+      "id": "tech-tradition",
+      "title": "Musical lineage and context",
+      "prior_pass9": [
+        "pass5-harrison2019_public-tradition"
+      ],
+      "pass10": [],
+      "subset": [
+        "pass5-harrison2019_public-tradition"
+      ],
+      "exercise_status": "revise",
+      "scope": "Cultural history independent review pending."
+    }
+  ],
+  "minimum_viable_review_subset": [
+    "claim-learn_lines",
+    "claim-read_transmitting",
+    "claim-gw_ensemble",
+    "claim-thompson_qual",
+    "deep-gw_dimeola-virtuosity",
+    "deep-gw_dimeola-practice-change",
+    "deep-read_eldridge-complement",
+    "deep-read_ama-inner-critic",
+    "deep-read_ama-caricature",
+    "deep-read_ama-swing",
+    "deep-read_ama-plateau",
+    "deep-read_ama-blues-to-jazz",
+    "deep-read_ama-thumb-and-polyphony",
+    "claim-learn_quiet",
+    "claim-learn_acoustic_tone",
+    "pass4-learn_diving-both-strokes",
+    "pass4-learn_diving-fretting-release",
+    "pass4-read_davids-touchstone",
+    "claim-learn_three_dimensions",
+    "pass4-read_davids-song-led",
+    "claim-learn_voicings",
+    "pass5-learn_voicings-one-note-motion",
+    "pass5-learn_voicings-kimock-octaves",
+    "claim-learn_dimension",
+    "pass5-learn_comping-density",
+    "claim-gw_free",
+    "pass5-gw_free-emergent-tonality",
+    "pass5-learn_quiet-rut-improv",
+    "claim-learn_comping",
+    "pass5-learn_comping-phrase-architecture",
+    "deep-read_ama-practice-short",
+    "claim-read_davids",
+    "pass5-read_davids-pause-investigation",
+    "pass5-harrison2019_public-tradition",
+    "claim-learn_southpaw",
+    "claim-read_twang",
+    "claim-read_limitations",
+    "claim-gw_ramble",
+    "claim-gw_atlantic",
+    "claim-gw_splendor",
+    "claim-gw_range",
+    "claim-gw_wordsmith",
+    "deep-ej_scenes-enough-writing",
+    "deep-ej_scenes-self-appreciation",
+    "deep-ej_scenes-community",
+    "deep-oregon_2015-technical-context",
+    "deep-oregon_2015-repeat-arrangement",
+    "deep-read_kqed_nels-trust",
+    "deep-read_kqed_nels-texture",
+    "deep-read_age30-quarter-note",
+    "deep-read_age30-responsive-guitar",
+    "deep-watch_rig-signal-connection",
+    "pass3-mr2018-breath",
+    "pass3-mr2018-metronome-kaye",
+    "pass3-mr2018-recording-variable",
+    "pass3-mr2018-balance",
+    "pass4-sf2000-expression-first"
+  ],
+  "deferred_receipts": [
+    "claim-learn_diving",
+    "claim-learn_polyrhythm",
+    "claim-read_worldsfair_return",
+    "claim-freshair_2016",
+    "claim-knkx_true",
+    "deep-gp_improv-plan-solo",
+    "deep-gp_improv-omit",
+    "deep-gp_improv-interdependence",
+    "deep-gp_improv-composer",
+    "deep-jazz_eigsti-environment",
+    "deep-jazz_eigsti-spontaneous-composition",
+    "deep-gp_acoustic-acoustic-loudness",
+    "deep-gp_acoustic-solo-complete",
+    "deep-relix_2018-old-habits",
+    "deep-aaj_2009-receive-influences",
+    "deep-read_eldridge-tone-hearing",
+    "deep-read_grammy_speak-instrument-role",
+    "deep-read_grammy_speak-omission-song",
+    "deep-read_blindfold-accompaniment",
+    "deep-read_blindfold-register-rule",
+    "deep-read_blindfold-orchestration",
+    "deep-read_davis_dialogue-judgment",
+    "deep-read_davis_dialogue-recording",
+    "deep-read_davis_dialogue-identity",
+    "deep-read_ama-listen",
+    "deep-read_ama-kimock",
+    "deep-freshair_2016-grip-belief",
+    "deep-freshair_2016-teachers",
+    "deep-broken_record-map-neck",
+    "deep-broken_record-touchstone",
+    "deep-norah_2026-renewal",
+    "deep-norah_2026-guitars-teachers",
+    "deep-norah_2026-detune-story",
+    "deep-norah_2026-tuning-care",
+    "deep-dad_improv-agenda",
+    "deep-dad_improv-pause",
+    "deep-dad_improv-continue",
+    "deep-dad_improv-bigger-beat",
+    "deep-dad_improv-sparse-click",
+    "deep-groundup_2026-write-challenge",
+    "deep-groundup_2026-time-free",
+    "deep-groundup_2026-speed-motive",
+    "deep-groundup_2026-beat-placement",
+    "deep-groundup_2026-blues-love",
+    "deep-groundup_2026-practice-categories",
+    "deep-groundup_2026-play-diagnose",
+    "deep-groundup_2026-versions",
+    "deep-groundup_2026-terms",
+    "deep-groundup_2026-teachers",
+    "deep-groundup_2026-compose-record",
+    "deep-dennis_workshop-arrangements",
+    "deep-dennis_workshop-register-map",
+    "deep-dennis_workshop-pivot",
+    "deep-dennis_workshop-voicing-choice",
+    "deep-dennis_workshop-rhythm-first",
+    "deep-dennis_workshop-gesture",
+    "deep-dennis_workshop-movement",
+    "deep-dennis_workshop-endpoints",
+    "deep-dennis_workshop-hands",
+    "deep-dennis_workshop-pick",
+    "deep-dad_story-father",
+    "deep-dad_story-burton",
+    "deep-dad_story-adapt",
+    "deep-dad_story-dynamic-asymmetry",
+    "deep-dad_story-gear-context",
+    "deep-blog_solo-solo-environment",
+    "deep-blog_etude-etude-project",
+    "deep-blog_rehearsal-recompose",
+    "deep-read_before_after-django-gesture",
+    "deep-read_before_after-frisell-integration",
+    "deep-read_before_after-hall-counterpoint",
+    "deep-read_before_after-khan-tuning",
+    "pass3-ottawa2009-bach-picking",
+    "pass3-ottawa2009-alexander-2009",
+    "pass3-ottawa2009-desert-island",
+    "pass3-berklee2009-burton-leadership",
+    "pass3-berklee2009-research-student",
+    "pass3-flatpick2012-grismans-role",
+    "pass3-flatpick2012-fiddle-variation",
+    "pass3-flatpick2012-collective",
+    "pass3-flatpick2012-mozart-assignment",
+    "pass3-flatpick2012-seasonal-practice",
+    "pass3-flatpick2012-poise",
+    "pass3-capitalbop2013-colleague",
+    "pass3-capitalbop2013-exploration",
+    "pass3-capitalbop2013-cross-listening",
+    "pass3-flagpole2014-let-expire",
+    "pass3-flagpole2014-individual-blueprint",
+    "pass3-oregon2017-duo-research",
+    "pass3-oregon2017-artistic-care",
+    "pass3-analogue2018-electric-touch",
+    "pass3-analogue2018-register-rethink",
+    "pass3-analogue2018-album-purpose",
+    "pass3-mr2024-shuffle",
+    "pass3-mr2024-punctuation",
+    "pass3-mr2024-sound-forward",
+    "pass3-mr2024-orchestration",
+    "pass3-mr2024-jeffbeck",
+    "pass3-ej2025-world-instrument",
+    "pass3-ej2025-room-solo",
+    "pass3-thirdstory2021-speech-weight",
+    "pass3-blog_intro2009-purpose",
+    "pass3-blog_showing2009-teacher-reading",
+    "pass3-blog_swap2010-learning-by-listening",
+    "pass3-blog_dance2010-anticipate-movement",
+    "pass4-read_davids-theory-language",
+    "pass4-read_davids-known-basics",
+    "pass4-read_davids-avoidance",
+    "pass4-read_davids-realistic-performance",
+    "pass4-read_davids-audience",
+    "pass4-read_davids-intonation",
+    "pass4-gw_wong_excerpt-release",
+    "pass4-gw_wong_excerpt-signal",
+    "pass4-vg2015-squeaks",
+    "pass4-vg2015-musical-intention",
+    "pass4-vg2015-rest",
+    "pass4-vg2015-implication",
+    "pass4-bja538-solo-space",
+    "pass4-bja538-solo-responsibility",
+    "pass4-bja538-nonhierarchical-time",
+    "pass4-bja538-counterpoint",
+    "pass4-bja538-two-axes",
+    "pass4-bja538-interpret-own",
+    "pass4-bja538-transcription-snapshot",
+    "pass4-bja538-interpretation",
+    "pass4-bja538-resonant-environment",
+    "pass4-ag2015session-trust",
+    "pass4-ag2015session-instrument-feedback",
+    "pass4-ag2015session-constraints",
+    "pass4-ag2015session-voice",
+    "pass4-ag2015session-melody-first",
+    "pass4-tijc2017-pick-grip",
+    "pass4-tijc2017-picking-cycle",
+    "pass4-tijc2017-movement-scale",
+    "pass4-tijc2017-etudes-breath",
+    "pass4-tijc2017-setlist",
+    "pass4-learn_diving-anticipation",
+    "pass4-learn_diving-support-conflict",
+    "pass4-learn_diving-trajectory",
+    "pass4-sf2000-study-crossings",
+    "pass4-acquaro2015-single-note",
+    "pass4-acquaro2015-open-score",
+    "pass4-acquaro2015-instrument-specific",
+    "pass5-learn_three_dimensions-inner-line",
+    "pass5-learn_polyrhythm-predict-pulse",
+    "pass5-learn_polyrhythm-accent-cycle",
+    "pass5-learn_dimension-bass-under-line",
+    "pass5-read_ama-standards-return",
+    "pass5-read_ama-timing-test",
+    "pass5-read_ama-lead-sheets",
+    "pass5-broken_record-adapt-instrument",
+    "pass5-broken_record-position-rotation",
+    "pass5-harrison2019_public-ornament",
+    "pass5-harrison2019_public-composition-gap",
+    "pass5-harrison2019_public-standards-writing",
+    "pass5-mergner2025-cline-freedom",
+    "pass5-mergner2025-roeder-composition",
+    "pass5-mergner2025-glaspy-editor",
+    "pass5-mergner2025-instrument-curiosity",
+    "pass5-gp_scenes2026-ensemble-pivot",
+    "pass5-gp_scenes2026-opal-form",
+    "pass5-gp_scenes2026-talking-drum",
+    "pass5-gp_scenes2026-ocala"
+  ],
+  "rights_policy": {
+    "references": [
+      "https://www.copyright.gov/register/pa-sr.html",
+      "https://www.copyright.gov/fair-use/",
+      "https://www.copyright.gov/engage/musicians/"
+    ],
+    "rule": "Compositions and recordings have separate copyright. Educational purpose alone does not establish fair use. Original text/activities and source links only; no recordings, tabs, scores, transcripts, photos, logos or unlicensed embedded assets. Independent clearance required for actual delivery."
+  },
+  "decision": "PASS internal review subset coverage, structural checks and static exercise audit; HOLD stage exit. Apply proposed exercise clarifications only after authorization; independent musician accessibility/playtest, source-semantic review, cultural review and rights clearance still required."
+}
