@@ -1,0 +1,762 @@
+{
+  "schemaVersion": 1,
+  "reviewStatus": "editorial links; underlying Stage 2/4 source review inherited, not independent theology approval",
+  "days": [
+    {
+      "day": 1,
+      "word": "kingdom",
+      "dimension": "thought",
+      "teaching": "kingdom",
+      "practice": "first-input",
+      "source": "soul-care",
+      "rationale": "Editorial connection for Let the day begin before the feed; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 2,
+      "word": "discipline",
+      "dimension": "body",
+      "teaching": "body-readiness",
+      "practice": "attention-audit",
+      "source": "a-body",
+      "rationale": "Editorial connection for Notice what your hand has learned; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 3,
+      "word": "discipline",
+      "dimension": "feeling",
+      "teaching": "solitude",
+      "practice": "silence",
+      "source": "choose-silence",
+      "rationale": "Editorial connection for Allow a silence you do not have to fill; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 4,
+      "word": "faith",
+      "dimension": "thought",
+      "teaching": "truth-and-reason",
+      "practice": "scripture",
+      "source": "a-reason",
+      "rationale": "Editorial connection for Stay with a text before requesting a summary; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 5,
+      "word": "disciple",
+      "dimension": "will",
+      "teaching": "apprenticeship",
+      "practice": "single-attention",
+      "source": "disciple",
+      "rationale": "Editorial connection for Finish one small act of attention; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 6,
+      "word": "love",
+      "dimension": "social",
+      "teaching": "community-blessing",
+      "practice": "presence",
+      "source": "renovation-conversation",
+      "rationale": "Editorial connection for Let a person be more than a notification; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 7,
+      "word": "love",
+      "dimension": "soul",
+      "teaching": "love",
+      "practice": "evening",
+      "source": "assessment",
+      "rationale": "Editorial connection for Review attention by the love it made possible; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 8,
+      "word": "freedom",
+      "dimension": "feeling",
+      "teaching": "soul-integration",
+      "practice": "arrival",
+      "source": "looking-like-jesus",
+      "rationale": "Editorial connection for Separate urgency from the fear beneath it; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 9,
+      "word": "love",
+      "dimension": "social",
+      "teaching": "whole-person",
+      "practice": "meeting-margin",
+      "source": "soul-care",
+      "rationale": "Editorial connection for Give the next person an arrival; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 10,
+      "word": "love",
+      "dimension": "social",
+      "teaching": "work-as-provision",
+      "practice": "availability",
+      "source": "a-professional-ethics",
+      "rationale": "Editorial connection for Make availability an agreement; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 11,
+      "word": "kingdom",
+      "dimension": "will",
+      "teaching": "kingdom",
+      "practice": "shutdown",
+      "source": "soul-care",
+      "rationale": "Editorial connection for End work with one responsible next step; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 12,
+      "word": "righteousness",
+      "dimension": "will",
+      "teaching": "judgment-integrity",
+      "practice": "availability",
+      "source": "a-gray",
+      "rationale": "Editorial connection for Let a limit become truthful speech; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 13,
+      "word": "grace",
+      "dimension": "body",
+      "teaching": "joy-and-sufficiency",
+      "practice": "sabbath-window",
+      "source": "a-energy-joy",
+      "rationale": "Editorial connection for Protect an interval that is allowed to receive; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 14,
+      "word": "discipline",
+      "dimension": "social",
+      "teaching": "disciplines",
+      "practice": "evening",
+      "source": "looking-like-jesus",
+      "rationale": "Editorial connection for Review the pace by what it does to people; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 15,
+      "word": "grace",
+      "dimension": "soul",
+      "teaching": "grace",
+      "practice": "evening",
+      "source": "formation-in-christ",
+      "rationale": "Editorial connection for Begin again without paying a penalty; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 16,
+      "word": "disciple",
+      "dimension": "thought",
+      "teaching": "vim",
+      "practice": "work-prayer",
+      "source": "strategy",
+      "rationale": "Editorial connection for Give your change a human face; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 17,
+      "word": "heart",
+      "dimension": "will",
+      "teaching": "vim",
+      "practice": "tool-covenant",
+      "source": "strategy",
+      "rationale": "Editorial connection for Move from wishing to a modest decision; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 18,
+      "word": "discipline",
+      "dimension": "body",
+      "teaching": "disciplines",
+      "practice": "gentle-reply",
+      "source": "a-body",
+      "rationale": "Editorial connection for Train before the difficult notification; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 19,
+      "word": "freedom",
+      "dimension": "feeling",
+      "teaching": "desire-freedom",
+      "practice": "arrival",
+      "source": "goodness",
+      "rationale": "Editorial connection for Let a feeling be real without making it ruler; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 20,
+      "word": "love",
+      "dimension": "will",
+      "teaching": "reputation-secrecy",
+      "practice": "hidden-service",
+      "source": "assessment",
+      "rationale": "Editorial connection for Do good without producing evidence of goodness; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 21,
+      "word": "grace",
+      "dimension": "soul",
+      "teaching": "vim",
+      "practice": "study-with-friend",
+      "source": "idaho-springs",
+      "rationale": "Editorial connection for Review the means without judging your worth; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 22,
+      "word": "kingdom",
+      "dimension": "will",
+      "teaching": "work-as-provision",
+      "practice": "work-prayer",
+      "source": "a-business",
+      "rationale": "Editorial connection for Give AI a human purpose; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 23,
+      "word": "righteousness",
+      "dimension": "thought",
+      "teaching": "truth-and-reason",
+      "practice": "truth-before-share",
+      "source": "servants-truth",
+      "rationale": "Editorial connection for Verify the claim that someone will rely on; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 24,
+      "word": "heart",
+      "dimension": "will",
+      "teaching": "judgment-integrity",
+      "practice": "tool-covenant",
+      "source": "a-gray",
+      "rationale": "Editorial connection for Keep the judgment the tool cannot carry for you; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 25,
+      "word": "righteousness",
+      "dimension": "will",
+      "teaching": "judgment-integrity",
+      "practice": "truth-before-share",
+      "source": "a-professional-ethics",
+      "rationale": "Editorial connection for Represent your contribution honestly; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 26,
+      "word": "love",
+      "dimension": "social",
+      "teaching": "work-as-provision",
+      "practice": "hidden-service",
+      "source": "a-gift-work",
+      "rationale": "Editorial connection for Give some saved time back to a person; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 27,
+      "word": "freedom",
+      "dimension": "thought",
+      "teaching": "work-as-provision",
+      "practice": "availability",
+      "source": "a-leadership",
+      "rationale": "Editorial connection for Question the demand a tool creates; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 28,
+      "word": "disciple",
+      "dimension": "soul",
+      "teaching": "work",
+      "practice": "tool-covenant",
+      "source": "a-professional-ethics",
+      "rationale": "Editorial connection for Review technology by the life it is serving; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 29,
+      "word": "faith",
+      "dimension": "thought",
+      "teaching": "truth-and-reason",
+      "practice": "study-with-friend",
+      "source": "a-moral-knowledge",
+      "rationale": "Editorial connection for Know why you believe it; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 30,
+      "word": "faith",
+      "dimension": "thought",
+      "teaching": "truth-and-reason",
+      "practice": "truth-before-share",
+      "source": "servants-truth",
+      "rationale": "Editorial connection for Give a clip back its context; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 31,
+      "word": "righteousness",
+      "dimension": "will",
+      "teaching": "judgment-integrity",
+      "practice": "truth-before-share",
+      "source": "a-reason",
+      "rationale": "Editorial connection for Do not borrow a machine's certainty; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 32,
+      "word": "love",
+      "dimension": "social",
+      "teaching": "truth-and-reason",
+      "practice": "study-with-friend",
+      "source": "gentleness-audio-series-01",
+      "rationale": "Editorial connection for Represent the person you disagree with; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 33,
+      "word": "righteousness",
+      "dimension": "will",
+      "teaching": "judgment-integrity",
+      "practice": "truth-before-share",
+      "source": "a-gray",
+      "rationale": "Editorial connection for Say exactly how uncertain you are; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 34,
+      "word": "repentance",
+      "dimension": "social",
+      "teaching": "judgment-integrity",
+      "practice": "repair",
+      "source": "a-professional-ethics",
+      "rationale": "Editorial connection for Make a correction where it can help; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 35,
+      "word": "discipline",
+      "dimension": "thought",
+      "teaching": "truth-and-reason",
+      "practice": "news-boundary",
+      "source": "servants-truth",
+      "rationale": "Editorial connection for Review the information life you are building; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 36,
+      "word": "freedom",
+      "dimension": "feeling",
+      "teaching": "anger-contempt",
+      "practice": "arrival",
+      "source": "healing-heart-video-06",
+      "rationale": "Editorial connection for Let a feeling speak without giving it command; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 37,
+      "word": "love",
+      "dimension": "will",
+      "teaching": "anger-contempt",
+      "practice": "gentle-reply",
+      "source": "divine-conspiracy-video-11",
+      "rationale": "Editorial connection for Remove the sentence that diminishes a person; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 38,
+      "word": "love",
+      "dimension": "social",
+      "teaching": "love",
+      "practice": "gentle-reply",
+      "source": "gentleness-audio-series-01",
+      "rationale": "Editorial connection for Ask the question beneath the argument; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 39,
+      "word": "freedom",
+      "dimension": "will",
+      "teaching": "reputation-secrecy",
+      "practice": "silence",
+      "source": "healing-heart-video-12",
+      "rationale": "Editorial connection for Let the conversation end without winning the last word; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 40,
+      "word": "love",
+      "dimension": "social",
+      "teaching": "community-blessing",
+      "practice": "availability",
+      "source": "healing-heart-video-08",
+      "rationale": "Editorial connection for Set a boundary without disappearing or attacking; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 41,
+      "word": "love",
+      "dimension": "feeling",
+      "teaching": "anger-contempt",
+      "practice": "blessing",
+      "source": "knowledge-christ-video-07",
+      "rationale": "Editorial connection for Wish a concrete good for an adversary; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 42,
+      "word": "discipline",
+      "dimension": "will",
+      "teaching": "vim",
+      "practice": "evening",
+      "source": "strategy",
+      "rationale": "Editorial connection for Prepare for the next conflict before it arrives; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 43,
+      "word": "grace",
+      "dimension": "feeling",
+      "teaching": "joy-and-sufficiency",
+      "practice": "enough",
+      "source": "life-without-lack-audio-series-01",
+      "rationale": "Editorial connection for Name the enough you can receive today; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 44,
+      "word": "freedom",
+      "dimension": "thought",
+      "teaching": "reputation-secrecy",
+      "practice": "first-input",
+      "source": "healing-heart-video-02",
+      "rationale": "Editorial connection for Meet your life before comparing it; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 45,
+      "word": "freedom",
+      "dimension": "will",
+      "teaching": "desire-freedom",
+      "practice": "enough",
+      "source": "willard-wisdom-01",
+      "rationale": "Editorial connection for Let a purchase answer to a need; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 46,
+      "word": "freedom",
+      "dimension": "feeling",
+      "teaching": "desire-freedom",
+      "practice": "attention-audit",
+      "source": "a-desire",
+      "rationale": "Editorial connection for See the desire beneath the click; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 47,
+      "word": "heart",
+      "dimension": "will",
+      "teaching": "reputation-secrecy",
+      "practice": "unpublished",
+      "source": "willard-wisdom-03",
+      "rationale": "Editorial connection for Enjoy something that never becomes content; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 48,
+      "word": "love",
+      "dimension": "social",
+      "teaching": "community-blessing",
+      "practice": "generosity",
+      "source": "life-without-lack-audio-series-07",
+      "rationale": "Editorial connection for Let enough make room for another person; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 49,
+      "word": "grace",
+      "dimension": "soul",
+      "teaching": "joy-and-sufficiency",
+      "practice": "unmonetized",
+      "source": "a-energy-joy",
+      "rationale": "Editorial connection for Keep delight in the life you are building; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 50,
+      "word": "love",
+      "dimension": "social",
+      "teaching": "community-blessing",
+      "practice": "presence",
+      "source": "with-god-series-07",
+      "rationale": "Editorial connection for Give someone your unshared attention; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 51,
+      "word": "love",
+      "dimension": "social",
+      "teaching": "love",
+      "practice": "presence",
+      "source": "healing-heart-video-12",
+      "rationale": "Editorial connection for Listen without immediately improving the story; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 52,
+      "word": "grace",
+      "dimension": "social",
+      "teaching": "grace",
+      "practice": "meeting-margin",
+      "source": "willard-wisdom-02",
+      "rationale": "Editorial connection for Let your practice make room for hospitality; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 53,
+      "word": "love",
+      "dimension": "will",
+      "teaching": "reputation-secrecy",
+      "practice": "hidden-service",
+      "source": "human-contribution-04",
+      "rationale": "Editorial connection for Do a kindness that leaves the spotlight alone; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 54,
+      "word": "repentance",
+      "dimension": "social",
+      "teaching": "community-blessing",
+      "practice": "repair",
+      "source": "healing-heart-video-08",
+      "rationale": "Editorial connection for Make a repair that does not demand absolution; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 55,
+      "word": "faith",
+      "dimension": "social",
+      "teaching": "prayer-without-control",
+      "practice": "lords-prayer",
+      "source": "divine-conspiracy-video-12",
+      "rationale": "Editorial connection for Turn a group into a place of prayer and care; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 56,
+      "word": "love",
+      "dimension": "soul",
+      "teaching": "community-blessing",
+      "practice": "study-with-friend",
+      "source": "assessment",
+      "rationale": "Editorial connection for Ask whether people have more room around you; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 57,
+      "word": "discipline",
+      "dimension": "body",
+      "teaching": "body-readiness",
+      "practice": "attention-audit",
+      "source": "a-body",
+      "rationale": "Editorial connection for Notice what your hands already know; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 58,
+      "word": "grace",
+      "dimension": "body",
+      "teaching": "joy-and-sufficiency",
+      "practice": "embodied-meal",
+      "source": "a-energy-joy",
+      "rationale": "Editorial connection for Let a meal be part of your life; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 59,
+      "word": "soul",
+      "dimension": "body",
+      "teaching": "soul-integration",
+      "practice": "evening",
+      "source": "soul-care",
+      "rationale": "Editorial connection for Name exhaustion without accusing yourself; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 60,
+      "word": "kingdom",
+      "dimension": "will",
+      "teaching": "work-as-provision",
+      "practice": "shutdown",
+      "source": "divine-conversation-video-11",
+      "rationale": "Editorial connection for Stop work while something remains unfinished; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 61,
+      "word": "grace",
+      "dimension": "feeling",
+      "teaching": "joy-and-sufficiency",
+      "practice": "unmonetized",
+      "source": "a-energy-joy",
+      "rationale": "Editorial connection for Enjoy something without making it useful; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 62,
+      "word": "love",
+      "dimension": "social",
+      "teaching": "soul-integration",
+      "practice": "sabbath-window",
+      "source": "healing-heart-video-10",
+      "rationale": "Editorial connection for Make rest a shared arrangement; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 63,
+      "word": "soul",
+      "dimension": "soul",
+      "teaching": "soul-integration",
+      "practice": "evening",
+      "source": "a-soul-restoration",
+      "rationale": "Editorial connection for Review the week with your whole life in view; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 64,
+      "word": "eternal-life",
+      "dimension": "soul",
+      "teaching": "hearing",
+      "practice": "first-input",
+      "source": "hearing-god-curriculum-01",
+      "rationale": "Editorial connection for Begin with friendship, not an answer; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 65,
+      "word": "kingdom",
+      "dimension": "will",
+      "teaching": "prayer-without-control",
+      "practice": "lords-prayer",
+      "source": "grandest-prayer",
+      "rationale": "Editorial connection for Let the Lord's Prayer reach your inbox; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 66,
+      "word": "discipline",
+      "dimension": "thought",
+      "teaching": "disciplines",
+      "practice": "scripture",
+      "source": "willard-wisdom-05",
+      "rationale": "Editorial connection for Stay with Scripture before asking for a summary; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 67,
+      "word": "faith",
+      "dimension": "thought",
+      "teaching": "prayer-without-control",
+      "practice": "study-with-friend",
+      "source": "hearing-god-audio-series-04",
+      "rationale": "Editorial connection for Hold an impression without making it absolute; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 68,
+      "word": "faith",
+      "dimension": "will",
+      "teaching": "hearing",
+      "practice": "arrival",
+      "source": "hearing-god-audio-series-07",
+      "rationale": "Editorial connection for Act faithfully when no answer arrives; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 69,
+      "word": "love",
+      "dimension": "social",
+      "teaching": "community-blessing",
+      "practice": "blessing",
+      "source": "disciple-disciplines-series-09",
+      "rationale": "Editorial connection for Let prayer become service to a person; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 70,
+      "word": "faith",
+      "dimension": "soul",
+      "teaching": "prayer-without-control",
+      "practice": "evening",
+      "source": "hearing-god-curriculum-06",
+      "rationale": "Editorial connection for Review a week of conversation; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 71,
+      "word": "kingdom",
+      "dimension": "will",
+      "teaching": "work-as-provision",
+      "practice": "work-prayer",
+      "source": "a-business",
+      "rationale": "Editorial connection for Name the good your work is for; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 72,
+      "word": "righteousness",
+      "dimension": "thought",
+      "teaching": "judgment-integrity",
+      "practice": "attention-audit",
+      "source": "a-leadership",
+      "rationale": "Editorial connection for Find the behavior your metric rewards; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 73,
+      "word": "heart",
+      "dimension": "will",
+      "teaching": "judgment-integrity",
+      "practice": "truth-before-share",
+      "source": "a-gray",
+      "rationale": "Editorial connection for Take responsibility for the gray area; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 74,
+      "word": "love",
+      "dimension": "social",
+      "teaching": "work-as-provision",
+      "practice": "availability",
+      "source": "a-professional-ethics",
+      "rationale": "Editorial connection for Make availability fair; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 75,
+      "word": "righteousness",
+      "dimension": "social",
+      "teaching": "community-blessing",
+      "practice": "truth-before-share",
+      "source": "a-leadership",
+      "rationale": "Editorial connection for Let people understand the choice; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 76,
+      "word": "repentance",
+      "dimension": "social",
+      "teaching": "judgment-integrity",
+      "practice": "repair",
+      "source": "a-gray",
+      "rationale": "Editorial connection for Repair the effect, not only the explanation; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 77,
+      "word": "love",
+      "dimension": "soul",
+      "teaching": "work-as-provision",
+      "practice": "study-with-friend",
+      "source": "a-professional-ethics",
+      "rationale": "Editorial connection for Review the conditions you create for others; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 78,
+      "word": "disciple",
+      "dimension": "thought",
+      "teaching": "vim",
+      "practice": "evening",
+      "source": "vim-audio-series-01",
+      "rationale": "Editorial connection for Name the life you want to inhabit; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 79,
+      "word": "discipline",
+      "dimension": "will",
+      "teaching": "vim",
+      "practice": "tool-covenant",
+      "source": "vim-audio-series-03",
+      "rationale": "Editorial connection for Choose a rhythm small enough to live; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 80,
+      "word": "grace",
+      "dimension": "soul",
+      "teaching": "grace",
+      "practice": "repair",
+      "source": "easy-yoke-audio",
+      "rationale": "Editorial connection for Return without staging a comeback; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 81,
+      "word": "faith",
+      "dimension": "feeling",
+      "teaching": "suffering-hope",
+      "practice": "news-boundary",
+      "source": "life-without-lack-audio-series-04",
+      "rationale": "Editorial connection for Let hope make room for the actual grief; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 82,
+      "word": "love",
+      "dimension": "social",
+      "teaching": "community-blessing",
+      "practice": "study-with-friend",
+      "source": "renovation-conversation",
+      "rationale": "Editorial connection for Give the rhythm a human companion; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 83,
+      "word": "discipline",
+      "dimension": "body",
+      "teaching": "solitude",
+      "practice": "halfday",
+      "source": "willard-wisdom-07",
+      "rationale": "Editorial connection for Make room for a longer encounter; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    },
+    {
+      "day": 84,
+      "word": "love",
+      "dimension": "soul",
+      "teaching": "love",
+      "practice": "evening",
+      "source": "day-with-jesus-audio",
+      "rationale": "Editorial connection for Continue the life, not the checklist; relates a concept and dimension to the day's existing teaching and practice, not a claim of Willard's own classification."
+    }
+  ]
+}
