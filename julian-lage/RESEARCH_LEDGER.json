@@ -17,7 +17,8 @@
     "stage_02_pass3_total_claims": 149,
     "stage_02_pass4_total_entries": 100,
     "stage_02_pass4_total_claims": 192,
-    "stage_02_pass5_total_claims": 208
+    "stage_02_pass5_total_claims": 220,
+    "stage_02_pass5_total_entries": 103
   },
   "entries": [
     {
@@ -701,7 +702,7 @@
       "aliases": [
         "https://www.youtube.com/watch?v=c5l7DlGTUcQ"
       ],
-      "review_note": "Publisher's companion article reviewed by section; full video transcript not accessible, no timestamp claimed."
+      "review_note": "Publisher companion article reread; original YouTube search identifies 38:00 learning guitar chapter; direct video text access failed. No playback verification."
     },
     {
       "id": "listen_wong",
@@ -769,7 +770,24 @@
       "sonic_validation": "not_auditioned",
       "reviewed_on": "2026-12-09",
       "review_basis": "Exa read returned video title and date only; transcript unavailable.",
-      "review_note": "Original YouTube URL fetched, title/shell only; no transcript admitted."
+      "review_note": "Original YouTube metadata only; third-party chapter index discovered at https://rosetta.to/u/rickbeato/why-every-guitarist-loves-julian-lage. Treat generated chapter labels as navigation leads only, not transcript or proof of statements.",
+      "chapter_leads": [
+        {
+          "time": "29:06",
+          "topic": "Triads",
+          "source": "third-party chapter index; unverified"
+        },
+        {
+          "time": "47:15",
+          "topic": "Movement as choreography",
+          "source": "third-party chapter index; unverified"
+        },
+        {
+          "time": "53:40",
+          "topic": "Focal dystonia",
+          "source": "third-party chapter index; unverified"
+        }
+      ]
     },
     {
       "id": "listen_fj453",
@@ -1972,7 +1990,8 @@
       "reviewed_on": "2026-12-09",
       "locator": "Host's episode listing; transcript and playback pending",
       "rights_status": "link_only_pending_review",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "review_note": "Host index confirms episode 41 dated 2026-02-21; Podscan WPKN listing dated 2026-02-27 inaccessible when opened; possible broadcast/podcast alias not collapsed."
     },
     {
       "id": "official_home_watch",
@@ -2023,7 +2042,7 @@
         }
       ],
       "chapter_source": "https://comohacermusica.com/better-guitar-playing-injury-prevention-with-julian-lage-sound-advice/",
-      "review_note": "Exa retried original URL, returned YouTube shell only; no transcript. No detailed teaching admitted."
+      "review_note": "Original video search snippet confirms publisher 01:30 Alexander Technique chapter. Other mirrored chapter markers still provisional. No detailed spoken claims promoted."
     },
     {
       "id": "bja538",
@@ -2244,6 +2263,72 @@
         "pass4-acquaro2015-instrument-specific"
       ],
       "locator": "World’s Fair and abandoned recording discussion"
+    },
+    {
+      "id": "harrison2019_public",
+      "title": "Joel Harrison: My interview with Julian Lage",
+      "url": "https://joelharrison.substack.com/p/my-interview-with-julian-lage",
+      "date": "2026-09-24",
+      "publisher": "Joel Harrison",
+      "type": "Public interview excerpt; interview originally 2019 as reported by interviewer; separate paid performance excluded",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "reviewed_on": "2026-12-09",
+      "status": "specific_text_claim_reviewed",
+      "themes": [],
+      "rights_status": "brief paraphrase/link only",
+      "sonic_validation": "not_auditioned",
+      "verified_claim_ids": [
+        "pass5-harrison2019_public-ornament",
+        "pass5-harrison2019_public-composition-gap",
+        "pass5-harrison2019_public-standards-writing",
+        "pass5-harrison2019_public-tradition"
+      ],
+      "locator": "Public Q&A on solo guitar before standards question"
+    },
+    {
+      "id": "mergner2025",
+      "title": "A guitar has to get you into that cycle of love and curiosity",
+      "url": "https://leemergner.substack.com/p/julian-lage-a-guitar-has-to-get-you",
+      "date": "2025-12-21",
+      "publisher": "Lee Mergner",
+      "type": "Interview republication, edited for clarity; original WBGO publication date pending",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "reviewed_on": "2026-12-09",
+      "status": "specific_text_claim_reviewed",
+      "themes": [],
+      "rights_status": "brief paraphrase/link only",
+      "sonic_validation": "not_auditioned",
+      "verified_claim_ids": [
+        "pass5-mergner2025-cline-freedom",
+        "pass5-mergner2025-roeder-composition",
+        "pass5-mergner2025-glaspy-editor",
+        "pass5-mergner2025-instrument-curiosity"
+      ],
+      "locator": "Nels Cline section"
+    },
+    {
+      "id": "gp_scenes2026",
+      "title": "Julian Lage on recording Scenes From Above",
+      "url": "https://www.guitarplayer.com/music/julian-lage-on-his-latest-album-scenes-from-above",
+      "date": "2026-02-17",
+      "publisher": "Guitar Player",
+      "type": "First-person interview",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "reviewed_on": "2026-12-09",
+      "status": "specific_text_claim_reviewed",
+      "themes": [],
+      "rights_status": "brief paraphrase/link only",
+      "sonic_validation": "not_auditioned",
+      "verified_claim_ids": [
+        "pass5-gp_scenes2026-ensemble-pivot",
+        "pass5-gp_scenes2026-opal-form",
+        "pass5-gp_scenes2026-talking-drum",
+        "pass5-gp_scenes2026-ocala"
+      ],
+      "locator": "SFJAZZ residency and quartet question"
     }
   ],
   "discovery_queue": [
@@ -2327,7 +2412,8 @@
       "title": "Joel Harrison interview (2019, republished 2026)",
       "url": "https://joelharrison.substack.com/p/my-interview-with-julian-lage",
       "note": "Paywall; public preview only, protected content excluded",
-      "status": "discovery_only"
+      "status": "reconciled_public_excerpt_only",
+      "reconciled_entry_id": "harrison2019_public"
     },
     {
       "id": "blog_2009",
@@ -2611,6 +2697,27 @@
       "title": "12 Observations of the Guitar masterclass material",
       "url": "https://www.guitarworld.com/news/julian-lage-shares-live-atlantic-limited-from-savannah-music-festival",
       "note": "Publisher promotion confirms participant-exclusive piece; do not use unattributed uploaded document as authorized teaching.",
+      "status": "discovery_only"
+    },
+    {
+      "id": "beato_chapters",
+      "title": "Rick Beato interview secondary chapter index",
+      "url": "https://rosetta.to/u/rickbeato/why-every-guitarist-loves-julian-lage",
+      "note": "Chapter discovery only; third-party summary not admitted as evidence.",
+      "status": "discovery_only"
+    },
+    {
+      "id": "mergner_wbgo",
+      "title": "Lee Mergner original WBGO interview",
+      "url": "https://leemergner.substack.com/p/julian-lage-a-guitar-has-to-get-you",
+      "note": "Republication identifies earlier WBGO publication; locate canonical alias and original event date.",
+      "status": "discovery_only"
+    },
+    {
+      "id": "scenes2026_influences",
+      "title": "Scenes From Above interview musical lineage",
+      "url": "https://www.guitarplayer.com/music/julian-lage-on-his-latest-album-scenes-from-above",
+      "note": "Text reviewed; original performances not auditioned.",
       "status": "discovery_only"
     }
   ],
@@ -7010,6 +7117,261 @@
       "original_atlas_exercise": "Play a short original melody in two comfortable positions if available.",
       "exercise_attribution": "Atlas editorial application, not an attributed lesson or regimen",
       "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass5-harrison2019_public-ornament",
+      "entry_id": "harrison2019_public",
+      "source_id": null,
+      "source_url": "https://joelharrison.substack.com/p/my-interview-with-julian-lage",
+      "locator": "Public Q&A on solo guitar before standards question",
+      "review_date": "2026-12-09",
+      "source_type": "Public interview excerpt; interview originally 2019 as reported by interviewer; separate paid performance excluded",
+      "paraphrase": "He describes knowing the bass and melody as the basic arrangement, then improvising ornamentation instead of relying on memorized arrangements.",
+      "attribution_status": "first-person published interview; scoped public text",
+      "rights_status": "brief paraphrase and source link; no interview reproduction",
+      "confidence": "high for scoped text",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-song",
+        "mind-voices"
+      ],
+      "original_atlas_exercise": "Play a short original melody with a simple bass; vary one embellishment.",
+      "exercise_attribution": "Atlas editorial application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass5-harrison2019_public-composition-gap",
+      "entry_id": "harrison2019_public",
+      "source_id": null,
+      "source_url": "https://joelharrison.substack.com/p/my-interview-with-julian-lage",
+      "locator": "Public question about goals as a writer",
+      "review_date": "2026-12-09",
+      "source_type": "Public interview excerpt; interview originally 2019 as reported by interviewer; separate paid performance excluded",
+      "paraphrase": "He reports that feedback from composer friends highlighted a gap between his improvisational vocabulary and written compositions.",
+      "attribution_status": "first-person published interview; scoped public text",
+      "rights_status": "brief paraphrase and source link; no interview reproduction",
+      "confidence": "high for scoped text",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-constraints",
+        "mind-curiosity"
+      ],
+      "original_atlas_exercise": "Compare an original improvisation with a written sketch and note a possibility missing from the sketch.",
+      "exercise_attribution": "Atlas editorial application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass5-harrison2019_public-standards-writing",
+      "entry_id": "harrison2019_public",
+      "source_id": null,
+      "source_url": "https://joelharrison.substack.com/p/my-interview-with-julian-lage",
+      "locator": "Public question about relationship to jazz standards",
+      "review_date": "2026-12-09",
+      "source_type": "Public interview excerpt; interview originally 2019 as reported by interviewer; separate paid performance excluded",
+      "paraphrase": "He wanted his original compositions to invite the same kind of interpretation he enjoyed when playing standards.",
+      "attribution_status": "first-person published interview; scoped public text",
+      "rights_status": "brief paraphrase and source link; no interview reproduction",
+      "confidence": "high for scoped text",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-song",
+        "mind-purpose"
+      ],
+      "original_atlas_exercise": "Write an original short tune whose form invites contrasting interpretations.",
+      "exercise_attribution": "Atlas editorial application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass5-harrison2019_public-tradition",
+      "entry_id": "harrison2019_public",
+      "source_id": null,
+      "source_url": "https://joelharrison.substack.com/p/my-interview-with-julian-lage",
+      "locator": "Public goals-as-writer answer, paragraphs on African-American traditions",
+      "review_date": "2026-12-09",
+      "source_type": "Public interview excerpt; interview originally 2019 as reported by interviewer; separate paid performance excluded",
+      "paraphrase": "He explicitly connects his artistic aims to the heritage of African American jazz, with reverence for the music's expressive and communal power.",
+      "attribution_status": "first-person published interview; scoped public text",
+      "rights_status": "brief paraphrase and source link; no interview reproduction",
+      "confidence": "high for scoped text",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-people",
+        "mind-purpose"
+      ],
+      "original_atlas_exercise": null,
+      "exercise_attribution": "Atlas editorial application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass5-mergner2025-cline-freedom",
+      "entry_id": "mergner2025",
+      "source_id": null,
+      "source_url": "https://leemergner.substack.com/p/julian-lage-a-guitar-has-to-get-you",
+      "locator": "Nels Cline section",
+      "review_date": "2026-12-09",
+      "source_type": "Interview republication, edited for clarity; original WBGO publication date pending",
+      "paraphrase": "Playing freely with Cline expanded his sense of what a guitar duo could do without a planned repertoire.",
+      "attribution_status": "first-person published interview; scoped public text",
+      "rights_status": "brief paraphrase and source link; no interview reproduction",
+      "confidence": "high for scoped text",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-permission",
+        "mind-conversation"
+      ],
+      "original_atlas_exercise": "With a partner, begin a short original exchange without choosing a tune in advance.",
+      "exercise_attribution": "Atlas editorial application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass5-mergner2025-roeder-composition",
+      "entry_id": "mergner2025",
+      "source_id": null,
+      "source_url": "https://leemergner.substack.com/p/julian-lage-a-guitar-has-to-get-you",
+      "locator": "Jorge Roeder section",
+      "review_date": "2026-12-09",
+      "source_type": "Interview republication, edited for clarity; original WBGO publication date pending",
+      "paraphrase": "He describes his writing language as shaped by the particular musical relationship with Roeder.",
+      "attribution_status": "first-person published interview; scoped public text",
+      "rights_status": "brief paraphrase and source link; no interview reproduction",
+      "confidence": "high for scoped text",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-people",
+        "mind-purpose"
+      ],
+      "original_atlas_exercise": "Write an original idea for the strengths of a musician you know.",
+      "exercise_attribution": "Atlas editorial application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass5-mergner2025-glaspy-editor",
+      "entry_id": "mergner2025",
+      "source_id": null,
+      "source_url": "https://leemergner.substack.com/p/julian-lage-a-guitar-has-to-get-you",
+      "locator": "Margaret Glaspy section, final answer",
+      "review_date": "2026-12-09",
+      "source_type": "Interview republication, edited for clarity; original WBGO publication date pending",
+      "paraphrase": "He values her judgment about pacing and emotional impact, including recognizing when a recorded take is complete.",
+      "attribution_status": "first-person published interview; scoped public text",
+      "rights_status": "brief paraphrase and source link; no interview reproduction",
+      "confidence": "high for scoped text",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-purpose",
+        "mind-constraints"
+      ],
+      "original_atlas_exercise": "Ask a trusted listener whether a short original recording communicates its intended idea.",
+      "exercise_attribution": "Atlas editorial application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass5-mergner2025-instrument-curiosity",
+      "entry_id": "mergner2025",
+      "source_id": null,
+      "source_url": "https://leemergner.substack.com/p/julian-lage-a-guitar-has-to-get-you",
+      "locator": "Question about what makes a good guitar",
+      "review_date": "2026-12-09",
+      "source_type": "Interview republication, edited for clarity; original WBGO publication date pending",
+      "paraphrase": "He values an instrument that invites continued exploration rather than making its owner reluctant to play it.",
+      "attribution_status": "first-person published interview; scoped public text",
+      "rights_status": "brief paraphrase and source link; no interview reproduction",
+      "confidence": "high for scoped text",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-sound",
+        "mind-curiosity"
+      ],
+      "original_atlas_exercise": "Spend a few minutes exploring a quality you like about an instrument you already have.",
+      "exercise_attribution": "Atlas editorial application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass5-gp_scenes2026-ensemble-pivot",
+      "entry_id": "gp_scenes2026",
+      "source_id": null,
+      "source_url": "https://www.guitarplayer.com/music/julian-lage-on-his-latest-album-scenes-from-above",
+      "locator": "SFJAZZ residency and quartet question",
+      "review_date": "2026-12-09",
+      "source_type": "First-person interview",
+      "paraphrase": "A rewarding performance led him to reconsider his planned album and write for a particular quartet, guided by what had worked and what was missing.",
+      "attribution_status": "first-person published interview; scoped public text",
+      "rights_status": "brief paraphrase and source link; no interview reproduction",
+      "confidence": "high for scoped text",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-people",
+        "mind-purpose",
+        "mind-curiosity"
+      ],
+      "original_atlas_exercise": "After a rehearsal, choose one original writing question based on the actual ensemble.",
+      "exercise_attribution": "Atlas editorial application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass5-gp_scenes2026-opal-form",
+      "entry_id": "gp_scenes2026",
+      "source_id": null,
+      "source_url": "https://www.guitarplayer.com/music/julian-lage-on-his-latest-album-scenes-from-above",
+      "locator": "Opal composition question",
+      "review_date": "2026-12-09",
+      "source_type": "First-person interview",
+      "paraphrase": "He describes a minimal repeating form influenced by calypso that did not require an improvised solo to be effective.",
+      "attribution_status": "first-person published interview; scoped public text",
+      "rights_status": "brief paraphrase and source link; no interview reproduction",
+      "confidence": "high for scoped text",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-pulse",
+        "mind-purpose",
+        "mind-space"
+      ],
+      "original_atlas_exercise": "Create a short repeating original form without adding a solo.",
+      "exercise_attribution": "Atlas editorial application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass5-gp_scenes2026-talking-drum",
+      "entry_id": "gp_scenes2026",
+      "source_id": null,
+      "source_url": "https://www.guitarplayer.com/music/julian-lage-on-his-latest-album-scenes-from-above",
+      "locator": "Talking Drum question",
+      "review_date": "2026-12-09",
+      "source_type": "First-person interview",
+      "paraphrase": "North African rhythmic ideas informed his writing; the resulting groove also reflected the musicians' own strengths.",
+      "attribution_status": "first-person published interview; scoped public text",
+      "rights_status": "brief paraphrase and source link; no interview reproduction",
+      "confidence": "high for scoped text",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-pulse",
+        "mind-people"
+      ],
+      "original_atlas_exercise": "Listen to an authorized recording from a specific musical tradition before exploring an original rhythmic idea.",
+      "exercise_attribution": "Atlas editorial application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass5-gp_scenes2026-ocala",
+      "entry_id": "gp_scenes2026",
+      "source_id": null,
+      "source_url": "https://www.guitarplayer.com/music/julian-lage-on-his-latest-album-scenes-from-above",
+      "locator": "Ocala origin question",
+      "review_date": "2026-12-09",
+      "source_type": "First-person interview",
+      "paraphrase": "He describes composing the piece as a tribute to Leo Kottke and reflects on music combining melancholy with forward movement.",
+      "attribution_status": "first-person published interview; scoped public text",
+      "rights_status": "brief paraphrase and source link; no interview reproduction",
+      "confidence": "high for scoped text",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-people",
+        "mind-purpose",
+        "mind-pulse"
+      ],
+      "original_atlas_exercise": null,
+      "exercise_attribution": "Atlas editorial application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
     }
   ],
   "source_inventory": [
@@ -10279,14 +10641,38 @@
     "original_receipts": 192,
     "structural_checks_pass": 192,
     "fresh_prior_receipts_checked": 37,
-    "new_receipts": 16,
-    "new_text_receipts": 14,
+    "new_receipts": 28,
+    "new_text_receipts": 26,
     "new_provisional_receipts": 2,
-    "total_receipts": 208,
+    "total_receipts": 220,
     "source_passes": 15,
     "full_evidence_revalidation": false,
     "blocker": "No full source-by-source replay for all receipts; inaccessible audio and rights/authorship remain unresolved. Fresh passage recheck distinct from inherited evidence grades.",
     "audit_file": "STAGE_02_PASS_05_AUDIT.json",
-    "graph_file": "MUSICAL_KNOWLEDGE_GRAPH.json"
+    "graph_file": "MUSICAL_KNOWLEDGE_GRAPH.json",
+    "total_entries": 103,
+    "total_queue": 53,
+    "all_claim_status_counts": {
+      "prior_text_receipt": 25,
+      "specific_text_claim_reviewed": 130,
+      "text_corroborated_timestamp_pending": 2,
+      "automatic_transcript_reviewed_no_playback": 6,
+      "publisher_video_transcript_reviewed_no_playback": 15,
+      "transcript_text_reviewed_rights_and_timestamp_pending": 21,
+      "indexed_text_reviewed_authorship_pending": 7,
+      "publisher_hosted_transcript_reviewed_no_playback": 9,
+      "attendee_report_reviewed_primary_verification_pending": 5
+    },
+    "new_sources": 3,
+    "entry_status_counts": {
+      "specific_text_claim_reviewed": 61,
+      "metadata_only_reviewed": 26,
+      "automatic_transcript_reviewed_no_playback": 2,
+      "publisher_video_transcript_reviewed_no_playback": 3,
+      "transcript_text_reviewed_rights_and_timestamp_pending": 2,
+      "indexed_text_reviewed_authorship_pending": 7,
+      "publisher_hosted_transcript_reviewed_no_playback": 1,
+      "attendee_report_reviewed_primary_verification_pending": 1
+    }
   }
 }
