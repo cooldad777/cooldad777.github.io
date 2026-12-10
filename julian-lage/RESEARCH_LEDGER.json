@@ -11,8 +11,8 @@
     "stage_02_reviewed_inherited": 15,
     "stage_02_new_entries": 10,
     "stage_02_deep_total_entries": 59,
-    "stage_02_deep_total_receipts": 107,
-    "stage_02_deep_new_receipts": 82
+    "stage_02_deep_total_receipts": 112,
+    "stage_02_deep_new_receipts": 87
   },
   "entries": [
     {
@@ -345,10 +345,14 @@
       "source_id": "s_pg_rig_2023",
       "prior_reviewed_on": "2026-11-04",
       "prior_verification_note": "Publisher article and date retrieved; equipment claims date-specific. Embedded video not auditioned.",
-      "status": "inherited_pending_independent_review",
-      "locator": null,
-      "rights_status": "link_only_pending_review",
-      "sonic_validation": "not_auditioned"
+      "status": "specific_text_claim_reviewed",
+      "locator": "Written article, introductory and amplifier sections",
+      "rights_status": "original paraphrase and source link only",
+      "sonic_validation": "not_auditioned",
+      "reviewed_on": "2026-12-09",
+      "verified_claim_ids": [
+        "deep-watch_rig-signal-connection"
+      ]
     },
     {
       "id": "read_worldsfair_return",
@@ -512,7 +516,7 @@
       "url": "https://www.jazztimes.com/features/lists/before-after-with-julian-lage/",
       "publisher": "JazzTimes",
       "type": "Listening interview",
-      "date": null,
+      "date": "2014-08-09",
       "themes": [
         "Listening",
         "Django Reinhardt",
@@ -522,10 +526,18 @@
       "source_id": "s_rare_jt_before_after",
       "prior_reviewed_on": "2026-11-04",
       "prior_verification_note": "Full text retrieved. Page says updated May 12, 2024, while the conversation context is older; exact original date not established here.",
-      "status": "inherited_pending_independent_review",
-      "locator": null,
-      "rights_status": "link_only_pending_review",
-      "sonic_validation": "not_auditioned"
+      "status": "specific_text_claim_reviewed",
+      "locator": "Public excerpt, sections 1–5; remainder paywalled",
+      "rights_status": "original paraphrase and source link only",
+      "sonic_validation": "not_auditioned",
+      "date_note": "Original publication stated by JazzTimes; page updated May 12 2024; public excerpt only.",
+      "reviewed_on": "2026-12-09",
+      "verified_claim_ids": [
+        "deep-read_before_after-django-gesture",
+        "deep-read_before_after-frisell-integration",
+        "deep-read_before_after-hall-counterpoint",
+        "deep-read_before_after-khan-tuning"
+      ]
     },
     {
       "id": "read_ama",
@@ -602,10 +614,11 @@
       "source_id": "s_fj_40s_video",
       "prior_reviewed_on": "2026-11-04",
       "prior_verification_note": "Publisher metadata retrieved; recorded October 6, 2015, page published June 2017. Performance not auditioned here.",
-      "status": "inherited_pending_independent_review",
-      "locator": null,
+      "status": "metadata_only_reviewed",
+      "locator": "Publisher page: recorded 2015-10-06, published June 2017; 1939 Martin 000-18",
       "rights_status": "link_only_pending_review",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "reviewed_on": "2026-12-09"
     },
     {
       "id": "read_dipped",
@@ -671,10 +684,11 @@
       "source_id": "source-5c8a75aaec8c",
       "prior_reviewed_on": "2026-11-04",
       "prior_verification_note": "Publisher episode page and date retrieved; full audio not auditioned.",
-      "status": "inherited_pending_independent_review",
-      "locator": null,
+      "status": "metadata_only_reviewed",
+      "locator": "Publisher episode page only; audio not reviewed",
       "rights_status": "link_only_pending_review",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "reviewed_on": "2026-12-09"
     },
     {
       "id": "listen_commandments",
@@ -691,10 +705,11 @@
       "source_id": "source-fb468abc567e",
       "prior_reviewed_on": "2026-11-04",
       "prior_verification_note": "Publisher title, byline, date and short description retrieved. Episode audio not auditioned; no list of twelve claims fabricated.",
-      "status": "inherited_pending_independent_review",
-      "locator": null,
+      "status": "metadata_only_reviewed",
+      "locator": "Publisher episode page only; audio not reviewed",
       "rights_status": "link_only_pending_review",
-      "sonic_validation": "not_auditioned"
+      "sonic_validation": "not_auditioned",
+      "reviewed_on": "2026-12-09"
     },
     {
       "id": "watch_beato",
@@ -1142,7 +1157,7 @@
       "id": "broken_record",
       "title": "Broken Record: Julian Lage and Don Was",
       "url": "https://www.iheart.com/podcast/1297-broken-record-with-rick-r-28643863/episode/julian-lagedon-was-232508212/",
-      "date": "2024-10-15",
+      "date": "2024-10-29",
       "publisher": "Broken Record / iHeart",
       "type": "Publisher automatic transcript",
       "source_id": null,
@@ -3794,6 +3809,100 @@
       ],
       "original_atlas_exercise": "Revisit an original phrase and change what is not serving its purpose.",
       "exercise_attribution": "Original Atlas application, not attributed verbatim to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "deep-read_before_after-django-gesture",
+      "entry_id": "read_before_after",
+      "source_url": "https://www.jazztimes.com/features/lists/before-after-with-julian-lage/",
+      "source_id": "s_rare_jt_before_after",
+      "locator": "Django Reinhardt section, after identification",
+      "review_date": "2026-12-09",
+      "source_type": "Listening interview",
+      "paraphrase": "Lage hears virtuosity as continuous with expressive gesture, and admires Reinhardt's interaction with the drummer.",
+      "attribution_status": "artist statements in publisher text",
+      "rights_status": "paraphrase_only",
+      "confidence": "high for scoped textual claim, no audio verification",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-purpose"
+      ],
+      "original_atlas_exercise": "Listen for how a soloist changes in response to another player.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "deep-read_before_after-frisell-integration",
+      "entry_id": "read_before_after",
+      "source_url": "https://www.jazztimes.com/features/lists/before-after-with-julian-lage/",
+      "source_id": "s_rare_jt_before_after",
+      "locator": "Bill Frisell and Fred Hersch section",
+      "review_date": "2026-12-09",
+      "source_type": "Listening interview",
+      "paraphrase": "Lage admires an electric guitar integrating with piano at chamber-music dynamics, while distinguishing his own voice from Frisell's.",
+      "attribution_status": "artist statements in publisher text",
+      "rights_status": "paraphrase_only",
+      "confidence": "high for scoped textual claim, no audio verification",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [],
+      "original_atlas_exercise": "Compare ensemble balance at two comfortable playing levels.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "deep-read_before_after-hall-counterpoint",
+      "entry_id": "read_before_after",
+      "source_url": "https://www.jazztimes.com/features/lists/before-after-with-julian-lage/",
+      "source_id": "s_rare_jt_before_after",
+      "locator": "Sonny Rollins section; Gary Burton section",
+      "review_date": "2026-12-09",
+      "source_type": "Listening interview",
+      "paraphrase": "He values musicians occupying complementary musical roles; he associates Jim Hall's economical comping with substantial harmonic effect.",
+      "attribution_status": "artist statements in publisher text",
+      "rights_status": "paraphrase_only",
+      "confidence": "high for scoped textual claim, no audio verification",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-voices"
+      ],
+      "original_atlas_exercise": "Accompany an original melody with fewer notes and assess whether the arrangement remains complete.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "deep-read_before_after-khan-tuning",
+      "entry_id": "read_before_after",
+      "source_url": "https://www.jazztimes.com/features/lists/before-after-with-julian-lage/",
+      "source_id": "s_rare_jt_before_after",
+      "locator": "Ravi Shankar section",
+      "review_date": "2026-12-09",
+      "source_type": "Listening interview",
+      "paraphrase": "He recalls Ali Akbar Khan spending much of their lesson tuning his guitar, drawing attention to the changing overtones and blended resonance.",
+      "attribution_status": "artist statements in publisher text",
+      "rights_status": "paraphrase_only",
+      "confidence": "high for scoped textual claim, no audio verification",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [],
+      "original_atlas_exercise": "After tuning, listen to the decay and blend of a comfortable chord.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "deep-watch_rig-signal-connection",
+      "entry_id": "watch_rig",
+      "source_url": "https://www.premierguitar.com/videos/rig-rundown/julian-lage",
+      "source_id": "s_pg_rig_2023",
+      "locator": "2023 article, introductory interview quotations and amplifier section",
+      "review_date": "2026-12-09",
+      "source_type": "Gear interview",
+      "paraphrase": "Lage prefers a simple signal path that preserves his sense of connection to the amplified sound, and an amplifier that responds at modest volume.",
+      "attribution_status": "artist statements in publisher text",
+      "rights_status": "paraphrase_only",
+      "confidence": "high for scoped textual claim, no audio verification",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [],
+      "original_atlas_exercise": "At a safe listening level, compare your perception of touch with a simple and a more processed signal path.",
+      "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
       "sonic_validation": "not_auditioned"
     }
   ],
@@ -6863,19 +6972,18 @@
     "date": "2026-12-09",
     "baseline": "ccaa0446be1a6877829aa6ab611831cb723d7bbe",
     "new_entries": 17,
-    "new_receipts": 82,
-    "total_receipts": 107,
+    "new_receipts": 87,
+    "total_receipts": 112,
     "entry_status_counts": {
-      "specific_text_claim_reviewed": 40,
-      "inherited_pending_independent_review": 5,
-      "metadata_only_reviewed": 5,
+      "specific_text_claim_reviewed": 42,
+      "metadata_only_reviewed": 8,
       "automatic_transcript_reviewed_no_playback": 2,
       "publisher_video_transcript_reviewed_no_playback": 2,
       "transcript_text_reviewed_rights_and_timestamp_pending": 2,
       "indexed_text_reviewed_authorship_pending": 3
     },
     "new_receipt_status_counts": {
-      "specific_text_claim_reviewed": 42,
+      "specific_text_claim_reviewed": 47,
       "automatic_transcript_reviewed_no_playback": 6,
       "publisher_video_transcript_reviewed_no_playback": 10,
       "transcript_text_reviewed_rights_and_timestamp_pending": 21,
@@ -6894,12 +7002,13 @@
       "No medical treatment claims"
     ],
     "open_gates": [
-      "review unverified inherited entries",
       "direct audio review for automatic/indexed transcripts",
       "verify apparent blog authorship and early archive completeness",
       "enumerate official artist and presenter video catalogs",
       "confirm dates and aliases",
-      "rights review of third-party videos and existing images"
-    ]
+      "rights review of third-party videos and existing images",
+      "upgrade metadata-only inherited entries via actual playback where applicable"
+    ],
+    "audit_note": "All 42 prior entries have a review status; public excerpt and metadata-only review do not imply full-source review. Corrected Broken Record publication date and JazzTimes original date from publisher metadata."
   }
 }
