@@ -4,7 +4,7 @@
   "nodes": [
     {
       "id": "solutions",
-      "label": "SEER Solutions",
+      "label": "SEER AI Solutions",
       "icon": "work"
     },
     {
@@ -140,7 +140,7 @@
       "b": "solutions",
       "kind": "thematic",
       "label": "Responsible AI",
-      "reason": "Human Signal studies model behavior under defined conditions; SEER Solutions applies AI to real business questions.",
+      "reason": "Human Signal studies model behavior under defined conditions; SEER AI Solutions applies AI to real business questions.",
       "sources": [
         "/seersolutions/s33r/",
         "/seersolutions/"
@@ -217,7 +217,7 @@
       "b": "solutions",
       "kind": "thematic",
       "label": "Building with clarity",
-      "reason": "Open Fruit requires explicit ownership and economic agreements; SEER Solutions frames work around real business outcomes.",
+      "reason": "Open Fruit requires explicit ownership and economic agreements; SEER AI Solutions frames work around real business outcomes.",
       "sources": [
         "/open-fruit/",
         "/seersolutions/"
@@ -283,7 +283,7 @@
       "b": "prepare",
       "kind": "thematic",
       "label": "Technology in service of people",
-      "reason": "SEER Solutions aims for practical business outcomes; Prepare the Way aims for useful offline intelligence and community resilience.",
+      "reason": "SEER AI Solutions aims for practical business outcomes; Prepare the Way aims for useful offline intelligence and community resilience.",
       "sources": [
         "/seersolutions/",
         "/prepare-the-way/"
