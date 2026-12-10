@@ -80,3 +80,7 @@
 @media(max-width:520px){.wp-page .wp-header{margin:22px 0 26px}.wp-page .wp-header h1{font-size:48px}.wp-page .wp-figure{padding:13px}.wp-page .wp-map{margin-top:18px}.wp-page .wp-node{padding:10px 15px 10px 7px;min-height:72px}.wp-page .wp-node-title{font-size:22px}.wp-page .wp-pair{gap:7px}.wp-page .wp-mind{padding:8px}.wp-page .wp-scenario{margin-top:35px}.wp-entry{align-items:flex-start;flex-direction:column;padding:18px;gap:12px}}
 @media(prefers-reduced-motion:reduce){.wp-page .wp-node{transition:none}}
 @media print{.wp-page .wp-layout,.wp-page .wp-scenario{display:block}.wp-page .wp-figure{break-inside:avoid}.wp-page .wp-scenario,.wp-page .wp-foundations{margin-top:25px}.wp-page .wp-node{color:#263f35!important;background:white!important}.wp-page .wp-node[aria-current=page] .wp-node-sub{color:#263f35}.wp-page .wp-next{display:none}}
+
+/* Keep the new reading experience unobstructed; legacy pages remain unchanged. */
+body:has(.wp-page)>a[href="/"]{display:none}
+@media(min-width:901px){.wp-page .wp-layout--detail{grid-template-columns:minmax(0,.93fr) minmax(0,1fr)}}
