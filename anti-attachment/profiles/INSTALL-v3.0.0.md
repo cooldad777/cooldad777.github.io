@@ -14,8 +14,9 @@ Choose **one** core (concise OR comprehensive), then add only the optional modul
 - Sources: https://support.claude.com/en/articles/10185728-understanding-claude-s-personalization-features ; https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects
 
 ### Gemini
-- On the web, open Gemini's Gems area, create or edit a Gem, paste the chosen profile into its instructions, preview and save. Use that Gem for subsequent conversations. Do not assume the instructions apply outside it.
-- Source: https://support.google.com/gemini/answer/15146780?co=GENIE.Platform%3DDesktop&hl=en-CA
+- Google began transitioning adult personal accounts from Gems to Skills on November 17, 2026. Where Skills is available, open Customize → Skills → Create → Create manually, give it a name and description, paste the chosen profile and save. Invoke the skill explicitly when relevant; automatic use and instruction adherence are not guaranteed. Some features do not support Skills.
+- Work and school accounts have later transition schedules; where Gems remains available, use its instructions. Otherwise use a fresh conversation and paste the profile. Do not assume either mechanism applies globally.
+- Sources: https://support.google.com/gemini/answer/17094296 ; https://support.google.com/gemini/answer/18560919
 
 ### Claude Code and coding agents
 - In an authorized repository, merge the professional profile into its existing instruction mechanism rather than overwriting existing rules. Claude Code documents CLAUDE.md; check its scope and precedence. Cursor/Grok Build documents agent rules; use the current rule mechanism appropriate to your project and verify that the agent sees it. The Cursor documentation URL redirected to Grok Build when checked.
