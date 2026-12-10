@@ -1,0 +1,3891 @@
+{
+  "date": "2026-12-10",
+  "verdict": "HOLD_STAGE_02_EXIT",
+  "scope": "New-session desk scope audit of 80 candidates, direct reread only 13 of those and 21 additional prior-text gap anchors. Working canon is a research shortlist, not publication authorization or comprehensive independent semantic clearance.",
+  "baseline": {
+    "ledger": "57c28344f8f9805e1e18982658a0667b6d959eaa",
+    "graph": "e8fff0d044e4627a337c6ee21c70c247118c9f7c",
+    "manifest": "a1b2f077cb1d6460cdbfbec6d6a7ce27deebcd85",
+    "pass8_audit": "5864dbf33db8492c6a984248f5fe57a6729fdf66"
+  },
+  "protected": {
+    "main": "e1835e54e5e92e46ff7fa5b450650a71060aa88f",
+    "research": "e1835e54e5e92e46ff7fa5b450650a71060aa88f",
+    "stage3": "7f0d100bc5507d9a1282b7cff6a5e284ce78d60f"
+  },
+  "summary": {
+    "baseline_candidates": 80,
+    "desk_reviews": 80,
+    "candidate_fresh_passages": 13,
+    "recovered_gap_receipts": 21,
+    "fresh_pass9_total": 34,
+    "working_canon": 101,
+    "archive_queue": 119,
+    "modules_before": 19,
+    "modules_after": 29,
+    "modules_fresh_pass9": 20,
+    "principles_after": 16,
+    "principles_fresh": 16,
+    "source_families_working": 50
+  },
+  "checks": {
+    "baseline": true,
+    "graph_hash": true,
+    "manifest_hash": true,
+    "all_candidates": true,
+    "partition": true,
+    "gates": true,
+    "principles": true,
+    "modules": true,
+    "original_exercises": true,
+    "links": true,
+    "protected": true,
+    "no_publication": true
+  },
+  "candidate_reviews": [
+    {
+      "claim_id": "claim-learn_lines",
+      "source_url": "https://www.premierguitar.com/lessons/digging-deeper-let-your-line-shine",
+      "source_type": "Artist-written lesson",
+      "source_family": "learn_lines",
+      "attribution_review": "scope",
+      "limitation": "Position patterns useful; directional lines not full pitch-map curriculum.",
+      "semantic_review": "fresh_pass9_passage_support",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false,
+      "fresh_review": {
+        "locator": "91–101",
+        "note": "Alternative fingerings and directional phrasing; he explicitly values positions too. Not complete octave mapping.",
+        "source_url": "https://www.premierguitar.com/lessons/digging-deeper-let-your-line-shine",
+        "review_date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "claim-learn_southpaw",
+      "source_url": "https://acousticguitar.com/julian-lage-on-how-to-play-his-position-shifting-guitar-bass-duet-double-southpaw/",
+      "source_type": "Artist lesson interview",
+      "source_family": "learn_southpaw",
+      "attribution_review": "movement_scope",
+      "limitation": "Comfortable movement option; no claim of injury prevention or universal forearm geometry.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-read_transmitting",
+      "source_url": "https://www.premierguitar.com/artists/julian-lage-interview",
+      "source_type": "Interview",
+      "source_family": "read_transmitting",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "fresh_pass9_passage_support",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false,
+      "fresh_review": {
+        "locator": "105–109",
+        "note": "Speech rhythm and own voice recording explicitly discussed; no requirement to imitate protected speech recordings.",
+        "source_url": "https://www.premierguitar.com/artists/julian-lage-interview",
+        "review_date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "claim-read_twang",
+      "source_url": "https://www.premierguitar.com/artists/guitarists/julian-lage-surrender-to-the-twang",
+      "source_type": "Interview",
+      "source_family": "read_twang",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-read_limitations",
+      "source_url": "https://www.premierguitar.com/features/artist-features/julian-lage-the-art-of-limitations",
+      "source_type": "Interview",
+      "source_family": "read_limitations",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-read_worldsfair_return",
+      "source_url": "https://www.fretboardjournal.com/features/revisiting-worlds-fair-with-julian-lage/",
+      "source_type": "Interview",
+      "source_family": "read_worldsfair_return",
+      "attribution_review": "dependent_excerpt",
+      "limitation": "Foreword quotation is same publication event, separate interview material only where identified.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-gw_ramble",
+      "source_url": "https://www.guitarworld.com/lessons/riffing-in-68-and-how-to-play-the-ramble",
+      "source_type": "Artist-written lesson",
+      "source_family": "gw_ramble",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-gw_atlantic",
+      "source_url": "https://www.guitarworld.com/lessons/thematic-development-and-how-to-play-atlantic-limited",
+      "source_type": "Artist-written lesson",
+      "source_family": "gw_atlantic",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-gw_ensemble",
+      "source_url": "https://www.guitarworld.com/lessons/ensemble-oriented-composing-and-how-to-play-atlantic-limited",
+      "source_type": "Artist-written lesson",
+      "source_family": "gw_ensemble",
+      "attribution_review": "headline_body_mismatch",
+      "limitation": "Earth Science in body; no misattribution to Atlantic Limited.",
+      "semantic_review": "fresh_pass9_passage_support",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false,
+      "fresh_review": {
+        "locator": "134–149,157",
+        "note": "Body identifies Earth Science, headline names Atlantic Limited. Cite body title; leave source title as published.",
+        "source_url": "https://www.guitarworld.com/lessons/ensemble-oriented-composing-and-how-to-play-atlantic-limited",
+        "review_date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "claim-gw_splendor",
+      "source_url": "https://www.guitarworld.com/lessons/get-creative-with-your-compositions",
+      "source_type": "Artist-written lesson",
+      "source_family": "gw_splendor",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-gw_range",
+      "source_url": "https://www.guitarworld.com/lessons/learn-to-explore-the-guitars-range-with-these-wide-reaching-jazz-licks",
+      "source_type": "Artist-written lesson",
+      "source_family": "gw_range",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-gw_wordsmith",
+      "source_url": "https://www.guitarworld.com/lessons/learn-how-to-build-solo-guitar-based-compositions",
+      "source_type": "Artist-written lesson",
+      "source_family": "gw_wordsmith",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-thompson_qual",
+      "source_url": "https://www.easeofbeing.com/digging-deeper-the-diving-board-effect",
+      "source_type": "Teacher account",
+      "source_family": "thompson_qual",
+      "attribution_review": "teacher_report",
+      "limitation": "Teacher testimony only, not direct artist teaching or current credential.",
+      "semantic_review": "fresh_pass9_passage_support",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false,
+      "fresh_review": {
+        "locator": "23–24",
+        "note": "Teacher introduction independently reports training; article body repeats Lage's Premier Guitar lesson. Not an external credential check.",
+        "source_url": "https://www.easeofbeing.com/digging-deeper-the-diving-board-effect",
+        "review_date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "claim-knkx_true",
+      "source_url": "https://www.knkx.org/podcast/studio-session-shorts/2026-10-06/guitarist-composer-julian-lage",
+      "source_type": "Publisher interview",
+      "source_family": "knkx_true",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-gw_dimeola-virtuosity",
+      "source_url": "https://www.guitarworld.com/artists/guitarists/julian-lage-and-al-di-meola-in-conversation",
+      "source_type": "Joint interview",
+      "source_family": "gw_dimeola",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "fresh_pass9_passage_support",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false,
+      "fresh_review": {
+        "locator": "210–218",
+        "note": "Lage's answer supports both space/time and skill serving music; exclude Di Meola statements.",
+        "source_url": "https://www.guitarworld.com/artists/guitarists/julian-lage-and-al-di-meola-in-conversation",
+        "review_date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "deep-gw_dimeola-practice-change",
+      "source_url": "https://www.guitarworld.com/artists/guitarists/julian-lage-and-al-di-meola-in-conversation",
+      "source_type": "Joint interview",
+      "source_family": "gw_dimeola",
+      "attribution_review": "context_scope",
+      "limitation": "Personal trajectory; not a universal rejection of drills.",
+      "semantic_review": "fresh_pass9_passage_support",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false,
+      "fresh_review": {
+        "locator": "221–228",
+        "note": "Personal trajectory and context exception, not advice to stop structured practice.",
+        "source_url": "https://www.guitarworld.com/artists/guitarists/julian-lage-and-al-di-meola-in-conversation",
+        "review_date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "deep-ej_scenes-enough-writing",
+      "source_url": "https://www.everythingjazz.com/story/julian-lage-on-scenes-from-above-i-feel-like-im-at-the-beginning/",
+      "source_type": "Interview",
+      "source_family": "ej_scenes",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-ej_scenes-self-appreciation",
+      "source_url": "https://www.everythingjazz.com/story/julian-lage-on-scenes-from-above-i-feel-like-im-at-the-beginning/",
+      "source_type": "Interview",
+      "source_family": "ej_scenes",
+      "attribution_review": "reflection_scope",
+      "limitation": "Personal experience, no psychological outcome guarantee.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-ej_scenes-community",
+      "source_url": "https://www.everythingjazz.com/story/julian-lage-on-scenes-from-above-i-feel-like-im-at-the-beginning/",
+      "source_type": "Interview",
+      "source_family": "ej_scenes",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-gp_acoustic-acoustic-loudness",
+      "source_url": "https://www.guitarplayer.com/players/julian-lage-speak-to-me",
+      "source_type": "Interview",
+      "source_family": "gp_acoustic",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-gp_acoustic-solo-complete",
+      "source_url": "https://www.guitarplayer.com/players/julian-lage-speak-to-me",
+      "source_type": "Interview",
+      "source_family": "gp_acoustic",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-relix_2018-old-habits",
+      "source_url": "https://relix.com/features/detail/spotlight_julian_lage",
+      "source_type": "Interview",
+      "source_family": "relix_2018",
+      "attribution_review": "movement_scope",
+      "limitation": "Personal history, no injury causation/treatment.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-aaj_2009-receive-influences",
+      "source_url": "https://www.allaboutjazz.com/julian-lage-stepping-into-the-limelight-julian-lage-by-rj-deluke",
+      "source_type": "Interview",
+      "source_family": "aaj_2009",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-oregon_2015-technical-context",
+      "source_url": "https://www.oregonmusicnews.com/2015-02-24-julian-lage-now-hot-new-major-guitar-voice-portland-jazz-festival-qa",
+      "source_type": "Interview",
+      "source_family": "oregon_2015",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-oregon_2015-repeat-arrangement",
+      "source_url": "https://www.oregonmusicnews.com/2015-02-24-julian-lage-now-hot-new-major-guitar-voice-portland-jazz-festival-qa",
+      "source_type": "Interview",
+      "source_family": "oregon_2015",
+      "attribution_review": "context_scope",
+      "limitation": "Interpretive consistency can be valuable; no contradiction with exploration.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_eldridge-tone-hearing",
+      "source_url": "https://www.fretboardjournal.com/features/interview-chris-eldridge-and-julian-lage/",
+      "source_type": "Joint interview",
+      "source_family": "read_eldridge",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_eldridge-complement",
+      "source_url": "https://www.fretboardjournal.com/features/interview-chris-eldridge-and-julian-lage/",
+      "source_type": "Joint interview",
+      "source_family": "read_eldridge",
+      "attribution_review": "subjective_timbre",
+      "limitation": "No measured spectral claims.",
+      "semantic_review": "fresh_pass9_passage_support",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false,
+      "fresh_review": {
+        "locator": "39–43",
+        "note": "Subjective comparison of two specific guitars, not acoustical measurement.",
+        "source_url": "https://www.fretboardjournal.com/features/interview-chris-eldridge-and-julian-lage/",
+        "review_date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "deep-read_kqed_nels-trust",
+      "source_url": "https://www.kqed.org/arts/10314475/ugly-sounds-beautiful-sounds-and-everything-in-between-a-talk-with-guitarist-julian-lage",
+      "source_type": "Interview",
+      "source_family": "read_kqed_nels",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_kqed_nels-texture",
+      "source_url": "https://www.kqed.org/arts/10314475/ugly-sounds-beautiful-sounds-and-everything-in-between-a-talk-with-guitarist-julian-lage",
+      "source_type": "Interview",
+      "source_family": "read_kqed_nels",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_grammy_speak-instrument-role",
+      "source_url": "https://www.grammy.com/news/julian-lage-interview-new-album-speak-to-me/",
+      "source_type": "Interview",
+      "source_family": "read_grammy_speak",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_grammy_speak-omission-song",
+      "source_url": "https://www.grammy.com/news/julian-lage-interview-new-album-speak-to-me/",
+      "source_type": "Interview",
+      "source_family": "read_grammy_speak",
+      "attribution_review": "scope",
+      "limitation": "Charlie Watts feel, not copied copyrighted arrangement.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_age30-quarter-note",
+      "source_url": "https://acousticguitar.com/julian-lage-at-30-a-visit-in-san-francisco-with-the-jazz-guitar-phenomenon/",
+      "source_type": "Interview / profile",
+      "source_family": "read_age30",
+      "attribution_review": "reporter_observation",
+      "limitation": "One observed event, no causal efficacy or general instructional prescription.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_age30-responsive-guitar",
+      "source_url": "https://acousticguitar.com/julian-lage-at-30-a-visit-in-san-francisco-with-the-jazz-guitar-phenomenon/",
+      "source_type": "Interview / profile",
+      "source_family": "read_age30",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_blindfold-accompaniment",
+      "source_url": "https://downbeat.com/news/detail/blindfold-test-julian-lage",
+      "source_type": "Listening interview",
+      "source_family": "read_blindfold",
+      "attribution_review": "listening_interpretation",
+      "limitation": "Charlie Christian is listening reference, not teacher.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_blindfold-register-rule",
+      "source_url": "https://downbeat.com/news/detail/blindfold-test-julian-lage",
+      "source_type": "Listening interview",
+      "source_family": "read_blindfold",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_blindfold-orchestration",
+      "source_url": "https://downbeat.com/news/detail/blindfold-test-julian-lage",
+      "source_type": "Listening interview",
+      "source_family": "read_blindfold",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_davis_dialogue-judgment",
+      "source_url": "https://celery-begonia-cm23.squarespace.com/jazz-speaks/in-constant-conversation-kris-davis-and-julian-lage-speak",
+      "source_type": "Joint interview",
+      "source_family": "read_davis_dialogue",
+      "attribution_review": "scope",
+      "limitation": "Respond to surprises; does not make every error desirable.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_davis_dialogue-recording",
+      "source_url": "https://celery-begonia-cm23.squarespace.com/jazz-speaks/in-constant-conversation-kris-davis-and-julian-lage-speak",
+      "source_type": "Joint interview",
+      "source_family": "read_davis_dialogue",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_davis_dialogue-identity",
+      "source_url": "https://celery-begonia-cm23.squarespace.com/jazz-speaks/in-constant-conversation-kris-davis-and-julian-lage-speak",
+      "source_type": "Joint interview",
+      "source_family": "read_davis_dialogue",
+      "attribution_review": "historical_scope",
+      "limitation": "2019 self-identification, not a permanent identity label.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_ama-inner-critic",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "source_type": "Artist AMA",
+      "source_family": "read_ama",
+      "attribution_review": "reflection_scope",
+      "limitation": "Not psychotherapy or clinical guidance.",
+      "semantic_review": "fresh_pass9_passage_support",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false,
+      "fresh_review": {
+        "locator": "345–351",
+        "note": "Personal reflective practice, not mental health treatment.",
+        "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+        "review_date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "deep-read_ama-caricature",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "source_type": "Artist AMA",
+      "source_family": "read_ama",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "fresh_pass9_passage_support",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false,
+      "fresh_review": {
+        "locator": "378–384",
+        "note": "Playful exaggeration as an option, not reproduction or endorsement of copying protected music.",
+        "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+        "review_date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "deep-read_ama-swing",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "source_type": "Artist AMA",
+      "source_family": "read_ama",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "fresh_pass9_passage_support",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false,
+      "fresh_review": {
+        "locator": "1121–1126",
+        "note": "Compare differing swing feels and practice solo lengths; no universal swing ratio.",
+        "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+        "review_date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "deep-read_ama-plateau",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "source_type": "Artist AMA",
+      "source_family": "read_ama",
+      "attribution_review": "reflection_scope",
+      "limitation": "Personal learning perspective, not empirical law.",
+      "semantic_review": "fresh_pass9_passage_support",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false,
+      "fresh_review": {
+        "locator": "1163–1168",
+        "note": "Personal acceptance of plateaus, not scientifically validated learning mechanism.",
+        "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+        "review_date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "deep-read_ama-blues-to-jazz",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "source_type": "Artist AMA",
+      "source_family": "read_ama",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "fresh_pass9_passage_support",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false,
+      "fresh_review": {
+        "locator": "1179–1185",
+        "note": "Recording-led practice or theoretical study as alternatives.",
+        "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+        "review_date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "deep-read_ama-thumb-and-polyphony",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "source_type": "Artist AMA",
+      "source_family": "read_ama",
+      "attribution_review": "movement_scope",
+      "limitation": "Personal account; no forced thumb positions.",
+      "semantic_review": "fresh_pass9_passage_support",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false,
+      "fresh_review": {
+        "locator": "1198–1204",
+        "note": "Personal movement advice and multivoice repertoire; no universal mechanics or prescribed thumb position.",
+        "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+        "review_date": "2026-12-10"
+      }
+    },
+    {
+      "claim_id": "deep-read_before_after-django-gesture",
+      "source_url": "https://www.jazztimes.com/features/lists/before-after-with-julian-lage/",
+      "source_type": "Listening interview",
+      "source_family": "read_before_after",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_before_after-frisell-integration",
+      "source_url": "https://www.jazztimes.com/features/lists/before-after-with-julian-lage/",
+      "source_type": "Listening interview",
+      "source_family": "read_before_after",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_before_after-hall-counterpoint",
+      "source_url": "https://www.jazztimes.com/features/lists/before-after-with-julian-lage/",
+      "source_type": "Listening interview",
+      "source_family": "read_before_after",
+      "attribution_review": "listening_interpretation",
+      "limitation": "Two distinct listening examples; no claim of direct instruction.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_before_after-khan-tuning",
+      "source_url": "https://www.jazztimes.com/features/lists/before-after-with-julian-lage/",
+      "source_type": "Listening interview",
+      "source_family": "read_before_after",
+      "attribution_review": "historical_recollection",
+      "limitation": "One lesson, inconsistent durations; do not quantify.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-watch_rig-signal-connection",
+      "source_url": "https://www.premierguitar.com/videos/rig-rundown/julian-lage",
+      "source_type": "Gear interview",
+      "source_family": "watch_rig",
+      "attribution_review": "gear_preference",
+      "limitation": "Personal preference; no gear shopping requirement; reused speech quote not independent.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-berklee2009-burton-leadership",
+      "source_url": "https://www.berklee.edu/news/alumni-profile-julian-lage-08",
+      "source_type": "Institutional profile with artist statements",
+      "source_family": "berklee2009",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-berklee2009-research-student",
+      "source_url": "https://www.berklee.edu/news/alumni-profile-julian-lage-08",
+      "source_type": "Institutional profile with artist statements",
+      "source_family": "berklee2009",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-capitalbop2013-colleague",
+      "source_url": "https://www.capitalbop.com/interview-gary-burton-julian-lage-the-legend-and-his-famous-protege-answer-five-questions/",
+      "source_type": "Joint interview",
+      "source_family": "capitalbop2013",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-capitalbop2013-exploration",
+      "source_url": "https://www.capitalbop.com/interview-gary-burton-julian-lage-the-legend-and-his-famous-protege-answer-five-questions/",
+      "source_type": "Joint interview",
+      "source_family": "capitalbop2013",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-capitalbop2013-cross-listening",
+      "source_url": "https://www.capitalbop.com/interview-gary-burton-julian-lage-the-legend-and-his-famous-protege-answer-five-questions/",
+      "source_type": "Joint interview",
+      "source_family": "capitalbop2013",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-flagpole2014-let-expire",
+      "source_url": "https://flagpole.com/music/music-features/2014/10/22/julian-lage-on-collaboration-in-the-new-age-of-guitar/",
+      "source_type": "First-person interview",
+      "source_family": "flagpole2014",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-flagpole2014-individual-blueprint",
+      "source_url": "https://flagpole.com/music/music-features/2014/10/22/julian-lage-on-collaboration-in-the-new-age-of-guitar/",
+      "source_type": "First-person interview",
+      "source_family": "flagpole2014",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-oregon2017-duo-research",
+      "source_url": "https://www.oregonmusicnews.com/julian-lage-profile",
+      "source_type": "First-person interview",
+      "source_family": "oregon2017",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-oregon2017-artistic-care",
+      "source_url": "https://www.oregonmusicnews.com/julian-lage-profile",
+      "source_type": "First-person interview",
+      "source_family": "oregon2017",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-mr2018-breath",
+      "source_url": "https://www.musicradar.com/news/10-questions-for-julian-lage-a-lot-of-tension-and-related-issues-can-be-connected-to-how-we-breathe-as-guitarists",
+      "source_type": "First-person questionnaire",
+      "source_family": "mr2018",
+      "attribution_review": "movement_scope",
+      "limitation": "Ordinary breathing only, no breath holding drills or therapeutic claim.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-mr2018-metronome-kaye",
+      "source_url": "https://www.musicradar.com/news/10-questions-for-julian-lage-a-lot-of-tension-and-related-issues-can-be-connected-to-how-we-breathe-as-guitarists",
+      "source_type": "First-person questionnaire",
+      "source_family": "mr2018",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-mr2018-recording-variable",
+      "source_url": "https://www.musicradar.com/news/10-questions-for-julian-lage-a-lot-of-tension-and-related-issues-can-be-connected-to-how-we-breathe-as-guitarists",
+      "source_type": "First-person questionnaire",
+      "source_family": "mr2018",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-mr2018-balance",
+      "source_url": "https://www.musicradar.com/news/10-questions-for-julian-lage-a-lot-of-tension-and-related-issues-can-be-connected-to-how-we-breathe-as-guitarists",
+      "source_type": "First-person questionnaire",
+      "source_family": "mr2018",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-mr2024-shuffle",
+      "source_url": "https://www.musicradar.com/news/julian-lage-speak-to-me-interview",
+      "source_type": "First-person interview",
+      "source_family": "mr2024",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-mr2024-punctuation",
+      "source_url": "https://www.musicradar.com/news/julian-lage-speak-to-me-interview",
+      "source_type": "First-person interview",
+      "source_family": "mr2024",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-mr2024-sound-forward",
+      "source_url": "https://www.musicradar.com/news/julian-lage-speak-to-me-interview",
+      "source_type": "First-person interview",
+      "source_family": "mr2024",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-mr2024-orchestration",
+      "source_url": "https://www.musicradar.com/news/julian-lage-speak-to-me-interview",
+      "source_type": "First-person interview",
+      "source_family": "mr2024",
+      "attribution_review": "scope",
+      "limitation": "Do not infer song title from interview without corroboration.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-mr2024-jeffbeck",
+      "source_url": "https://www.musicradar.com/news/julian-lage-speak-to-me-interview",
+      "source_type": "First-person interview",
+      "source_family": "mr2024",
+      "attribution_review": "listening_influence",
+      "limitation": "Explicitly never met; not mentor.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-ej2025-world-instrument",
+      "source_url": "https://www.everythingjazz.com/story/julian-lage-the-shape-shifter/",
+      "source_type": "First-person interview",
+      "source_family": "ej2025",
+      "attribution_review": "source_metadata_warning",
+      "limitation": "Exclude erroneous historical age statement; unrelated musical passage prior reviewed.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-ej2025-room-solo",
+      "source_url": "https://www.everythingjazz.com/story/julian-lage-the-shape-shifter/",
+      "source_type": "First-person interview",
+      "source_family": "ej2025",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-thirdstory2021-speech-weight",
+      "source_url": "https://www.third-story.com/listen/julianlage",
+      "source_type": "Publisher synopsis; limited artist quote in WBGO republication",
+      "source_family": "thirdstory2021",
+      "attribution_review": "publisher_excerpt",
+      "limitation": "Publisher summary or limited quote; no recording verified.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-vg2015-squeaks",
+      "source_url": "https://www.vintageguitar.com/22798/julian-lage-2/",
+      "source_type": "First-person print interview",
+      "source_family": "vg2015",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-vg2015-musical-intention",
+      "source_url": "https://www.vintageguitar.com/22798/julian-lage-2/",
+      "source_type": "First-person print interview",
+      "source_family": "vg2015",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-vg2015-rest",
+      "source_url": "https://www.vintageguitar.com/22798/julian-lage-2/",
+      "source_type": "First-person print interview",
+      "source_family": "vg2015",
+      "attribution_review": "movement_scope",
+      "limitation": "Stop with pain; not medical regimen.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-vg2015-implication",
+      "source_url": "https://www.vintageguitar.com/22798/julian-lage-2/",
+      "source_type": "First-person print interview",
+      "source_family": "vg2015",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-sf2000-study-crossings",
+      "source_url": "https://www.sfchronicle.com/bayarea/article/an-old-soul-twelve-year-old-julian-lage-will-3240386.php",
+      "source_type": "Contemporaneous profile; artist statements and reporter observations",
+      "source_family": "sf2000",
+      "attribution_review": "mixed_profile",
+      "limitation": "Separate reporter fact and artist testimony; not current practice.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-sf2000-expression-first",
+      "source_url": "https://www.sfchronicle.com/bayarea/article/an-old-soul-twelve-year-old-julian-lage-will-3240386.php",
+      "source_type": "Contemporaneous profile; artist statements and reporter observations",
+      "source_family": "sf2000",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-acquaro2015-single-note",
+      "source_url": "https://acquaro.com/2015/10/08/julian-lage-an-interview/",
+      "source_type": "First-person interview",
+      "source_family": "acquaro2015",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-acquaro2015-open-score",
+      "source_url": "https://acquaro.com/2015/10/08/julian-lage-an-interview/",
+      "source_type": "First-person interview",
+      "source_family": "acquaro2015",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-acquaro2015-instrument-specific",
+      "source_url": "https://acquaro.com/2015/10/08/julian-lage-an-interview/",
+      "source_type": "First-person interview",
+      "source_family": "acquaro2015",
+      "attribution_review": "scoped_paraphrase",
+      "limitation": "Retain source-specific wording and editorial separation; prior passage finding is not a new direct reread.",
+      "semantic_review": "desk_scope_review_prior_receipt_only",
+      "source_independence": "Same source family counts once; first-person recollections do not independently prove historical events.",
+      "copyright": "Short original paraphrase/link only; no score, audio, image, transcript, or source text licensed by this audit.",
+      "safety": "No medical efficacy, forced posture, extended regimen or guaranteed mastery.",
+      "publication_authorized": false
+    }
+  ],
+  "gap_anchor_reviews": [
+    {
+      "claim_id": "claim-learn_quiet",
+      "locator": "84–86",
+      "note": "Publisher quotes Lage on gentle acoustic practice. Text not audio.",
+      "source_url": "https://acousticguitar.com/5-minute-lesson-practice-warm-up-tips-by-julian-lage/",
+      "review_date": "2026-12-10",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-learn_acoustic_tone",
+      "locator": "84–91",
+      "note": "Publisher description attributes resonance exercise to Debi Adams; subjective sensations only, not medical or acoustical claims.",
+      "source_url": "https://acousticguitar.com/5-minute-lesson-julian-lage-teaches-you-how-to-get-great-acoustic-guitar-tone/",
+      "review_date": "2026-12-10",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-learn_diving-both-strokes",
+      "locator": "97–101",
+      "note": "Artist reports personal resistance/release in both stroke directions, with stronger attacks sometimes chosen.",
+      "source_url": "https://www.premierguitar.com/digging-deeper-the-diving-board-effect",
+      "review_date": "2026-12-10",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-learn_diving-fretting-release",
+      "locator": "104–107",
+      "note": "Artist examines releasing fretted notes, not only landing; no painful pressure or forced exercise.",
+      "source_url": "https://www.premierguitar.com/digging-deeper-the-diving-board-effect",
+      "review_date": "2026-12-10",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-read_davids-touchstone",
+      "locator": "75–79",
+      "note": "Interviewer companion article describes familiar chord as subjective ease reference, not validated mastery.",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "review_date": "2026-12-10",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-learn_three_dimensions",
+      "locator": "91–99",
+      "note": "Artist credits Tuck Andress with melody/bass structure before harmony; inner voices follow. No score reproduction.",
+      "source_url": "https://www.premierguitar.com/digging-deeper-learning-tunes-in-three-dimensions",
+      "review_date": "2026-12-10",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-read_davids-song-led",
+      "locator": "127–134",
+      "note": "Interviewer companion article with attributed statements supports song-led theory investigation.",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "review_date": "2026-12-10",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-learn_voicings",
+      "locator": "96–101",
+      "note": "Artist attributes exercise to Burton after listening to Jim Hall; avoid unsupported octave cancellation claim and timed mastery promises.",
+      "source_url": "https://www.premierguitar.com/digging-deeper-creative-chord-construction",
+      "review_date": "2026-12-10",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-learn_voicings-one-note-motion",
+      "locator": "102–104,110",
+      "note": "Artist describes motion within voicings; no original figure copied.",
+      "source_url": "https://www.premierguitar.com/digging-deeper-creative-chord-construction",
+      "review_date": "2026-12-10",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-learn_voicings-kimock-octaves",
+      "locator": "107–108",
+      "note": "Direct lesson attribution to Steve Kimock; octave redistribution, not universal voicing law.",
+      "source_url": "https://www.premierguitar.com/digging-deeper-creative-chord-construction",
+      "review_date": "2026-12-10",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-learn_dimension",
+      "locator": "83–99",
+      "note": "Publisher lesson describes holding a note and softer moving voice; no original notation/audio reproduced.",
+      "source_url": "https://acousticguitar.com/5-minute-lesson-julian-lage-teaches-how-to-add-dimension-to-your-playing/",
+      "review_date": "2026-12-10",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-learn_comping-density",
+      "locator": "106–110",
+      "note": "Single note and octave alternate to vary density; not categorical rule.",
+      "source_url": "https://www.premierguitar.com/digging-deeper-bridging-the-comping-gap",
+      "review_date": "2026-12-10",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-gw_free",
+      "locator": "139–152",
+      "note": "Artist recommends exploratory playing and recording to hear emergent vocabulary; no fixed outcome or routine mandate.",
+      "source_url": "https://www.guitarworld.com/lessons/how-free-exploration-can-inspire-new-compositional-creations",
+      "review_date": "2026-12-10",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-gw_free-emergent-tonality",
+      "locator": "139–152",
+      "note": "Example moves toward emergent tonal center; not rule that free improvisation must be tonal.",
+      "source_url": "https://www.guitarworld.com/lessons/how-free-exploration-can-inspire-new-compositional-creations",
+      "review_date": "2026-12-10",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-learn_quiet-rut-improv",
+      "locator": "89",
+      "note": "Publisher summary explicitly mentions improvisation as way out of rut; not a directly quoted lesson.",
+      "source_url": "https://acousticguitar.com/5-minute-lesson-practice-warm-up-tips-by-julian-lage/",
+      "review_date": "2026-12-10",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-learn_comping",
+      "locator": "96–104",
+      "note": "Artist develops accompaniment using restricted pitches and rhythmic contrast.",
+      "source_url": "https://www.premierguitar.com/digging-deeper-bridging-the-comping-gap",
+      "review_date": "2026-12-10",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-learn_comping-phrase-architecture",
+      "locator": "102–104",
+      "note": "Artist recommends organizing larger phrases rather than reactive interruption.",
+      "source_url": "https://www.premierguitar.com/digging-deeper-bridging-the-comping-gap",
+      "review_date": "2026-12-10",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_ama-practice-short",
+      "locator": "712–717",
+      "note": "Official author reply supports brief intentional practice and written reflection; no guaranteed outcome.",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "review_date": "2026-12-10",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-read_davids",
+      "locator": "48–58,112–126",
+      "note": "Interviewer summary and attributed statement support subjective gesture and successive investigation, not causal physiology.",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "review_date": "2026-12-10",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-read_davids-pause-investigation",
+      "locator": "112–126",
+      "note": "Companion article describes pause as one exploratory choice; not prescription.",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "review_date": "2026-12-10",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-harrison2019_public-tradition",
+      "locator": "46–52",
+      "note": "Publicly visible 2019 reprint passage explicitly honors African American jazz traditions. Remaining paywalled text not accessed.",
+      "source_url": "https://joelharrison.substack.com/p/my-interview-with-julian-lage",
+      "review_date": "2026-12-10",
+      "publication_authorized": false
+    }
+  ],
+  "module_coverage": [
+    {
+      "id": "tech-notice",
+      "title": "Notice anticipation and support",
+      "prior_candidate_anchors": [
+        "pass3-mr2018-breath"
+      ],
+      "fresh_pass9_anchors": [],
+      "working_anchors": [
+        "pass3-mr2018-breath"
+      ],
+      "source_families": [
+        "mr2018"
+      ],
+      "status": "prior_review_anchor_only",
+      "exercise_id": "exercise-notice",
+      "scope": "Original learning exercise, not an attributed Lage prescription."
+    },
+    {
+      "id": "tech-quiet",
+      "title": "Quiet touch and resonance",
+      "prior_candidate_anchors": [],
+      "fresh_pass9_anchors": [
+        "claim-learn_quiet",
+        "claim-learn_acoustic_tone"
+      ],
+      "working_anchors": [
+        "claim-learn_quiet",
+        "claim-learn_acoustic_tone"
+      ],
+      "source_families": [
+        "learn_quiet",
+        "learn_acoustic_tone"
+      ],
+      "status": "fresh_scoped_anchor",
+      "exercise_id": "exercise-quiet",
+      "scope": "Original learning exercise, not an attributed Lage prescription."
+    },
+    {
+      "id": "tech-pick",
+      "title": "String resistance and release",
+      "prior_candidate_anchors": [],
+      "fresh_pass9_anchors": [
+        "pass4-learn_diving-both-strokes",
+        "pass4-learn_diving-fretting-release"
+      ],
+      "working_anchors": [
+        "pass4-learn_diving-both-strokes",
+        "pass4-learn_diving-fretting-release"
+      ],
+      "source_families": [
+        "learn_diving"
+      ],
+      "status": "fresh_scoped_anchor",
+      "exercise_id": "exercise-pick",
+      "scope": "Original learning exercise, not an attributed Lage prescription."
+    },
+    {
+      "id": "tech-shift",
+      "title": "Travel rather than reach",
+      "prior_candidate_anchors": [
+        "claim-learn_southpaw"
+      ],
+      "fresh_pass9_anchors": [],
+      "working_anchors": [
+        "claim-learn_southpaw"
+      ],
+      "source_families": [
+        "learn_southpaw"
+      ],
+      "status": "prior_review_anchor_only",
+      "exercise_id": "exercise-shift",
+      "scope": "Original learning exercise, not an attributed Lage prescription."
+    },
+    {
+      "id": "tech-touchstone",
+      "title": "A familiar reference",
+      "prior_candidate_anchors": [],
+      "fresh_pass9_anchors": [
+        "pass4-read_davids-touchstone"
+      ],
+      "working_anchors": [
+        "pass4-read_davids-touchstone"
+      ],
+      "source_families": [
+        "read_davids"
+      ],
+      "status": "fresh_scoped_anchor",
+      "exercise_id": "exercise-touchstone",
+      "scope": "Subjective comparison only, publisher summary, not audio-verified or mastery test."
+    },
+    {
+      "id": "tech-instrument",
+      "title": "Instrument and amplifier feedback",
+      "prior_candidate_anchors": [
+        "deep-watch_rig-signal-connection"
+      ],
+      "fresh_pass9_anchors": [],
+      "working_anchors": [
+        "deep-watch_rig-signal-connection"
+      ],
+      "source_families": [
+        "watch_rig"
+      ],
+      "status": "prior_review_anchor_only",
+      "exercise_id": "exercise-instrument",
+      "scope": "Original learning exercise, not an attributed Lage prescription."
+    },
+    {
+      "id": "tech-resonance",
+      "title": "Tuning, resonance and timbre",
+      "prior_candidate_anchors": [
+        "deep-read_before_after-khan-tuning"
+      ],
+      "fresh_pass9_anchors": [
+        "claim-learn_acoustic_tone"
+      ],
+      "working_anchors": [
+        "deep-read_before_after-khan-tuning",
+        "claim-learn_acoustic_tone"
+      ],
+      "source_families": [
+        "read_before_after",
+        "learn_acoustic_tone"
+      ],
+      "status": "fresh_scoped_anchor",
+      "exercise_id": "exercise-resonance",
+      "scope": "Original learning exercise, not an attributed Lage prescription."
+    },
+    {
+      "id": "tech-sing",
+      "title": "Speech and melody away from guitar",
+      "prior_candidate_anchors": [
+        "claim-read_transmitting",
+        "claim-read_twang",
+        "pass3-thirdstory2021-speech-weight",
+        "pass3-mr2024-punctuation"
+      ],
+      "fresh_pass9_anchors": [
+        "claim-read_transmitting"
+      ],
+      "working_anchors": [
+        "claim-read_transmitting",
+        "claim-read_twang",
+        "pass3-thirdstory2021-speech-weight",
+        "pass3-mr2024-punctuation"
+      ],
+      "source_families": [
+        "read_transmitting",
+        "read_twang",
+        "thirdstory2021",
+        "mr2024"
+      ],
+      "status": "fresh_scoped_anchor",
+      "exercise_id": "exercise-sing",
+      "scope": "Original learning exercise, not an attributed Lage prescription."
+    },
+    {
+      "id": "tech-pulse",
+      "title": "Steady pulse and anticipation",
+      "prior_candidate_anchors": [
+        "deep-read_age30-quarter-note"
+      ],
+      "fresh_pass9_anchors": [],
+      "working_anchors": [
+        "deep-read_age30-quarter-note"
+      ],
+      "source_families": [
+        "read_age30"
+      ],
+      "status": "prior_review_anchor_only",
+      "exercise_id": "exercise-pulse",
+      "scope": "Original learning exercise, not an attributed Lage prescription."
+    },
+    {
+      "id": "tech-subdivide",
+      "title": "Subdivision and shifting accents",
+      "prior_candidate_anchors": [
+        "claim-gw_ramble"
+      ],
+      "fresh_pass9_anchors": [],
+      "working_anchors": [
+        "claim-gw_ramble"
+      ],
+      "source_families": [
+        "gw_ramble"
+      ],
+      "status": "prior_review_anchor_only",
+      "exercise_id": "exercise-subdivide",
+      "scope": "Original learning exercise, not an attributed Lage prescription."
+    },
+    {
+      "id": "tech-space",
+      "title": "Silence and note endings",
+      "prior_candidate_anchors": [
+        "claim-gw_atlantic"
+      ],
+      "fresh_pass9_anchors": [
+        "pass5-read_davids-pause-investigation"
+      ],
+      "working_anchors": [
+        "claim-gw_atlantic",
+        "pass5-read_davids-pause-investigation"
+      ],
+      "source_families": [
+        "gw_atlantic",
+        "read_davids"
+      ],
+      "status": "fresh_scoped_anchor",
+      "exercise_id": "exercise-space",
+      "scope": "Original learning exercise, not an attributed Lage prescription."
+    },
+    {
+      "id": "tech-map",
+      "title": "Pitch geography and octave distinction",
+      "prior_candidate_anchors": [
+        "claim-learn_lines"
+      ],
+      "fresh_pass9_anchors": [
+        "claim-learn_lines"
+      ],
+      "working_anchors": [
+        "claim-learn_lines"
+      ],
+      "source_families": [
+        "learn_lines"
+      ],
+      "status": "fresh_scoped_anchor",
+      "exercise_id": "exercise-map",
+      "scope": "Directional fingering supports partial pitch geography only; exact octave mapping and benchmark pending."
+    },
+    {
+      "id": "tech-line",
+      "title": "Melodic endpoints and alternate paths",
+      "prior_candidate_anchors": [
+        "claim-learn_lines",
+        "claim-gw_range"
+      ],
+      "fresh_pass9_anchors": [
+        "claim-learn_lines"
+      ],
+      "working_anchors": [
+        "claim-learn_lines",
+        "claim-gw_range"
+      ],
+      "source_families": [
+        "learn_lines",
+        "gw_range"
+      ],
+      "status": "fresh_scoped_anchor",
+      "exercise_id": "exercise-line",
+      "scope": "Original learning exercise, not an attributed Lage prescription."
+    },
+    {
+      "id": "tech-song",
+      "title": "Learn a song as a whole",
+      "prior_candidate_anchors": [],
+      "fresh_pass9_anchors": [
+        "claim-learn_three_dimensions",
+        "pass4-read_davids-song-led"
+      ],
+      "working_anchors": [
+        "claim-learn_three_dimensions",
+        "pass4-read_davids-song-led"
+      ],
+      "source_families": [
+        "learn_three_dimensions",
+        "read_davids"
+      ],
+      "status": "fresh_scoped_anchor",
+      "exercise_id": "exercise-song",
+      "scope": "Original learning exercise, not an attributed Lage prescription."
+    },
+    {
+      "id": "tech-outer-voices",
+      "title": "Melody and bass independence",
+      "prior_candidate_anchors": [
+        "claim-gw_wordsmith"
+      ],
+      "fresh_pass9_anchors": [
+        "claim-learn_three_dimensions"
+      ],
+      "working_anchors": [
+        "claim-learn_three_dimensions",
+        "claim-gw_wordsmith"
+      ],
+      "source_families": [
+        "learn_three_dimensions",
+        "gw_wordsmith"
+      ],
+      "status": "fresh_scoped_anchor",
+      "exercise_id": "exercise-outer-voices",
+      "scope": "Original learning exercise, not an attributed Lage prescription."
+    },
+    {
+      "id": "tech-inner-voice",
+      "title": "Moving inner lines and counterpoint",
+      "prior_candidate_anchors": [
+        "deep-read_before_after-hall-counterpoint"
+      ],
+      "fresh_pass9_anchors": [
+        "claim-learn_dimension"
+      ],
+      "working_anchors": [
+        "claim-learn_dimension",
+        "deep-read_before_after-hall-counterpoint"
+      ],
+      "source_families": [
+        "learn_dimension",
+        "read_before_after"
+      ],
+      "status": "fresh_scoped_anchor",
+      "exercise_id": "exercise-inner-voice",
+      "scope": "Original learning exercise, not an attributed Lage prescription."
+    },
+    {
+      "id": "tech-voicing",
+      "title": "Voicing as melodic motion",
+      "prior_candidate_anchors": [],
+      "fresh_pass9_anchors": [
+        "claim-learn_voicings",
+        "pass5-learn_voicings-one-note-motion",
+        "pass5-learn_voicings-kimock-octaves"
+      ],
+      "working_anchors": [
+        "claim-learn_voicings",
+        "pass5-learn_voicings-one-note-motion",
+        "pass5-learn_voicings-kimock-octaves"
+      ],
+      "source_families": [
+        "learn_voicings"
+      ],
+      "status": "fresh_scoped_anchor",
+      "exercise_id": "exercise-voicing",
+      "scope": "Original learning exercise, not an attributed Lage prescription."
+    },
+    {
+      "id": "tech-dynamics",
+      "title": "Density and dynamic hierarchy",
+      "prior_candidate_anchors": [],
+      "fresh_pass9_anchors": [
+        "claim-learn_dimension",
+        "pass5-learn_comping-density"
+      ],
+      "working_anchors": [
+        "claim-learn_dimension",
+        "pass5-learn_comping-density"
+      ],
+      "source_families": [
+        "learn_dimension",
+        "learn_comping"
+      ],
+      "status": "fresh_scoped_anchor",
+      "exercise_id": "exercise-dynamics",
+      "scope": "Original learning exercise, not an attributed Lage prescription."
+    },
+    {
+      "id": "tech-form",
+      "title": "Phrase architecture and solo boundaries",
+      "prior_candidate_anchors": [
+        "claim-gw_atlantic"
+      ],
+      "fresh_pass9_anchors": [
+        "pass5-learn_comping-phrase-architecture"
+      ],
+      "working_anchors": [
+        "pass5-learn_comping-phrase-architecture",
+        "claim-gw_atlantic"
+      ],
+      "source_families": [
+        "learn_comping",
+        "gw_atlantic"
+      ],
+      "status": "fresh_scoped_anchor",
+      "exercise_id": "exercise-form",
+      "scope": "Original learning exercise, not an attributed Lage prescription."
+    },
+    {
+      "id": "tech-variation",
+      "title": "Interpretation by variation and omission",
+      "prior_candidate_anchors": [
+        "deep-oregon_2015-repeat-arrangement"
+      ],
+      "fresh_pass9_anchors": [],
+      "working_anchors": [
+        "deep-oregon_2015-repeat-arrangement"
+      ],
+      "source_families": [
+        "oregon_2015"
+      ],
+      "status": "prior_review_anchor_only",
+      "exercise_id": "exercise-variation",
+      "scope": "Original learning exercise, not an attributed Lage prescription."
+    },
+    {
+      "id": "tech-free",
+      "title": "Free exploration and emergent ideas",
+      "prior_candidate_anchors": [],
+      "fresh_pass9_anchors": [
+        "claim-gw_free",
+        "pass5-gw_free-emergent-tonality",
+        "pass5-learn_quiet-rut-improv"
+      ],
+      "working_anchors": [
+        "claim-gw_free",
+        "pass5-gw_free-emergent-tonality",
+        "pass5-learn_quiet-rut-improv"
+      ],
+      "source_families": [
+        "gw_free",
+        "learn_quiet"
+      ],
+      "status": "fresh_scoped_anchor",
+      "exercise_id": "exercise-free",
+      "scope": "Original learning exercise, not an attributed Lage prescription."
+    },
+    {
+      "id": "tech-compose",
+      "title": "Composition as an inquiry",
+      "prior_candidate_anchors": [
+        "claim-read_limitations"
+      ],
+      "fresh_pass9_anchors": [],
+      "working_anchors": [
+        "claim-read_limitations"
+      ],
+      "source_families": [
+        "read_limitations"
+      ],
+      "status": "prior_review_anchor_only",
+      "exercise_id": "exercise-compose",
+      "scope": "Original learning exercise, not an attributed Lage prescription."
+    },
+    {
+      "id": "tech-arrange",
+      "title": "Orchestration for a particular context",
+      "prior_candidate_anchors": [
+        "claim-gw_ensemble"
+      ],
+      "fresh_pass9_anchors": [
+        "claim-gw_ensemble"
+      ],
+      "working_anchors": [
+        "claim-gw_ensemble"
+      ],
+      "source_families": [
+        "gw_ensemble"
+      ],
+      "status": "fresh_scoped_anchor",
+      "exercise_id": "exercise-arrange",
+      "scope": "Original learning exercise, not an attributed Lage prescription."
+    },
+    {
+      "id": "tech-comp",
+      "title": "Accompaniment as conversation",
+      "prior_candidate_anchors": [],
+      "fresh_pass9_anchors": [
+        "claim-learn_comping",
+        "pass5-learn_comping-phrase-architecture"
+      ],
+      "working_anchors": [
+        "claim-learn_comping",
+        "pass5-learn_comping-phrase-architecture"
+      ],
+      "source_families": [
+        "learn_comping"
+      ],
+      "status": "fresh_scoped_anchor",
+      "exercise_id": "exercise-comp",
+      "scope": "Original learning exercise, not an attributed Lage prescription."
+    },
+    {
+      "id": "tech-respond",
+      "title": "Respond to unexpected events",
+      "prior_candidate_anchors": [
+        "deep-read_kqed_nels-trust",
+        "deep-read_davis_dialogue-judgment",
+        "pass3-capitalbop2013-exploration"
+      ],
+      "fresh_pass9_anchors": [],
+      "working_anchors": [
+        "deep-read_kqed_nels-trust",
+        "deep-read_davis_dialogue-judgment",
+        "pass3-capitalbop2013-exploration"
+      ],
+      "source_families": [
+        "read_kqed_nels",
+        "read_davis_dialogue",
+        "capitalbop2013"
+      ],
+      "status": "prior_review_anchor_only",
+      "exercise_id": "exercise-respond",
+      "scope": "Original learning exercise, not an attributed Lage prescription."
+    },
+    {
+      "id": "tech-reflect",
+      "title": "Intention, recording and reflection",
+      "prior_candidate_anchors": [],
+      "fresh_pass9_anchors": [
+        "deep-read_ama-practice-short",
+        "claim-read_davids",
+        "pass5-read_davids-pause-investigation"
+      ],
+      "working_anchors": [
+        "deep-read_ama-practice-short",
+        "claim-read_davids",
+        "pass5-read_davids-pause-investigation"
+      ],
+      "source_families": [
+        "read_ama",
+        "read_davids"
+      ],
+      "status": "fresh_scoped_anchor",
+      "exercise_id": "exercise-reflect",
+      "scope": "Original learning exercise, not an attributed Lage prescription."
+    },
+    {
+      "id": "tech-voice",
+      "title": "Influence without self-erasure",
+      "prior_candidate_anchors": [
+        "deep-read_ama-caricature",
+        "deep-aaj_2009-receive-influences"
+      ],
+      "fresh_pass9_anchors": [
+        "deep-read_ama-caricature"
+      ],
+      "working_anchors": [
+        "deep-read_ama-caricature",
+        "deep-aaj_2009-receive-influences"
+      ],
+      "source_families": [
+        "read_ama",
+        "aaj_2009"
+      ],
+      "status": "fresh_scoped_anchor",
+      "exercise_id": "exercise-voice",
+      "scope": "Original learning exercise, not an attributed Lage prescription."
+    },
+    {
+      "id": "tech-performance",
+      "title": "Communication rather than display",
+      "prior_candidate_anchors": [
+        "pass4-sf2000-expression-first"
+      ],
+      "fresh_pass9_anchors": [],
+      "working_anchors": [
+        "pass4-sf2000-expression-first"
+      ],
+      "source_families": [
+        "sf2000"
+      ],
+      "status": "prior_review_anchor_only",
+      "exercise_id": "exercise-performance",
+      "scope": "Original learning exercise, not an attributed Lage prescription."
+    },
+    {
+      "id": "tech-tradition",
+      "title": "Musical lineage and context",
+      "prior_candidate_anchors": [],
+      "fresh_pass9_anchors": [
+        "pass5-harrison2019_public-tradition"
+      ],
+      "working_anchors": [
+        "pass5-harrison2019_public-tradition"
+      ],
+      "source_families": [
+        "harrison2019_public"
+      ],
+      "status": "fresh_scoped_anchor",
+      "exercise_id": "exercise-tradition",
+      "scope": "Artist's stated reverence, not comprehensive cultural history; independent historians and tradition-bearers needed."
+    }
+  ],
+  "principle_coverage": [
+    {
+      "id": "mind-curiosity",
+      "title": "Start with a question you actually care about",
+      "working_anchor_ids": [
+        "claim-read_limitations",
+        "claim-read_davids",
+        "claim-gw_free",
+        "deep-gw_dimeola-practice-change",
+        "deep-aaj_2009-receive-influences",
+        "deep-read_grammy_speak-omission-song",
+        "deep-read_ama-practice-short",
+        "deep-read_ama-caricature",
+        "deep-read_ama-blues-to-jazz",
+        "pass3-berklee2009-research-student",
+        "pass3-capitalbop2013-exploration",
+        "pass3-capitalbop2013-cross-listening",
+        "pass3-flagpole2014-individual-blueprint",
+        "pass3-oregon2017-duo-research",
+        "pass3-mr2018-metronome-kaye",
+        "pass3-mr2018-recording-variable",
+        "pass4-read_davids-touchstone",
+        "pass4-read_davids-song-led",
+        "pass4-vg2015-musical-intention",
+        "pass4-sf2000-study-crossings",
+        "pass5-gw_free-emergent-tonality",
+        "pass5-learn_quiet-rut-improv",
+        "pass5-read_davids-pause-investigation"
+      ],
+      "fresh_pass9_anchor_ids": [
+        "claim-read_davids",
+        "claim-gw_free",
+        "deep-gw_dimeola-practice-change",
+        "deep-read_ama-practice-short",
+        "deep-read_ama-caricature",
+        "deep-read_ama-blues-to-jazz",
+        "pass4-read_davids-touchstone",
+        "pass4-read_davids-song-led",
+        "pass5-gw_free-emergent-tonality",
+        "pass5-learn_quiet-rut-improv",
+        "pass5-read_davids-pause-investigation"
+      ]
+    },
+    {
+      "id": "mind-song",
+      "title": "Learn the song deeply enough to change your role",
+      "working_anchor_ids": [
+        "claim-learn_three_dimensions",
+        "claim-gw_ramble",
+        "claim-gw_wordsmith",
+        "deep-oregon_2015-repeat-arrangement",
+        "deep-read_ama-blues-to-jazz",
+        "pass4-read_davids-song-led"
+      ],
+      "fresh_pass9_anchor_ids": [
+        "claim-learn_three_dimensions",
+        "deep-read_ama-blues-to-jazz",
+        "pass4-read_davids-song-led"
+      ]
+    },
+    {
+      "id": "mind-ease",
+      "title": "Observe the gesture before trying harder",
+      "working_anchor_ids": [
+        "claim-learn_quiet",
+        "claim-learn_acoustic_tone",
+        "claim-learn_southpaw",
+        "claim-read_davids",
+        "claim-thompson_qual",
+        "deep-gp_acoustic-acoustic-loudness",
+        "deep-relix_2018-old-habits",
+        "deep-oregon_2015-technical-context",
+        "deep-read_age30-responsive-guitar",
+        "deep-read_ama-thumb-and-polyphony",
+        "pass3-mr2018-breath",
+        "pass3-ej2025-world-instrument",
+        "pass4-read_davids-touchstone",
+        "pass4-vg2015-squeaks",
+        "pass4-vg2015-rest",
+        "pass4-learn_diving-both-strokes",
+        "pass4-learn_diving-fretting-release"
+      ],
+      "fresh_pass9_anchor_ids": [
+        "claim-learn_quiet",
+        "claim-learn_acoustic_tone",
+        "claim-read_davids",
+        "claim-thompson_qual",
+        "deep-read_ama-thumb-and-polyphony",
+        "pass4-read_davids-touchstone",
+        "pass4-learn_diving-both-strokes",
+        "pass4-learn_diving-fretting-release"
+      ]
+    },
+    {
+      "id": "mind-sing",
+      "title": "Know the feel away from the fretboard",
+      "working_anchor_ids": [
+        "claim-read_transmitting",
+        "claim-read_twang",
+        "pass3-mr2024-punctuation",
+        "pass3-thirdstory2021-speech-weight"
+      ],
+      "fresh_pass9_anchor_ids": [
+        "claim-read_transmitting"
+      ]
+    },
+    {
+      "id": "mind-pulse",
+      "title": "Hear the space inside the beat",
+      "working_anchor_ids": [
+        "claim-learn_comping",
+        "claim-learn_southpaw",
+        "claim-gw_ramble",
+        "deep-read_age30-quarter-note",
+        "deep-read_blindfold-accompaniment",
+        "deep-read_ama-swing",
+        "pass3-mr2018-metronome-kaye",
+        "pass3-mr2018-balance",
+        "pass3-mr2024-shuffle",
+        "pass5-learn_comping-phrase-architecture",
+        "pass5-learn_comping-density"
+      ],
+      "fresh_pass9_anchor_ids": [
+        "claim-learn_comping",
+        "deep-read_ama-swing",
+        "pass5-learn_comping-phrase-architecture",
+        "pass5-learn_comping-density"
+      ]
+    },
+    {
+      "id": "mind-conversation",
+      "title": "Accompany the person, not just the chart",
+      "working_anchor_ids": [
+        "claim-learn_comping",
+        "claim-gw_ensemble",
+        "deep-ej_scenes-community",
+        "deep-read_kqed_nels-texture",
+        "deep-read_blindfold-accompaniment",
+        "deep-read_davis_dialogue-recording",
+        "deep-read_before_after-django-gesture",
+        "deep-read_before_after-frisell-integration",
+        "deep-read_before_after-hall-counterpoint",
+        "deep-read_before_after-khan-tuning",
+        "deep-watch_rig-signal-connection",
+        "pass3-flagpole2014-let-expire",
+        "pass3-mr2024-punctuation",
+        "pass3-ej2025-room-solo",
+        "pass3-thirdstory2021-speech-weight",
+        "pass4-acquaro2015-open-score",
+        "pass5-learn_comping-phrase-architecture",
+        "pass5-learn_comping-density"
+      ],
+      "fresh_pass9_anchor_ids": [
+        "claim-learn_comping",
+        "claim-gw_ensemble",
+        "pass5-learn_comping-phrase-architecture",
+        "pass5-learn_comping-density"
+      ]
+    },
+    {
+      "id": "mind-voices",
+      "title": "Let chords emerge from moving voices",
+      "working_anchor_ids": [
+        "claim-learn_three_dimensions",
+        "claim-learn_voicings",
+        "claim-learn_dimension",
+        "claim-gw_wordsmith",
+        "deep-read_eldridge-complement",
+        "deep-read_blindfold-register-rule",
+        "deep-read_blindfold-orchestration",
+        "deep-read_ama-thumb-and-polyphony",
+        "deep-read_before_after-hall-counterpoint",
+        "pass3-mr2024-shuffle",
+        "pass4-vg2015-implication",
+        "pass4-acquaro2015-single-note",
+        "pass5-learn_comping-density",
+        "pass5-learn_voicings-one-note-motion",
+        "pass5-learn_voicings-kimock-octaves"
+      ],
+      "fresh_pass9_anchor_ids": [
+        "claim-learn_three_dimensions",
+        "claim-learn_voicings",
+        "claim-learn_dimension",
+        "deep-read_eldridge-complement",
+        "deep-read_ama-thumb-and-polyphony",
+        "pass5-learn_comping-density",
+        "pass5-learn_voicings-one-note-motion",
+        "pass5-learn_voicings-kimock-octaves"
+      ]
+    },
+    {
+      "id": "mind-line",
+      "title": "Give the line a destination",
+      "working_anchor_ids": [
+        "claim-learn_lines",
+        "claim-learn_dimension",
+        "claim-read_transmitting",
+        "claim-gw_range",
+        "deep-gp_acoustic-solo-complete",
+        "deep-read_eldridge-tone-hearing",
+        "pass5-learn_voicings-one-note-motion",
+        "pass5-gw_free-emergent-tonality"
+      ],
+      "fresh_pass9_anchor_ids": [
+        "claim-learn_lines",
+        "claim-learn_dimension",
+        "claim-read_transmitting",
+        "pass5-learn_voicings-one-note-motion",
+        "pass5-gw_free-emergent-tonality"
+      ]
+    },
+    {
+      "id": "mind-purpose",
+      "title": "Decide what the piece is inviting us to hear",
+      "working_anchor_ids": [
+        "claim-read_transmitting",
+        "claim-gw_atlantic",
+        "claim-gw_splendor",
+        "claim-gw_wordsmith",
+        "deep-gw_dimeola-virtuosity",
+        "deep-ej_scenes-enough-writing",
+        "deep-oregon_2015-repeat-arrangement",
+        "deep-read_blindfold-orchestration",
+        "deep-read_ama-swing",
+        "deep-read_before_after-django-gesture",
+        "pass3-berklee2009-burton-leadership",
+        "pass3-oregon2017-artistic-care",
+        "pass3-mr2018-balance",
+        "pass4-vg2015-musical-intention",
+        "pass4-sf2000-expression-first",
+        "pass5-learn_comping-phrase-architecture",
+        "pass5-harrison2019_public-tradition"
+      ],
+      "fresh_pass9_anchor_ids": [
+        "claim-read_transmitting",
+        "deep-gw_dimeola-virtuosity",
+        "deep-read_ama-swing",
+        "pass5-learn_comping-phrase-architecture",
+        "pass5-harrison2019_public-tradition"
+      ]
+    },
+    {
+      "id": "mind-constraints",
+      "title": "Separate making material from judging it",
+      "working_anchor_ids": [
+        "claim-read_limitations",
+        "claim-gw_ensemble",
+        "claim-gw_free",
+        "claim-gw_splendor",
+        "deep-read_ama-practice-short",
+        "pass3-oregon2017-artistic-care",
+        "pass4-acquaro2015-open-score",
+        "pass5-gw_free-emergent-tonality"
+      ],
+      "fresh_pass9_anchor_ids": [
+        "claim-gw_ensemble",
+        "claim-gw_free",
+        "deep-read_ama-practice-short",
+        "pass5-gw_free-emergent-tonality"
+      ]
+    },
+    {
+      "id": "mind-space",
+      "title": "Save something for later",
+      "working_anchor_ids": [
+        "claim-read_worldsfair_return",
+        "claim-gw_atlantic",
+        "deep-gw_dimeola-virtuosity",
+        "deep-gp_acoustic-solo-complete",
+        "pass3-mr2024-punctuation",
+        "pass3-mr2024-jeffbeck",
+        "pass4-vg2015-implication",
+        "pass4-acquaro2015-single-note",
+        "pass5-read_davids-pause-investigation"
+      ],
+      "fresh_pass9_anchor_ids": [
+        "deep-gw_dimeola-virtuosity",
+        "pass5-read_davids-pause-investigation"
+      ]
+    },
+    {
+      "id": "mind-mistakes",
+      "title": "Practice the response after an unexpected note",
+      "working_anchor_ids": [
+        "claim-read_davids",
+        "deep-ej_scenes-self-appreciation",
+        "deep-read_kqed_nels-trust",
+        "deep-read_davis_dialogue-judgment",
+        "deep-read_ama-inner-critic",
+        "deep-read_ama-plateau",
+        "pass3-capitalbop2013-exploration",
+        "pass5-read_davids-pause-investigation"
+      ],
+      "fresh_pass9_anchor_ids": [
+        "claim-read_davids",
+        "deep-read_ama-inner-critic",
+        "deep-read_ama-plateau",
+        "pass5-read_davids-pause-investigation"
+      ]
+    },
+    {
+      "id": "mind-permission",
+      "title": "Give an unfamiliar sound a fair hearing",
+      "working_anchor_ids": [
+        "claim-gw_free",
+        "claim-gw_range",
+        "claim-knkx_true",
+        "deep-ej_scenes-self-appreciation",
+        "deep-aaj_2009-receive-influences",
+        "deep-read_kqed_nels-trust",
+        "deep-read_blindfold-register-rule",
+        "deep-read_davis_dialogue-judgment",
+        "deep-read_davis_dialogue-identity",
+        "deep-read_ama-inner-critic",
+        "deep-read_ama-caricature",
+        "deep-read_ama-plateau",
+        "pass3-berklee2009-research-student",
+        "pass3-capitalbop2013-colleague",
+        "pass3-capitalbop2013-cross-listening",
+        "pass3-flagpole2014-individual-blueprint",
+        "pass3-mr2018-balance",
+        "pass3-mr2024-orchestration",
+        "pass3-ej2025-world-instrument",
+        "pass4-vg2015-rest",
+        "pass4-sf2000-study-crossings",
+        "pass4-sf2000-expression-first",
+        "pass4-acquaro2015-instrument-specific",
+        "pass5-learn_quiet-rut-improv"
+      ],
+      "fresh_pass9_anchor_ids": [
+        "claim-gw_free",
+        "deep-read_ama-inner-critic",
+        "deep-read_ama-caricature",
+        "deep-read_ama-plateau",
+        "pass5-learn_quiet-rut-improv"
+      ]
+    },
+    {
+      "id": "mind-sound",
+      "title": "Treat the sound system as musical feedback",
+      "working_anchor_ids": [
+        "claim-learn_quiet",
+        "claim-learn_acoustic_tone",
+        "claim-read_twang",
+        "claim-read_worldsfair_return",
+        "claim-gw_range",
+        "claim-knkx_true",
+        "deep-read_eldridge-tone-hearing",
+        "deep-read_grammy_speak-instrument-role",
+        "deep-read_age30-responsive-guitar",
+        "deep-read_before_after-frisell-integration",
+        "deep-read_before_after-khan-tuning",
+        "deep-watch_rig-signal-connection",
+        "pass3-mr2018-breath",
+        "pass3-mr2018-recording-variable",
+        "pass3-mr2024-sound-forward",
+        "pass3-ej2025-room-solo",
+        "pass4-vg2015-squeaks",
+        "pass4-learn_diving-both-strokes",
+        "pass4-learn_diving-fretting-release",
+        "pass4-acquaro2015-instrument-specific",
+        "pass5-learn_voicings-kimock-octaves"
+      ],
+      "fresh_pass9_anchor_ids": [
+        "claim-learn_quiet",
+        "claim-learn_acoustic_tone",
+        "pass4-learn_diving-both-strokes",
+        "pass4-learn_diving-fretting-release",
+        "pass5-learn_voicings-kimock-octaves"
+      ]
+    },
+    {
+      "id": "mind-people",
+      "title": "Write for the musicians who will answer",
+      "working_anchor_ids": [
+        "claim-gw_ramble",
+        "claim-gw_ensemble",
+        "claim-gw_splendor",
+        "claim-knkx_true",
+        "deep-ej_scenes-enough-writing",
+        "deep-ej_scenes-community",
+        "deep-gp_acoustic-acoustic-loudness",
+        "deep-read_eldridge-complement",
+        "deep-read_kqed_nels-texture",
+        "deep-read_grammy_speak-instrument-role",
+        "deep-read_grammy_speak-omission-song",
+        "deep-read_davis_dialogue-recording",
+        "pass3-berklee2009-burton-leadership",
+        "pass3-capitalbop2013-colleague",
+        "pass3-flagpole2014-let-expire",
+        "pass3-oregon2017-duo-research",
+        "pass3-mr2024-sound-forward",
+        "pass3-mr2024-orchestration",
+        "pass3-mr2024-jeffbeck",
+        "pass5-harrison2019_public-tradition"
+      ],
+      "fresh_pass9_anchor_ids": [
+        "claim-gw_ensemble",
+        "deep-read_eldridge-complement",
+        "pass5-harrison2019_public-tradition"
+      ]
+    },
+    {
+      "id": "mind-intuition",
+      "title": "Let knowledge support the next musical choice",
+      "working_anchor_ids": [
+        "claim-learn_lines",
+        "claim-learn_voicings",
+        "deep-gw_dimeola-practice-change",
+        "deep-oregon_2015-technical-context",
+        "pass5-learn_voicings-kimock-octaves"
+      ],
+      "fresh_pass9_anchor_ids": [
+        "claim-learn_lines",
+        "claim-learn_voicings",
+        "deep-gw_dimeola-practice-change",
+        "pass5-learn_voicings-kimock-octaves"
+      ]
+    }
+  ],
+  "working_canon": [
+    {
+      "claim_id": "claim-learn_lines",
+      "source_url": "https://www.premierguitar.com/lessons/digging-deeper-let-your-line-shine",
+      "review_basis": "fresh_pass9_scoped_text",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-learn_southpaw",
+      "source_url": "https://acousticguitar.com/julian-lage-on-how-to-play-his-position-shifting-guitar-bass-duet-double-southpaw/",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-read_transmitting",
+      "source_url": "https://www.premierguitar.com/artists/julian-lage-interview",
+      "review_basis": "fresh_pass9_scoped_text",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-read_twang",
+      "source_url": "https://www.premierguitar.com/artists/guitarists/julian-lage-surrender-to-the-twang",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-read_limitations",
+      "source_url": "https://www.premierguitar.com/features/artist-features/julian-lage-the-art-of-limitations",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-read_worldsfair_return",
+      "source_url": "https://www.fretboardjournal.com/features/revisiting-worlds-fair-with-julian-lage/",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-gw_ramble",
+      "source_url": "https://www.guitarworld.com/lessons/riffing-in-68-and-how-to-play-the-ramble",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-gw_atlantic",
+      "source_url": "https://www.guitarworld.com/lessons/thematic-development-and-how-to-play-atlantic-limited",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-gw_ensemble",
+      "source_url": "https://www.guitarworld.com/lessons/ensemble-oriented-composing-and-how-to-play-atlantic-limited",
+      "review_basis": "fresh_pass9_scoped_text",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-gw_splendor",
+      "source_url": "https://www.guitarworld.com/lessons/get-creative-with-your-compositions",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-gw_range",
+      "source_url": "https://www.guitarworld.com/lessons/learn-to-explore-the-guitars-range-with-these-wide-reaching-jazz-licks",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-gw_wordsmith",
+      "source_url": "https://www.guitarworld.com/lessons/learn-how-to-build-solo-guitar-based-compositions",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-thompson_qual",
+      "source_url": "https://www.easeofbeing.com/digging-deeper-the-diving-board-effect",
+      "review_basis": "fresh_pass9_scoped_text",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-knkx_true",
+      "source_url": "https://www.knkx.org/podcast/studio-session-shorts/2026-10-06/guitarist-composer-julian-lage",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-gw_dimeola-virtuosity",
+      "source_url": "https://www.guitarworld.com/artists/guitarists/julian-lage-and-al-di-meola-in-conversation",
+      "review_basis": "fresh_pass9_scoped_text",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-gw_dimeola-practice-change",
+      "source_url": "https://www.guitarworld.com/artists/guitarists/julian-lage-and-al-di-meola-in-conversation",
+      "review_basis": "fresh_pass9_scoped_text",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-ej_scenes-enough-writing",
+      "source_url": "https://www.everythingjazz.com/story/julian-lage-on-scenes-from-above-i-feel-like-im-at-the-beginning/",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-ej_scenes-self-appreciation",
+      "source_url": "https://www.everythingjazz.com/story/julian-lage-on-scenes-from-above-i-feel-like-im-at-the-beginning/",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-ej_scenes-community",
+      "source_url": "https://www.everythingjazz.com/story/julian-lage-on-scenes-from-above-i-feel-like-im-at-the-beginning/",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-gp_acoustic-acoustic-loudness",
+      "source_url": "https://www.guitarplayer.com/players/julian-lage-speak-to-me",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-gp_acoustic-solo-complete",
+      "source_url": "https://www.guitarplayer.com/players/julian-lage-speak-to-me",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-relix_2018-old-habits",
+      "source_url": "https://relix.com/features/detail/spotlight_julian_lage",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-aaj_2009-receive-influences",
+      "source_url": "https://www.allaboutjazz.com/julian-lage-stepping-into-the-limelight-julian-lage-by-rj-deluke",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-oregon_2015-technical-context",
+      "source_url": "https://www.oregonmusicnews.com/2015-02-24-julian-lage-now-hot-new-major-guitar-voice-portland-jazz-festival-qa",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-oregon_2015-repeat-arrangement",
+      "source_url": "https://www.oregonmusicnews.com/2015-02-24-julian-lage-now-hot-new-major-guitar-voice-portland-jazz-festival-qa",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_eldridge-tone-hearing",
+      "source_url": "https://www.fretboardjournal.com/features/interview-chris-eldridge-and-julian-lage/",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_eldridge-complement",
+      "source_url": "https://www.fretboardjournal.com/features/interview-chris-eldridge-and-julian-lage/",
+      "review_basis": "fresh_pass9_scoped_text",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_kqed_nels-trust",
+      "source_url": "https://www.kqed.org/arts/10314475/ugly-sounds-beautiful-sounds-and-everything-in-between-a-talk-with-guitarist-julian-lage",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_kqed_nels-texture",
+      "source_url": "https://www.kqed.org/arts/10314475/ugly-sounds-beautiful-sounds-and-everything-in-between-a-talk-with-guitarist-julian-lage",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_grammy_speak-instrument-role",
+      "source_url": "https://www.grammy.com/news/julian-lage-interview-new-album-speak-to-me/",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_grammy_speak-omission-song",
+      "source_url": "https://www.grammy.com/news/julian-lage-interview-new-album-speak-to-me/",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_age30-quarter-note",
+      "source_url": "https://acousticguitar.com/julian-lage-at-30-a-visit-in-san-francisco-with-the-jazz-guitar-phenomenon/",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_age30-responsive-guitar",
+      "source_url": "https://acousticguitar.com/julian-lage-at-30-a-visit-in-san-francisco-with-the-jazz-guitar-phenomenon/",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_blindfold-accompaniment",
+      "source_url": "https://downbeat.com/news/detail/blindfold-test-julian-lage",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_blindfold-register-rule",
+      "source_url": "https://downbeat.com/news/detail/blindfold-test-julian-lage",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_blindfold-orchestration",
+      "source_url": "https://downbeat.com/news/detail/blindfold-test-julian-lage",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_davis_dialogue-judgment",
+      "source_url": "https://celery-begonia-cm23.squarespace.com/jazz-speaks/in-constant-conversation-kris-davis-and-julian-lage-speak",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_davis_dialogue-recording",
+      "source_url": "https://celery-begonia-cm23.squarespace.com/jazz-speaks/in-constant-conversation-kris-davis-and-julian-lage-speak",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_davis_dialogue-identity",
+      "source_url": "https://celery-begonia-cm23.squarespace.com/jazz-speaks/in-constant-conversation-kris-davis-and-julian-lage-speak",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_ama-inner-critic",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "review_basis": "fresh_pass9_scoped_text",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_ama-caricature",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "review_basis": "fresh_pass9_scoped_text",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_ama-swing",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "review_basis": "fresh_pass9_scoped_text",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_ama-plateau",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "review_basis": "fresh_pass9_scoped_text",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_ama-blues-to-jazz",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "review_basis": "fresh_pass9_scoped_text",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_ama-thumb-and-polyphony",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "review_basis": "fresh_pass9_scoped_text",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_before_after-django-gesture",
+      "source_url": "https://www.jazztimes.com/features/lists/before-after-with-julian-lage/",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_before_after-frisell-integration",
+      "source_url": "https://www.jazztimes.com/features/lists/before-after-with-julian-lage/",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_before_after-hall-counterpoint",
+      "source_url": "https://www.jazztimes.com/features/lists/before-after-with-julian-lage/",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_before_after-khan-tuning",
+      "source_url": "https://www.jazztimes.com/features/lists/before-after-with-julian-lage/",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-watch_rig-signal-connection",
+      "source_url": "https://www.premierguitar.com/videos/rig-rundown/julian-lage",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-berklee2009-burton-leadership",
+      "source_url": "https://www.berklee.edu/news/alumni-profile-julian-lage-08",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-berklee2009-research-student",
+      "source_url": "https://www.berklee.edu/news/alumni-profile-julian-lage-08",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-capitalbop2013-colleague",
+      "source_url": "https://www.capitalbop.com/interview-gary-burton-julian-lage-the-legend-and-his-famous-protege-answer-five-questions/",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-capitalbop2013-exploration",
+      "source_url": "https://www.capitalbop.com/interview-gary-burton-julian-lage-the-legend-and-his-famous-protege-answer-five-questions/",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-capitalbop2013-cross-listening",
+      "source_url": "https://www.capitalbop.com/interview-gary-burton-julian-lage-the-legend-and-his-famous-protege-answer-five-questions/",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-flagpole2014-let-expire",
+      "source_url": "https://flagpole.com/music/music-features/2014/10/22/julian-lage-on-collaboration-in-the-new-age-of-guitar/",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-flagpole2014-individual-blueprint",
+      "source_url": "https://flagpole.com/music/music-features/2014/10/22/julian-lage-on-collaboration-in-the-new-age-of-guitar/",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-oregon2017-duo-research",
+      "source_url": "https://www.oregonmusicnews.com/julian-lage-profile",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-oregon2017-artistic-care",
+      "source_url": "https://www.oregonmusicnews.com/julian-lage-profile",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-mr2018-breath",
+      "source_url": "https://www.musicradar.com/news/10-questions-for-julian-lage-a-lot-of-tension-and-related-issues-can-be-connected-to-how-we-breathe-as-guitarists",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-mr2018-metronome-kaye",
+      "source_url": "https://www.musicradar.com/news/10-questions-for-julian-lage-a-lot-of-tension-and-related-issues-can-be-connected-to-how-we-breathe-as-guitarists",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-mr2018-recording-variable",
+      "source_url": "https://www.musicradar.com/news/10-questions-for-julian-lage-a-lot-of-tension-and-related-issues-can-be-connected-to-how-we-breathe-as-guitarists",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-mr2018-balance",
+      "source_url": "https://www.musicradar.com/news/10-questions-for-julian-lage-a-lot-of-tension-and-related-issues-can-be-connected-to-how-we-breathe-as-guitarists",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-mr2024-shuffle",
+      "source_url": "https://www.musicradar.com/news/julian-lage-speak-to-me-interview",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-mr2024-punctuation",
+      "source_url": "https://www.musicradar.com/news/julian-lage-speak-to-me-interview",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-mr2024-sound-forward",
+      "source_url": "https://www.musicradar.com/news/julian-lage-speak-to-me-interview",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-mr2024-orchestration",
+      "source_url": "https://www.musicradar.com/news/julian-lage-speak-to-me-interview",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-mr2024-jeffbeck",
+      "source_url": "https://www.musicradar.com/news/julian-lage-speak-to-me-interview",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-ej2025-world-instrument",
+      "source_url": "https://www.everythingjazz.com/story/julian-lage-the-shape-shifter/",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-ej2025-room-solo",
+      "source_url": "https://www.everythingjazz.com/story/julian-lage-the-shape-shifter/",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-thirdstory2021-speech-weight",
+      "source_url": "https://www.third-story.com/listen/julianlage",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-vg2015-squeaks",
+      "source_url": "https://www.vintageguitar.com/22798/julian-lage-2/",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-vg2015-musical-intention",
+      "source_url": "https://www.vintageguitar.com/22798/julian-lage-2/",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-vg2015-rest",
+      "source_url": "https://www.vintageguitar.com/22798/julian-lage-2/",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-vg2015-implication",
+      "source_url": "https://www.vintageguitar.com/22798/julian-lage-2/",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-sf2000-study-crossings",
+      "source_url": "https://www.sfchronicle.com/bayarea/article/an-old-soul-twelve-year-old-julian-lage-will-3240386.php",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-sf2000-expression-first",
+      "source_url": "https://www.sfchronicle.com/bayarea/article/an-old-soul-twelve-year-old-julian-lage-will-3240386.php",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-acquaro2015-single-note",
+      "source_url": "https://acquaro.com/2015/10/08/julian-lage-an-interview/",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-acquaro2015-open-score",
+      "source_url": "https://acquaro.com/2015/10/08/julian-lage-an-interview/",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-acquaro2015-instrument-specific",
+      "source_url": "https://acquaro.com/2015/10/08/julian-lage-an-interview/",
+      "review_basis": "prior_pass_fresh_text_desk_review_only",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-learn_quiet",
+      "source_url": "https://acousticguitar.com/5-minute-lesson-practice-warm-up-tips-by-julian-lage/",
+      "review_basis": "fresh_pass9_scoped_text",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-learn_acoustic_tone",
+      "source_url": "https://acousticguitar.com/5-minute-lesson-julian-lage-teaches-you-how-to-get-great-acoustic-guitar-tone/",
+      "review_basis": "fresh_pass9_scoped_text",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-learn_diving-both-strokes",
+      "source_url": "https://www.premierguitar.com/digging-deeper-the-diving-board-effect",
+      "review_basis": "fresh_pass9_scoped_text",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-learn_diving-fretting-release",
+      "source_url": "https://www.premierguitar.com/digging-deeper-the-diving-board-effect",
+      "review_basis": "fresh_pass9_scoped_text",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-read_davids-touchstone",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "review_basis": "fresh_pass9_scoped_text",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-learn_three_dimensions",
+      "source_url": "https://www.premierguitar.com/digging-deeper-learning-tunes-in-three-dimensions",
+      "review_basis": "fresh_pass9_scoped_text",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-read_davids-song-led",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "review_basis": "fresh_pass9_scoped_text",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-learn_voicings",
+      "source_url": "https://www.premierguitar.com/digging-deeper-creative-chord-construction",
+      "review_basis": "fresh_pass9_scoped_text",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-learn_voicings-one-note-motion",
+      "source_url": "https://www.premierguitar.com/digging-deeper-creative-chord-construction",
+      "review_basis": "fresh_pass9_scoped_text",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-learn_voicings-kimock-octaves",
+      "source_url": "https://www.premierguitar.com/digging-deeper-creative-chord-construction",
+      "review_basis": "fresh_pass9_scoped_text",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-learn_dimension",
+      "source_url": "https://acousticguitar.com/5-minute-lesson-julian-lage-teaches-how-to-add-dimension-to-your-playing/",
+      "review_basis": "fresh_pass9_scoped_text",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-learn_comping-density",
+      "source_url": "https://www.premierguitar.com/digging-deeper-bridging-the-comping-gap",
+      "review_basis": "fresh_pass9_scoped_text",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-gw_free",
+      "source_url": "https://www.guitarworld.com/lessons/how-free-exploration-can-inspire-new-compositional-creations",
+      "review_basis": "fresh_pass9_scoped_text",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-gw_free-emergent-tonality",
+      "source_url": "https://www.guitarworld.com/lessons/how-free-exploration-can-inspire-new-compositional-creations",
+      "review_basis": "fresh_pass9_scoped_text",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-learn_quiet-rut-improv",
+      "source_url": "https://acousticguitar.com/5-minute-lesson-practice-warm-up-tips-by-julian-lage/",
+      "review_basis": "fresh_pass9_scoped_text",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-learn_comping",
+      "source_url": "https://www.premierguitar.com/digging-deeper-bridging-the-comping-gap",
+      "review_basis": "fresh_pass9_scoped_text",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-learn_comping-phrase-architecture",
+      "source_url": "https://www.premierguitar.com/digging-deeper-bridging-the-comping-gap",
+      "review_basis": "fresh_pass9_scoped_text",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_ama-practice-short",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "review_basis": "fresh_pass9_scoped_text",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-read_davids",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "review_basis": "fresh_pass9_scoped_text",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-read_davids-pause-investigation",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "review_basis": "fresh_pass9_scoped_text",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-harrison2019_public-tradition",
+      "source_url": "https://joelharrison.substack.com/p/my-interview-with-julian-lage",
+      "review_basis": "fresh_pass9_scoped_text",
+      "publication_authorized": false
+    }
+  ],
+  "blocked_archive_queue": [
+    {
+      "claim_id": "claim-learn_diving",
+      "source_url": "https://www.premierguitar.com/digging-deeper-the-diving-board-effect",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-learn_polyrhythm",
+      "source_url": "https://www.premierguitar.com/digging-deeper-polyrhythmic-fundamentals",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "claim-freshair_2016",
+      "source_url": "https://freshairarchive.org/segments/jazz-guitarist-julian-lage-arclight-and-shifting-musical-genres",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-gp_improv-plan-solo",
+      "source_url": "https://www.guitarplayer.com/lessons/julian-lage-shares-his-advice-for-improvisation",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-gp_improv-omit",
+      "source_url": "https://www.guitarplayer.com/lessons/julian-lage-shares-his-advice-for-improvisation",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-gp_improv-interdependence",
+      "source_url": "https://www.guitarplayer.com/lessons/julian-lage-shares-his-advice-for-improvisation",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-gp_improv-composer",
+      "source_url": "https://www.guitarplayer.com/lessons/julian-lage-shares-his-advice-for-improvisation",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-jazz_eigsti-environment",
+      "source_url": "https://www.jazz.com/features-and-interviews/2009-1-9-a-conversation-with-taylor-eigsti-and-julian-lage",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "archive_access_or_fidelity_pending",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-jazz_eigsti-spontaneous-composition",
+      "source_url": "https://www.jazz.com/features-and-interviews/2009-1-9-a-conversation-with-taylor-eigsti-and-julian-lage",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "archive_access_or_fidelity_pending",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_ama-listen",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-read_ama-kimock",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-freshair_2016-grip-belief",
+      "source_url": "https://freshairarchive.org/segments/jazz-guitarist-julian-lage-arclight-and-shifting-musical-genres",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-freshair_2016-teachers",
+      "source_url": "https://freshairarchive.org/segments/jazz-guitarist-julian-lage-arclight-and-shifting-musical-genres",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-broken_record-map-neck",
+      "source_url": "https://www.iheart.com/podcast/1297-broken-record-with-rick-r-28643863/episode/julian-lagedon-was-232508212/",
+      "existing_gate": "HOLD_TIMING",
+      "reason": "Timestamp/audio hold",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-broken_record-touchstone",
+      "source_url": "https://www.iheart.com/podcast/1297-broken-record-with-rick-r-28643863/episode/julian-lagedon-was-232508212/",
+      "existing_gate": "HOLD_TIMING",
+      "reason": "Timestamp/audio hold",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-norah_2026-renewal",
+      "source_url": "https://www.iheart.com/podcast/1119-norah-jones-is-playing-al-102152218/episode/julian-lage-320722443/",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "transcript_support_hold",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-norah_2026-guitars-teachers",
+      "source_url": "https://www.iheart.com/podcast/1119-norah-jones-is-playing-al-102152218/episode/julian-lage-320722443/",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "transcript_support_hold",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-norah_2026-detune-story",
+      "source_url": "https://www.iheart.com/podcast/1119-norah-jones-is-playing-al-102152218/episode/julian-lage-320722443/",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "not_freshly_reviewed",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-norah_2026-tuning-care",
+      "source_url": "https://www.iheart.com/podcast/1119-norah-jones-is-playing-al-102152218/episode/julian-lage-320722443/",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "transcript_support_hold",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-dad_improv-agenda",
+      "source_url": "https://www.youtube.com/watch?v=ImAJx_SfwMA",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "recording_pending_no_fresh_playback",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-dad_improv-pause",
+      "source_url": "https://www.youtube.com/watch?v=ImAJx_SfwMA",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "recording_pending_no_fresh_playback",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-dad_improv-continue",
+      "source_url": "https://www.youtube.com/watch?v=ImAJx_SfwMA",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "recording_pending_no_fresh_playback",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-dad_improv-bigger-beat",
+      "source_url": "https://www.youtube.com/watch?v=ImAJx_SfwMA",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "recording_pending_no_fresh_playback",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-dad_improv-sparse-click",
+      "source_url": "https://www.youtube.com/watch?v=ImAJx_SfwMA",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "recording_pending_no_fresh_playback",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-groundup_2026-write-challenge",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "recording_pending_no_fresh_playback",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-groundup_2026-time-free",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "recording_pending_no_fresh_playback",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-groundup_2026-speed-motive",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "recording_pending_no_fresh_playback",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-groundup_2026-beat-placement",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "recording_pending_no_fresh_playback",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-groundup_2026-blues-love",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "recording_pending_no_fresh_playback",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-groundup_2026-practice-categories",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "recording_pending_no_fresh_playback",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-groundup_2026-play-diagnose",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "recording_pending_no_fresh_playback",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-groundup_2026-versions",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "recording_pending_no_fresh_playback",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-groundup_2026-terms",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "recording_pending_no_fresh_playback",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-groundup_2026-teachers",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "recording_pending_no_fresh_playback",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-groundup_2026-compose-record",
+      "source_url": "https://www.youtube.com/watch?v=Vqqwe7hkzLI",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "recording_pending_no_fresh_playback",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-dennis_workshop-arrangements",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "recording_pending_no_fresh_playback",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-dennis_workshop-register-map",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "recording_pending_no_fresh_playback",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-dennis_workshop-pivot",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "recording_pending_no_fresh_playback",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-dennis_workshop-voicing-choice",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "recording_pending_no_fresh_playback",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-dennis_workshop-rhythm-first",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "recording_pending_no_fresh_playback",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-dennis_workshop-gesture",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "recording_pending_no_fresh_playback",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-dennis_workshop-movement",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "recording_pending_no_fresh_playback",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-dennis_workshop-endpoints",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "recording_pending_no_fresh_playback",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-dennis_workshop-hands",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "recording_pending_no_fresh_playback",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-dennis_workshop-pick",
+      "source_url": "https://www.youtube.com/watch?v=pfOWWcQeP3Q",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "recording_pending_no_fresh_playback",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-dad_story-father",
+      "source_url": "https://www.youtube.com/watch?v=fX98RkM14vU",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "recording_pending_no_fresh_playback",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-dad_story-burton",
+      "source_url": "https://www.youtube.com/watch?v=fX98RkM14vU",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "recording_pending_no_fresh_playback",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-dad_story-adapt",
+      "source_url": "https://www.youtube.com/watch?v=fX98RkM14vU",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "recording_pending_no_fresh_playback",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-dad_story-dynamic-asymmetry",
+      "source_url": "https://www.youtube.com/watch?v=fX98RkM14vU",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "recording_pending_no_fresh_playback",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-dad_story-gear-context",
+      "source_url": "https://www.youtube.com/watch?v=fX98RkM14vU",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "recording_pending_no_fresh_playback",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-blog_solo-solo-environment",
+      "source_url": "http://julianlage.blogspot.com/2009/12/i-want-to-get-better-at-playing-solo.html",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "archive_access_or_fidelity_pending",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-blog_etude-etude-project",
+      "source_url": "http://julianlage.blogspot.com/2010/06/guitar-etude-series-etude-1.html",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "archive_access_or_fidelity_pending",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "deep-blog_rehearsal-recompose",
+      "source_url": "http://julianlage.blogspot.com/2009/12/rehearsal-with-dan-blake-in-sf.html",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "archive_access_or_fidelity_pending",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-ottawa2009-bach-picking",
+      "source_url": "https://ottawacitizen.com/entertainment/jazzblog/take-five-julian-lage",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "archive_access_or_fidelity_pending",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-ottawa2009-alexander-2009",
+      "source_url": "https://ottawacitizen.com/entertainment/jazzblog/take-five-julian-lage",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "archive_access_or_fidelity_pending",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-ottawa2009-desert-island",
+      "source_url": "https://ottawacitizen.com/entertainment/jazzblog/take-five-julian-lage",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "archive_access_or_fidelity_pending",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-flatpick2012-grismans-role",
+      "source_url": "https://www.flatpick.com/v/vspfiles/downloadables/Vol_16_No_3.pdf#page=27",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "archive_access_or_fidelity_pending",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-flatpick2012-fiddle-variation",
+      "source_url": "https://www.flatpick.com/v/vspfiles/downloadables/Vol_16_No_3.pdf#page=27",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "archive_access_or_fidelity_pending",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-flatpick2012-collective",
+      "source_url": "https://www.flatpick.com/v/vspfiles/downloadables/Vol_16_No_3.pdf#page=27",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "archive_access_or_fidelity_pending",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-flatpick2012-mozart-assignment",
+      "source_url": "https://www.flatpick.com/v/vspfiles/downloadables/Vol_16_No_3.pdf#page=27",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "archive_access_or_fidelity_pending",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-flatpick2012-seasonal-practice",
+      "source_url": "https://www.flatpick.com/v/vspfiles/downloadables/Vol_16_No_3.pdf#page=27",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "archive_access_or_fidelity_pending",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-flatpick2012-poise",
+      "source_url": "https://www.flatpick.com/v/vspfiles/downloadables/Vol_16_No_3.pdf#page=27",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "archive_access_or_fidelity_pending",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-analogue2018-electric-touch",
+      "source_url": "https://analogue.io/interviews/julian-lage",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "archive_access_or_fidelity_pending",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-analogue2018-register-rethink",
+      "source_url": "https://analogue.io/interviews/julian-lage",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "archive_access_or_fidelity_pending",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-analogue2018-album-purpose",
+      "source_url": "https://analogue.io/interviews/julian-lage",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "archive_access_or_fidelity_pending",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-blog_intro2009-purpose",
+      "source_url": "http://julianlage.blogspot.com/2009/",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "archive_access_or_fidelity_pending",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-blog_showing2009-teacher-reading",
+      "source_url": "http://julianlage.blogspot.com/2009/",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "archive_access_or_fidelity_pending",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-blog_swap2010-learning-by-listening",
+      "source_url": "http://julianlage.blogspot.com/2010/",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "archive_access_or_fidelity_pending",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass3-blog_dance2010-anticipate-movement",
+      "source_url": "http://julianlage.blogspot.com/2010/",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "archive_access_or_fidelity_pending",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-read_davids-theory-language",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-read_davids-known-basics",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-read_davids-avoidance",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-read_davids-realistic-performance",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-read_davids-audience",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-read_davids-intonation",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-gw_wong_excerpt-release",
+      "source_url": "https://www.guitarworld.com/news/julian-lage-effects-pedals-cory-wong",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-gw_wong_excerpt-signal",
+      "source_url": "https://www.guitarworld.com/news/julian-lage-effects-pedals-cory-wong",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-bja538-solo-space",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "transcript_support_hold",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-bja538-solo-responsibility",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "transcript_support_hold",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-bja538-nonhierarchical-time",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "transcript_support_hold",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-bja538-counterpoint",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "transcript_support_hold",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-bja538-two-axes",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "transcript_support_hold",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-bja538-interpret-own",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "transcript_support_hold",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-bja538-transcription-snapshot",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "transcript_support_hold",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-bja538-interpretation",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "transcript_support_hold",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-bja538-resonant-environment",
+      "source_url": "https://bluegrassjamalong.buzzsprout.com/1660894/episodes/19815281-julian-lage-on-world-s-fair-playing-solo-and-the-art-of-interpretation?t=0",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "transcript_support_hold",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-ag2015session-trust",
+      "source_url": "https://www.youtube.com/watch?v=GoLK4Gq3wMA",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "recording_pending_no_fresh_playback",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-ag2015session-instrument-feedback",
+      "source_url": "https://www.youtube.com/watch?v=GoLK4Gq3wMA",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "recording_pending_no_fresh_playback",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-ag2015session-constraints",
+      "source_url": "https://www.youtube.com/watch?v=GoLK4Gq3wMA",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "recording_pending_no_fresh_playback",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-ag2015session-voice",
+      "source_url": "https://www.youtube.com/watch?v=GoLK4Gq3wMA",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "recording_pending_no_fresh_playback",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-ag2015session-melody-first",
+      "source_url": "https://www.youtube.com/watch?v=GoLK4Gq3wMA",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "recording_pending_no_fresh_playback",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-tijc2017-pick-grip",
+      "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "secondary_report_hold",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-tijc2017-picking-cycle",
+      "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "secondary_report_hold",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-tijc2017-movement-scale",
+      "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "secondary_report_hold",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-tijc2017-etudes-breath",
+      "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "secondary_report_hold",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-tijc2017-setlist",
+      "source_url": "https://azsamadlessons.com/10-things-i-learned-from-the-julian-lage-tijc-2017-workshop/",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "secondary_report_hold",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-learn_diving-anticipation",
+      "source_url": "https://www.premierguitar.com/digging-deeper-the-diving-board-effect",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-learn_diving-support-conflict",
+      "source_url": "https://www.premierguitar.com/digging-deeper-the-diving-board-effect",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass4-learn_diving-trajectory",
+      "source_url": "https://www.premierguitar.com/digging-deeper-the-diving-board-effect",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-learn_three_dimensions-inner-line",
+      "source_url": "https://www.premierguitar.com/digging-deeper-learning-tunes-in-three-dimensions",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-learn_polyrhythm-predict-pulse",
+      "source_url": "https://www.premierguitar.com/digging-deeper-polyrhythmic-fundamentals",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-learn_polyrhythm-accent-cycle",
+      "source_url": "https://www.premierguitar.com/digging-deeper-polyrhythmic-fundamentals",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-learn_dimension-bass-under-line",
+      "source_url": "https://acousticguitar.com/5-minute-lesson-julian-lage-teaches-how-to-add-dimension-to-your-playing/",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-read_ama-standards-return",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-read_ama-timing-test",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-read_ama-lead-sheets",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-broken_record-adapt-instrument",
+      "source_url": "https://www.iheart.com/podcast/1297-broken-record-with-rick-r-28643863/episode/julian-lagedon-was-232508212/",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-broken_record-position-rotation",
+      "source_url": "https://www.iheart.com/podcast/1297-broken-record-with-rick-r-28643863/episode/julian-lagedon-was-232508212/",
+      "existing_gate": "HOLD_PROVISIONAL",
+      "reason": "Attribution/audio/authorship/attendee hold",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-harrison2019_public-ornament",
+      "source_url": "https://joelharrison.substack.com/p/my-interview-with-julian-lage",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-harrison2019_public-composition-gap",
+      "source_url": "https://joelharrison.substack.com/p/my-interview-with-julian-lage",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-harrison2019_public-standards-writing",
+      "source_url": "https://joelharrison.substack.com/p/my-interview-with-julian-lage",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-mergner2025-cline-freedom",
+      "source_url": "https://leemergner.substack.com/p/julian-lage-a-guitar-has-to-get-you",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-mergner2025-roeder-composition",
+      "source_url": "https://leemergner.substack.com/p/julian-lage-a-guitar-has-to-get-you",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-mergner2025-glaspy-editor",
+      "source_url": "https://leemergner.substack.com/p/julian-lage-a-guitar-has-to-get-you",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-mergner2025-instrument-curiosity",
+      "source_url": "https://leemergner.substack.com/p/julian-lage-a-guitar-has-to-get-you",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-gp_scenes2026-ensemble-pivot",
+      "source_url": "https://www.guitarplayer.com/music/julian-lage-on-his-latest-album-scenes-from-above",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-gp_scenes2026-opal-form",
+      "source_url": "https://www.guitarplayer.com/music/julian-lage-on-his-latest-album-scenes-from-above",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-gp_scenes2026-talking-drum",
+      "source_url": "https://www.guitarplayer.com/music/julian-lage-on-his-latest-album-scenes-from-above",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    },
+    {
+      "claim_id": "pass5-gp_scenes2026-ocala",
+      "source_url": "https://www.guitarplayer.com/music/julian-lage-on-his-latest-album-scenes-from-above",
+      "existing_gate": "PRIOR_TEXT_REVIEW_PENDING",
+      "reason": "Prior text review not selected for working canon",
+      "access_disposition": "not evaluated for access in Pass VIII",
+      "publication_authorized": false
+    }
+  ],
+  "decision": "Research scope sufficient to plan a bounded editorial review; no Stage 03 or release. 67 prior candidates lack fresh Pass IX source review; 65 provisional/timing gates retained; no audio, clinical validation, independent musician reviewer or rights clearance."
+}
