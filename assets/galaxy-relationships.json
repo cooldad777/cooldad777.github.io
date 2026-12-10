@@ -94,12 +94,12 @@
     {
       "a": "willard",
       "b": "grounded",
-      "kind": "thematic",
-      "label": "Christian formation",
-      "reason": "Both explore practical Christian formation through attention, Scripture, reflection and lived practice.",
+      "kind": "documented",
+      "label": "Christian formation in practice",
+      "reason": "GROUNDED explicitly draws on Dallas Willard’s account of disciplines and grace; Unhurried is an independent study companion to his teaching. This is a documented influence, not a claim of endorsement.",
       "sources": [
-        "/unhurried/",
-        "/grounded/"
+        "/grounded/",
+        "/unhurried/"
       ]
     },
     {
@@ -367,6 +367,13 @@
       "kind": "Documented source",
       "label": "Willard on Lewis: 2010 interview",
       "href": "/heroes/#bridge-lewis-willard"
+    },
+    {
+      "project": "grounded",
+      "person": "Dallas Willard",
+      "kind": "Documented project reference",
+      "label": "Explore formation and grace",
+      "href": "/grounded/#scale"
     }
   ]
 }

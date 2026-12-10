@@ -1,0 +1,58 @@
+
+:root{--g6-hero-bg:#17342b;--g6-hero-text:#f6f6ed;--g6-hero-muted:#dbe9dc;--g6-hero-accent:#efdbac;--g6-overlay:linear-gradient(90deg,#10261eeb,#10261eaa 52%,#10261e35)}
+[data-skin=aurora]{--g6-hero-bg:#15253e;--g6-hero-text:#f0f7fa;--g6-hero-muted:#cde1ea;--g6-hero-accent:#a2e5d4;--g6-overlay:linear-gradient(90deg,#122238f5,#192e49b5 60%,#38445a4a)}
+[data-skin=dark]{--g6-hero-bg:#17212b;--g6-hero-text:#f0f3f4;--g6-hero-muted:#cbd5dc;--g6-hero-accent:#ebd19e;--g6-overlay:linear-gradient(90deg,#101923f5,#182430d9 60%,#18243075)}
+[data-skin=light]{--g6-hero-bg:#f0f1e7;--g6-hero-text:#243b31;--g6-hero-muted:#3e5849;--g6-hero-accent:#45634e;--g6-overlay:linear-gradient(90deg,#f6f5eafc,#f6f5eaf2 55%,#eef2e7ba)}
+.g6-wrap{width:min(1144px,calc(100% - 56px));margin:0 auto}
+.g6-page .g6-hero{position:relative;background:var(--g6-overlay),url('/assets/forest.jpg') center 43%/cover no-repeat,var(--g6-hero-bg);color:var(--g6-hero-text);padding:30px 0 32px}
+.g6-top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}
+.g6-kicker{font-size:11px;letter-spacing:.13em;text-transform:uppercase;font-weight:650;color:var(--g6-hero-muted);margin:0}
+.g6-skins,.g6-week-controls{display:flex;flex-wrap:wrap;gap:4px;padding:4px;border:1px solid var(--line);border-radius:24px;background:var(--world-card);width:fit-content;max-width:100%}
+.g6-skins{background:color-mix(in srgb,var(--g6-hero-bg) 84%,transparent);border-color:color-mix(in srgb,var(--g6-hero-text) 30%,transparent)}
+.g6-skins button,.g6-week-controls button{border:0;background:transparent;color:var(--ink);font:650 12px system-ui;min-height:41px;padding:9px 13px;border-radius:20px;cursor:pointer}
+.g6-skins button{color:var(--g6-hero-text)}
+.g6-skins button[aria-pressed=true]{background:var(--g6-hero-text);color:var(--g6-hero-bg)}
+.g6-week-controls button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.g6-hero-copy{max-width:750px;padding:95px 0 65px}
+.g6-page .g6-hero h1{font:400 clamp(64px,10vw,132px)/.92 Georgia,serif;letter-spacing:-.07em;color:var(--g6-hero-text);margin:18px 0 24px}
+.g6-hero h1 span{color:var(--g6-hero-accent)}
+.g6-page .g6-hero h2{font:italic 400 clamp(32px,4vw,56px)/1.08 Georgia;color:var(--g6-hero-accent);margin:0 0 20px}
+.g6-hero .g6-lede{color:var(--g6-hero-muted);font-size:clamp(18px,2.2vw,23px);max-width:650px}
+.g6-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:24px}
+.g6-page .g6-hero .button{background:var(--g6-hero-text);color:var(--g6-hero-bg)}
+.g6-link{color:var(--g6-hero-text);font-size:14px}
+.g6-hero-foot{display:flex;gap:14px 25px;flex-wrap:wrap;border-top:1px solid color-mix(in srgb,var(--g6-hero-text) 30%,transparent);padding-top:20px;color:var(--g6-hero-muted);font-size:12px}
+.g6-subnav{background:var(--world-soft);border-bottom:1px solid var(--line)}.g6-subnav>div{display:flex;flex-wrap:wrap;gap:3px 24px;padding:12px 0}
+.g6-subnav a{display:flex;align-items:center;min-height:38px;font-size:13px;font-weight:650;text-decoration:none}
+.g6-section{padding:58px 0;border-bottom:1px solid var(--line);scroll-margin-top:95px}
+.g6-page h2{font:400 clamp(40px,5.8vw,74px)/1.04 Georgia;letter-spacing:-.045em;margin:8px 0 20px;color:var(--ink)}
+.g6-page h3{font:400 28px/1.13 Georgia;letter-spacing:-.025em;margin:9px 0 12px;color:var(--ink)}
+.g6-section p:not(.eyebrow),.g6-close p:not(.eyebrow){color:var(--muted);line-height:1.65}
+.g6-section .g6-lede{font-size:21px;color:var(--ink);max-width:68ch}
+.g6-split{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.g6-source{font-size:12px}
+.g6-pillars,.g6-connected,.g6-reading,.g6-weeks{display:grid;gap:15px;margin-top:24px}
+.g6-pillars,.g6-connected{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g6-reading,.g6-weeks{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g6-pillars article,.g6-connected article,.g6-reading article,.g6-weeks article{padding:24px;border:1px solid var(--line);border-radius:20px;background:var(--world-card);min-width:0}
+.g6-pillars span,.g6-reading span{color:var(--world-accent);font-size:12px;font-weight:650}
+.g6-pillars p,.g6-connected p,.g6-reading p,.g6-weeks p{font-size:14px;margin:8px 0}
+.g6-connected a,.g6-passage{font-size:13px;font-weight:650}
+.g6-rhythm{display:grid;grid-template-columns:.8fr 1.2fr;gap:25px;margin-top:25px;align-items:start}
+.g6-room-art{padding:23px;border-radius:22px;background:linear-gradient(145deg,var(--feature-a),var(--feature-b));color:var(--feature-ink);border:1px solid var(--feature-line)}
+.g6-room-art svg{width:100%;display:block}.g6-room-art p{font:400 27px/1.12 Georgia!important;color:var(--feature-ink)!important;margin:0 0 15px}.g6-room-art small{font-size:11px;color:var(--feature-muted)}
+.g6-steps{padding:0;margin:0;list-style:none}.g6-steps li{display:grid;grid-template-columns:105px 1fr;gap:5px 15px;padding:15px 0;border-top:1px solid var(--line)}.g6-steps li:first-child{border:0;padding-top:0}
+.g6-steps li>span{font-size:11px;color:var(--world-accent);grid-row:1/3;padding-top:7px;font-weight:650}
+.g6-steps h3{font-size:25px;margin:0}.g6-steps p{font-size:14px;margin:0}
+.g6-boundary{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}.g6-boundary article,.g6-note,.g6-facilitator{padding:22px;border:1px solid var(--line);border-radius:16px;background:var(--world-soft)}.g6-boundary p:not(.eyebrow),.g6-note p,.g6-facilitator p{font-size:14px}
+.g6-note{margin-top:16px;border-left:3px solid var(--world-accent)}.g6-note a{font-size:12px}
+.g6-paper-note{border:1px solid var(--feature-line);border-radius:20px;padding:26px;margin-top:18px;background:linear-gradient(145deg,var(--feature-a),var(--feature-b))}.g6-paper-note h3,.g6-paper-note p:not(.eyebrow){color:var(--feature-ink)}.g6-paper-note .eyebrow{color:var(--feature-accent)}
+#g6-week-status{font-size:12px;margin:12px 0}.g6-weeks{margin-top:12px}.g6-facilitator{margin-top:20px}
+#g6-print{font:650 13px system-ui;color:var(--paper);background:var(--ink);border:1px solid var(--ink);border-radius:24px;padding:13px 18px;cursor:pointer}.g6-small{font-size:12px!important}
+.g6-disclosure{padding:20px;border:1px solid var(--line);border-radius:15px;margin-top:12px;background:var(--world-card);scroll-margin-top:95px}.g6-disclosure summary{font-size:16px;font-weight:650;cursor:pointer}.g6-disclosure p,.g6-disclosure li{font-size:14px;color:var(--muted)}
+.g6-stat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.g6-stat-grid article{padding:15px;border:1px solid var(--line);border-radius:12px;display:flex;flex-direction:column;gap:9px}.g6-stat-grid strong{font:400 29px Georgia}.g6-stat-grid span,.g6-stat-grid a{font-size:12px}
+.g6-close{background:var(--world-band);padding:55px 0}.g6-close h2 em{color:var(--world-accent)}
+.g6-page .seer-brand .seer-original-mark{filter:none;width:35px;height:35px}.g6-page [hidden]{display:none!important}.g6-page :focus-visible{outline:3px solid var(--world-focus);outline-offset:4px}
+@media(max-width:800px){.g6-split,.g6-rhythm{grid-template-columns:1fr;gap:18px}.g6-pillars,.g6-connected{grid-template-columns:1fr}.g6-room-art svg{max-height:280px}.g6-section{padding:40px 0}.g6-hero-copy{padding:65px 0 48px}}
+@media(max-width:600px){.g6-wrap{width:calc(100% - 36px)}.g6-page .g6-hero{padding:22px 0}.g6-hero-copy{padding:47px 0 35px}.g6-page .g6-hero h1{font-size:clamp(47px,12.6vw,78px)}.g6-hero .g6-lede{font-size:17px}.g6-section .g6-lede{font-size:18px}.g6-reading,.g6-weeks,.g6-boundary{grid-template-columns:1fr}.g6-stat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.g6-steps li{grid-template-columns:79px minmax(0,1fr);gap:5px 9px}.g6-skins button,.g6-week-controls button{padding:8px 10px}.g6-pillars article,.g6-connected article,.g6-reading article,.g6-weeks article,.g6-disclosure{padding:18px}.g6-subnav>div{gap:2px 15px}}
+@media print{.g6-page .seer-nav,.g6-page .seer-footer,.g6-page .g6-hero,.g6-page .g6-subnav,.g6-page #formation,.g6-page #scripture,.g6-page #together,.g6-page #scale,.g6-page .g6-close,.g6-page .g6-week-controls,.g6-page #g6-week-status,.g6-page .g6-actions,.g6-page .g6-room-art,.g6-page .search-dialog,.g6-page .skip{display:none!important}.g6-page,.g6-page main{background:white!important;color:black!important}.g6-wrap{width:100%}.g6-section{padding:8px 0}.g6-page .g6-weeks article[hidden]{display:block!important}.g6-page h2,.g6-page h3,.g6-page p,.g6-page span,.g6-page a{color:black!important}.g6-page h2{font-size:28px}.g6-page h3{font-size:20px}.g6-rhythm,.g6-weeks{display:block}.g6-weeks article,.g6-boundary article,.g6-facilitator{break-inside:avoid;background:white!important;margin:8px 0;padding:12px}.g6-steps li{break-inside:avoid}.g6-page .eyebrow{color:black!important}.g6-page .g6-lede{font-size:15px}.g6-page .g6-section:before{content:"GROUNDED • Christian formation for men";font-weight:bold;font-size:12px}}

@@ -70,7 +70,7 @@
   {
     "name": "GROUNDED",
     "category": "Faith",
-    "description": "A small Christian formation practice for men: phones outside, Scripture open, silence, community, and one concrete commitment at a time.",
+    "description": "A small Christian formation practice for men: Scripture, silence, prayer, fellowship and a four-week group guide. Phones outside; Jesus at the center.",
     "href": "/grounded/index.html",
     "status": "Four-week pilot",
     "realm": "faith",
@@ -79,9 +79,14 @@
     "topics": [
       "faith",
       "attention",
-      "community"
+      "community",
+      "formation",
+      "prayer",
+      "service"
     ],
-    "influences": [],
+    "influences": [
+      "Dallas Willard"
+    ],
     "featured": true
   },
   {
