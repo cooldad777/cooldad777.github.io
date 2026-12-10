@@ -1,5 +1,5 @@
 {
-  "schema_version": 5,
+  "schema_version": 6,
   "baseline_commit": "912b8db52a42e4ebc2c97b78c7b62d2f79ef68e4",
   "baseline_version": "4.0.0",
   "scope": "Public primary-source discovery and editorial synthesis. Imported entries are inherited, not independently reverified in Stage 01.",
@@ -16,7 +16,8 @@
     "stage_02_pass3_total_entries": 89,
     "stage_02_pass3_total_claims": 149,
     "stage_02_pass4_total_entries": 100,
-    "stage_02_pass4_total_claims": 192
+    "stage_02_pass4_total_claims": 192,
+    "stage_02_pass5_total_claims": 208
   },
   "entries": [
     {
@@ -40,7 +41,8 @@
       "sonic_validation": "not_auditioned",
       "reviewed_on": "2026-12-09",
       "verified_claim_ids": [
-        "claim-learn_three_dimensions"
+        "claim-learn_three_dimensions",
+        "pass5-learn_three_dimensions-inner-line"
       ]
     },
     {
@@ -64,7 +66,9 @@
       "sonic_validation": "not_auditioned",
       "reviewed_on": "2026-12-09",
       "verified_claim_ids": [
-        "claim-learn_comping"
+        "claim-learn_comping",
+        "pass5-learn_comping-phrase-architecture",
+        "pass5-learn_comping-density"
       ]
     },
     {
@@ -112,7 +116,9 @@
       "sonic_validation": "not_auditioned",
       "reviewed_on": "2026-12-09",
       "verified_claim_ids": [
-        "claim-learn_voicings"
+        "claim-learn_voicings",
+        "pass5-learn_voicings-one-note-motion",
+        "pass5-learn_voicings-kimock-octaves"
       ]
     },
     {
@@ -165,7 +171,9 @@
       "sonic_validation": "not_auditioned",
       "reviewed_on": "2026-12-09",
       "verified_claim_ids": [
-        "claim-learn_polyrhythm"
+        "claim-learn_polyrhythm",
+        "pass5-learn_polyrhythm-predict-pulse",
+        "pass5-learn_polyrhythm-accent-cycle"
       ]
     },
     {
@@ -189,7 +197,8 @@
       "sonic_validation": "not_auditioned",
       "reviewed_on": "2026-12-09",
       "verified_claim_ids": [
-        "claim-learn_quiet"
+        "claim-learn_quiet",
+        "pass5-learn_quiet-rut-improv"
       ]
     },
     {
@@ -237,7 +246,8 @@
       "sonic_validation": "not_auditioned",
       "reviewed_on": "2026-12-09",
       "verified_claim_ids": [
-        "claim-learn_dimension"
+        "claim-learn_dimension",
+        "pass5-learn_dimension-bass-under-line"
       ]
     },
     {
@@ -578,7 +588,10 @@
         "deep-read_ama-swing",
         "deep-read_ama-plateau",
         "deep-read_ama-blues-to-jazz",
-        "deep-read_ama-thumb-and-polyphony"
+        "deep-read_ama-thumb-and-polyphony",
+        "pass5-read_ama-standards-return",
+        "pass5-read_ama-timing-test",
+        "pass5-read_ama-lead-sheets"
       ]
     },
     {
@@ -682,7 +695,8 @@
         "pass4-read_davids-realistic-performance",
         "pass4-read_davids-audience",
         "pass4-read_davids-song-led",
-        "pass4-read_davids-intonation"
+        "pass4-read_davids-intonation",
+        "pass5-read_davids-pause-investigation"
       ],
       "aliases": [
         "https://www.youtube.com/watch?v=c5l7DlGTUcQ"
@@ -898,7 +912,8 @@
       "rights_status": "original paraphrase and source link only",
       "sonic_validation": "not_auditioned",
       "verified_claim_ids": [
-        "claim-gw_free"
+        "claim-gw_free",
+        "pass5-gw_free-emergent-tonality"
       ]
     },
     {
@@ -1192,7 +1207,9 @@
       "reviewed_on": "2026-12-09",
       "verified_claim_ids": [
         "deep-broken_record-map-neck",
-        "deep-broken_record-touchstone"
+        "deep-broken_record-touchstone",
+        "pass5-broken_record-adapt-instrument",
+        "pass5-broken_record-position-rotation"
       ],
       "locator": "Automatic transcript around 12:03; corroborated by MusicRadar Oct 31 2024",
       "rights_status": "short original paraphrase; source link only; no transcript/notation reproduction",
@@ -4003,7 +4020,7 @@
       "entry_id": "broken_record",
       "source_url": "https://www.iheart.com/podcast/1297-broken-record-with-rick-r-28643863/episode/julian-lagedon-was-232508212/",
       "source_id": null,
-      "locator": "Automatic transcript around 12:03; corroborated by MusicRadar Oct 31 2024",
+      "locator": "Publisher transcript 11:22–12:27; MusicRadar dependent excerpt; playback not verified",
       "review_date": "2026-12-09",
       "source_type": "Publisher automatic transcript",
       "paraphrase": "Learn pitch locations across the neck directly; missing locations can constrain musical options. His suggested time frame is not a guarantee.",
@@ -4033,7 +4050,7 @@
       "entry_id": "broken_record",
       "source_url": "https://www.iheart.com/podcast/1297-broken-record-with-rick-r-28643863/episode/julian-lagedon-was-232508212/",
       "source_id": null,
-      "locator": "Automatic transcript around 13:31–13:52; corroborated by MusicRadar",
+      "locator": "Publisher transcript 13:09–14:26; additional discussion 15:10–15:31; MusicRadar dependent excerpt; playback not verified",
       "review_date": "2026-12-09",
       "source_type": "Publisher automatic transcript",
       "paraphrase": "Return to a comfortable familiar chord as a benchmark while exploring a difficult passage, observing breath, ease and sound.",
@@ -6649,6 +6666,349 @@
       ],
       "original_atlas_exercise": null,
       "exercise_attribution": "Original Atlas application; no attributed prescribed regimen",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass5-learn_three_dimensions-inner-line",
+      "entry_id": "learn_three_dimensions",
+      "source_url": "https://www.premierguitar.com/digging-deeper-learning-tunes-in-three-dimensions",
+      "source_id": "s_tuck",
+      "locator": "Article, Fig. 2 discussion and Bach chorales",
+      "review_date": "2026-12-09",
+      "source_type": "Artist-written lesson",
+      "paraphrase": "The inner voice should function as a melodic line in its own right; Bach's chorales are suggested as further study.",
+      "attribution_status": "artist-authored lesson or publisher lesson description",
+      "rights_status": "brief original paraphrase and link only",
+      "confidence": "high for scoped textual claim",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-voices",
+        "mind-line"
+      ],
+      "original_atlas_exercise": "Write a small bass and melody pair, then add one original moving inner note.",
+      "exercise_attribution": "Atlas editorial application, not an attributed lesson or regimen",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass5-learn_comping-phrase-architecture",
+      "entry_id": "learn_comping",
+      "source_url": "https://www.premierguitar.com/digging-deeper-bridging-the-comping-gap",
+      "source_id": "source-b1d1c28b07b9",
+      "locator": "Article, Fig. 2 discussion",
+      "review_date": "2026-12-09",
+      "source_type": "Artist-written lesson",
+      "paraphrase": "Organize accompaniment over larger phrases to avoid reflexively responding to every syncopation in the solo.",
+      "attribution_status": "artist-authored lesson or publisher lesson description",
+      "rights_status": "brief original paraphrase and link only",
+      "confidence": "high for scoped textual claim",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-conversation",
+        "mind-purpose",
+        "mind-pulse"
+      ],
+      "original_atlas_exercise": "Accompany an original eight-bar melody and reserve responses for selected phrase boundaries.",
+      "exercise_attribution": "Atlas editorial application, not an attributed lesson or regimen",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass5-learn_comping-density",
+      "entry_id": "learn_comping",
+      "source_url": "https://www.premierguitar.com/digging-deeper-bridging-the-comping-gap",
+      "source_id": "source-b1d1c28b07b9",
+      "locator": "Article, Fig. 3 discussion",
+      "review_date": "2026-12-09",
+      "source_type": "Artist-written lesson",
+      "paraphrase": "Alternate single-note and octave textures to vary density while maintaining a rhythmic narrative.",
+      "attribution_status": "artist-authored lesson or publisher lesson description",
+      "rights_status": "brief original paraphrase and link only",
+      "confidence": "high for scoped textual claim",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-voices",
+        "mind-pulse",
+        "mind-conversation"
+      ],
+      "original_atlas_exercise": "Compare one-note and two-note versions of a short original accompaniment.",
+      "exercise_attribution": "Atlas editorial application, not an attributed lesson or regimen",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass5-learn_voicings-one-note-motion",
+      "entry_id": "learn_voicings",
+      "source_url": "https://www.premierguitar.com/digging-deeper-creative-chord-construction",
+      "source_id": "source-9ef4fc6334df",
+      "locator": "Article, Fig. 2 discussion",
+      "review_date": "2026-12-09",
+      "source_type": "Artist-written lesson",
+      "paraphrase": "Move individual notes in a voicing to experience harmony as changing motion rather than a sequence of fixed grips.",
+      "attribution_status": "artist-authored lesson or publisher lesson description",
+      "rights_status": "brief original paraphrase and link only",
+      "confidence": "high for scoped textual claim",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-voices",
+        "mind-line"
+      ],
+      "original_atlas_exercise": "On three comfortable pitches, move one voice by a step and listen to the change.",
+      "exercise_attribution": "Atlas editorial application, not an attributed lesson or regimen",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass5-learn_voicings-kimock-octaves",
+      "entry_id": "learn_voicings",
+      "source_url": "https://www.premierguitar.com/digging-deeper-creative-chord-construction",
+      "source_id": "source-9ef4fc6334df",
+      "locator": "Article, Fig. 4 discussion; direct teacher attribution",
+      "review_date": "2026-12-09",
+      "source_type": "Artist-written lesson",
+      "paraphrase": "Lage credits Steve Kimock with teaching him to relocate chord voicings across octaves and registers.",
+      "attribution_status": "artist-authored lesson or publisher lesson description",
+      "rights_status": "brief original paraphrase and link only",
+      "confidence": "high for scoped textual claim",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-voices",
+        "mind-sound",
+        "mind-intuition"
+      ],
+      "original_atlas_exercise": "Take a simple original three-note voicing and relocate one note by an octave if comfortable.",
+      "exercise_attribution": "Atlas editorial application, not an attributed lesson or regimen",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass5-learn_polyrhythm-predict-pulse",
+      "entry_id": "learn_polyrhythm",
+      "source_url": "https://www.premierguitar.com/digging-deeper-polyrhythmic-fundamentals",
+      "source_id": "source-3f9194565acc",
+      "locator": "Article, Fig. 1 and quarter-note discussion",
+      "review_date": "2026-12-09",
+      "source_type": "Artist-written lesson",
+      "paraphrase": "He explores anticipating the beat and playing alongside a slow click rather than reacting to each click after it arrives.",
+      "attribution_status": "artist-authored lesson or publisher lesson description",
+      "rights_status": "brief original paraphrase and link only",
+      "confidence": "high for scoped textual claim",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-pulse",
+        "mind-space"
+      ],
+      "original_atlas_exercise": "At a comfortable slow tempo, tap an even pulse and notice anticipation.",
+      "exercise_attribution": "Atlas editorial application, not an attributed lesson or regimen",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass5-learn_polyrhythm-accent-cycle",
+      "entry_id": "learn_polyrhythm",
+      "source_url": "https://www.premierguitar.com/digging-deeper-polyrhythmic-fundamentals",
+      "source_id": "source-3f9194565acc",
+      "locator": "Article, Figs. 4–7",
+      "review_date": "2026-12-09",
+      "source_type": "Artist-written lesson",
+      "paraphrase": "Changing accent groupings against a stable subdivision can establish a different perceived rhythmic layer without changing the underlying tempo.",
+      "attribution_status": "artist-authored lesson or publisher lesson description",
+      "rights_status": "brief original paraphrase and link only",
+      "confidence": "high for scoped textual claim",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-pulse",
+        "mind-intuition"
+      ],
+      "original_atlas_exercise": "Tap twelve even pulses, first accenting each fourth pulse, then each third.",
+      "exercise_attribution": "Atlas editorial application, not an attributed lesson or regimen",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass5-gw_free-emergent-tonality",
+      "entry_id": "gw_free",
+      "source_url": "https://www.guitarworld.com/lessons/how-free-exploration-can-inspire-new-compositional-creations",
+      "source_id": null,
+      "locator": "Article, Figs. 1–3 and closing discussion",
+      "review_date": "2026-12-09",
+      "source_type": "Artist-written lesson",
+      "paraphrase": "Free playing can reveal an unexpected tonal center; the next phrase can develop what emerged instead of following a plan set beforehand.",
+      "attribution_status": "artist-authored lesson or publisher lesson description",
+      "rights_status": "brief original paraphrase and link only",
+      "confidence": "high for scoped textual claim",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-curiosity",
+        "mind-line",
+        "mind-constraints"
+      ],
+      "original_atlas_exercise": "Play a short original gesture freely, then choose a related tonal idea to develop.",
+      "exercise_attribution": "Atlas editorial application, not an attributed lesson or regimen",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass5-learn_dimension-bass-under-line",
+      "entry_id": "learn_dimension",
+      "source_url": "https://acousticguitar.com/5-minute-lesson-julian-lage-teaches-how-to-add-dimension-to-your-playing/",
+      "source_id": "source-658e57f4a937",
+      "locator": "Publisher description, 1:03 example marker",
+      "review_date": "2026-12-09",
+      "source_type": "Artist video lesson",
+      "paraphrase": "Adding a bass note beneath a melody is a simple entry into orchestral thinking on guitar.",
+      "attribution_status": "artist-authored lesson or publisher lesson description",
+      "rights_status": "brief original paraphrase and link only",
+      "confidence": "high for scoped textual claim",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-voices",
+        "mind-song"
+      ],
+      "original_atlas_exercise": "Play a comfortable original melody with occasional low notes.",
+      "exercise_attribution": "Atlas editorial application, not an attributed lesson or regimen",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass5-learn_quiet-rut-improv",
+      "entry_id": "learn_quiet",
+      "source_url": "https://acousticguitar.com/5-minute-lesson-practice-warm-up-tips-by-julian-lage/",
+      "source_id": "source-299c722ab495",
+      "locator": "Publisher text, 3:13 example marker",
+      "review_date": "2026-12-09",
+      "source_type": "Artist video lesson",
+      "paraphrase": "The lesson also identifies improvising as a way to move beyond habitual practice.",
+      "attribution_status": "artist-authored lesson or publisher lesson description",
+      "rights_status": "brief original paraphrase and link only",
+      "confidence": "high for scoped textual claim",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-curiosity",
+        "mind-permission"
+      ],
+      "original_atlas_exercise": "Play for a minute without a prechosen fingering pattern.",
+      "exercise_attribution": "Atlas editorial application, not an attributed lesson or regimen",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass5-read_ama-standards-return",
+      "entry_id": "read_ama",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "source_id": "s_rare_reddit_ama",
+      "locator": "Answer to boy_from_the_north about Emily; u/julianlage",
+      "review_date": "2026-12-09",
+      "source_type": "Artist AMA",
+      "paraphrase": "He describes returning to familiar standards over many years and moving to other songs when new musical curiosity arises.",
+      "attribution_status": "artist account u/julianlage, thread marked official",
+      "rights_status": "brief original paraphrase and link only",
+      "confidence": "high for scoped textual claim",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-song",
+        "mind-curiosity"
+      ],
+      "original_atlas_exercise": "Revisit an original or authorized familiar tune and discover one different interpretation.",
+      "exercise_attribution": "Atlas editorial application, not an attributed lesson or regimen",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass5-read_ama-timing-test",
+      "entry_id": "read_ama",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "source_id": "s_rare_reddit_ama",
+      "locator": "Answer about timing and metronome app; u/julianlage",
+      "review_date": "2026-12-09",
+      "source_type": "Artist AMA",
+      "paraphrase": "He suggests comparing playing with a recording and playing the song alone to investigate actual timing changes instead of assuming one's timing is poor.",
+      "attribution_status": "artist account u/julianlage, thread marked official",
+      "rights_status": "brief original paraphrase and link only",
+      "confidence": "high for scoped textual claim",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-pulse",
+        "mind-curiosity"
+      ],
+      "original_atlas_exercise": "Tap along with authorized music, then continue alone and compare the pulse.",
+      "exercise_attribution": "Atlas editorial application, not an attributed lesson or regimen",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass5-read_ama-lead-sheets",
+      "entry_id": "read_ama",
+      "source_url": "https://www.reddit.com/r/Jazz/comments/o16tai/i_am_julian_lage_ask_me_anything/",
+      "source_id": "s_rare_reddit_ama",
+      "locator": "Answer to andrewsjustin about trio preparation; u/julianlage",
+      "review_date": "2026-12-09",
+      "source_type": "Artist AMA",
+      "paraphrase": "He describes bringing lead sheets and developing arrangements together with the trio.",
+      "attribution_status": "artist account u/julianlage, thread marked official",
+      "rights_status": "brief original paraphrase and link only",
+      "confidence": "high for scoped textual claim",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-people",
+        "mind-conversation"
+      ],
+      "original_atlas_exercise": "Bring a short original melody and chord outline to a collaborator, leaving their part open.",
+      "exercise_attribution": "Atlas editorial application, not an attributed lesson or regimen",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass5-read_davids-pause-investigation",
+      "entry_id": "read_davids",
+      "source_url": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+      "source_id": "source-8284487b612d",
+      "locator": "Practice of Self-Investigation section; successive passes",
+      "review_date": "2026-12-09",
+      "source_type": "Interview / lesson",
+      "paraphrase": "He describes successive attempts to isolate a musical habit, including deliberately allowing a pause rather than continuing compulsively.",
+      "attribution_status": "published artist interview or companion summary",
+      "rights_status": "brief original paraphrase and link only",
+      "confidence": "high for scoped textual claim",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-space",
+        "mind-curiosity",
+        "mind-mistakes"
+      ],
+      "original_atlas_exercise": "Record two brief original phrases; on the second, leave space where you normally continue.",
+      "exercise_attribution": "Atlas editorial application, not an attributed lesson or regimen",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass5-broken_record-adapt-instrument",
+      "entry_id": "broken_record",
+      "source_url": "https://www.iheart.com/podcast/1297-broken-record-with-rick-r-28643863/episode/julian-lagedon-was-232508212/",
+      "source_id": null,
+      "locator": "Publisher automatic transcript 51:40–53:53; Speaker 2",
+      "review_date": "2026-12-09",
+      "source_type": "Publisher automatic transcript",
+      "paraphrase": "He describes adapting his touch to the response of an unfamiliar or less-used guitar rather than imposing an established gesture.",
+      "attribution_status": "publisher automatic transcript, speaker attribution context; playback pending",
+      "rights_status": "brief original paraphrase and link only",
+      "confidence": "provisional",
+      "evidence_status": "automatic_transcript_reviewed_no_playback",
+      "related_concept_ids": [
+        "mind-ease",
+        "mind-sound",
+        "mind-permission"
+      ],
+      "original_atlas_exercise": "On your existing guitar, compare two comfortable touches and notice their different sounds.",
+      "exercise_attribution": "Atlas editorial application, not an attributed lesson or regimen",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass5-broken_record-position-rotation",
+      "entry_id": "broken_record",
+      "source_url": "https://www.iheart.com/podcast/1297-broken-record-with-rick-r-28643863/episode/julian-lagedon-was-232508212/",
+      "source_id": null,
+      "locator": "Publisher automatic transcript 54:56–55:22; Speaker 2",
+      "review_date": "2026-12-09",
+      "source_type": "Publisher automatic transcript",
+      "paraphrase": "He describes changing the fretboard region used for a melody on different nights to discover additional musical possibilities.",
+      "attribution_status": "publisher automatic transcript, speaker attribution context; playback pending",
+      "rights_status": "brief original paraphrase and link only",
+      "confidence": "provisional",
+      "evidence_status": "automatic_transcript_reviewed_no_playback",
+      "related_concept_ids": [
+        "mind-line",
+        "mind-intuition",
+        "mind-curiosity"
+      ],
+      "original_atlas_exercise": "Play a short original melody in two comfortable positions if available.",
+      "exercise_attribution": "Atlas editorial application, not an attributed lesson or regimen",
       "sonic_validation": "not_auditioned"
     }
   ],
@@ -9912,5 +10272,21 @@
       "2017 TIJC: attendee report; not primary transcript",
       "2012 artist-authored Diving Board full text rereviewed; 2000 Chronicle and 2015 Acquaro historical interviews reviewed"
     ]
+  },
+  "stage_02_pass5": {
+    "date": "2026-12-09",
+    "baseline": "55763fb8702ae1fa196eb949d963aecb12109395",
+    "original_receipts": 192,
+    "structural_checks_pass": 192,
+    "fresh_prior_receipts_checked": 37,
+    "new_receipts": 16,
+    "new_text_receipts": 14,
+    "new_provisional_receipts": 2,
+    "total_receipts": 208,
+    "source_passes": 15,
+    "full_evidence_revalidation": false,
+    "blocker": "No full source-by-source replay for all receipts; inaccessible audio and rights/authorship remain unresolved. Fresh passage recheck distinct from inherited evidence grades.",
+    "audit_file": "STAGE_02_PASS_05_AUDIT.json",
+    "graph_file": "MUSICAL_KNOWLEDGE_GRAPH.json"
   }
 }
