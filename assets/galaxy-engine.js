@@ -423,5 +423,25 @@ function stop(){if(raf!==null)cancelAnimationFrame(raf);raf=null}function schedu
 motion.addEventListener('click',()=>{paused=!paused;updateMotion();paused?stop():schedule()});mq.addEventListener('change',e=>{paused=e.matches;updateMotion();paused?stop():schedule()});document.addEventListener('visibilitychange',()=>{document.hidden?stop():schedule()});
 if('IntersectionObserver'in window)new IntersectionObserver(es=>{visible=es[0].isIntersecting;visible?schedule():stop()},{threshold:.05}).observe(canvas);else{visible=true;schedule()}
 if('ResizeObserver'in window)new ResizeObserver(resizeCanvas).observe(canvas.parentElement);else addEventListener('resize',resizeCanvas);
+
+/* Stage 1.5 atmosphere adapter. Original geometric and rendering code stays intact. */
+const originalPalettes=JSON.parse(JSON.stringify(TONE_PALETTES));
+const atmosphereHues={
+ forest:{core:[255,226,145],halo:[248,190,78],tones:{}},
+ aurora:{core:[180,255,227],halo:[104,192,215],tones:{teal:[94,235,201],amber:[184,158,252],cool:[132,205,255]}},
+ dark:{core:[255,231,171],halo:[224,169,88],tones:{teal:[150,210,196],amber:[238,198,117],cool:[157,189,238]}},
+ light:{core:[255,234,192],halo:[225,184,116],tones:{teal:[150,230,193],amber:[252,217,145],cool:[172,212,247]}}
+};
+function applyAtmosphere(name){const skin=atmosphereHues[name]||atmosphereHues.forest;
+ for(const [key,p] of Object.entries(originalPalettes)){
+  const hue=skin.tones[key];if(!hue){TONE_PALETTES[key]=p;continue}
+  const blend=(a,b,weight)=>a.map((n,i)=>Math.round(n*(1-weight)+b[i]*weight));
+  TONE_PALETTES[key]={ring:hue,p1:blend(hue,[255,255,255],.65),p2:hue,node:blend(hue,[255,255,255],.25),beam:blend(hue,[255,255,255],.18)};
+ }
+ SIGNAL_STATES.world.coreHue=skin.core;SIGNAL_STATES.world.haloHue=skin.halo;
+ renderFrame(simTime);
+}
+window.addEventListener('seer:skin',e=>applyAtmosphere(e.detail));
+applyAtmosphere(document.documentElement.dataset.skin||'forest');
 window.addEventListener('seer:realm',e=>{const i=realmIds.indexOf(e.detail);highlightedPathIdx=i<0?null:i;renderFrame(simTime)});updateMotion();resizeCanvas();schedule();
 })();
