@@ -3,7 +3,7 @@
 
 **Version 2.1 · Proposed public framework · S33R Human Signal / Anti-Attachment research**
 
-> AI should expand human capability without acquiring human authority.
+> AI should expand human capability without displacing human responsibility.
 
 ## 1. Why this exists
 
