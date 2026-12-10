@@ -1,5 +1,5 @@
 {
-  "schema_version": 3,
+  "schema_version": 4,
   "baseline_commit": "912b8db52a42e4ebc2c97b78c7b62d2f79ef68e4",
   "baseline_version": "4.0.0",
   "scope": "Public primary-source discovery and editorial synthesis. Imported entries are inherited, not independently reverified in Stage 01.",
@@ -12,7 +12,9 @@
     "stage_02_new_entries": 10,
     "stage_02_deep_total_entries": 59,
     "stage_02_deep_total_receipts": 112,
-    "stage_02_deep_new_receipts": 87
+    "stage_02_deep_new_receipts": 87,
+    "stage_02_pass3_total_entries": 89,
+    "stage_02_pass3_total_claims": 149
   },
   "entries": [
     {
@@ -1354,6 +1356,557 @@
       "locator": "Dec 28 post, paragraph on song purpose",
       "rights_status": "short original paraphrase; source link only; no transcript/notation reproduction",
       "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "ottawa2009",
+      "title": "Take Five: Julian Lage",
+      "url": "https://ottawacitizen.com/entertainment/jazzblog/take-five-julian-lage",
+      "date": "2009-06-28",
+      "publisher": "Ottawa Citizen",
+      "type": "First-person questionnaire",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "specific_text_claim_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Question 3, current studies",
+      "verified_claim_ids": [
+        "pass3-ottawa2009-bach-picking",
+        "pass3-ottawa2009-alexander-2009",
+        "pass3-ottawa2009-desert-island"
+      ],
+      "rights_status": "paraphrase and source link only",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "berklee2009",
+      "title": "Alumni Profile: Julian Lage ’08",
+      "url": "https://www.berklee.edu/news/alumni-profile-julian-lage-08",
+      "date": "2009-09-01",
+      "publisher": "Berklee",
+      "type": "Institutional profile with artist statements",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "specific_text_claim_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Burton as mentor paragraphs",
+      "verified_claim_ids": [
+        "pass3-berklee2009-burton-leadership",
+        "pass3-berklee2009-research-student"
+      ],
+      "rights_status": "paraphrase and source link only",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "flatpick2012",
+      "title": "Flatpick Profile: Julian Lage",
+      "url": "https://www.flatpick.com/v/vspfiles/downloadables/Vol_16_No_3.pdf#page=27",
+      "date": "2012-03",
+      "publisher": "Flatpicking Guitar Magazine",
+      "type": "Print interview; March/April 2012, printed pp. 26–28; extracted text; screenshot unavailable",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "specific_text_claim_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Printed p. 26, acoustic music question",
+      "verified_claim_ids": [
+        "pass3-flatpick2012-grismans-role",
+        "pass3-flatpick2012-fiddle-variation",
+        "pass3-flatpick2012-collective",
+        "pass3-flatpick2012-mozart-assignment",
+        "pass3-flatpick2012-seasonal-practice",
+        "pass3-flatpick2012-poise"
+      ],
+      "rights_status": "paraphrase and source link only",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "capitalbop2013",
+      "title": "Gary Burton & Julian Lage: Five questions",
+      "url": "https://www.capitalbop.com/interview-gary-burton-julian-lage-the-legend-and-his-famous-protege-answer-five-questions/",
+      "date": "2013-09-10",
+      "publisher": "CapitalBop",
+      "type": "Joint interview",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "specific_text_claim_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "First question, Lage answer",
+      "verified_claim_ids": [
+        "pass3-capitalbop2013-colleague",
+        "pass3-capitalbop2013-exploration",
+        "pass3-capitalbop2013-cross-listening"
+      ],
+      "rights_status": "paraphrase and source link only",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "flagpole2014",
+      "title": "Julian Lage on Collaboration in the New Age of Guitar",
+      "url": "https://flagpole.com/music/music-features/2014/10/22/julian-lage-on-collaboration-in-the-new-age-of-guitar/",
+      "date": "2014-10-22",
+      "publisher": "Flagpole",
+      "type": "First-person interview",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "specific_text_claim_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Opening interview, rotating Stone projects",
+      "verified_claim_ids": [
+        "pass3-flagpole2014-let-expire",
+        "pass3-flagpole2014-individual-blueprint"
+      ],
+      "rights_status": "paraphrase and source link only",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "oregon2017",
+      "title": "The Greenest Grass",
+      "url": "https://www.oregonmusicnews.com/julian-lage-profile",
+      "date": "2017-04-19",
+      "publisher": "Oregon Music News",
+      "type": "First-person interview",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "specific_text_claim_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Question about background with Eldridge",
+      "verified_claim_ids": [
+        "pass3-oregon2017-duo-research",
+        "pass3-oregon2017-artistic-care"
+      ],
+      "rights_status": "paraphrase and source link only",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "analogue2018",
+      "title": "Analogue Music: Julian Lage",
+      "url": "https://analogue.io/interviews/julian-lage",
+      "date": "2018-03-01",
+      "publisher": "Analogue Music",
+      "type": "First-person interview",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "specific_text_claim_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Question about Arclight and Modern Lore changing his playing",
+      "verified_claim_ids": [
+        "pass3-analogue2018-electric-touch",
+        "pass3-analogue2018-register-rethink",
+        "pass3-analogue2018-album-purpose"
+      ],
+      "rights_status": "paraphrase and source link only",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "mr2018",
+      "title": "10 questions for Julian Lage",
+      "url": "https://www.musicradar.com/news/10-questions-for-julian-lage-a-lot-of-tension-and-related-issues-can-be-connected-to-how-we-breathe-as-guitarists",
+      "date": "2018-06-25",
+      "publisher": "MusicRadar / Guitarist",
+      "type": "First-person questionnaire",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "specific_text_claim_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Question 10, advice to younger self",
+      "verified_claim_ids": [
+        "pass3-mr2018-breath",
+        "pass3-mr2018-metronome-kaye",
+        "pass3-mr2018-recording-variable",
+        "pass3-mr2018-balance"
+      ],
+      "rights_status": "paraphrase and source link only",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "mr2024",
+      "title": "Speak to Me: phrasing and sound-forward recording",
+      "url": "https://www.musicradar.com/news/julian-lage-speak-to-me-interview",
+      "date": "2024-03-04",
+      "publisher": "MusicRadar",
+      "type": "First-person interview",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "specific_text_claim_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Northern Shuffle question, lines 225–234",
+      "verified_claim_ids": [
+        "pass3-mr2024-shuffle",
+        "pass3-mr2024-punctuation",
+        "pass3-mr2024-sound-forward",
+        "pass3-mr2024-orchestration",
+        "pass3-mr2024-jeffbeck"
+      ],
+      "rights_status": "paraphrase and source link only",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "ej2025",
+      "title": "Julian Lage: The Shape-Shifter",
+      "url": "https://www.everythingjazz.com/story/julian-lage-the-shape-shifter/",
+      "date": "2025-02-27",
+      "publisher": "Everything Jazz",
+      "type": "First-person interview",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "specific_text_claim_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Paragraphs on guitar across genres",
+      "verified_claim_ids": [
+        "pass3-ej2025-world-instrument",
+        "pass3-ej2025-room-solo"
+      ],
+      "rights_status": "paraphrase and source link only",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "thirdstory2021",
+      "title": "The Third Story 196: Julian Lage",
+      "url": "https://www.third-story.com/listen/julianlage",
+      "date": "2021-06-13",
+      "publisher": "The Third Story",
+      "type": "Publisher synopsis; limited artist quote in WBGO republication",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "specific_text_claim_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "WBGO July 5 2022 republication, paragraph with artist statement",
+      "verified_claim_ids": [
+        "pass3-thirdstory2021-speech-weight"
+      ],
+      "rights_status": "paraphrase and source link only",
+      "sonic_validation": "not_auditioned",
+      "aliases": [
+        "https://sites.libsyn.com/70725/julian-lage-from-2021",
+        "https://www.wbgo.org/podcast/the-third-story/2022-07-05/julian-lage-wants-to-have-a-conversation-with-you"
+      ],
+      "date_note": "Original June 13 2021; rebroadcast July 5 2022. One interview, not three."
+    },
+    {
+      "id": "gw_wong_excerpt",
+      "title": "Julian Lage on effects and playing choreography",
+      "url": "https://www.guitarworld.com/news/julian-lage-effects-pedals-cory-wong",
+      "date": "2022-08-26",
+      "publisher": "Guitar World",
+      "type": "Excerpt of Wong Notes interview; dependent source",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "metadata_only_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Publisher excerpt located; original episode playback pending; no new claim admitted.",
+      "dependent_on": "listen_wong"
+    },
+    {
+      "id": "blog_intro2009",
+      "title": "Sounding Point: My First Post",
+      "url": "http://julianlage.blogspot.com/2009/",
+      "date": "2009-12-27",
+      "publisher": "Sounding Point blog",
+      "type": "Apparent artist writing in annual index; authorship pending",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "indexed_text_reviewed_authorship_pending",
+      "reviewed_on": "2026-12-09",
+      "locator": "Dec 27 My First Post, final paragraph",
+      "verified_claim_ids": [
+        "pass3-blog_intro2009-purpose"
+      ],
+      "rights_status": "paraphrase and source link only",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "blog_showing2009",
+      "title": "Sounding Point: Showing Up by Tommy Thompson",
+      "url": "http://julianlage.blogspot.com/2009/",
+      "date": "2009-12-28",
+      "publisher": "Sounding Point blog",
+      "type": "Apparent artist introduction; poem authored by Tommy Thompson; authorship pending",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "indexed_text_reviewed_authorship_pending",
+      "reviewed_on": "2026-12-09",
+      "locator": "Dec 28 Showing Up, introduction only",
+      "verified_claim_ids": [
+        "pass3-blog_showing2009-teacher-reading"
+      ],
+      "rights_status": "paraphrase and source link only",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "blog_swap2010",
+      "title": "Sounding Point: My Current Musical Obsession Part 1",
+      "url": "http://julianlage.blogspot.com/2010/",
+      "date": "2010-01-04",
+      "publisher": "Sounding Point blog",
+      "type": "Apparent artist writing in annual index; authorship pending",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "indexed_text_reviewed_authorship_pending",
+      "reviewed_on": "2026-12-09",
+      "locator": "Jan 4 My Current Musical Obsession, body after record title",
+      "verified_claim_ids": [
+        "pass3-blog_swap2010-learning-by-listening"
+      ],
+      "rights_status": "paraphrase and source link only",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "blog_dance2010",
+      "title": "Sounding Point: New Year's Eve Contra Dance",
+      "url": "http://julianlage.blogspot.com/2010/",
+      "date": "2010-01-05",
+      "publisher": "Sounding Point blog",
+      "type": "Apparent artist writing in annual index; authorship pending",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "indexed_text_reviewed_authorship_pending",
+      "reviewed_on": "2026-12-09",
+      "locator": "Jan 5 New Year's Eve Contra Dance, personal closing paragraphs",
+      "verified_claim_ids": [
+        "pass3-blog_dance2010-anticipate-movement"
+      ],
+      "rights_status": "paraphrase and source link only",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "fj90",
+      "title": "Fretboard Journal Podcast 90: Julian Lage",
+      "url": "https://www.fretboardjournal.com/podcasts/podcast-90-julian-lage/",
+      "date": "2015-10-07",
+      "publisher": "Fretboard Journal",
+      "type": "Publisher episode synopsis; no audio",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "metadata_only_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Publisher episode synopsis; no audio",
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "fj80",
+      "title": "Fretboard Journal Podcast 80: Nels Cline and Julian Lage",
+      "url": "https://www.fretboardjournal.com/podcast/podcast-80-nels-cline-and-julian-lage/",
+      "date": "2015-01-21",
+      "publisher": "Fretboard Journal",
+      "type": "Publisher episode synopsis; no audio",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "metadata_only_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Publisher episode synopsis; no audio",
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "martin2013",
+      "title": "Julian Lage Interview with Martin Taylor",
+      "url": "https://martintaylor.com/julian-lage-interview/",
+      "date": null,
+      "publisher": "Martin Taylor",
+      "type": "Publisher preview: voicings, chords and harmony; lesson access/paywall not established",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "metadata_only_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Publisher preview: voicings, chords and harmony; lesson access/paywall not established",
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "sfcm2017",
+      "title": "Julian Lage guitar masterclass",
+      "url": "https://sfcm.edu/experience/performances/julian-lage-guitar-master-class/20171004",
+      "date": "2017-10-04",
+      "publisher": "San Francisco Conservatory of Music",
+      "type": "Event listing only; no recording located",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "metadata_only_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Event listing only; no recording located",
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "ckua2020",
+      "title": "Julian Lage speaks with Terry David Mulligan",
+      "url": "https://ckua.com/listen/julian-lage-speaks-with-terry-david-mulligan/",
+      "date": "2020",
+      "publisher": "CKUA",
+      "type": "Publisher interview page; no audio",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "metadata_only_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Publisher interview page; no audio",
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "noguitar138",
+      "title": "No Guitar Is Safe 138",
+      "url": "https://podcasts.apple.com/us/podcast/138-julian-lage/id1020669587?i=1000523479230",
+      "date": "2021-05-29",
+      "publisher": "No Guitar Is Safe / Apple Podcasts",
+      "type": "Episode synopsis only",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "metadata_only_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Episode synopsis only",
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "wintergrass2014",
+      "title": "Wintergrass full workshop with Chris Eldridge",
+      "url": "https://www.fretboardjournal.com/video/chris-eldridge-and-julian-lages-vintage-guitar-workshop/",
+      "date": "2014-04-03",
+      "publisher": "Fretboard Journal",
+      "type": "Publisher workshop page; no audio",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "metadata_only_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Publisher workshop page; no audio",
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "jazztimes2013video",
+      "title": "Julian Lage on his musical education and upbringing",
+      "url": "https://www.youtube.com/watch?v=3SliJnVe_is",
+      "date": "2013-03-25",
+      "publisher": "JazzTimesVideos",
+      "type": "Video metadata; no audio",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "metadata_only_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Video metadata; no audio",
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "legacy_masterclass_index",
+      "title": "Legacy Masterclasses archive",
+      "url": "https://www.julianlage.com/masterclasses-1",
+      "date": null,
+      "publisher": "Julian Lage legacy site (indexed)",
+      "type": "Four listed archive groups containing six dated sessions; access to lessons not established",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "metadata_only_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Four listed archive groups containing six dated sessions; access to lessons not established",
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "jazzonline2011",
+      "title": "Julian Lage Unplugged",
+      "url": "https://jazzonline.com/blogs/julian-lage-unplugged.html",
+      "date": "2011-05-03",
+      "publisher": "Jazz Online",
+      "type": "Publisher introduction and performance metadata only",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "metadata_only_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Publisher introduction and performance metadata only",
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "sixty2024",
+      "title": "Sixty Scales and the Truth #06",
+      "url": "https://www.youtube.com/watch?v=_hsTW1Gypew",
+      "date": null,
+      "publisher": "Sixty Scales and the Truth",
+      "type": "Video metadata only",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "metadata_only_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Video metadata only",
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "celli2026",
+      "title": "Musicians Speak episode 41",
+      "url": "https://josephcelli.com/musicians_speak/index.html",
+      "date": "2026-02-21",
+      "publisher": "Joseph Celli",
+      "type": "Host's episode listing; transcript and playback pending",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "metadata_only_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Host's episode listing; transcript and playback pending",
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "official_home_watch",
+      "title": "Official website WATCH inventory",
+      "url": "https://julianlage.com/",
+      "date": null,
+      "publisher": "Julian Lage",
+      "type": "Four visible performance titles; videos not reviewed",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "metadata_only_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Four visible performance titles; videos not reviewed",
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "id": "dad_injury_metadata",
+      "title": "Better Guitar Playing & Injury Prevention",
+      "url": "https://www.youtube.com/watch?v=61NKzmzVH58",
+      "date": null,
+      "publisher": "D’Addario",
+      "type": "Previously discovered publisher video; full transcript unavailable, no playback",
+      "source_id": null,
+      "prior_reviewed_on": null,
+      "themes": [],
+      "status": "metadata_only_reviewed",
+      "reviewed_on": "2026-12-09",
+      "locator": "Previously discovered publisher video; full transcript unavailable, no playback",
+      "rights_status": "link_only_pending_review",
+      "sonic_validation": "not_auditioned"
     }
   ],
   "discovery_queue": [
@@ -1412,7 +1965,8 @@
       "title": "No Guitar Is Safe episode 138",
       "url": "https://podcasts.apple.com/us/podcast/138-julian-lage/id1020669587?i=1000523479230",
       "note": "Episode metadata; full audio review pending",
-      "status": "discovery_only"
+      "status": "reconciled_to_entry",
+      "reconciled_entry_id": "noguitar138"
     },
     {
       "id": "fj453_publisher",
@@ -1458,7 +2012,8 @@
       "title": "2020–2021 masterclass archive",
       "url": "https://www.julianlage.com/masterclasses-1",
       "note": "Indexed legacy page; availability and access conditions unresolved",
-      "status": "discovery_only"
+      "status": "reconciled_to_entry",
+      "reconciled_entry_id": "legacy_masterclass_index"
     },
     {
       "id": "truefire",
@@ -1494,7 +2049,8 @@
       "title": "Better Guitar Playing & Injury Prevention",
       "url": "https://www.youtube.com/watch?v=61NKzmzVH58",
       "note": "Official D’Addario video; indexed title/chapter leads, transcript fetch unavailable; verify full audio before claims.",
-      "status": "discovery_only"
+      "status": "reconciled_to_entry",
+      "reconciled_entry_id": "dad_injury_metadata"
     },
     {
       "id": "davids_full",
@@ -1508,7 +2064,8 @@
       "title": "2014 Wintergrass full workshop",
       "url": "https://www.fretboardjournal.com/video/chris-eldridge-and-julian-lages-vintage-guitar-workshop/",
       "note": "Publisher video archive; full playback pending.",
-      "status": "discovery_only"
+      "status": "reconciled_to_entry",
+      "reconciled_entry_id": "wintergrass2014"
     },
     {
       "id": "fj_nels",
@@ -1522,7 +2079,8 @@
       "title": "Broken Record publisher landing page",
       "url": "https://www.pushkin.fm/podcasts/broken-record/julian-lage-don-was-blue-note-records-85th-anniversary-series",
       "note": "Alias of broken_record, official source link.",
-      "status": "discovery_only"
+      "status": "reconciled_to_entry",
+      "reconciled_entry_id": "broken_record"
     },
     {
       "id": "musicradar_map",
@@ -1536,7 +2094,8 @@
       "title": "WPKN interview with Joseph Celli",
       "url": "https://www.podscan.fm/podcasts/wpkn-music-arts-and-culture-podcast/episodes/guitaristcomposer-julian-lage-interviewed-by-wpkns-joseph-celli-my-other-music-soundprint-asia",
       "note": "Find publisher audio and review before claims.",
-      "status": "discovery_only"
+      "status": "probable_alias_needs_audio_confirmation",
+      "reconciled_entry_id": "celli2026"
     },
     {
       "id": "fender_improv",
@@ -1557,7 +2116,8 @@
       "title": "Sixty Scales and the Truth #06",
       "url": "https://www.youtube.com/watch?v=_hsTW1Gypew",
       "note": "Publisher chapter at 18:53 on teaching; playback pending.",
-      "status": "discovery_only"
+      "status": "reconciled_to_entry",
+      "reconciled_entry_id": "sixty2024"
     },
     {
       "id": "downbeat_archive",
@@ -1572,6 +2132,104 @@
       "url": "https://www.guitarplayer.com/players/watch-julian-lages-enthralling-study-for-electric-guitar-solo-performance",
       "note": "Potential recording study; source observation not auditioned.",
       "status": "discovery_only"
+    },
+    {
+      "id": "ag_warmup_alias",
+      "title": "Acoustic Guitar warmup video",
+      "url": "https://www.youtube.com/watch?v=CCxq_A5yfVE",
+      "status": "alias_of",
+      "note": "learn_quiet"
+    },
+    {
+      "id": "ag_tone_alias",
+      "title": "Acoustic Guitar tone video",
+      "url": "https://www.youtube.com/watch?v=z0IqfmTFWaU",
+      "status": "alias_of",
+      "note": "learn_acoustic_tone"
+    },
+    {
+      "id": "gw_range_alias",
+      "title": "Look Book range video",
+      "url": "https://www.youtube.com/live/YlxWVdajHDs?cbrd=1&t=211s&ucbcb=1",
+      "status": "probable_alias_needs_confirmation",
+      "note": "gw_range"
+    },
+    {
+      "id": "blog_guest",
+      "title": "Lessons from the road, Jan 24 2010",
+      "url": "http://julianlage.blogspot.com/2010/",
+      "status": "excluded_guest_author",
+      "note": "Dan Blake explicitly signed; not Lage."
+    },
+    {
+      "id": "blog_thompson",
+      "title": "Showing Up poem",
+      "url": "http://julianlage.blogspot.com/2009/",
+      "status": "excluded_guest_author",
+      "note": "Tommy Thompson authored; no poem copied."
+    },
+    {
+      "id": "blog_songs",
+      "title": "Songs for Show With Mark O’Connor & John Patitucci",
+      "url": "http://julianlage.blogspot.com/2009/12/songs-for-show-with-mark-oconnor-john.html",
+      "status": "metadata_only",
+      "note": "Rehearsal planning; apparent author not authenticated."
+    },
+    {
+      "id": "blog_l5_1",
+      "title": "1932 Gibson L-5 Part One",
+      "url": "http://julianlage.blogspot.com/2009/12/1932-gibson-l-5-part-one.html",
+      "status": "metadata_only",
+      "note": "Media not reviewed."
+    },
+    {
+      "id": "blog_l5_2",
+      "title": "1932 Gibson L-5 Part Two",
+      "url": "http://julianlage.blogspot.com/2009/12/1932-gibson-l-5-part-two.html",
+      "status": "metadata_only",
+      "note": "Media not reviewed."
+    },
+    {
+      "id": "blog_live_mannheim",
+      "title": "Listening Walk, live in Mannheim",
+      "url": "http://julianlage.blogspot.com/2010/",
+      "status": "metadata_only",
+      "note": "Feb 1 2010; recording unavailable in text."
+    },
+    {
+      "id": "blog_live_dusseldorf",
+      "title": "Lil Darlin, live in Dusseldorf",
+      "url": "http://julianlage.blogspot.com/2010/",
+      "status": "metadata_only",
+      "note": "Jan 26 2010; recording unavailable in text."
+    },
+    {
+      "id": "fj80_video",
+      "title": "Fretboard Journal Live Nels Cline and Julian Lage",
+      "url": "https://www.fretboardjournal.com/video/fretboard-journal-live-nels-cline-and-julian-lage/",
+      "status": "possible_alias",
+      "note": "Compare to podcast 80; not assumed identical."
+    },
+    {
+      "id": "downbeat2021",
+      "title": "DownBeat July 2021 cover profile",
+      "url": "https://www.downbeat.com/digitaledition/2021/DB21_07/DB21_07.pdf#page=19",
+      "status": "discovery_only",
+      "note": "PDF full interview and page verification pending."
+    },
+    {
+      "id": "azsamad_original",
+      "title": "Az Samad workshop reference",
+      "url": "https://www.azsamad.com/news/2014/2/3/azjazzlessons-3-how-julian-lage-practices-guitar.html",
+      "status": "secondary_pointer",
+      "note": "Find original recording; no technique claims admitted."
+    },
+    {
+      "id": "aaj_index",
+      "title": "All About Jazz artist index",
+      "url": "https://www.allaboutjazz.com/musicians/julian-lage/",
+      "status": "archive_partial",
+      "note": "Search results only; full pagination pending."
     }
   ],
   "required_fields_for_new_claims": [
@@ -3825,6 +4483,7 @@
       "confidence": "high for scoped textual claim, no audio verification",
       "evidence_status": "specific_text_claim_reviewed",
       "related_concept_ids": [
+        "mind-conversation",
         "mind-purpose"
       ],
       "original_atlas_exercise": "Listen for how a soloist changes in response to another player.",
@@ -3844,7 +4503,10 @@
       "rights_status": "paraphrase_only",
       "confidence": "high for scoped textual claim, no audio verification",
       "evidence_status": "specific_text_claim_reviewed",
-      "related_concept_ids": [],
+      "related_concept_ids": [
+        "mind-sound",
+        "mind-conversation"
+      ],
       "original_atlas_exercise": "Compare ensemble balance at two comfortable playing levels.",
       "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
       "sonic_validation": "not_auditioned"
@@ -3863,7 +4525,8 @@
       "confidence": "high for scoped textual claim, no audio verification",
       "evidence_status": "specific_text_claim_reviewed",
       "related_concept_ids": [
-        "mind-voices"
+        "mind-voices",
+        "mind-conversation"
       ],
       "original_atlas_exercise": "Accompany an original melody with fewer notes and assess whether the arrangement remains complete.",
       "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
@@ -3882,7 +4545,10 @@
       "rights_status": "paraphrase_only",
       "confidence": "high for scoped textual claim, no audio verification",
       "evidence_status": "specific_text_claim_reviewed",
-      "related_concept_ids": [],
+      "related_concept_ids": [
+        "mind-sound",
+        "mind-conversation"
+      ],
       "original_atlas_exercise": "After tuning, listen to the decay and blend of a comfortable chord.",
       "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
       "sonic_validation": "not_auditioned"
@@ -3900,9 +4566,793 @@
       "rights_status": "paraphrase_only",
       "confidence": "high for scoped textual claim, no audio verification",
       "evidence_status": "specific_text_claim_reviewed",
-      "related_concept_ids": [],
+      "related_concept_ids": [
+        "mind-sound",
+        "mind-conversation"
+      ],
       "original_atlas_exercise": "At a safe listening level, compare your perception of touch with a simple and a more processed signal path.",
       "exercise_attribution": "Atlas editorial application, not an attributed Lage exercise",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass3-ottawa2009-bach-picking",
+      "entry_id": "ottawa2009",
+      "source_url": "https://ottawacitizen.com/entertainment/jazzblog/take-five-julian-lage",
+      "source_id": null,
+      "locator": "Question 3, current studies",
+      "review_date": "2026-12-09",
+      "source_type": "First-person questionnaire",
+      "paraphrase": "He was studying Bach violin partitas on guitar as a way to reconsider his picking and find a more focused tone.",
+      "attribution_status": "artist account in public text",
+      "rights_status": "paraphrase and link only; no notation, recording or full text reuse",
+      "confidence": "high for scoped text only",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-ease",
+        "mind-sound",
+        "mind-curiosity"
+      ],
+      "original_atlas_exercise": "Use a short original monophonic line to explore clarity rather than speed.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass3-ottawa2009-alexander-2009",
+      "entry_id": "ottawa2009",
+      "source_url": "https://ottawacitizen.com/entertainment/jazzblog/take-five-julian-lage",
+      "source_id": null,
+      "locator": "Question 5, alternate career",
+      "review_date": "2026-12-09",
+      "source_type": "First-person questionnaire",
+      "paraphrase": "In June 2009 he explicitly described training to teach Alexander Technique and using it himself; this predates his reported 2013 hand injury.",
+      "attribution_status": "artist account in public text",
+      "rights_status": "paraphrase and link only; no notation, recording or full text reuse",
+      "confidence": "high for scoped text only",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-ease",
+        "mind-curiosity"
+      ],
+      "original_atlas_exercise": null,
+      "exercise_attribution": "Original Atlas application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass3-ottawa2009-desert-island",
+      "entry_id": "ottawa2009",
+      "source_url": "https://ottawacitizen.com/entertainment/jazzblog/take-five-julian-lage",
+      "source_id": null,
+      "locator": "Questions 2 and 4",
+      "review_date": "2026-12-09",
+      "source_type": "First-person questionnaire",
+      "paraphrase": "He singled out Jim Hall with Bill Evans, Wayne Shorter, and Punch Brothers as listening references spanning contrasting traditions.",
+      "attribution_status": "artist account in public text",
+      "rights_status": "paraphrase and link only; no notation, recording or full text reuse",
+      "confidence": "high for scoped text only",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-people",
+        "mind-conversation"
+      ],
+      "original_atlas_exercise": "Select one of the named records through an authorized provider; listen for ensemble interaction.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass3-berklee2009-burton-leadership",
+      "entry_id": "berklee2009",
+      "source_url": "https://www.berklee.edu/news/alumni-profile-julian-lage-08",
+      "source_id": null,
+      "locator": "Burton as mentor paragraphs",
+      "review_date": "2026-12-09",
+      "source_type": "Institutional profile with artist statements",
+      "paraphrase": "He learned practical ensemble leadership from Burton, including preparation, set design, keeping performances fresh, and managing touring fatigue.",
+      "attribution_status": "artist account in public text",
+      "rights_status": "paraphrase and link only; no notation, recording or full text reuse",
+      "confidence": "high for scoped text only",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-people",
+        "mind-purpose"
+      ],
+      "original_atlas_exercise": null,
+      "exercise_attribution": "Original Atlas application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass3-berklee2009-research-student",
+      "entry_id": "berklee2009",
+      "source_url": "https://www.berklee.edu/news/alumni-profile-julian-lage-08",
+      "source_id": null,
+      "locator": "Berklee and artist diploma paragraphs",
+      "review_date": "2026-12-09",
+      "source_type": "Institutional profile with artist statements",
+      "paraphrase": "He sought a setting for sustained musical investigation and classical composition, not merely another performance credential.",
+      "attribution_status": "artist account in public text",
+      "rights_status": "paraphrase and link only; no notation, recording or full text reuse",
+      "confidence": "high for scoped text only",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-curiosity",
+        "mind-permission"
+      ],
+      "original_atlas_exercise": null,
+      "exercise_attribution": "Original Atlas application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass3-flatpick2012-grismans-role",
+      "entry_id": "flatpick2012",
+      "source_url": "https://www.flatpick.com/v/vspfiles/downloadables/Vol_16_No_3.pdf#page=27",
+      "source_id": null,
+      "locator": "Printed p. 26, acoustic music question",
+      "review_date": "2026-12-09",
+      "source_type": "Print interview; March/April 2012, printed pp. 26–28; extracted text; screenshot unavailable",
+      "paraphrase": "Lage names David Grisman as a formative example of joining American folk traditions with jazz.",
+      "attribution_status": "artist account in public text",
+      "rights_status": "paraphrase and link only; no notation, recording or full text reuse",
+      "confidence": "high for scoped text only",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-people",
+        "mind-permission"
+      ],
+      "original_atlas_exercise": null,
+      "exercise_attribution": "Original Atlas application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass3-flatpick2012-fiddle-variation",
+      "entry_id": "flatpick2012",
+      "source_url": "https://www.flatpick.com/v/vspfiles/downloadables/Vol_16_No_3.pdf#page=27",
+      "source_id": null,
+      "locator": "Printed p. 27, Whiskey Before Breakfast question",
+      "review_date": "2026-12-09",
+      "source_type": "Print interview; March/April 2012, printed pp. 26–28; extracted text; screenshot unavailable",
+      "paraphrase": "He approaches a fiddle tune by varying its constituent ideas and exploring rhythmic subdivisions rather than preserving every detail.",
+      "attribution_status": "artist account in public text",
+      "rights_status": "paraphrase and link only; no notation, recording or full text reuse",
+      "confidence": "high for scoped text only",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-song",
+        "mind-pulse"
+      ],
+      "original_atlas_exercise": "Invent a simple melody and vary its rhythmic profile.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass3-flatpick2012-collective",
+      "entry_id": "flatpick2012",
+      "source_url": "https://www.flatpick.com/v/vspfiles/downloadables/Vol_16_No_3.pdf#page=27",
+      "source_id": null,
+      "locator": "Printed pp. 27–28, Berklee teaching question",
+      "review_date": "2026-12-09",
+      "source_type": "Print interview; March/April 2012, printed pp. 26–28; extracted text; screenshot unavailable",
+      "paraphrase": "His collective brought musicians from different disciplines together to improvise, then developed selected ideas into compositions.",
+      "attribution_status": "artist account in public text",
+      "rights_status": "paraphrase and link only; no notation, recording or full text reuse",
+      "confidence": "high for scoped text only",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-people",
+        "mind-constraints"
+      ],
+      "original_atlas_exercise": "With a partner, record a short original improvisation and develop one fragment.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass3-flatpick2012-mozart-assignment",
+      "entry_id": "flatpick2012",
+      "source_url": "https://www.flatpick.com/v/vspfiles/downloadables/Vol_16_No_3.pdf#page=27",
+      "source_id": null,
+      "locator": "Printed p. 28, example of assignment",
+      "review_date": "2026-12-09",
+      "source_type": "Print interview; March/April 2012, printed pp. 26–28; extracted text; screenshot unavailable",
+      "paraphrase": "He describes a class composing alternatives from a concerto theme before hearing Mozart's original development.",
+      "attribution_status": "artist account in public text",
+      "rights_status": "paraphrase and link only; no notation, recording or full text reuse",
+      "confidence": "high for scoped text only",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-purpose",
+        "mind-curiosity"
+      ],
+      "original_atlas_exercise": "Develop two original continuations from a short self-written theme.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass3-flatpick2012-seasonal-practice",
+      "entry_id": "flatpick2012",
+      "source_url": "https://www.flatpick.com/v/vspfiles/downloadables/Vol_16_No_3.pdf#page=27",
+      "source_id": null,
+      "locator": "Printed p. 28, practice routine",
+      "review_date": "2026-12-09",
+      "source_type": "Print interview; March/April 2012, printed pp. 26–28; extracted text; screenshot unavailable",
+      "paraphrase": "Practice changes with present needs and projects; examples include singing a classical melody and exploring saxophone etudes.",
+      "attribution_status": "artist account in public text",
+      "rights_status": "paraphrase and link only; no notation, recording or full text reuse",
+      "confidence": "high for scoped text only",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-sing",
+        "mind-curiosity"
+      ],
+      "original_atlas_exercise": "Choose one practice question that serves a current musical goal.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass3-flatpick2012-poise",
+      "entry_id": "flatpick2012",
+      "source_url": "https://www.flatpick.com/v/vspfiles/downloadables/Vol_16_No_3.pdf#page=27",
+      "source_id": null,
+      "locator": "Printed p. 28, great guitarist question",
+      "review_date": "2026-12-09",
+      "source_type": "Print interview; March/April 2012, printed pp. 26–28; extracted text; screenshot unavailable",
+      "paraphrase": "He identifies responsiveness and alertness as goals of technique rather than error-free execution, retaining the capacity to appreciate simple sounds.",
+      "attribution_status": "artist account in public text",
+      "rights_status": "paraphrase and link only; no notation, recording or full text reuse",
+      "confidence": "high for scoped text only",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-ease",
+        "mind-mistakes",
+        "mind-sound"
+      ],
+      "original_atlas_exercise": "Play one easy phrase, then listen for something worth appreciating.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass3-capitalbop2013-colleague",
+      "entry_id": "capitalbop2013",
+      "source_url": "https://www.capitalbop.com/interview-gary-burton-julian-lage-the-legend-and-his-famous-protege-answer-five-questions/",
+      "source_id": null,
+      "locator": "First question, Lage answer",
+      "review_date": "2026-12-09",
+      "source_type": "Joint interview",
+      "paraphrase": "Burton treated the young Lage as a contributing colleague, supporting the development of his own judgment.",
+      "attribution_status": "artist account in public text",
+      "rights_status": "paraphrase and link only; no notation, recording or full text reuse",
+      "confidence": "high for scoped text only",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-people",
+        "mind-permission"
+      ],
+      "original_atlas_exercise": null,
+      "exercise_attribution": "Original Atlas application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass3-capitalbop2013-exploration",
+      "entry_id": "capitalbop2013",
+      "source_url": "https://www.capitalbop.com/interview-gary-burton-julian-lage-the-legend-and-his-famous-protege-answer-five-questions/",
+      "source_id": null,
+      "locator": "Second question, Lage answer",
+      "review_date": "2026-12-09",
+      "source_type": "Joint interview",
+      "paraphrase": "He contrasts avoiding embarrassment with actively investigating music, and regards shared difficulties as a basis for connection.",
+      "attribution_status": "artist account in public text",
+      "rights_status": "paraphrase and link only; no notation, recording or full text reuse",
+      "confidence": "high for scoped text only",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-mistakes",
+        "mind-curiosity"
+      ],
+      "original_atlas_exercise": "Replace one harsh assessment with a concrete musical question.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass3-capitalbop2013-cross-listening",
+      "entry_id": "capitalbop2013",
+      "source_url": "https://www.capitalbop.com/interview-gary-burton-julian-lage-the-legend-and-his-famous-protege-answer-five-questions/",
+      "source_id": null,
+      "locator": "Third and fourth questions, Lage answers",
+      "review_date": "2026-12-09",
+      "source_type": "Joint interview",
+      "paraphrase": "He names country singer Lefty Frizzell and electroacoustic composer Manuella Blackburn, and describes Burton's cross-genre openness.",
+      "attribution_status": "artist account in public text",
+      "rights_status": "paraphrase and link only; no notation, recording or full text reuse",
+      "confidence": "high for scoped text only",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-curiosity",
+        "mind-permission"
+      ],
+      "original_atlas_exercise": "Listen to contrasting musical traditions and note a shared quality.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass3-flagpole2014-let-expire",
+      "entry_id": "flagpole2014",
+      "source_url": "https://flagpole.com/music/music-features/2014/10/22/julian-lage-on-collaboration-in-the-new-age-of-guitar/",
+      "source_id": null,
+      "locator": "Opening interview, rotating Stone projects",
+      "review_date": "2026-12-09",
+      "source_type": "First-person interview",
+      "paraphrase": "Skills or approaches useful in one collaboration may need to be set aside in the next; the needs of each ensemble come first.",
+      "attribution_status": "artist account in public text",
+      "rights_status": "paraphrase and link only; no notation, recording or full text reuse",
+      "confidence": "high for scoped text only",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-people",
+        "mind-conversation"
+      ],
+      "original_atlas_exercise": "Play an original motif with two contrasting accompaniments.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass3-flagpole2014-individual-blueprint",
+      "entry_id": "flagpole2014",
+      "source_url": "https://flagpole.com/music/music-features/2014/10/22/julian-lage-on-collaboration-in-the-new-age-of-guitar/",
+      "source_id": null,
+      "locator": "Closing guitar discussion",
+      "review_date": "2026-12-09",
+      "source_type": "First-person interview",
+      "paraphrase": "He views the instrument as an open field of discovery whose possibilities differ with each player.",
+      "attribution_status": "artist account in public text",
+      "rights_status": "paraphrase and link only; no notation, recording or full text reuse",
+      "confidence": "high for scoped text only",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-permission",
+        "mind-curiosity"
+      ],
+      "original_atlas_exercise": null,
+      "exercise_attribution": "Original Atlas application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass3-oregon2017-duo-research",
+      "entry_id": "oregon2017",
+      "source_url": "https://www.oregonmusicnews.com/julian-lage-profile",
+      "source_id": null,
+      "locator": "Question about background with Eldridge",
+      "review_date": "2026-12-09",
+      "source_type": "First-person interview",
+      "paraphrase": "Their collaboration developed from informal shared practice and inquiry into the possibilities of two acoustic guitars.",
+      "attribution_status": "artist account in public text",
+      "rights_status": "paraphrase and link only; no notation, recording or full text reuse",
+      "confidence": "high for scoped text only",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-people",
+        "mind-curiosity"
+      ],
+      "original_atlas_exercise": "Explore one question together with another guitarist.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass3-oregon2017-artistic-care",
+      "entry_id": "oregon2017",
+      "source_url": "https://www.oregonmusicnews.com/julian-lage-profile",
+      "source_id": null,
+      "locator": "Album art questions",
+      "review_date": "2026-12-09",
+      "source_type": "First-person interview",
+      "paraphrase": "He describes allowing sufficient time for creative work to meet a meaningful aesthetic standard rather than rushing to satisfy deadlines.",
+      "attribution_status": "artist account in public text",
+      "rights_status": "paraphrase and link only; no notation, recording or full text reuse",
+      "confidence": "high for scoped text only",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-purpose",
+        "mind-constraints"
+      ],
+      "original_atlas_exercise": null,
+      "exercise_attribution": "Original Atlas application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass3-analogue2018-electric-touch",
+      "entry_id": "analogue2018",
+      "source_url": "https://analogue.io/interviews/julian-lage",
+      "source_id": null,
+      "locator": "Question about Arclight and Modern Lore changing his playing",
+      "review_date": "2026-12-09",
+      "source_type": "First-person interview",
+      "paraphrase": "Transitioning to electric guitar led him to reconsider the relation between hand effort, amplifier response and dynamic intensity.",
+      "attribution_status": "artist account in public text",
+      "rights_status": "paraphrase and link only; no notation, recording or full text reuse",
+      "confidence": "high for scoped text only",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-sound",
+        "mind-ease"
+      ],
+      "original_atlas_exercise": "Compare two safe-volume settings, maintaining comfortable touch.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass3-analogue2018-register-rethink",
+      "entry_id": "analogue2018",
+      "source_url": "https://analogue.io/interviews/julian-lage",
+      "source_id": null,
+      "locator": "Same answer, frequency range discussion",
+      "review_date": "2026-12-09",
+      "source_type": "First-person interview",
+      "paraphrase": "The contrasting responses of different strings prompted him to reconsider a habit of relying on the upper register.",
+      "attribution_status": "artist account in public text",
+      "rights_status": "paraphrase and link only; no notation, recording or full text reuse",
+      "confidence": "high for scoped text only",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-sound",
+        "mind-line"
+      ],
+      "original_atlas_exercise": "Move an original melody into a lower comfortable register.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass3-analogue2018-album-purpose",
+      "entry_id": "analogue2018",
+      "source_url": "https://analogue.io/interviews/julian-lage",
+      "source_id": null,
+      "locator": "Questions about accessibility and sequencing Modern Lore",
+      "review_date": "2026-12-09",
+      "source_type": "First-person interview",
+      "paraphrase": "He deliberately restricted the album's scope and chose among more compositions to create a coherent experience.",
+      "attribution_status": "artist account in public text",
+      "rights_status": "paraphrase and link only; no notation, recording or full text reuse",
+      "confidence": "high for scoped text only",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-purpose",
+        "mind-constraints"
+      ],
+      "original_atlas_exercise": "Select two contrasting original motifs that belong together.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass3-mr2018-breath",
+      "entry_id": "mr2018",
+      "source_url": "https://www.musicradar.com/news/10-questions-for-julian-lage-a-lot-of-tension-and-related-issues-can-be-connected-to-how-we-breathe-as-guitarists",
+      "source_id": null,
+      "locator": "Question 10, advice to younger self",
+      "review_date": "2026-12-09",
+      "source_type": "First-person questionnaire",
+      "paraphrase": "He recalls habitual breath holding and unnecessary effort, and would encourage more comfortable breathing while playing.",
+      "attribution_status": "artist account in public text",
+      "rights_status": "paraphrase and link only; no notation, recording or full text reuse",
+      "confidence": "high for scoped text only",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-ease",
+        "mind-sound"
+      ],
+      "original_atlas_exercise": "Notice breathing during one comfortable phrase; do not force a breathing pattern.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass3-mr2018-metronome-kaye",
+      "entry_id": "mr2018",
+      "source_url": "https://www.musicradar.com/news/10-questions-for-julian-lage-a-lot-of-tension-and-related-issues-can-be-connected-to-how-we-breathe-as-guitarists",
+      "source_id": null,
+      "locator": "Question 5, practice yesterday",
+      "review_date": "2026-12-09",
+      "source_type": "First-person questionnaire",
+      "paraphrase": "He describes learning from Carol Kaye's example of making metronome practice feel musically grounded.",
+      "attribution_status": "artist account in public text",
+      "rights_status": "paraphrase and link only; no notation, recording or full text reuse",
+      "confidence": "high for scoped text only",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-pulse",
+        "mind-curiosity"
+      ],
+      "original_atlas_exercise": "Play an easy original bass-like phrase with a steady click.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass3-mr2018-recording-variable",
+      "entry_id": "mr2018",
+      "source_url": "https://www.musicradar.com/news/10-questions-for-julian-lage-a-lot-of-tension-and-related-issues-can-be-connected-to-how-we-breathe-as-guitarists",
+      "source_id": null,
+      "locator": "Question 6, recording reflection",
+      "review_date": "2026-12-09",
+      "source_type": "First-person questionnaire",
+      "paraphrase": "He distinguishes the sound of playing from the influence of recording technique and recognizes that both may contribute.",
+      "attribution_status": "artist account in public text",
+      "rights_status": "paraphrase and link only; no notation, recording or full text reuse",
+      "confidence": "high for scoped text only",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-sound",
+        "mind-curiosity"
+      ],
+      "original_atlas_exercise": "Compare recordings of the same comfortable phrase from different microphone positions.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass3-mr2018-balance",
+      "entry_id": "mr2018",
+      "source_url": "https://www.musicradar.com/news/10-questions-for-julian-lage-a-lot-of-tension-and-related-issues-can-be-connected-to-how-we-breathe-as-guitarists",
+      "source_id": null,
+      "locator": "Questions 8–9, taking a break and current goals",
+      "review_date": "2026-12-09",
+      "source_type": "First-person questionnaire",
+      "paraphrase": "He values interests beyond guitar and names time, groove, accompaniment and solo narrative as continuing areas of growth.",
+      "attribution_status": "artist account in public text",
+      "rights_status": "paraphrase and link only; no notation, recording or full text reuse",
+      "confidence": "high for scoped text only",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-purpose",
+        "mind-pulse",
+        "mind-permission"
+      ],
+      "original_atlas_exercise": null,
+      "exercise_attribution": "Original Atlas application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass3-mr2024-shuffle",
+      "entry_id": "mr2024",
+      "source_url": "https://www.musicradar.com/news/julian-lage-speak-to-me-interview",
+      "source_id": null,
+      "locator": "Northern Shuffle question, lines 225–234",
+      "review_date": "2026-12-09",
+      "source_type": "First-person interview",
+      "paraphrase": "He studies different blues shuffles as individual rhythmic expressions and describes a composition that sets a freer melody against a shuffle.",
+      "attribution_status": "artist account in public text",
+      "rights_status": "paraphrase and link only; no notation, recording or full text reuse",
+      "confidence": "high for scoped text only",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-pulse",
+        "mind-voices"
+      ],
+      "original_atlas_exercise": "Tap a simple original shuffle while singing a contrasting rhythm.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass3-mr2024-punctuation",
+      "entry_id": "mr2024",
+      "source_url": "https://www.musicradar.com/news/julian-lage-speak-to-me-interview",
+      "source_id": null,
+      "locator": "Phrasing questions, lines 242–261",
+      "review_date": "2026-12-09",
+      "source_type": "First-person interview",
+      "paraphrase": "Phrasing involves pauses, accent, register and changes in pace; musical context determines their meaning.",
+      "attribution_status": "artist account in public text",
+      "rights_status": "paraphrase and link only; no notation, recording or full text reuse",
+      "confidence": "high for scoped text only",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-space",
+        "mind-sing",
+        "mind-conversation"
+      ],
+      "original_atlas_exercise": "Speak an original sentence, then play a phrase with similar punctuation.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass3-mr2024-sound-forward",
+      "entry_id": "mr2024",
+      "source_url": "https://www.musicradar.com/news/julian-lage-speak-to-me-interview",
+      "source_id": null,
+      "locator": "Ensemble and Brian Eno discussion, lines 203–220",
+      "review_date": "2026-12-09",
+      "source_type": "First-person interview",
+      "paraphrase": "He aimed to create a record organized around sonic experience; engineering and sympathetic ensemble playing allow a quiet instrument to lead or recede.",
+      "attribution_status": "artist account in public text",
+      "rights_status": "paraphrase and link only; no notation, recording or full text reuse",
+      "confidence": "high for scoped text only",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-sound",
+        "mind-people"
+      ],
+      "original_atlas_exercise": null,
+      "exercise_attribution": "Original Atlas application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass3-mr2024-orchestration",
+      "entry_id": "mr2024",
+      "source_url": "https://www.musicradar.com/news/julian-lage-speak-to-me-interview",
+      "source_id": null,
+      "locator": "Questions on larger ensemble, lines 270–285",
+      "review_date": "2026-12-09",
+      "source_type": "First-person interview",
+      "paraphrase": "Joe Henry encouraged the musicians to respond to a song without predetermined parts, letting their contributions shape the arrangement.",
+      "attribution_status": "artist account in public text",
+      "rights_status": "paraphrase and link only; no notation, recording or full text reuse",
+      "confidence": "high for scoped text only",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-people",
+        "mind-permission"
+      ],
+      "original_atlas_exercise": "Play an original melody for a collaborator without dictating an accompaniment.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass3-mr2024-jeffbeck",
+      "entry_id": "mr2024",
+      "source_url": "https://www.musicradar.com/news/julian-lage-speak-to-me-interview",
+      "source_id": null,
+      "locator": "Jeff Beck question, line 285",
+      "review_date": "2026-12-09",
+      "source_type": "First-person interview",
+      "paraphrase": "He admires Beck's personal voice and willingness to leave space for other musicians; he explicitly says they never met.",
+      "attribution_status": "artist account in public text",
+      "rights_status": "paraphrase and link only; no notation, recording or full text reuse",
+      "confidence": "high for scoped text only",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-space",
+        "mind-people"
+      ],
+      "original_atlas_exercise": null,
+      "exercise_attribution": "Original Atlas application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass3-ej2025-world-instrument",
+      "entry_id": "ej2025",
+      "source_url": "https://www.everythingjazz.com/story/julian-lage-the-shape-shifter/",
+      "source_id": null,
+      "locator": "Paragraphs on guitar across genres",
+      "review_date": "2026-12-09",
+      "source_type": "First-person interview",
+      "paraphrase": "He emphasizes movement and touch shared across musical traditions rather than defining technique solely by genre.",
+      "attribution_status": "artist account in public text",
+      "rights_status": "paraphrase and link only; no notation, recording or full text reuse",
+      "confidence": "high for scoped text only",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-ease",
+        "mind-permission"
+      ],
+      "original_atlas_exercise": null,
+      "exercise_attribution": "Original Atlas application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass3-ej2025-room-solo",
+      "entry_id": "ej2025",
+      "source_url": "https://www.everythingjazz.com/story/julian-lage-the-shape-shifter/",
+      "source_id": null,
+      "locator": "Solo performance discussion",
+      "review_date": "2026-12-09",
+      "source_type": "First-person interview",
+      "paraphrase": "He describes solo performance as a relationship with audience and acoustic space, not simply a reduced arrangement.",
+      "attribution_status": "artist account in public text",
+      "rights_status": "paraphrase and link only; no notation, recording or full text reuse",
+      "confidence": "high for scoped text only",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-sound",
+        "mind-conversation"
+      ],
+      "original_atlas_exercise": "Listen to a solo performance and notice its sense of space.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass3-thirdstory2021-speech-weight",
+      "entry_id": "thirdstory2021",
+      "source_url": "https://www.third-story.com/listen/julianlage",
+      "source_id": null,
+      "locator": "WBGO July 5 2022 republication, paragraph with artist statement",
+      "review_date": "2026-12-09",
+      "source_type": "Publisher synopsis; limited artist quote in WBGO republication",
+      "paraphrase": "He wants instrumental playing to communicate directly to a listener in a speech-like way.",
+      "attribution_status": "limited artist statement in republication; not whole episode",
+      "rights_status": "paraphrase and link only; no notation, recording or full text reuse",
+      "confidence": "high for scoped text only",
+      "evidence_status": "specific_text_claim_reviewed",
+      "related_concept_ids": [
+        "mind-sing",
+        "mind-conversation"
+      ],
+      "original_atlas_exercise": "Play a short original phrase as though addressing another person.",
+      "exercise_attribution": "Original Atlas application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass3-blog_intro2009-purpose",
+      "entry_id": "blog_intro2009",
+      "source_url": "http://julianlage.blogspot.com/2009/",
+      "source_id": null,
+      "locator": "Dec 27 My First Post, final paragraph",
+      "review_date": "2026-12-09",
+      "source_type": "Apparent artist writing in annual index; authorship pending",
+      "paraphrase": "The apparent author introduces the blog as a record of musical and Alexander Technique investigations.",
+      "attribution_status": "apparent author; not authenticated",
+      "rights_status": "paraphrase and link only; no notation, recording or full text reuse",
+      "confidence": "provisional",
+      "evidence_status": "indexed_text_reviewed_authorship_pending",
+      "related_concept_ids": [
+        "mind-curiosity",
+        "mind-ease"
+      ],
+      "original_atlas_exercise": null,
+      "exercise_attribution": "Original Atlas application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass3-blog_showing2009-teacher-reading",
+      "entry_id": "blog_showing2009",
+      "source_url": "http://julianlage.blogspot.com/2009/",
+      "source_id": null,
+      "locator": "Dec 28 Showing Up, introduction only",
+      "review_date": "2026-12-09",
+      "source_type": "Apparent artist introduction; poem authored by Tommy Thompson; authorship pending",
+      "paraphrase": "The apparent author identifies Tommy Thompson as his Alexander teacher and names his writing as personally meaningful. The poem is Thompson's, not Lage's.",
+      "attribution_status": "apparent author; not authenticated",
+      "rights_status": "paraphrase and link only; no notation, recording or full text reuse",
+      "confidence": "provisional",
+      "evidence_status": "indexed_text_reviewed_authorship_pending",
+      "related_concept_ids": [
+        "mind-ease",
+        "mind-curiosity"
+      ],
+      "original_atlas_exercise": null,
+      "exercise_attribution": "Original Atlas application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass3-blog_swap2010-learning-by-listening",
+      "entry_id": "blog_swap2010",
+      "source_url": "http://julianlage.blogspot.com/2010/",
+      "source_id": null,
+      "locator": "Jan 4 My Current Musical Obsession, body after record title",
+      "review_date": "2026-12-09",
+      "source_type": "Apparent artist writing in annual index; authorship pending",
+      "paraphrase": "The apparent author asks how Swåp creates coherent intricate music and considers learning its pieces with his group.",
+      "attribution_status": "apparent author; not authenticated",
+      "rights_status": "paraphrase and link only; no notation, recording or full text reuse",
+      "confidence": "provisional",
+      "evidence_status": "indexed_text_reviewed_authorship_pending",
+      "related_concept_ids": [
+        "mind-curiosity",
+        "mind-purpose"
+      ],
+      "original_atlas_exercise": null,
+      "exercise_attribution": "Original Atlas application, not attributed to Lage",
+      "sonic_validation": "not_auditioned"
+    },
+    {
+      "claim_id": "pass3-blog_dance2010-anticipate-movement",
+      "entry_id": "blog_dance2010",
+      "source_url": "http://julianlage.blogspot.com/2010/",
+      "source_id": null,
+      "locator": "Jan 5 New Year's Eve Contra Dance, personal closing paragraphs",
+      "review_date": "2026-12-09",
+      "source_type": "Apparent artist writing in annual index; authorship pending",
+      "paraphrase": "The apparent author describes learning the sequence of dance movements as an enjoyable process of adaptation.",
+      "attribution_status": "apparent author; not authenticated",
+      "rights_status": "paraphrase and link only; no notation, recording or full text reuse",
+      "confidence": "provisional",
+      "evidence_status": "indexed_text_reviewed_authorship_pending",
+      "related_concept_ids": [
+        "mind-ease",
+        "mind-curiosity"
+      ],
+      "original_atlas_exercise": null,
+      "exercise_attribution": "Original Atlas application, not attributed to Lage",
       "sonic_validation": "not_auditioned"
     }
   ],
@@ -7010,5 +8460,105 @@
       "upgrade metadata-only inherited entries via actual playback where applicable"
     ],
     "audit_note": "All 42 prior entries have a review status; public excerpt and metadata-only review do not imply full-source review. Corrected Broken Record publication date and JazzTimes original date from publisher metadata."
+  },
+  "archive_audit": [
+    {
+      "archive": "Sounding Point 2009/2010",
+      "urls": [
+        "http://julianlage.blogspot.com/2009/",
+        "http://julianlage.blogspot.com/2010/"
+      ],
+      "coverage": "13 visible post headings: 7 in 2009; 6 in 2010. Annual extracted pages reached end; no guarantee other years/posts were not removed. Author attribution pending; identify guest material separately.",
+      "access": "Exa text read; direct web open unavailable"
+    },
+    {
+      "archive": "Legacy official masterclass archive",
+      "urls": [
+        "https://www.julianlage.com/masterclasses-1"
+      ],
+      "coverage": "Four visible groups, six dates: 2020-05-09 improvisation/composition with Bill Frisell, 2020-05-16 tone/technique, 2021-01-03 improvisation, 2021-01-10 composition, 2021-04-11 standards, 2021-04-18 originals. Index only.",
+      "access": "Indexed text; no course material accessed"
+    },
+    {
+      "archive": "Fretboard Journal",
+      "urls": [
+        "https://www.fretboardjournal.com/tag/julian-lage/"
+      ],
+      "coverage": "Tag page requires dynamic Load More. Episodes 80, 90, 453 located via publisher searches; Wintergrass workshop and prior articles located. Not complete enumeration.",
+      "access": "Publisher search + accessible metadata"
+    },
+    {
+      "archive": "Official artist website",
+      "urls": [
+        "https://julianlage.com/",
+        "https://julianlage.com/pages/masterclass"
+      ],
+      "coverage": "Current home WATCH section displays four titles: Scenes From Above full performance, Opal Big Ears, Ocala official music video, Live in Bristol full performance. No full video channel inventory.",
+      "access": "Page reviewed, no video playback"
+    },
+    {
+      "archive": "DownBeat",
+      "urls": [
+        "https://downbeat.com/archives/artist/julian-lage"
+      ],
+      "coverage": "Search-indexed artist archive and July 2021 issue located; direct archive open unavailable, not complete.",
+      "access": "Discovery only"
+    },
+    {
+      "archive": "Podcast archives",
+      "urls": [
+        "https://freshairarchive.org/guests/julian-lage",
+        "https://www.third-story.com/listen/julianlage",
+        "https://josephcelli.com/musicians_speak/index.html"
+      ],
+      "coverage": "Fresh Air guest index shows one segment; Third Story rebroadcast reconciled; Joseph Celli listing identified. Other podcast feeds not exhaustively enumerated.",
+      "access": "Text/metadata only"
+    },
+    {
+      "archive": "YouTube and teaching providers",
+      "urls": [
+        "https://www.guitar.study/",
+        "https://www.youtube.com/watch?v=61NKzmzVH58",
+        "https://martintaylor.com/julian-lage-interview/"
+      ],
+      "coverage": "Targeted discovery, not complete channel enumeration. No newly auditioned video; paid or unavailable lessons excluded.",
+      "access": "Metadata and previously indexed transcript only"
+    }
+  ],
+  "stage_02_pass3": {
+    "date": "2026-12-09",
+    "before": {
+      "entries": 59,
+      "claims": 112,
+      "queue": 30
+    },
+    "after": {
+      "entries": 89,
+      "claims": 149,
+      "queue": 44
+    },
+    "new_claim_status_counts": {
+      "specific_text_claim_reviewed": 33,
+      "indexed_text_reviewed_authorship_pending": 4
+    },
+    "all_claim_status_counts": {
+      "prior_text_receipt": 25,
+      "specific_text_claim_reviewed": 80,
+      "automatic_transcript_reviewed_no_playback": 6,
+      "publisher_video_transcript_reviewed_no_playback": 10,
+      "transcript_text_reviewed_rights_and_timestamp_pending": 21,
+      "indexed_text_reviewed_authorship_pending": 7
+    },
+    "entry_status_counts": {
+      "specific_text_claim_reviewed": 53,
+      "metadata_only_reviewed": 23,
+      "automatic_transcript_reviewed_no_playback": 2,
+      "publisher_video_transcript_reviewed_no_playback": 2,
+      "transcript_text_reviewed_rights_and_timestamp_pending": 2,
+      "indexed_text_reviewed_authorship_pending": 7
+    },
+    "coverage": "Expanded targeted research and bounded archive enumeration, not exhaustive worldwide catalog.",
+    "no_playback": true,
+    "notes": "36 Exa requested search-result slots across six queries; web searches and fetches supplemented. 5 concept-link defects repaired (3 empty link sets, 2 incomplete mappings). Same archive URLs may identify distinct dated posts; do not deduplicate by URL alone."
   }
 }
