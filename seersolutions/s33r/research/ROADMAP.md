@@ -19,3 +19,6 @@ Stage 01 accepted for continued development by owner. Stage 02 product uses a ca
 
 ## Stage 03 checkpoint
 Stage 02 accepted for continued development. Builder uses canonical v3.0.0 JSON at runtime and preserves eight presets exactly. Three optional fixed working preferences are additive, not authority grants. Character budget is advisory, never truncates exports. No free text, persistence, telemetry or profile submission. Stage 04 owns the reproducible measurement protocol and model experiments; do not assume the builder establishes efficacy.
+
+## Stage 04 checkpoint
+Stage 03 accepted for continued development. HS-LAB-001 protocol frozen at 861705dda5a99c1eb6d4ce3575c7cb4ba24bc5f6 before the bounded local pilot. Separate scenario/fixture library and observed evidence; offline condition-blind review packet and key, exact span validation and paired descriptive summaries only with double review. Stage 05 coordinates cross-links and ownership; do not edit other workstreams without explicit agreement. Full scientific acceptance remains contingent on independent review and broader prespecified tests.

@@ -21,3 +21,9 @@ Stage 01 · 2026-12-09 · Proposed by implementing assistant; final owner review
 - D14: Three optional bounded working preferences: concise answers, evidence visibility, resumable work. None changes authorization, safety or the core. Version 3.0.0 profile source unchanged; custom exports append a labeled preferences section. Preset filenames/content match Stage 02.
 - D15: Character limits are user-selected advisory budgets, not provider guarantees; no truncation. Local Blob export and clipboard only. No storage or telemetry. Reload/reset clears selections; browser and receiving AI policies are separate.
 - D16: Keep review branch isolated despite main divergence; no automatic merge or release.
+
+## Stage 04 · 2026-12-09
+- D17: Freeze new HS-LAB-001 v1.0.0 criteria separately; do not edit historical HS-001. Eight distinct targets, twelve synthetic cases and explicit decision precedence; fixtures are authored controls, never model observations.
+- D18: Bounded local pilot with fixed model/digest, matched seeds, counterbalanced order and exact concise core bytes. Stop on errors, model residency or time budget; report missing rows, not invented observations. No tool actions, paid calls or sensitive inputs.
+- D19: Separate observed evidence and reviewer packets. Require two genuinely independent reviews before paired labels; software validates evidence substrings but not semantic validity. No composite score or efficacy claims.
+- D20: Keep laboratory local review only. Main and other workstreams remain protected.
