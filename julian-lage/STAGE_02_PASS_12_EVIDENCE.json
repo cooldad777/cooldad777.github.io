@@ -1,0 +1,82 @@
+{
+  "schema": "atlas-pass12-evidence-v1",
+  "date": "2026-12-10",
+  "baseline": "0558a9431c42bede955a4a6d2ceeecc28fc3d7fb",
+  "baselineTree": "1d5140054676b39eccf80980e127b18cde24ae85",
+  "productionBefore": "160464be23b3cfc8bf0ae568400bb26f6d3c15e9",
+  "stage03Before": "5ee8d44ccea2f3cf7f75b4b0f127605c70235453",
+  "sourcePacketBlob": "2b695d0e16da9cd2491b7cb4dc69b09d5b070cc0",
+  "tests": {
+    "29 unique modules": true,
+    "42 original patterns": true,
+    "220 archive claims": true,
+    "source anchors resolve": true,
+    "prerequisites resolve": true,
+    "pitch mapping": true,
+    "variants and tempos finite": true,
+    "rests silent": true,
+    "tempo scales": true,
+    "A/B grouping differs": true,
+    "second pattern preserved": true,
+    "cue URLs and module anchors": true,
+    "no invented feedback": true,
+    "session IDs valid": true,
+    "embedded data round trip": true,
+    "required controls": true,
+    "no automatic third-party load": true,
+    "script boundaries": true
+  },
+  "cues": [
+    {
+      "video": "V1-89g7DTjs",
+      "sec": 63,
+      "label": "Bass beneath melody",
+      "article": "https://acousticguitar.com/5-minute-lesson-julian-lage-teaches-how-to-add-dimension-to-your-playing/",
+      "modules": [
+        "exercise-inner-voice",
+        "exercise-dynamics"
+      ]
+    },
+    {
+      "video": "V1-89g7DTjs",
+      "sec": 158,
+      "label": "Let one note sustain",
+      "article": "https://acousticguitar.com/5-minute-lesson-julian-lage-teaches-how-to-add-dimension-to-your-playing/",
+      "modules": [
+        "exercise-inner-voice",
+        "exercise-dynamics"
+      ]
+    },
+    {
+      "video": "V1-89g7DTjs",
+      "sec": 178,
+      "label": "Sustained note with moving line",
+      "article": "https://acousticguitar.com/5-minute-lesson-julian-lage-teaches-how-to-add-dimension-to-your-playing/",
+      "modules": [
+        "exercise-inner-voice",
+        "exercise-dynamics"
+      ]
+    },
+    {
+      "video": "V1-89g7DTjs",
+      "sec": 201,
+      "label": "Hear the layered idea in context",
+      "article": "https://acousticguitar.com/5-minute-lesson-julian-lage-teaches-how-to-add-dimension-to-your-playing/",
+      "modules": [
+        "exercise-inner-voice",
+        "exercise-dynamics"
+      ]
+    },
+    {
+      "video": "CCxq_A5yfVE",
+      "sec": 193,
+      "label": "Improvising out of a rut",
+      "article": "https://acousticguitar.com/5-minute-lesson-practice-warm-up-tips-by-julian-lage/",
+      "modules": [
+        "exercise-free"
+      ]
+    }
+  ],
+  "scope": "Static and pure JavaScript scheduling checks executed in tool runtime. No browser rendering, Web Audio audition, actual YouTube playback, mobile device, keyboard or assistive technology test. Publisher text and publisher embed IDs verified; no rights clearance. Human review HOLD. No deployment.",
+  "decisions": "Single self-contained HTML with original Pass XI data snapshot; two-variant player uses second original pattern if available, otherwise clearly marked generic accent variation. Only five text-confirmed timestamps, other modules source links only. Local browser feedback with JSON export. No analytics."
+}
