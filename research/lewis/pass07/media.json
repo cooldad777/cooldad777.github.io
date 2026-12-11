@@ -1,0 +1,3856 @@
+{
+  "schema_version": 8,
+  "baseline": "eb13eab13e0da111eced9e3e72c28a8a1d28a442",
+  "sources": [
+    {
+      "id": "p7-wade",
+      "url": "https://www.wheaton.edu/media/wade-center/files/collections/a-v-listings/Sound_Recordings_20241212.pdf",
+      "host": "Wade Center",
+      "kind": "catalogue_pdf",
+      "review": "printed pp.3–4,38; extracted rows; screenshot failed",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p7-oral",
+      "url": "https://www.wheaton.edu/academics/academic-centers/wadecenter/collections/collection-listings/a-v-recordings/oral-history-collection",
+      "host": "Wade Center",
+      "kind": "catalogue_page",
+      "review": "access paragraph and named witness entries; page read",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p7-oralbg",
+      "url": "https://www.wheaton.edu/academics/academic-centers/wadecenter/collections/collection-listings/a-v-recordings/oral-history-collection/dorsett-oh-collection-background",
+      "host": "Wade Center",
+      "kind": "institutional_history",
+      "review": "search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p7-kilns",
+      "url": "https://wadecenterblog.wordpress.com/2020/10/02/lost-lewis-tapes/",
+      "host": "David Downing / Wade Center",
+      "kind": "institutional_account",
+      "review": "track list; comment dated May 5 2021 identifies Douglas; page read",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p7-pod",
+      "url": "https://wadecenterpodcast.org/ransom-trilogy/",
+      "host": "Wade podcast index",
+      "kind": "episode_index",
+      "review": "Sep 18, Oct 2, Oct 16 2020; page read",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p7-rabbit",
+      "url": "https://store.rabbitroom.com/products/the-lost-lewis-tapes",
+      "host": "Rabbit Room",
+      "kind": "release_lead",
+      "review": "linked by Wade index; storefront not independently opened",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p7-philia",
+      "url": "https://cslewisofficial.substack.com/p/the-original-recordings",
+      "host": "official Lewis Substack",
+      "kind": "publisher_audio_page",
+      "review": "Feb 7 2025, 2:33, player reports unsupported; page read",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p7-day",
+      "url": "https://day1.org/history",
+      "host": "Day1",
+      "kind": "broadcaster_history",
+      "review": "1980 anniversary and late 1950s London recording; search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p7-day2009",
+      "url": "https://day1.org/articles/5d9b820ef71918cdf200287a/news_alliance_options_film_rights_to_c_s_lewis_great_divorce",
+      "host": "Day1",
+      "kind": "institutional_news",
+      "review": "1958 recording for Protestant Hour; search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p7-day2015",
+      "url": "https://day1.org/weekly-broadcast/5d9b820ef71918cdf2003c27/70th_anniversary_special",
+      "host": "Day1",
+      "kind": "anniversary_transcript",
+      "review": "lines 48–49; page read",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p7-hist",
+      "url": "https://christianhistoryinstitute.org/magazine/article/to-love-at-all-is-to-be-vulnerable",
+      "host": "Christian History",
+      "kind": "secondary_history_with_letter_extracts",
+      "review": "Aug 19 1958, ten talks, 1959 broadcasts; page read",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p7-foundation",
+      "url": "https://www.cslewis.org/aboutus/faq/",
+      "host": "Lewis Foundation",
+      "kind": "institutional_faq",
+      "review": "1994 edition, Michael York compilation; search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p7-timeline",
+      "url": "https://www.cslewis.org/resource/chronocsl/",
+      "host": "Lewis Foundation",
+      "kind": "chronology",
+      "review": "1944 series; search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p7-inst",
+      "url": "https://www.cslewisinstitute.org/resources/a-chronology-of-important-dates-in-the-life-of-c-s-lewis/",
+      "host": "Lewis Institute",
+      "kind": "chronology",
+      "review": "seven Tuesdays Feb 22–Apr 4 1944; search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p7-hooper",
+      "url": "https://www.discovery.org/a/519/",
+      "host": "Discovery Institute",
+      "kind": "bibliographic_history",
+      "review": "fourth series schedule; March 21 Let's Pretend; April 4 The New Man; search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p7-oflaherty",
+      "url": "https://essentialcslewis.com/2013/09/20/c-s-lewis-from-only-surviving-broadcast-talk/",
+      "host": "William O'Flaherty",
+      "kind": "secondary_chronology",
+      "review": "March 21 recording, April 4 broadcast; search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p7-society",
+      "url": "https://www.lewissociety.org/audio-videos/",
+      "host": "Lewis Society of California",
+      "kind": "secondary_catalogue",
+      "review": "March 21 broadcast attribution; search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p7-ct",
+      "url": "https://www.christianitytoday.com/2006/05/what-c-s-lewis-sounded-like/",
+      "host": "Christianity Today",
+      "kind": "historical_secondary",
+      "review": "March 21 broadcast attribution and earlier BBC playback; search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p7-bod561",
+      "url": "https://archives.bodleian.ox.ac.uk/repositories/2/archival_objects/39616",
+      "host": "Bodleian",
+      "kind": "blocked_catalogue",
+      "review": "access denied; retain prior metadata only",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p7-bod562",
+      "url": "https://archives.bodleian.ox.ac.uk/repositories/2/archival_objects/39617",
+      "host": "Bodleian",
+      "kind": "finding_aid",
+      "review": "closed Memorex 90 cassette, 1955 adaptation; page read",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p7-bl",
+      "url": "https://bl.libguides.com/reference-services/sound-and-vision/how-to-access-bbc-recordings",
+      "host": "British Library",
+      "kind": "access_policy",
+      "review": "programme index not evidence of survival; listening appointments; search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p7-taylor",
+      "url": "https://www.thegospelcoalition.org/blogs/justin-taylor/all-the-known-audio-of-c-s-lewis-speaking/",
+      "host": "Justin Taylor",
+      "kind": "secondary_catalogue",
+      "review": "2013, 14:05 New Men, compilation list, negative film claim; search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p7-divdate",
+      "url": "https://www.one-eternal-day.com/2007/08/beyond-personality.html",
+      "host": "One Eternal Day",
+      "kind": "secondary_lead",
+      "review": "May 9 1948 broadcast, legacy BBC player; search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p7-logos",
+      "url": "https://www.logos.com/product/196752/the-four-loves",
+      "host": "Logos / Thomas Nelson",
+      "kind": "commercial_catalogue",
+      "review": "2011 ISBN 9781418590468, Colson commentary; search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p7-verbum",
+      "url": "https://verbum.com/product/196752/the-four-loves",
+      "host": "Verbum / Thomas Nelson",
+      "kind": "commercial_catalogue",
+      "review": "talks not book text; search extract; same vendor family as Logos",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p7-retailbbc",
+      "url": "https://equippingthechurch.com/Products/ViewOne.aspx?ProductId=145678",
+      "host": "retailer",
+      "kind": "conflicting_marketing",
+      "review": "BBC wording in title; search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p7-openlib",
+      "url": "https://openlibrary.org/books/OL8263204M/The_Four_Loves",
+      "host": "Open Library",
+      "kind": "catalogue",
+      "review": "2004 audio CD ISBN 9780849963728; search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p7-photopolicy",
+      "url": "https://www.wheaton.edu/academics/academic-centers/wadecenter/collections/services/photo-loan-requests",
+      "host": "Wade Center",
+      "kind": "rights_policy",
+      "review": "permission and requester rights obligation; search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p7-collection",
+      "url": "https://www.wheaton.edu/academics/academic-centers/wadecenter/collections/collection-listings/collections-overview",
+      "host": "Wade Center",
+      "kind": "collection_overview",
+      "review": "photo permissions and on-site audio; search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p7-npg",
+      "url": "https://www.npg.org.uk/collections/search/person/mp58858/clive-staples-cs-lewis",
+      "host": "National Portrait Gallery",
+      "kind": "photo_catalogue",
+      "review": "person record and licensing; search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p7-npg1",
+      "url": "https://www.npg.org.uk/collections/search/portrait/mw56776/CS-Lewis",
+      "host": "National Portrait Gallery",
+      "kind": "photo_item",
+      "review": "NPG x45075; search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p7-npg2",
+      "url": "https://www.npg.org.uk/collections/search/portrait/mw56766/CS-Lewis",
+      "host": "National Portrait Gallery",
+      "kind": "photo_item",
+      "review": "NPG x30065; search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p7-npg3",
+      "url": "https://www.npg.org.uk/collections/search/portrait/mw56774/CS-Lewis",
+      "host": "National Portrait Gallery",
+      "kind": "photo_item",
+      "review": "NPG x19828; search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p7-tolkienfilm",
+      "url": "https://tolkienlibrary.com/press/1116-who-assisted-for-bbc-tolkien-in-oxford.php",
+      "host": "Tolkien Library",
+      "kind": "secondary_research_lead",
+      "review": "1968 BBC documentary; search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p7-tolkienbbc",
+      "url": "https://www.youtube.com/watch?v=rre7zQGcldI",
+      "host": "BBC Archive",
+      "kind": "official_video_listing",
+      "review": "1968 Tolkien interview clip; metadata only, not Lewis content",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p7-bbc",
+      "url": "https://www.bbc.co.uk",
+      "host": "BBC",
+      "kind": "blocked_domain",
+      "review": "robots restriction; no direct programme record verified",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    }
+  ],
+  "claims": [
+    {
+      "id": "p7-c-wade-unit",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "classification": "catalogue_metadata",
+      "proposition": "Duration column explicitly uses hours and minutes; listed year is not necessarily session date.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-wade-voice",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "classification": "catalogue_metadata",
+      "proposition": "Dedicated Lewis voice section contains repeated call numbers, compilations and mixed-speaker material.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-wade-actor",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "classification": "catalogue_metadata",
+      "proposition": "Weight of Glory reading is credited to Michael York, not Lewis.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-wade-mixed",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "classification": "catalogue_metadata",
+      "proposition": "SR-13 Portrait of Charles Williams lists Ruth Spalding; Lewis voice cannot be presumed.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-four-origin",
+      "source_ids": [
+        "p7-hist"
+      ],
+      "classification": "secondary_history_with_letter_receipts",
+      "proposition": "Episcopal Radio-TV Foundation commissioned original Four Loves talks, with Caroline Rakestraw and Bishop Henry Louttit involved.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-four-date",
+      "source_ids": [
+        "p7-hist"
+      ],
+      "classification": "reported_recording_date",
+      "proposition": "Historical account dates London recording to August 19 1958, ten talks broadcast in US in 1959.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-four-book",
+      "source_ids": [
+        "p7-hist"
+      ],
+      "classification": "bibliographic_history",
+      "proposition": "Lewis developed radio material into 1960 book.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-day-origin",
+      "source_ids": [
+        "p7-day"
+      ],
+      "classification": "broadcaster_history",
+      "proposition": "Day1 describes London hotel recording directed by Rakestraw and anniversary rebroadcasts in 1980.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-day-rights",
+      "source_ids": [
+        "p7-day2009"
+      ],
+      "classification": "broadcaster_history",
+      "proposition": "Institutional news identifies 1958 London recording for Protestant Hour.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-day-recollection",
+      "source_ids": [
+        "p7-day2015"
+      ],
+      "classification": "broadcaster_retrospective",
+      "proposition": "2015 anniversary transcript recalls Lewis's talks on the American radio program.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-philia",
+      "source_ids": [
+        "p7-philia"
+      ],
+      "classification": "publisher_attribution",
+      "proposition": "Official Feb 7 2025 Philia excerpt identifies Episcopal origin and lists 2:33.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-four-edition",
+      "source_ids": [
+        "p7-foundation"
+      ],
+      "classification": "institutional_description",
+      "proposition": "Foundation identifies 1994 edition distributed by Word; original Episcopal production.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-four-colson",
+      "source_ids": [
+        "p7-logos"
+      ],
+      "classification": "commercial_metadata",
+      "proposition": "2011 Thomas Nelson audio includes Charles Colson introduction and commentary.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-four-not-book",
+      "source_ids": [
+        "p7-verbum"
+      ],
+      "classification": "commercial_description",
+      "proposition": "Vendor explicitly distinguishes original talks from verbatim reading of published book.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-four-bbc",
+      "source_ids": [
+        "p7-retailbbc"
+      ],
+      "classification": "conflicting_marketing",
+      "proposition": "Retail title calls recordings BBC; not evidence of original production.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-bbc-series",
+      "source_ids": [
+        "p7-inst"
+      ],
+      "classification": "secondary_chronology",
+      "proposition": "Seven prerecorded Beyond Personality broadcasts ran Feb 22 through Apr 4 1944.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-bbc-last",
+      "source_ids": [
+        "p7-hooper"
+      ],
+      "classification": "secondary_bibliography",
+      "proposition": "Schedule places Let's Pretend on March 21 and final New Man talk on April 4.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-bbc-rec",
+      "source_ids": [
+        "p7-oflaherty"
+      ],
+      "classification": "secondary_chronology",
+      "proposition": "O'Flaherty distinguishes March 21 recording from April 4 airing.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-bbc-conflict",
+      "source_ids": [
+        "p7-society"
+      ],
+      "classification": "conflicting_secondary_metadata",
+      "proposition": "Society calls March 21 broadcast date; same date label repeated in other secondary accounts.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-bbc-duration",
+      "source_ids": [
+        "p7-taylor"
+      ],
+      "classification": "secondary_reported_duration",
+      "proposition": "2013 listing reports New Men duration 14:05; not measured.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-bbc-york",
+      "source_ids": [
+        "p7-foundation"
+      ],
+      "classification": "institutional_description",
+      "proposition": "Mere Christianity audio edition mostly read by Michael York with Lewis excerpts.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-div-record",
+      "source_ids": [
+        "p7-divdate"
+      ],
+      "classification": "secondary_lead",
+      "proposition": "Blog reports May 9 1948 airing of introduction; prior catalogue recording date Feb 27 not freshly verified.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-greatdivide",
+      "source_ids": [
+        "p7-bod562"
+      ],
+      "classification": "catalogue_metadata",
+      "proposition": "Dep. e. 562 holds closed cassette of 1955 radio adaptation of inaugural lecture.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-bbc-access",
+      "source_ids": [
+        "p7-bl"
+      ],
+      "classification": "institutional_access_policy",
+      "proposition": "Programme Index inclusion does not establish recording survival; British Library describes access appointments.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-kilns-tracks",
+      "source_ids": [
+        "p7-kilns"
+      ],
+      "classification": "institutional_attribution",
+      "proposition": "August 1960 session has three listed tracks: Perelandra, That Hideous Strength and Canterbury Tales.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-kilns-voice",
+      "source_ids": [
+        "p7-kilns"
+      ],
+      "classification": "institutional_attribution",
+      "proposition": "Wade blog response identifies young Douglas Gresham before Chaucer reading; exact time not established.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-kilns-steps",
+      "source_ids": [
+        "p7-kilns"
+      ],
+      "classification": "reported_witness_inference",
+      "proposition": "Douglas guesses background footsteps were Warren; no verified Warren speech.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-kilns-release",
+      "source_ids": [
+        "p7-pod"
+      ],
+      "classification": "institutional_release_lead",
+      "proposition": "Three 2020 discussion episodes and commercial three-track release linked; episode titles are not track inventory.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-oral-access",
+      "source_ids": [
+        "p7-oral"
+      ],
+      "classification": "institutional_access_policy",
+      "proposition": "Oral-history content on-site only; written permission required for publication or reproduction.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-oral-origin",
+      "source_ids": [
+        "p7-oral"
+      ],
+      "classification": "institutional_metadata",
+      "proposition": "Project established in 1983, first Gresham interview June 4 1982; catalogue now over ninety recordings across authors.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-oral-barfield",
+      "source_ids": [
+        "p7-oral"
+      ],
+      "classification": "catalogue_metadata",
+      "proposition": "OH-SR-2 Nov 19 1983 concerns Lewis and Barfield; catalogue 84 minutes.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-oral-gresham",
+      "source_ids": [
+        "p7-oral"
+      ],
+      "classification": "catalogue_metadata",
+      "proposition": "OH-SR-11 and OH-VR-7 identify same June 4 1982 interview, distinct listed durations.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-oral-havard",
+      "source_ids": [
+        "p7-oral"
+      ],
+      "classification": "catalogue_metadata",
+      "proposition": "OH-SR-14 and OH-VR-10 July 26 1984 list Havard interview on Lewis and Tolkien.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-oral-green",
+      "source_ids": [
+        "p7-oral"
+      ],
+      "classification": "catalogue_metadata",
+      "proposition": "OH-SR-10 June 12 1986 lists Roger Lancelyn Green interview.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-oral-al",
+      "source_ids": [
+        "p7-oral"
+      ],
+      "classification": "catalogue_metadata",
+      "proposition": "OH-SR-1 July 26 1985 lists Stella Aldwinckle interview on Socratic Club.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-oral-baynes",
+      "source_ids": [
+        "p7-oral"
+      ],
+      "classification": "catalogue_metadata",
+      "proposition": "July 17 1987 Pauline Baynes entry is transcript only, not a verified audio recording.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-tolkien",
+      "source_ids": [
+        "p7-tolkienbbc"
+      ],
+      "classification": "publisher_video_metadata",
+      "proposition": "BBC Archive labels clip as 1968 Tolkien interview; not Lewis moving footage and no Lewis-specific remarks verified.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-photo",
+      "source_ids": [
+        "p7-photopolicy"
+      ],
+      "classification": "institutional_rights_policy",
+      "proposition": "Wade requires photo permission and places responsibility for restrictions on requester.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-npg",
+      "source_ids": [
+        "p7-npg"
+      ],
+      "classification": "institutional_licensing",
+      "proposition": "NPG offers item-specific image licensing; catalogue visibility not reuse permission.",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-c-film",
+      "source_ids": [
+        "p7-taylor"
+      ],
+      "classification": "historical_negative_claim",
+      "proposition": "2013 secondary article reported no surviving Lewis video known; cannot establish absence in 2026.",
+      "release_eligible": false
+    }
+  ],
+  "records": [
+    {
+      "id": "p7-session-four",
+      "type": "session",
+      "title": "The Four Loves original radio session",
+      "source_ids": [
+        "p7-hist"
+      ],
+      "speaker_status": "publisher_or_institution_attribution",
+      "duration_seconds": null,
+      "duration_scope": null,
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "date": "1958-08-19",
+      "date_status": "reported_secondary",
+      "speakers": [
+        "C. S. Lewis"
+      ],
+      "expected_talk_count": 10
+    },
+    {
+      "id": "p7-broadcast-four",
+      "type": "broadcast_series",
+      "title": "Episcopal Radio Hour talks",
+      "source_ids": [
+        "p7-hist"
+      ],
+      "speaker_status": "institution_attribution",
+      "duration_seconds": null,
+      "duration_scope": null,
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "date": "1959",
+      "date_status": "reported_year",
+      "speakers": [
+        "C. S. Lewis"
+      ]
+    },
+    {
+      "id": "p7-rebroadcast-four",
+      "type": "rebroadcast",
+      "title": "Protestant Hour anniversary",
+      "source_ids": [
+        "p7-day"
+      ],
+      "speaker_status": "not_applicable",
+      "duration_seconds": null,
+      "duration_scope": null,
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "date": "1980",
+      "date_status": "year_only"
+    },
+    {
+      "id": "p7-four-book",
+      "type": "text_work",
+      "title": "The Four Loves published book",
+      "source_ids": [
+        "p7-hist"
+      ],
+      "speaker_status": "not_applicable",
+      "duration_seconds": null,
+      "duration_scope": null,
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "date": "1960",
+      "date_status": "year_only"
+    },
+    {
+      "id": "p7-four-excerpt",
+      "type": "excerpt",
+      "title": "Philia official excerpt",
+      "source_ids": [
+        "p7-philia"
+      ],
+      "speaker_status": "publisher_attribution",
+      "duration_seconds": 153,
+      "duration_scope": "listed_player_duration",
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "date": "2025-02-07",
+      "access": "player_reports_unsupported",
+      "speakers": [
+        "C. S. Lewis"
+      ]
+    },
+    {
+      "id": "p7-four-1994",
+      "type": "release",
+      "title": "The Four Loves audio edition",
+      "source_ids": [
+        "p7-foundation"
+      ],
+      "speaker_status": "edition_specific_review_pending",
+      "duration_seconds": null,
+      "duration_scope": null,
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "date": "1994",
+      "isbn": null,
+      "access": "commercial_or_catalogue_only",
+      "speakers": null
+    },
+    {
+      "id": "p7-four-2004",
+      "type": "release",
+      "title": "The Four Loves audio edition",
+      "source_ids": [
+        "p7-openlib"
+      ],
+      "speaker_status": "edition_specific_review_pending",
+      "duration_seconds": null,
+      "duration_scope": null,
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "date": "2004",
+      "isbn": "9780849963728",
+      "access": "commercial_or_catalogue_only",
+      "speakers": null
+    },
+    {
+      "id": "p7-four-2011",
+      "type": "release",
+      "title": "The Four Loves audio edition",
+      "source_ids": [
+        "p7-logos"
+      ],
+      "speaker_status": "edition_specific_review_pending",
+      "duration_seconds": null,
+      "duration_scope": null,
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "date": "2011",
+      "isbn": "9781418590468",
+      "access": "commercial_or_catalogue_only",
+      "speakers": [
+        "C. S. Lewis",
+        "Charles Colson"
+      ]
+    },
+    {
+      "id": "p7-newmen",
+      "type": "recording",
+      "title": "Beyond Personality: The New Men",
+      "source_ids": [
+        "p7-oflaherty",
+        "p7-taylor"
+      ],
+      "speaker_status": "secondary_attribution",
+      "duration_seconds": 845,
+      "duration_scope": "secondary_listing_unmeasured",
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "date": "1944-03-21",
+      "date_status": "reported_recording_date",
+      "speakers": [
+        "C. S. Lewis"
+      ]
+    },
+    {
+      "id": "p7-newmen-air",
+      "type": "broadcast",
+      "title": "The New Men airing",
+      "source_ids": [
+        "p7-hooper"
+      ],
+      "speaker_status": "not_applicable",
+      "duration_seconds": null,
+      "duration_scope": null,
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "date": "1944-04-04",
+      "date_status": "preferred_secondary_schedule_unverified_BBC"
+    },
+    {
+      "id": "p7-divorce",
+      "type": "recording",
+      "title": "Introduction to The Great Divorce",
+      "source_ids": [
+        "p7-bod561"
+      ],
+      "speaker_status": "prior_catalogue_attribution",
+      "duration_seconds": null,
+      "duration_scope": null,
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "date": "1948-02-27",
+      "date_status": "inherited_catalogue_recording_date_fresh_access_blocked",
+      "legacy_ids": [
+        "m-2"
+      ],
+      "speakers": [
+        "C. S. Lewis"
+      ]
+    },
+    {
+      "id": "p7-divorce-air",
+      "type": "broadcast",
+      "title": "Introduction to The Great Divorce airing",
+      "source_ids": [
+        "p7-divdate"
+      ],
+      "speaker_status": "not_applicable",
+      "duration_seconds": null,
+      "duration_scope": null,
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "date": "1948-05-09",
+      "date_status": "secondary_lead"
+    },
+    {
+      "id": "p7-williams",
+      "type": "broadcast",
+      "title": "The Novels of Charles Williams",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "speaker_status": "catalogue_attribution",
+      "duration_seconds": null,
+      "duration_scope": null,
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "date": "1949",
+      "date_status": "catalogue_year",
+      "legacy_ids": [
+        "m-3"
+      ],
+      "speakers": [
+        "C. S. Lewis"
+      ]
+    },
+    {
+      "id": "p7-divide-lecture",
+      "type": "lecture",
+      "title": "De Descriptione Temporum",
+      "source_ids": [
+        "p7-bod562"
+      ],
+      "speaker_status": "not_a_verified_recording",
+      "duration_seconds": null,
+      "duration_scope": null,
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "date": "1954",
+      "date_status": "prior_chronology"
+    },
+    {
+      "id": "p7-divide",
+      "type": "broadcast",
+      "title": "The Great Divide",
+      "source_ids": [
+        "p7-bod562"
+      ],
+      "speaker_status": "catalogue_attribution",
+      "duration_seconds": null,
+      "duration_scope": null,
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "date": "1955",
+      "date_status": "catalogue_year",
+      "legacy_ids": [
+        "m-4"
+      ],
+      "speakers": [
+        "C. S. Lewis"
+      ]
+    },
+    {
+      "id": "p7-bunyan",
+      "type": "recording_candidate",
+      "title": "The Pilgrim's Progress talk",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "speaker_status": "catalogue_attribution",
+      "duration_seconds": null,
+      "duration_scope": null,
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "date": null,
+      "speakers": [
+        "C. S. Lewis"
+      ]
+    },
+    {
+      "id": "p7-bod561-carrier",
+      "type": "carrier",
+      "title": "Dep. e. 561",
+      "source_ids": [
+        "p7-bod561"
+      ],
+      "speaker_status": "not_applicable",
+      "duration_seconds": null,
+      "duration_scope": null,
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "access": "fresh_access_denied_prior_closed",
+      "legacy_ids": [
+        "m-1",
+        "m-2",
+        "m-3",
+        "m-4"
+      ]
+    },
+    {
+      "id": "p7-bod562-carrier",
+      "type": "carrier",
+      "title": "Dep. e. 562",
+      "source_ids": [
+        "p7-bod562"
+      ],
+      "speaker_status": "not_applicable",
+      "duration_seconds": null,
+      "duration_scope": null,
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "access": "closed",
+      "format": "Memorex 90 audio cassette",
+      "legacy_ids": [
+        "p5-media-great-divide-copy"
+      ]
+    },
+    {
+      "id": "p7-kilns-session",
+      "type": "session",
+      "title": "The Kilns home readings",
+      "source_ids": [
+        "p7-kilns"
+      ],
+      "speaker_status": "institution_attribution",
+      "duration_seconds": null,
+      "duration_scope": null,
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "date": "1960-08",
+      "date_status": "month_precision",
+      "legacy_ids": [
+        "conv-recording-kilns-1960"
+      ],
+      "speakers": [
+        "C. S. Lewis"
+      ]
+    },
+    {
+      "id": "p7-perelandra",
+      "type": "track",
+      "title": "Perelandra",
+      "source_ids": [
+        "p7-kilns"
+      ],
+      "speaker_status": "institution_attribution_not_audio_verified",
+      "duration_seconds": 1620,
+      "duration_scope": "institutional_track_list",
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "locator": "Chapter 3",
+      "speakers": [
+        "C. S. Lewis"
+      ],
+      "spoiler": "plot"
+    },
+    {
+      "id": "p7-strength",
+      "type": "track",
+      "title": "That Hideous Strength",
+      "source_ids": [
+        "p7-kilns"
+      ],
+      "speaker_status": "institution_attribution_not_audio_verified",
+      "duration_seconds": 553,
+      "duration_scope": "institutional_track_list",
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "locator": "Chapter 13 section 1",
+      "speakers": [
+        "C. S. Lewis"
+      ],
+      "spoiler": "plot"
+    },
+    {
+      "id": "p7-chaucer",
+      "type": "track",
+      "title": "Canterbury Tales",
+      "source_ids": [
+        "p7-kilns"
+      ],
+      "speaker_status": "institution_attribution_not_audio_verified",
+      "duration_seconds": 515,
+      "duration_scope": "institutional_track_list",
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "locator": "Prologue",
+      "speakers": [
+        "C. S. Lewis",
+        "Douglas Gresham (reported introductory speaker)"
+      ],
+      "spoiler": "none"
+    },
+    {
+      "id": "p7-kilns-release",
+      "type": "release",
+      "title": "The Lost Lewis Tapes",
+      "source_ids": [
+        "p7-pod"
+      ],
+      "speaker_status": "not_applicable",
+      "duration_seconds": null,
+      "duration_scope": null,
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "date": "2020",
+      "access": "commercial_link_not_purchased",
+      "legacy_ids": [
+        "conv-release-kilns-2020"
+      ]
+    },
+    {
+      "id": "p7-pod1",
+      "type": "discussion_episode",
+      "title": "Lost Lewis Tapes discussion: Out of the Silent Planet",
+      "source_ids": [
+        "p7-pod"
+      ],
+      "speaker_status": "hosts_and_possible_archival_excerpts",
+      "duration_seconds": null,
+      "duration_scope": null,
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "date": "2020-09-18",
+      "access": "linked_episode_not_played",
+      "spoiler": "plot"
+    },
+    {
+      "id": "p7-pod2",
+      "type": "discussion_episode",
+      "title": "Lost Lewis Tapes discussion: Perelandra",
+      "source_ids": [
+        "p7-pod"
+      ],
+      "speaker_status": "hosts_and_possible_archival_excerpts",
+      "duration_seconds": null,
+      "duration_scope": null,
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "date": "2020-10-02",
+      "access": "linked_episode_not_played",
+      "spoiler": "plot"
+    },
+    {
+      "id": "p7-pod3",
+      "type": "discussion_episode",
+      "title": "Lost Lewis Tapes discussion: That Hideous Strength",
+      "source_ids": [
+        "p7-pod"
+      ],
+      "speaker_status": "hosts_and_possible_archival_excerpts",
+      "duration_seconds": null,
+      "duration_scope": null,
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "date": "2020-10-16",
+      "access": "linked_episode_not_played",
+      "spoiler": "plot"
+    },
+    {
+      "id": "p7-wade-1",
+      "type": "catalogue_row",
+      "title": "Mere Christianity excerpts",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "speaker_status": "catalogue Lewis attribution, not verified track segmentation",
+      "duration_seconds": 840,
+      "duration_scope": "catalogue_h_mm_converted_nominal",
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "call_number": "CSL-V / SR-1",
+      "catalogue_year": 1982,
+      "recording_date": null,
+      "digitized": true,
+      "access": "catalogue_only"
+    },
+    {
+      "id": "p7-wade-2",
+      "type": "catalogue_row",
+      "title": "Canterbury Tales and Space Trilogy",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "speaker_status": "catalogue Lewis attribution, not verified track segmentation",
+      "duration_seconds": 2700,
+      "duration_scope": "catalogue_h_mm_converted_nominal",
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "call_number": "CSL-V / SR-2",
+      "catalogue_year": 1960,
+      "recording_date": null,
+      "digitized": true,
+      "access": "catalogue_only"
+    },
+    {
+      "id": "p7-wade-3",
+      "type": "catalogue_row",
+      "title": "The Great Divide",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "speaker_status": "catalogue Lewis attribution, not verified track segmentation",
+      "duration_seconds": 2280,
+      "duration_scope": "catalogue_h_mm_converted_nominal",
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "call_number": "CSL-V / SR-3",
+      "catalogue_year": 1981,
+      "recording_date": null,
+      "digitized": true,
+      "access": "catalogue_only"
+    },
+    {
+      "id": "p7-wade-4",
+      "type": "catalogue_row",
+      "title": "Introduction to Great Divorce and critique of Charles Williams",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "speaker_status": "catalogue Lewis attribution, not verified track segmentation",
+      "duration_seconds": 1320,
+      "duration_scope": "catalogue_h_mm_converted_nominal",
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "call_number": "CSL-V / SR-4",
+      "catalogue_year": 1981,
+      "recording_date": null,
+      "digitized": true,
+      "access": "catalogue_only"
+    },
+    {
+      "id": "p7-wade-5",
+      "type": "catalogue_row",
+      "title": "The Pilgrim's Progress",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "speaker_status": "catalogue Lewis attribution, not verified track segmentation",
+      "duration_seconds": 1620,
+      "duration_scope": "catalogue_h_mm_converted_nominal",
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "call_number": "CSL-V / SR-5",
+      "catalogue_year": 1981,
+      "recording_date": null,
+      "digitized": true,
+      "access": "catalogue_only"
+    },
+    {
+      "id": "p7-wade-6",
+      "type": "catalogue_row",
+      "title": "Assorted impressions of Charles Williams and Great Divorce introduction",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "speaker_status": "mixed speakers",
+      "duration_seconds": 540,
+      "duration_scope": "catalogue_h_mm_converted_nominal",
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "call_number": "CSL-V / SR-6",
+      "catalogue_year": null,
+      "recording_date": null,
+      "digitized": true,
+      "access": "catalogue_only"
+    },
+    {
+      "id": "p7-wade-8",
+      "type": "catalogue_row",
+      "title": "Four Talks on Love",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "speaker_status": "catalogue Lewis attribution, not verified track segmentation",
+      "duration_seconds": 7200,
+      "duration_scope": "catalogue_h_mm_converted_nominal",
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "call_number": "CSL-V / SR-8",
+      "catalogue_year": 1970,
+      "recording_date": null,
+      "digitized": false,
+      "access": "catalogue_only"
+    },
+    {
+      "id": "p7-wade-9",
+      "type": "catalogue_row",
+      "title": "The Four Loves incomplete",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "speaker_status": "catalogue Lewis attribution, not verified track segmentation",
+      "duration_seconds": 4500,
+      "duration_scope": "catalogue_h_mm_converted_nominal",
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "call_number": "CSL-V / SR-9",
+      "catalogue_year": 1965,
+      "recording_date": null,
+      "digitized": true,
+      "access": "catalogue_only"
+    },
+    {
+      "id": "p7-wade-10",
+      "type": "catalogue_row",
+      "title": "The Four Loves",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "speaker_status": "catalogue Lewis attribution, not verified track segmentation",
+      "duration_seconds": 6960,
+      "duration_scope": "catalogue_h_mm_converted_nominal",
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "call_number": "CSL-V / SR-10",
+      "catalogue_year": null,
+      "recording_date": null,
+      "digitized": true,
+      "access": "catalogue_only"
+    },
+    {
+      "id": "p7-wade-11a",
+      "type": "catalogue_row",
+      "title": "The Great Divide parts 1–8",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "speaker_status": "catalogue Lewis attribution, not verified track segmentation",
+      "duration_seconds": 2280,
+      "duration_scope": "catalogue_h_mm_converted_nominal",
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "call_number": "CSL-V / SR-11",
+      "catalogue_year": 1981,
+      "recording_date": null,
+      "digitized": true,
+      "access": "catalogue_only"
+    },
+    {
+      "id": "p7-wade-11b",
+      "type": "catalogue_row",
+      "title": "Great Divorce introduction parts 1–2",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "speaker_status": "catalogue Lewis attribution, not verified track segmentation",
+      "duration_seconds": 660,
+      "duration_scope": "catalogue_h_mm_converted_nominal",
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "call_number": "CSL-V / SR-11",
+      "catalogue_year": 1981,
+      "recording_date": null,
+      "digitized": true,
+      "access": "catalogue_only"
+    },
+    {
+      "id": "p7-wade-11c",
+      "type": "catalogue_row",
+      "title": "The Pilgrim's Progress parts 1–6",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "speaker_status": "catalogue Lewis attribution, not verified track segmentation",
+      "duration_seconds": 1500,
+      "duration_scope": "catalogue_h_mm_converted_nominal",
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "call_number": "CSL-V / SR-11",
+      "catalogue_year": 1981,
+      "recording_date": null,
+      "digitized": true,
+      "access": "catalogue_only"
+    },
+    {
+      "id": "p7-wade-11d",
+      "type": "catalogue_row",
+      "title": "Critique of Charles Williams parts 1–2",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "speaker_status": "catalogue Lewis attribution, not verified track segmentation",
+      "duration_seconds": 540,
+      "duration_scope": "catalogue_h_mm_converted_nominal",
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "call_number": "CSL-V / SR-11",
+      "catalogue_year": 1981,
+      "recording_date": null,
+      "digitized": true,
+      "access": "catalogue_only"
+    },
+    {
+      "id": "p7-wade-12",
+      "type": "catalogue_row",
+      "title": "The Four Loves",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "speaker_status": "catalogue Lewis attribution, not verified track segmentation",
+      "duration_seconds": 7620,
+      "duration_scope": "catalogue_h_mm_converted_nominal",
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "call_number": "CSL-V / SR-12",
+      "catalogue_year": 2004,
+      "recording_date": null,
+      "digitized": true,
+      "access": "catalogue_only"
+    },
+    {
+      "id": "p7-wade-13",
+      "type": "catalogue_row",
+      "title": "Portrait of Charles Williams",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "speaker_status": "Ruth Spalding listed; Lewis presence unverified",
+      "duration_seconds": 3600,
+      "duration_scope": "catalogue_h_mm_converted_nominal",
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "call_number": "CSL-V / SR-13",
+      "catalogue_year": 1961,
+      "recording_date": null,
+      "digitized": true,
+      "access": "catalogue_only"
+    },
+    {
+      "id": "p7-wade-14",
+      "type": "catalogue_row",
+      "title": "The Novels of Charles Williams",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "speaker_status": "catalogue Lewis attribution, not verified track segmentation",
+      "duration_seconds": 1200,
+      "duration_scope": "catalogue_h_mm_converted_nominal",
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "call_number": "CSL-V / SR-14",
+      "catalogue_year": 1949,
+      "recording_date": null,
+      "digitized": true,
+      "access": "catalogue_only"
+    },
+    {
+      "id": "p7-wade-15",
+      "type": "catalogue_row",
+      "title": "Lewis voice excerpts",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "speaker_status": "catalogue Lewis attribution, not verified track segmentation",
+      "duration_seconds": 5820,
+      "duration_scope": "catalogue_h_mm_converted_nominal",
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "call_number": "CSL-V / SR-15",
+      "catalogue_year": 1976,
+      "recording_date": null,
+      "digitized": true,
+      "access": "catalogue_only"
+    },
+    {
+      "id": "p7-york",
+      "type": "narration",
+      "title": "The Weight of Glory read by Michael York",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "speaker_status": "catalogue_narrator",
+      "duration_seconds": 10560,
+      "duration_scope": "catalogue_h_mm_converted_nominal",
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "call_number": "CSL-R / SR-32",
+      "catalogue_year": 1982,
+      "speakers": [
+        "Michael York"
+      ]
+    },
+    {
+      "id": "p7-york-mc",
+      "type": "mixed_release",
+      "title": "Mere Christianity audio edition",
+      "source_ids": [
+        "p7-foundation"
+      ],
+      "speaker_status": "institutional_description_not_segmented",
+      "duration_seconds": null,
+      "duration_scope": null,
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "speakers": [
+        "Michael York",
+        "C. S. Lewis excerpts"
+      ]
+    },
+    {
+      "id": "p7-oh-ald",
+      "type": "witness_interview_carrier",
+      "title": "Stella Aldwinckle interview",
+      "source_ids": [
+        "p7-oral"
+      ],
+      "speaker_status": "witness_not_Lewis",
+      "duration_seconds": 5400,
+      "duration_scope": "catalogue_duration",
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "date": "1985-07-26",
+      "call_number": "OH-SR-1",
+      "speakers": [
+        "Stella Aldwinckle"
+      ],
+      "access": "on_site_only_permission_required"
+    },
+    {
+      "id": "p7-oh-bar",
+      "type": "witness_interview_carrier",
+      "title": "Owen Barfield interview",
+      "source_ids": [
+        "p7-oral"
+      ],
+      "speaker_status": "witness_not_Lewis",
+      "duration_seconds": 5040,
+      "duration_scope": "catalogue_duration",
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "date": "1983-11-19",
+      "call_number": "OH-SR-2",
+      "speakers": [
+        "Owen Barfield"
+      ],
+      "access": "on_site_only_permission_required"
+    },
+    {
+      "id": "p7-oh-bar2",
+      "type": "witness_interview_carrier",
+      "title": "Owen Barfield interview",
+      "source_ids": [
+        "p7-oral"
+      ],
+      "speaker_status": "witness_not_Lewis",
+      "duration_seconds": 12240,
+      "duration_scope": "catalogue_duration",
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "date": "1984-07-19/20",
+      "call_number": "OH-SR-3; OH-VR-3",
+      "speakers": [
+        "Owen Barfield"
+      ],
+      "access": "on_site_only_permission_required"
+    },
+    {
+      "id": "p7-oh-green",
+      "type": "witness_interview_carrier",
+      "title": "Roger Lancelyn Green interview",
+      "source_ids": [
+        "p7-oral"
+      ],
+      "speaker_status": "witness_not_Lewis",
+      "duration_seconds": 3600,
+      "duration_scope": "catalogue_duration",
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "date": "1986-06-12",
+      "call_number": "OH-SR-10",
+      "speakers": [
+        "Roger Lancelyn Green"
+      ],
+      "access": "on_site_only_permission_required"
+    },
+    {
+      "id": "p7-oh-gresh",
+      "type": "witness_interview_carrier",
+      "title": "Douglas Gresham interview",
+      "source_ids": [
+        "p7-oral"
+      ],
+      "speaker_status": "witness_not_Lewis",
+      "duration_seconds": 14160,
+      "duration_scope": "catalogue_duration",
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "date": "1982-06-04",
+      "call_number": "OH-SR-11",
+      "speakers": [
+        "Douglas Gresham"
+      ],
+      "access": "on_site_only_permission_required"
+    },
+    {
+      "id": "p7-oh-gresh-video",
+      "type": "witness_interview_carrier",
+      "title": "Douglas Gresham interview",
+      "source_ids": [
+        "p7-oral"
+      ],
+      "speaker_status": "witness_not_Lewis",
+      "duration_seconds": 15840,
+      "duration_scope": "catalogue_duration",
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "date": "1982-06-04",
+      "call_number": "OH-VR-7",
+      "speakers": [
+        "Douglas Gresham"
+      ],
+      "access": "on_site_only_permission_required"
+    },
+    {
+      "id": "p7-oh-gresh2",
+      "type": "witness_interview_carrier",
+      "title": "Douglas Gresham interview",
+      "source_ids": [
+        "p7-oral"
+      ],
+      "speaker_status": "witness_not_Lewis",
+      "duration_seconds": 2100,
+      "duration_scope": "catalogue_duration",
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "date": "1983-11-05",
+      "call_number": "OH-SR-12",
+      "speakers": [
+        "Douglas Gresham"
+      ],
+      "access": "on_site_only_permission_required"
+    },
+    {
+      "id": "p7-oh-havard",
+      "type": "witness_interview_carrier",
+      "title": "Robert E. Havard interview",
+      "source_ids": [
+        "p7-oral"
+      ],
+      "speaker_status": "witness_not_Lewis",
+      "duration_seconds": 6960,
+      "duration_scope": "catalogue_duration",
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "date": "1984-07-26",
+      "call_number": "OH-SR-14; OH-VR-10",
+      "speakers": [
+        "Robert E. Havard"
+      ],
+      "access": "on_site_only_permission_required"
+    },
+    {
+      "id": "p7-oh-head",
+      "type": "witness_interview_carrier",
+      "title": "R. E. Head interview",
+      "source_ids": [
+        "p7-oral"
+      ],
+      "speaker_status": "witness_not_Lewis",
+      "duration_seconds": 3900,
+      "duration_scope": "catalogue_duration",
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "date": "1988-06-22",
+      "call_number": "OH-SR-15",
+      "speakers": [
+        "R. E. Head"
+      ],
+      "access": "on_site_only_permission_required"
+    },
+    {
+      "id": "p7-oh-baynes",
+      "type": "transcript_metadata",
+      "title": "Pauline Baynes interview",
+      "source_ids": [
+        "p7-oral"
+      ],
+      "speaker_status": "witness_not_Lewis",
+      "duration_seconds": null,
+      "duration_scope": null,
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "date": "1987-07-17",
+      "call_number": "transcript only",
+      "speakers": [
+        "Pauline Baynes"
+      ],
+      "access": "on_site_only_permission_required"
+    },
+    {
+      "id": "p7-greshlecture",
+      "type": "witness_lecture",
+      "title": "C. S. Lewis: Memories of a Compassionate Man",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "speaker_status": "witness_not_Lewis",
+      "duration_seconds": 4980,
+      "duration_scope": "catalogue_h_mm_converted_nominal",
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "call_number": "CSL-Y / SR-39",
+      "catalogue_year": 1983,
+      "speakers": [
+        "Douglas Gresham"
+      ]
+    },
+    {
+      "id": "p7-tolkien-video",
+      "type": "witness_video_lead",
+      "title": "Tolkien BBC 1968 interview",
+      "source_ids": [
+        "p7-tolkienbbc"
+      ],
+      "speaker_status": "not_Lewis; Lewis-specific content not established",
+      "duration_seconds": null,
+      "duration_scope": null,
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "date": "1968",
+      "speakers": [
+        "J. R. R. Tolkien"
+      ],
+      "access": "listing_only"
+    },
+    {
+      "id": "p7-photo1",
+      "type": "photograph",
+      "title": "C. S. Lewis portrait NPG x45075",
+      "source_ids": [
+        "p7-npg1"
+      ],
+      "speaker_status": "not_applicable",
+      "duration_seconds": null,
+      "duration_scope": null,
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "call_number": "NPG x45075",
+      "access": "catalogue_licensing_required"
+    },
+    {
+      "id": "p7-photo2",
+      "type": "photograph",
+      "title": "C. S. Lewis portrait NPG x30065",
+      "source_ids": [
+        "p7-npg2"
+      ],
+      "speaker_status": "not_applicable",
+      "duration_seconds": null,
+      "duration_scope": null,
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "call_number": "NPG x30065",
+      "access": "catalogue_licensing_required"
+    },
+    {
+      "id": "p7-photo3",
+      "type": "photograph",
+      "title": "C. S. Lewis portrait NPG x19828",
+      "source_ids": [
+        "p7-npg3"
+      ],
+      "speaker_status": "not_applicable",
+      "duration_seconds": null,
+      "duration_scope": null,
+      "audio_reviewed": false,
+      "video_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only",
+      "release_eligible": false,
+      "call_number": "NPG x19828",
+      "access": "catalogue_licensing_required"
+    }
+  ],
+  "edges": [
+    {
+      "id": "p7-e-1",
+      "subject": "p7-session-four",
+      "predicate": "source_of",
+      "object": "p7-broadcast-four",
+      "source_ids": [
+        "p7-hist"
+      ],
+      "status": "documented_or_reported",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-2",
+      "subject": "p7-broadcast-four",
+      "predicate": "adapted_into",
+      "object": "p7-four-book",
+      "source_ids": [
+        "p7-hist"
+      ],
+      "status": "documented_or_reported",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-3",
+      "subject": "p7-broadcast-four",
+      "predicate": "later_rebroadcast_as",
+      "object": "p7-rebroadcast-four",
+      "source_ids": [
+        "p7-day"
+      ],
+      "status": "documented_or_reported",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-4",
+      "subject": "p7-session-four",
+      "predicate": "source_of_excerpt",
+      "object": "p7-four-excerpt",
+      "source_ids": [
+        "p7-philia"
+      ],
+      "status": "documented_or_reported",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-5",
+      "subject": "p7-four-1994",
+      "predicate": "release_of_session_candidate",
+      "object": "p7-session-four",
+      "source_ids": [
+        "p7-foundation"
+      ],
+      "status": "exact_edit_unverified",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-6",
+      "subject": "p7-four-2004",
+      "predicate": "release_of_session_candidate",
+      "object": "p7-session-four",
+      "source_ids": [
+        "p7-openlib"
+      ],
+      "status": "exact_edit_unverified",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-7",
+      "subject": "p7-four-2011",
+      "predicate": "release_of_session_candidate",
+      "object": "p7-session-four",
+      "source_ids": [
+        "p7-logos"
+      ],
+      "status": "exact_edit_unverified",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-8",
+      "subject": "p7-newmen",
+      "predicate": "reported_aired_as",
+      "object": "p7-newmen-air",
+      "source_ids": [
+        "p7-oflaherty"
+      ],
+      "status": "documented_or_reported",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-9",
+      "subject": "p7-divorce",
+      "predicate": "possible_aired_as",
+      "object": "p7-divorce-air",
+      "source_ids": [
+        "p7-divdate"
+      ],
+      "status": "unconfirmed",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-10",
+      "subject": "p7-divide",
+      "predicate": "adaptation_of",
+      "object": "p7-divide-lecture",
+      "source_ids": [
+        "p7-bod562"
+      ],
+      "status": "documented_or_reported",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-11",
+      "subject": "p7-bod562-carrier",
+      "predicate": "contains",
+      "object": "p7-divide",
+      "source_ids": [
+        "p7-bod562"
+      ],
+      "status": "documented_or_reported",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-12",
+      "subject": "p7-bod561-carrier",
+      "predicate": "prior_catalogue_contains_candidate",
+      "object": "p7-newmen",
+      "source_ids": [
+        "p7-bod561"
+      ],
+      "status": "prior_receipt_fresh_access_blocked",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-13",
+      "subject": "p7-bod561-carrier",
+      "predicate": "prior_catalogue_contains_candidate",
+      "object": "p7-divorce",
+      "source_ids": [
+        "p7-bod561"
+      ],
+      "status": "prior_receipt_fresh_access_blocked",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-14",
+      "subject": "p7-bod561-carrier",
+      "predicate": "prior_catalogue_contains_candidate",
+      "object": "p7-williams",
+      "source_ids": [
+        "p7-bod561"
+      ],
+      "status": "prior_receipt_fresh_access_blocked",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-15",
+      "subject": "p7-bod561-carrier",
+      "predicate": "prior_catalogue_contains_candidate",
+      "object": "p7-divide",
+      "source_ids": [
+        "p7-bod561"
+      ],
+      "status": "prior_receipt_fresh_access_blocked",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-16",
+      "subject": "p7-kilns-session",
+      "predicate": "contains_track",
+      "object": "p7-perelandra",
+      "source_ids": [
+        "p7-kilns"
+      ],
+      "status": "documented_or_reported",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-17",
+      "subject": "p7-kilns-release",
+      "predicate": "includes_track",
+      "object": "p7-perelandra",
+      "source_ids": [
+        "p7-kilns"
+      ],
+      "status": "documented_or_reported",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-18",
+      "subject": "p7-kilns-session",
+      "predicate": "contains_track",
+      "object": "p7-strength",
+      "source_ids": [
+        "p7-kilns"
+      ],
+      "status": "documented_or_reported",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-19",
+      "subject": "p7-kilns-release",
+      "predicate": "includes_track",
+      "object": "p7-strength",
+      "source_ids": [
+        "p7-kilns"
+      ],
+      "status": "documented_or_reported",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-20",
+      "subject": "p7-kilns-session",
+      "predicate": "contains_track",
+      "object": "p7-chaucer",
+      "source_ids": [
+        "p7-kilns"
+      ],
+      "status": "documented_or_reported",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-21",
+      "subject": "p7-kilns-release",
+      "predicate": "includes_track",
+      "object": "p7-chaucer",
+      "source_ids": [
+        "p7-kilns"
+      ],
+      "status": "documented_or_reported",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-22",
+      "subject": "p7-pod2",
+      "predicate": "reports_excerpts_from",
+      "object": "p7-perelandra",
+      "source_ids": [
+        "p7-pod"
+      ],
+      "status": "documented_or_reported",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-23",
+      "subject": "p7-pod3",
+      "predicate": "reports_excerpts_from",
+      "object": "p7-strength",
+      "source_ids": [
+        "p7-pod"
+      ],
+      "status": "documented_or_reported",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-24",
+      "subject": "p7-wade-1",
+      "predicate": "possible_copy_or_excerpt_of",
+      "object": "p7-newmen",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "status": "identity_requires_audio_or_carrier_comparison",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-25",
+      "subject": "p7-wade-2",
+      "predicate": "possible_copy_or_excerpt_of",
+      "object": "p7-kilns-session",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "status": "identity_requires_audio_or_carrier_comparison",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-26",
+      "subject": "p7-wade-3",
+      "predicate": "possible_copy_or_excerpt_of",
+      "object": "p7-divide",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "status": "identity_requires_audio_or_carrier_comparison",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-27",
+      "subject": "p7-wade-4",
+      "predicate": "possible_copy_or_excerpt_of",
+      "object": "p7-divorce",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "status": "identity_requires_audio_or_carrier_comparison",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-28",
+      "subject": "p7-wade-4",
+      "predicate": "possible_copy_or_excerpt_of",
+      "object": "p7-williams",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "status": "identity_requires_audio_or_carrier_comparison",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-29",
+      "subject": "p7-wade-5",
+      "predicate": "possible_copy_or_excerpt_of",
+      "object": "p7-bunyan",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "status": "identity_requires_audio_or_carrier_comparison",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-30",
+      "subject": "p7-wade-6",
+      "predicate": "possible_copy_or_excerpt_of",
+      "object": "p7-divorce",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "status": "identity_requires_audio_or_carrier_comparison",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-31",
+      "subject": "p7-wade-6",
+      "predicate": "possible_copy_or_excerpt_of",
+      "object": "p7-williams",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "status": "identity_requires_audio_or_carrier_comparison",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-32",
+      "subject": "p7-wade-8",
+      "predicate": "possible_copy_or_excerpt_of",
+      "object": "p7-session-four",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "status": "identity_requires_audio_or_carrier_comparison",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-33",
+      "subject": "p7-wade-9",
+      "predicate": "possible_copy_or_excerpt_of",
+      "object": "p7-session-four",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "status": "identity_requires_audio_or_carrier_comparison",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-34",
+      "subject": "p7-wade-10",
+      "predicate": "possible_copy_or_excerpt_of",
+      "object": "p7-session-four",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "status": "identity_requires_audio_or_carrier_comparison",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-35",
+      "subject": "p7-wade-11a",
+      "predicate": "possible_copy_or_excerpt_of",
+      "object": "p7-divide",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "status": "identity_requires_audio_or_carrier_comparison",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-36",
+      "subject": "p7-wade-11b",
+      "predicate": "possible_copy_or_excerpt_of",
+      "object": "p7-divorce",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "status": "identity_requires_audio_or_carrier_comparison",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-37",
+      "subject": "p7-wade-11c",
+      "predicate": "possible_copy_or_excerpt_of",
+      "object": "p7-bunyan",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "status": "identity_requires_audio_or_carrier_comparison",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-38",
+      "subject": "p7-wade-11d",
+      "predicate": "possible_copy_or_excerpt_of",
+      "object": "p7-williams",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "status": "identity_requires_audio_or_carrier_comparison",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-39",
+      "subject": "p7-wade-12",
+      "predicate": "possible_copy_or_excerpt_of",
+      "object": "p7-session-four",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "status": "identity_requires_audio_or_carrier_comparison",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-40",
+      "subject": "p7-wade-14",
+      "predicate": "possible_copy_or_excerpt_of",
+      "object": "p7-williams",
+      "source_ids": [
+        "p7-wade"
+      ],
+      "status": "identity_requires_audio_or_carrier_comparison",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-41",
+      "subject": "p7-oh-gresh",
+      "predicate": "same_interview_different_carrier",
+      "object": "p7-oh-gresh-video",
+      "source_ids": [
+        "p7-oral"
+      ],
+      "status": "documented_or_reported",
+      "release_eligible": false
+    },
+    {
+      "id": "p7-e-42",
+      "subject": "p7-york-mc",
+      "predicate": "includes_possible_excerpt_of",
+      "object": "p7-newmen",
+      "source_ids": [
+        "p7-foundation"
+      ],
+      "status": "exact_segment_unverified",
+      "release_eligible": false
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "p7-conflict-four",
+      "subject": "original commissioner",
+      "preferred": "Episcopal Radio-TV Foundation",
+      "opposing": "BBC retail wording",
+      "source_ids": [
+        "p7-day",
+        "p7-hist",
+        "p7-philia",
+        "p7-retailbbc"
+      ],
+      "resolution": "original origin strongly supported; later BBC transmission not ruled out"
+    },
+    {
+      "id": "p7-conflict-newmen",
+      "subject": "New Men recording vs airing",
+      "preferred": "recorded March 21; aired April 4 1944",
+      "opposing": "March 21 labelled broadcast",
+      "source_ids": [
+        "p7-oflaherty",
+        "p7-hooper",
+        "p7-society",
+        "p7-ct",
+        "p7-bod561"
+      ],
+      "resolution": "preferred secondary reconstruction; original BBC schedule and recording log not inspected"
+    },
+    {
+      "id": "p7-conflict-wade",
+      "subject": "catalogue year and voice attribution",
+      "resolution": "never infer original date from issue year, no unique recording count, SR-13 Ruth Spalding",
+      "source_ids": [
+        "p7-wade"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "p7-ex-source",
+      "prompt": "Before listening, identify whether the item is a session, broadcast, excerpt or release.",
+      "classification": "editorial_original",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p7-ex-attention",
+      "prompt": "After a lawful playback, describe pauses and emphasis without attributing hidden intent.",
+      "classification": "editorial_original",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p7-ex-compare",
+      "prompt": "Compare the same passage in a legitimate audio and print edition; record differences with edition IDs.",
+      "classification": "editorial_original",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p7-ex-witness",
+      "prompt": "Distinguish a witness's recollection from contemporaneous documentation.",
+      "classification": "editorial_original",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p7-ex-rights",
+      "prompt": "Identify what the publisher permits; link rather than copy when uncertain.",
+      "classification": "editorial_original",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p7-ex-reflection",
+      "prompt": "Choose one question raised by a lawful excerpt; reflect privately without treating the speaker as spiritual authority.",
+      "classification": "editorial_original",
+      "human_tested": false,
+      "release_eligible": false
+    }
+  ],
+  "audit": {
+    "scope": "all categories structurally reviewed; four of 37 inherited URLs revisited; 33 not reopened; no exhaustive semantic or primary verification",
+    "sources": [
+      {
+        "id": "p6-foundation",
+        "status": "fresh_search_extract"
+      },
+      {
+        "id": "p6-institute",
+        "status": "fresh_search_extract"
+      },
+      {
+        "id": "p6-wadebio",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p6-mcgrath",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p6-forster",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p6-letters",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p6-letterindex",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p6-ms",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p6-msindex",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p6-archives",
+        "status": "fresh_search_extract"
+      },
+      {
+        "id": "p6-cam",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p6-bod",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p6-pupil",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p6-joyletters",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p6-joybio",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p6-joywriter",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p6-joysant",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p6-inklings",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p6-inklinghistory",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p6-tolkien",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p6-ordway",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p6-philology",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p6-barfield",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p6-williams",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p6-oral",
+        "status": "page_reopened"
+      },
+      {
+        "id": "p6-collected",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p6-sbj",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p6-sbjpreview",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p6-grief",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p6-griefed",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p6-farrer",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p6-diary",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p6-diaryus",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p6-greeves",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p6-warren",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p6-macdonald",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p6-marriage",
+        "status": "not_reopened"
+      }
+    ],
+    "claims": [
+      {
+        "id": "p6-c-birth",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-family",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-littlelea",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-mother",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-schools",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-greeves",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-kirkpatrick",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-macdonald",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-war",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-wound",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-paddy",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-firsts",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-degrees",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-moore",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-oxford",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-father",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-theism29",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-theism30",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-barfieldletter",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-chapel",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-counter",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-kilns",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-christ",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-dyson",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-letter1931",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-chapelitem",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-inklings",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-pub",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-informal",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-drafts",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-williams",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-barfield",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-tolkien",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-dedication",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-philology",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-ordway",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-sayers",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-farreritem",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-farrer",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-bbc",
+        "status": "supplement_media_provenance"
+      },
+      {
+        "id": "p6-c-socratic",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-anscombe",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-joywriter",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-joycontact",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-joymeeting",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-joyarchive",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-cambridge",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-lecture",
+        "status": "distinguish_1954_lecture_from_1955_adaptation"
+      },
+      {
+        "id": "p6-c-civil",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-church",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-churchconflict",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-joywork",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-greece",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-joydeath",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-grief",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-griefms",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-griefforeword",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-sbj",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-sbjms",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-diary",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-diaryus",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-collected",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-greevesbook",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-warrenbook",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-death",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-burial",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-codes",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-arch",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-archivejoy",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p6-c-orality",
+        "status": "fresh_catalogue_support"
+      }
+    ],
+    "chronology": [
+      {
+        "id": "p6-event-1",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-2",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-3",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-4",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-5",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-6",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-7",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-8",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-9",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-10",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-11",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-12",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-13",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-14",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-15",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-16",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-17",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-18",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-19",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-20",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-21",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-22",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-23",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-24",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-25",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-26",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-27",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-28",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-29",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-30",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-31",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-32",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-33",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-34",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-35",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-36",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-37",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-38",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-39",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-40",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-41",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-42",
+        "status": "retain_precision; overlapping dates not total order"
+      },
+      {
+        "id": "p6-event-43",
+        "status": "retain_precision; overlapping dates not total order"
+      }
+    ],
+    "alternatives": [
+      {
+        "id": "p6-dispute-theism",
+        "status": "retain_unresolved"
+      },
+      {
+        "id": "p6-dispute-wedding",
+        "status": "retain_unresolved"
+      }
+    ],
+    "letters": [
+      {
+        "id": "p6-letter-1",
+        "status": "metadata_only; preserve inferred and invalid dates"
+      },
+      {
+        "id": "p6-letter-2",
+        "status": "metadata_only; preserve inferred and invalid dates"
+      },
+      {
+        "id": "p6-letter-3",
+        "status": "metadata_only; preserve inferred and invalid dates"
+      },
+      {
+        "id": "p6-letter-4",
+        "status": "metadata_only; preserve inferred and invalid dates"
+      },
+      {
+        "id": "p6-letter-5",
+        "status": "metadata_only; preserve inferred and invalid dates"
+      },
+      {
+        "id": "p6-letter-6",
+        "status": "metadata_only; preserve inferred and invalid dates"
+      },
+      {
+        "id": "p6-letter-7",
+        "status": "metadata_only; preserve inferred and invalid dates"
+      },
+      {
+        "id": "p6-letter-8",
+        "status": "metadata_only; preserve inferred and invalid dates"
+      },
+      {
+        "id": "p6-letter-9",
+        "status": "metadata_only; preserve inferred and invalid dates"
+      },
+      {
+        "id": "p6-letter-10",
+        "status": "metadata_only; preserve inferred and invalid dates"
+      }
+    ],
+    "manuscripts": [
+      {
+        "id": "p6-ms-1",
+        "status": "not_newly_inspected"
+      },
+      {
+        "id": "p6-ms-2",
+        "status": "not_newly_inspected"
+      },
+      {
+        "id": "p6-ms-3",
+        "status": "not_newly_inspected"
+      },
+      {
+        "id": "p6-ms-4",
+        "status": "not_newly_inspected"
+      },
+      {
+        "id": "p6-ms-5",
+        "status": "not_newly_inspected"
+      }
+    ],
+    "works": [
+      {
+        "id": "p6-work-1",
+        "status": "retain_metadata_scope"
+      },
+      {
+        "id": "p6-work-2",
+        "status": "retain_metadata_scope"
+      },
+      {
+        "id": "p6-work-3",
+        "status": "retain_metadata_scope"
+      },
+      {
+        "id": "p6-work-4",
+        "status": "retain_metadata_scope"
+      },
+      {
+        "id": "p6-work-5",
+        "status": "retain_metadata_scope"
+      },
+      {
+        "id": "p6-work-6",
+        "status": "retain_metadata_scope"
+      },
+      {
+        "id": "p6-work-7",
+        "status": "retain_metadata_scope"
+      },
+      {
+        "id": "p6-work-8",
+        "status": "retain_metadata_scope"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "person:lewis",
+        "status": "canonical_namespace_merge_pending"
+      },
+      {
+        "id": "person:warren-lewis",
+        "status": "canonical_namespace_merge_pending"
+      },
+      {
+        "id": "person:albert-lewis",
+        "status": "canonical_namespace_merge_pending"
+      },
+      {
+        "id": "person:flora-lewis",
+        "status": "canonical_namespace_merge_pending"
+      },
+      {
+        "id": "person:greeves",
+        "status": "canonical_namespace_merge_pending"
+      },
+      {
+        "id": "person:kirkpatrick",
+        "status": "canonical_namespace_merge_pending"
+      },
+      {
+        "id": "person:macdonald",
+        "status": "canonical_namespace_merge_pending"
+      },
+      {
+        "id": "person:paddy-moore",
+        "status": "canonical_namespace_merge_pending"
+      },
+      {
+        "id": "person:janie-moore",
+        "status": "canonical_namespace_merge_pending"
+      },
+      {
+        "id": "person:maureen-moore",
+        "status": "canonical_namespace_merge_pending"
+      },
+      {
+        "id": "person:tolkien",
+        "status": "canonical_namespace_merge_pending"
+      },
+      {
+        "id": "person:dyson",
+        "status": "canonical_namespace_merge_pending"
+      },
+      {
+        "id": "person:barfield",
+        "status": "canonical_namespace_merge_pending"
+      },
+      {
+        "id": "person:williams",
+        "status": "canonical_namespace_merge_pending"
+      },
+      {
+        "id": "person:joy-davidman",
+        "status": "canonical_namespace_merge_pending"
+      },
+      {
+        "id": "person:sayers",
+        "status": "canonical_namespace_merge_pending"
+      },
+      {
+        "id": "person:austin-farrer",
+        "status": "canonical_namespace_merge_pending"
+      },
+      {
+        "id": "person:katharine-farrer",
+        "status": "canonical_namespace_merge_pending"
+      },
+      {
+        "id": "person:peter-bide",
+        "status": "canonical_namespace_merge_pending"
+      },
+      {
+        "id": "person:roger-lancelyn-green",
+        "status": "canonical_namespace_merge_pending"
+      },
+      {
+        "id": "person:havard",
+        "status": "canonical_namespace_merge_pending"
+      },
+      {
+        "id": "person:hooper",
+        "status": "canonical_namespace_merge_pending"
+      },
+      {
+        "id": "person:anscombe",
+        "status": "canonical_namespace_merge_pending"
+      },
+      {
+        "id": "group:inklings",
+        "status": "canonical_namespace_merge_pending"
+      },
+      {
+        "id": "group:socratic",
+        "status": "canonical_namespace_merge_pending"
+      },
+      {
+        "id": "institution:magdalen-oxford",
+        "status": "canonical_namespace_merge_pending"
+      },
+      {
+        "id": "institution:magdalene-cambridge",
+        "status": "canonical_namespace_merge_pending"
+      },
+      {
+        "id": "w-surprised-by-joy",
+        "status": "canonical_namespace_merge_pending"
+      },
+      {
+        "id": "w-a-grief-observed",
+        "status": "canonical_namespace_merge_pending"
+      },
+      {
+        "id": "w-collected-letters-volume-i",
+        "status": "canonical_namespace_merge_pending"
+      },
+      {
+        "id": "w-collected-letters-volume-ii",
+        "status": "canonical_namespace_merge_pending"
+      },
+      {
+        "id": "w-collected-letters-volume-iii",
+        "status": "canonical_namespace_merge_pending"
+      },
+      {
+        "id": "w-all-my-road-before-me",
+        "status": "canonical_namespace_merge_pending"
+      },
+      {
+        "id": "w-they-stand-together",
+        "status": "canonical_namespace_merge_pending"
+      },
+      {
+        "id": "p6-work-8",
+        "status": "canonical_namespace_merge_pending"
+      }
+    ],
+    "edges": [
+      {
+        "id": "p6-edge-1",
+        "status": "retain_prior_predicate"
+      },
+      {
+        "id": "p6-edge-2",
+        "status": "retain_prior_predicate"
+      },
+      {
+        "id": "p6-edge-3",
+        "status": "retain_prior_predicate"
+      },
+      {
+        "id": "p6-edge-4",
+        "status": "retain_prior_predicate"
+      },
+      {
+        "id": "p6-edge-5",
+        "status": "retain_prior_predicate"
+      },
+      {
+        "id": "p6-edge-6",
+        "status": "retain_prior_predicate"
+      },
+      {
+        "id": "p6-edge-7",
+        "status": "retain_prior_predicate"
+      },
+      {
+        "id": "p6-edge-8",
+        "status": "retain_prior_predicate"
+      },
+      {
+        "id": "p6-edge-9",
+        "status": "retain_prior_predicate"
+      },
+      {
+        "id": "p6-edge-10",
+        "status": "retain_prior_predicate"
+      },
+      {
+        "id": "p6-edge-11",
+        "status": "retain_prior_predicate"
+      },
+      {
+        "id": "p6-edge-12",
+        "status": "retain_prior_predicate"
+      },
+      {
+        "id": "p6-edge-13",
+        "status": "retain_prior_predicate"
+      },
+      {
+        "id": "p6-edge-14",
+        "status": "retain_prior_predicate"
+      },
+      {
+        "id": "p6-edge-15",
+        "status": "retain_prior_predicate"
+      },
+      {
+        "id": "p6-edge-16",
+        "status": "retain_prior_predicate"
+      },
+      {
+        "id": "p6-edge-17",
+        "status": "retain_prior_predicate"
+      },
+      {
+        "id": "p6-edge-18",
+        "status": "retain_prior_predicate"
+      },
+      {
+        "id": "p6-edge-19",
+        "status": "retain_prior_predicate"
+      },
+      {
+        "id": "p6-edge-20",
+        "status": "retain_prior_predicate"
+      },
+      {
+        "id": "p6-edge-21",
+        "status": "retain_prior_predicate"
+      },
+      {
+        "id": "p6-edge-22",
+        "status": "require p6-letter-9 and joint recipients"
+      },
+      {
+        "id": "p6-edge-23",
+        "status": "require p6-letter-10 as direct receipt"
+      },
+      {
+        "id": "p6-edge-24",
+        "status": "retain_prior_predicate"
+      },
+      {
+        "id": "p6-edge-25",
+        "status": "retain_prior_predicate"
+      },
+      {
+        "id": "p6-edge-26",
+        "status": "retain_prior_predicate"
+      },
+      {
+        "id": "p6-edge-27",
+        "status": "retain_prior_predicate"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "p6-ex-memory",
+        "status": "untested"
+      },
+      {
+        "id": "p6-ex-date",
+        "status": "untested"
+      },
+      {
+        "id": "p6-ex-letters",
+        "status": "untested"
+      },
+      {
+        "id": "p6-ex-read",
+        "status": "untested"
+      },
+      {
+        "id": "p6-ex-disagree",
+        "status": "untested"
+      },
+      {
+        "id": "p6-ex-credit",
+        "status": "untested"
+      },
+      {
+        "id": "p6-ex-grief",
+        "status": "untested"
+      },
+      {
+        "id": "p6-ex-voice",
+        "status": "untested"
+      }
+    ],
+    "archive_leads": [
+      {
+        "id": "p6-archive-cam",
+        "status": "retain_access_limits"
+      },
+      {
+        "id": "p6-archive-bod",
+        "status": "retain_access_limits"
+      },
+      {
+        "id": "p6-archive-pupil",
+        "status": "retain_access_limits"
+      },
+      {
+        "id": "p6-archive-joy",
+        "status": "retain_access_limits"
+      },
+      {
+        "id": "p6-archive-greeves",
+        "status": "retain_access_limits"
+      },
+      {
+        "id": "p6-archive-warren",
+        "status": "retain_access_limits"
+      }
+    ],
+    "tests": [
+      {
+        "name": "rerun: inherited default denies interpretive edges",
+        "status": "read prior result; not independently rerun"
+      },
+      {
+        "name": "rerun: inherited unknown denied",
+        "status": "read prior result; not independently rerun"
+      },
+      {
+        "name": "rerun: inherited single work reveal",
+        "status": "read prior result; not independently rerun"
+      },
+      {
+        "name": "rerun: inherited order permutations",
+        "status": "read prior result; not independently rerun"
+      },
+      {
+        "name": "rerun: inherited graph/evidence joins",
+        "status": "read prior result; not independently rerun"
+      },
+      {
+        "name": "rerun: inherited release empty",
+        "status": "read prior result; not independently rerun"
+      },
+      {
+        "name": "rerun: new source and claim joins",
+        "status": "read prior result; not independently rerun"
+      },
+      {
+        "name": "rerun: new IDs unique",
+        "status": "read prior result; not independently rerun"
+      },
+      {
+        "name": "rerun: raw planetary mapping absent from safe book projection",
+        "status": "read prior result; not independently rerun"
+      },
+      {
+        "name": "rerun: no planetary links before work clearance",
+        "status": "read prior result; not independently rerun"
+      },
+      {
+        "name": "rerun: one completion shows one planetary edge",
+        "status": "read prior result; not independently rerun"
+      },
+      {
+        "name": "rerun: all seven reveal seven",
+        "status": "read prior result; not independently rerun"
+      },
+      {
+        "name": "rerun: cross-work requires both",
+        "status": "read prior result; not independently rerun"
+      },
+      {
+        "name": "rerun: no external source links in default projection",
+        "status": "read prior result; not independently rerun"
+      },
+      {
+        "name": "rerun: modern classification distinct",
+        "status": "read prior result; not independently rerun"
+      },
+      {
+        "name": "all new source links resolve internally",
+        "status": "read prior result; not independently rerun"
+      },
+      {
+        "name": "all new graph endpoints and claims resolve",
+        "status": "read prior result; not independently rerun"
+      },
+      {
+        "name": "unique new IDs",
+        "status": "read prior result; not independently rerun"
+      },
+      {
+        "name": "calendar dates valid when exact",
+        "status": "read prior result; not independently rerun"
+      },
+      {
+        "name": "invalid catalogue date retained without normalization",
+        "status": "read prior result; not independently rerun"
+      },
+      {
+        "name": "competing hypotheses retain both alternatives",
+        "status": "read prior result; not independently rerun"
+      },
+      {
+        "name": "all exercise and chronology references resolve",
+        "status": "read prior result; not independently rerun"
+      },
+      {
+        "name": "all letters and manuscripts remain metadata only",
+        "status": "read prior result; not independently rerun"
+      },
+      {
+        "name": "canonical work references valid",
+        "status": "read prior result; not independently rerun"
+      },
+      {
+        "name": "release exclusions",
+        "status": "read prior result; not independently rerun"
+      }
+    ],
+    "supplement": {
+      "sources": [
+        {
+          "id": "p3s-van",
+          "status": "structural_review_only_not_reopened"
+        },
+        {
+          "id": "p3s-sarot",
+          "status": "structural_review_only_not_reopened"
+        },
+        {
+          "id": "p3s-sarot-html",
+          "status": "structural_review_only_not_reopened"
+        },
+        {
+          "id": "p3s-smilde",
+          "status": "structural_review_only_not_reopened"
+        },
+        {
+          "id": "p3s-sep",
+          "status": "structural_review_only_not_reopened"
+        },
+        {
+          "id": "p3s-davis",
+          "status": "structural_review_only_not_reopened"
+        }
+      ],
+      "claims": [
+        {
+          "id": "p3s-c-van-date",
+          "status": "retain_bounded_prior_evidence; no fresh passage verification"
+        },
+        {
+          "id": "p3s-c-van-position",
+          "status": "retain_bounded_prior_evidence; no fresh passage verification"
+        },
+        {
+          "id": "p3s-c-van-determinism",
+          "status": "retain_bounded_prior_evidence; no fresh passage verification"
+        },
+        {
+          "id": "p3s-c-van-proximate",
+          "status": "retain_bounded_prior_evidence; no fresh passage verification"
+        },
+        {
+          "id": "p3s-c-van-burden",
+          "status": "retain_bounded_prior_evidence; no fresh passage verification"
+        },
+        {
+          "id": "p3s-c-sarot-bulver",
+          "status": "retain_bounded_prior_evidence; no fresh passage verification"
+        },
+        {
+          "id": "p3s-c-sarot-prob",
+          "status": "retain_bounded_prior_evidence; no fresh passage verification"
+        },
+        {
+          "id": "p3s-c-sarot-about",
+          "status": "retain_bounded_prior_evidence; no fresh passage verification"
+        },
+        {
+          "id": "p3s-c-letter-lead",
+          "status": "retain_bounded_prior_evidence; no fresh passage verification"
+        },
+        {
+          "id": "p3s-c-smilde-six",
+          "status": "retain_bounded_prior_evidence; no fresh passage verification"
+        },
+        {
+          "id": "p3s-c-smilde-scope",
+          "status": "retain_bounded_prior_evidence; no fresh passage verification"
+        },
+        {
+          "id": "p3s-c-mind",
+          "status": "retain_bounded_prior_evidence; no fresh passage verification"
+        },
+        {
+          "id": "p3s-c-davis",
+          "status": "retain_bounded_prior_evidence; no fresh passage verification"
+        }
+      ],
+      "overlay": [
+        {
+          "target": "rev-retained",
+          "status": "preserve"
+        },
+        {
+          "target": "p3-c-van",
+          "status": "preserve"
+        },
+        {
+          "target": "p3-c-sarot",
+          "status": "preserve"
+        },
+        {
+          "target": "p3-map-probabilistic",
+          "status": "preserve"
+        }
+      ],
+      "note": "Van Inwagen's rejection of Lewis's argument is distinct from endorsing naturalism; Sarot's conditional probability reading not measured Bayesian likelihood; duplicate preprints are not independent evidence."
+    }
+  },
+  "paths": [
+    {
+      "id": "p7-path-faith",
+      "record_ids": [
+        "p7-four-excerpt"
+      ],
+      "access": "official link; playback unverified"
+    },
+    {
+      "id": "p7-path-literature",
+      "record_ids": [
+        "p7-kilns-release",
+        "p7-pod2",
+        "p7-pod3"
+      ],
+      "access": "licensed release or publisher-linked discussion; plot warnings"
+    },
+    {
+      "id": "p7-path-witness",
+      "record_ids": [
+        "p7-oh-bar",
+        "p7-oh-gresh",
+        "p7-oh-havard",
+        "p7-oh-ald"
+      ],
+      "access": "on-site research only; no public player"
+    }
+  ],
+  "timestamp_contract": {
+    "required": [
+      "exact_release_or_carrier_id",
+      "speaker_id",
+      "review_method",
+      "start_seconds",
+      "end_seconds",
+      "duration_verified_seconds",
+      "source_locator",
+      "rights_status"
+    ],
+    "rule": "no timestamp until actual playback reviewed, speaker resolved and range bounded; listed duration is not verified runtime",
+    "receipts": []
+  },
+  "film_status": "no authenticated moving-image footage of Lewis identified in this bounded pass; existence not disproved",
+  "warren_status": "background steps conjecture only, no verified Warren interview located",
+  "rights": "No embedding, copying, scraping audio, cloning, transcript reproduction or publication authorization; original source links only; permission for oral histories and photos not obtained.",
+  "release_allowlist": [],
+  "gaps": [
+    "No audio or video played, official Philia player unsupported in retrieved page; other links metadata only; no timestamps. No audio download.",
+    "Direct BBC blocked, Bodleian 561 denied, Wade PDF screenshot failed; extracted table used, no complete catalogue audit.",
+    "Ten Four Loves individual talk titles and original broadcast dates not independently retrieved; edition segmentation and exact carrier identity unresolved.",
+    "Warren interview and Tolkien Lewis-specific testimony not established; no authenticated Lewis moving footage found, not proof of nonexistence.",
+    "33 prior source receipts not reopened, 25 inherited test results reviewed rather than rerun; supplement 6 sources not reopened. Private ZIP not freshly rehashed."
+  ],
+  "validation": {
+    "tests": [
+      {
+        "name": "record IDs unique",
+        "pass": true
+      },
+      {
+        "name": "source IDs unique",
+        "pass": true
+      },
+      {
+        "name": "claim IDs unique",
+        "pass": true
+      },
+      {
+        "name": "all evidence joins",
+        "pass": true
+      },
+      {
+        "name": "edge endpoints resolve",
+        "pass": true
+      },
+      {
+        "name": "paths resolve",
+        "pass": true
+      },
+      {
+        "name": "no fabricated timestamps",
+        "pass": true
+      },
+      {
+        "name": "nominal durations nonnegative",
+        "pass": true
+      },
+      {
+        "name": "three Kilns durations sum 44:48",
+        "pass": true
+      },
+      {
+        "name": "17 Wade voice rows, 14 distinct call numbers",
+        "pass": true
+      },
+      {
+        "name": "witness categories never classified Lewis",
+        "pass": true
+      },
+      {
+        "name": "release allowlist empty",
+        "pass": true
+      },
+      {
+        "name": "inherited claim joins",
+        "pass": true
+      },
+      {
+        "name": "inherited graph joins",
+        "pass": true
+      },
+      {
+        "name": "supplement claim joins",
+        "pass": true
+      },
+      {
+        "name": "supplement overlay references",
+        "pass": true
+      },
+      {
+        "name": "joint-recipient correction retained",
+        "pass": true
+      },
+      {
+        "name": "invalid date retained",
+        "pass": true
+      }
+    ],
+    "scope": "executed in-memory structural checks; 25 inherited tests not independently rerun"
+  }
+}
