@@ -1,0 +1,2294 @@
+{
+  "schema_version": 5,
+  "baseline": "28b7b6cb960186026e593ae8c46db2648facc8c7",
+  "sources": [
+    {
+      "id": "p4-loc",
+      "url": "https://www.loc.gov/nls/new-materials/book-lists/the-chronicles-of-narnia/",
+      "author": "Library of Congress NLS",
+      "kind": "institutional_catalogue",
+      "locator": "seven title entries; publication years and internal reading sequence",
+      "review": "page_reviewed",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p4-hc",
+      "url": "https://harpercollinschildrensbooks.co.uk/products/the-chronicles-of-narnia-box-set-the-chronicles-of-narnia-c-s-lewis-9780008663407/",
+      "author": "HarperCollins",
+      "kind": "publisher_catalogue",
+      "locator": "box set ISBN 9780008663407; title list and order",
+      "review": "page_reviewed",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p4-brown",
+      "url": "https://cbn.com/article/not-selected/introduction-inside-narnia",
+      "author": "Devin Brown",
+      "kind": "secondary_interpretation",
+      "locator": "Introduction to Inside Narnia; reading-order debate and 1957 letter",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p4-msu",
+      "url": "https://www5.msstate.edu/newsroom/article/2026/11/msus-snyder-conversation-what-cs-lewis-said-about-narnias-most-famous",
+      "author": "Mississippi State University / Snyder",
+      "kind": "secondary_with_primary_excerpt",
+      "locator": "Supposals section; 1958 letter",
+      "review": "page_reviewed",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p4-ward",
+      "url": "https://academic.oup.com/book/26647",
+      "author": "Michael Ward / Oxford UP",
+      "kind": "publisher_abstract",
+      "locator": "Planet Narnia; planetary mapping",
+      "review": "search_extract_direct_open_blocked",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p4-vii",
+      "url": "https://lib-ojs2.wheaton.edu/index.php/vii/online-only",
+      "author": "Wade Center VII",
+      "kind": "journal_index",
+      "locator": "vol 27 (2010) Barrett and vol 28 (2011) Ward reply",
+      "review": "page_reviewed",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p4-barrett",
+      "url": "https://journals.wheaton.edu/public/journals/4/pdfs/Vol27_Barrett-CSL-Planets-Narnia-web.pdf",
+      "author": "Justin L. Barrett",
+      "kind": "scholarly_search_extract",
+      "locator": "search indexed conclusion fragment; direct access human check",
+      "review": "search_extract_direct_open_blocked",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p4-wardreply",
+      "url": "https://anunexpectedjournal.com/seven-questions-auj-with-michael-ward/",
+      "author": "Michael Ward interview",
+      "kind": "author_interview_extract",
+      "locator": "response to Barrett; symbolic overlap",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p4-space",
+      "url": "https://www.cslewis.com/the-75th-anniversary-of-the-space-trilogy/",
+      "author": "Official Lewis site",
+      "kind": "publisher_listing",
+      "locator": "trilogy titles",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p4-silent",
+      "url": "https://www.cslewis.com/out-of-the-silent-planet-cosmic-voyage-as-spiritual-pilgrimage/",
+      "author": "Official Lewis site contributor",
+      "kind": "secondary_interpretation",
+      "locator": "cosmic voyage and Tolkien challenge",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p4-perelandra",
+      "url": "https://www.cslewis.com/perelandra-re-awakening-the-spiritual-imagination/",
+      "author": "Official Lewis site contributor",
+      "kind": "secondary_interpretation",
+      "locator": "Ransom trilogy; imaginative reading",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p4-strength",
+      "url": "https://www.cslewis.com/that-hideous-strength-marriage-merlin-and-mayhem/",
+      "author": "David Downing / official Lewis site",
+      "kind": "secondary_with_primary_excerpt",
+      "locator": "preface quotation and literary criticism",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p4-cosmic",
+      "url": "https://www.cslewis.com/smuggling-theology-c-s-lewiss-cosmic-trilogy/",
+      "author": "Official Lewis site contributor",
+      "kind": "secondary_interpretation",
+      "locator": "ethical reading of science in trilogy",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p4-faces",
+      "url": "https://www.cslewis.com/a-way-into-till-we-have-faces/",
+      "author": "Bruce L. Edwards / official Lewis site",
+      "kind": "secondary_interpretation",
+      "locator": "Cupid/Psyche and conversion reading",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p4-regress",
+      "url": "https://www.cslewisinstitute.org/resources/a-selected-annotated-bibliography-of-works-by-or-on-lewis-books-by-c-s-lewis/",
+      "author": "C. S. Lewis Institute",
+      "kind": "institutional_bibliography",
+      "locator": "fiction section; Pilgrim's Regress, Screwtape",
+      "review": "page_reviewed",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p4-boxen",
+      "url": "https://www.cslewis.com/jack-in-retrospect-monthly-may/",
+      "author": "William O'Flaherty / official Lewis site",
+      "kind": "secondary_chronology",
+      "locator": "Boxen publication May 28 1985 and joint childhood material; Discarded Image May 7 1964",
+      "review": "page_reviewed",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p4-screwtape",
+      "url": "https://www.cslewis.com/a-look-at-richard-platts-new-work-as-one-devil-to-another/",
+      "author": "Official Lewis site contributor",
+      "kind": "secondary_chronology",
+      "locator": "May 2 1941 serialization; 1942 UK, 1943 US",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p4-screwtapedate",
+      "url": "https://www.cslewis.com/jack-in-retrospect-monthly-february/",
+      "author": "William O'Flaherty / official Lewis site",
+      "kind": "secondary_chronology",
+      "locator": "Feb 9 1942 book; 1961 combined edition",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p4-divorce",
+      "url": "https://www.cslewisinstitute.org/resources/a-chronology-of-important-dates-in-the-life-of-c-s-lewis/",
+      "author": "C. S. Lewis Institute",
+      "kind": "institutional_chronology",
+      "locator": "Great Divorce serial Nov 10 1944–Apr 14 1945 as listed; 1916 MacDonald; 1931 conversation",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p4-divorceframe",
+      "url": "https://www.cslewisinstitute.org/resources/reflections-march-2013/",
+      "author": "C. S. Lewis Institute",
+      "kind": "secondary_interpretation",
+      "locator": "imaginative supposal",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p4-myth",
+      "url": "https://www.cslewisinstitute.org/resources/reflections-july-2022/",
+      "author": "C. S. Lewis Institute",
+      "kind": "hosted_primary_excerpt",
+      "locator": "God in the Dock Eerdmans 1998 pp.66–67; first publication 1944 as reported",
+      "review": "page_reviewed",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p4-stories",
+      "url": "https://books.google.com/books/about/On_Stories.html?id=t1CpOOdxLfsC",
+      "author": "Houghton Mifflin Harcourt via Google Books",
+      "kind": "bibliographic_metadata",
+      "locator": "2002 collection contents; Fairy Stories p.45",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p4-fairy",
+      "url": "https://www.cslewisinstitute.org/resources/biblical-truths-in-c-s-lewis-the-chronicles-of-narnia/",
+      "author": "C. S. Lewis Institute",
+      "kind": "secondary_with_primary_excerpt",
+      "locator": "Sometimes Fairy Stories essay excerpt",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p4-essayindex",
+      "url": "https://www.lewisiana.nl/cslessays/",
+      "author": "Arend Smilde / Lewisiana",
+      "kind": "bibliographic_index",
+      "locator": "1939 Rehabilitations; 1969 Selected Literary Essays; later collections",
+      "review": "page_reviewed",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p4-bluspels",
+      "url": "https://www.cslewisinstitute.org/resources/the-good-serves-the-better-and-both-the-best-c-s-lewis-on-imagination-and-reason-in-christian-apologetics-part-1-of-3/",
+      "author": "Michael Ward / C. S. Lewis Institute",
+      "kind": "secondary_with_primary_excerpt",
+      "locator": "Selected Literary Essays p.265, citations 3–4",
+      "review": "page_reviewed",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p4-macdonald",
+      "url": "https://www.cslewisinstitute.org/resources/profiles-in-faith-george-macdonald/",
+      "author": "C. S. Lewis Institute",
+      "kind": "secondary_with_primary_excerpt",
+      "locator": "Lewis's anthology introduction and Phantastes",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p4-tolkien",
+      "url": "https://www.cslewisinstitute.org/resources/c-s-lewis-and-j-r-r-tolkien/",
+      "author": "C. S. Lewis Institute",
+      "kind": "secondary_history",
+      "locator": "Dyson, Tolkien conversation; friendship",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p4-barfield",
+      "url": "https://www.wheaton.edu/academics/academic-centers/wadecenter/authors/owen-barfield",
+      "author": "Marion E. Wade Center",
+      "kind": "institutional_biography",
+      "locator": "biography; acknowledged impact and disagreements",
+      "review": "page_reviewed",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p4-alt",
+      "url": "https://www.cslewisinstitute.org/resources/sub-creation-or-smuggled-theology/",
+      "author": "C. S. Lewis Institute",
+      "kind": "comparative_literary_scholarship",
+      "locator": "Tolkien and Lewis differing fantasy approaches",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    }
+  ],
+  "claims": [
+    {
+      "id": "p4-c-orders",
+      "source_ids": [
+        "p4-loc"
+      ],
+      "classification": "documented_metadata",
+      "proposition": "Narnia has distinct publication and internal chronological sequences.",
+      "review_state": "page_reviewed",
+      "release_eligible": false,
+      "spoiler": "none"
+    },
+    {
+      "id": "p4-c-publisher-order",
+      "source_ids": [
+        "p4-hc"
+      ],
+      "classification": "publisher_statement",
+      "proposition": "The current publisher box set follows internal chronology and describes this as Lewis's preference.",
+      "review_state": "page_reviewed",
+      "release_eligible": false,
+      "spoiler": "none"
+    },
+    {
+      "id": "p4-c-qualified",
+      "source_ids": [
+        "p4-brown"
+      ],
+      "classification": "secondary_interpretation",
+      "proposition": "Brown describes Lewis's 1957 reply to a child reader as qualified support for chronological reading; publication-order advocates dispute a mandatory preference.",
+      "review_state": "search_extract",
+      "release_eligible": false,
+      "spoiler": "none"
+    },
+    {
+      "id": "p4-c-supposal",
+      "source_ids": [
+        "p4-msu"
+      ],
+      "classification": "hosted_primary_excerpt",
+      "proposition": "The 1958 letter to Mrs Hook distinguishes Narnian supposal from allegorical substitution.",
+      "review_state": "page_reviewed",
+      "release_eligible": false,
+      "spoiler": "none"
+    },
+    {
+      "id": "p4-c-fairy",
+      "source_ids": [
+        "p4-fairy"
+      ],
+      "classification": "hosted_primary_excerpt",
+      "proposition": "Lewis rejects the account that he began Narnia with a list of doctrines to encode for children.",
+      "review_state": "search_extract",
+      "release_eligible": false,
+      "spoiler": "none"
+    },
+    {
+      "id": "p4-c-ward",
+      "source_ids": [
+        "p4-ward"
+      ],
+      "classification": "scholarly_hypothesis",
+      "proposition": "Ward proposes distinct medieval planetary atmospheres for all seven Narnia books in publication order.",
+      "review_state": "search_extract_direct_open_blocked",
+      "release_eligible": false,
+      "spoiler": "none"
+    },
+    {
+      "id": "p4-c-barrett",
+      "source_ids": [
+        "p4-barrett"
+      ],
+      "classification": "scholarly_hypothesis_challenge",
+      "proposition": "Barrett's quantitative study challenges a uniform seven-book fit; direct article access blocked, conclusion fragment only.",
+      "review_state": "search_extract_direct_open_blocked",
+      "release_eligible": false,
+      "spoiler": "none"
+    },
+    {
+      "id": "p4-c-reply",
+      "source_ids": [
+        "p4-vii"
+      ],
+      "classification": "documented_metadata",
+      "proposition": "VII lists Barrett's 2010 study and Ward's 2011 reply.",
+      "review_state": "page_reviewed",
+      "release_eligible": false,
+      "spoiler": "none"
+    },
+    {
+      "id": "p4-c-overlap",
+      "source_ids": [
+        "p4-wardreply"
+      ],
+      "classification": "author_interview_statement",
+      "proposition": "Ward acknowledges planetary symbolic overlap and argues context matters.",
+      "review_state": "search_extract",
+      "release_eligible": false,
+      "spoiler": "none"
+    },
+    {
+      "id": "p4-c-trilogy",
+      "source_ids": [
+        "p4-space"
+      ],
+      "classification": "documented_metadata",
+      "proposition": "Publisher groups Out of the Silent Planet, Perelandra and That Hideous Strength as the Space Trilogy.",
+      "review_state": "search_extract",
+      "release_eligible": false,
+      "spoiler": "none"
+    },
+    {
+      "id": "p4-c-voyage",
+      "source_ids": [
+        "p4-silent"
+      ],
+      "classification": "secondary_interpretation",
+      "proposition": "The contributor reads the cosmic voyage as spiritual pilgrimage.",
+      "review_state": "search_extract",
+      "release_eligible": false,
+      "spoiler": "none"
+    },
+    {
+      "id": "p4-c-perelandra",
+      "source_ids": [
+        "p4-perelandra"
+      ],
+      "classification": "secondary_interpretation",
+      "proposition": "The contributor frames Perelandra as an exercise in spiritual imagination.",
+      "review_state": "search_extract",
+      "release_eligible": false,
+      "spoiler": "none"
+    },
+    {
+      "id": "p4-c-power",
+      "source_ids": [
+        "p4-cosmic"
+      ],
+      "classification": "secondary_interpretation",
+      "proposition": "The contributor interprets That Hideous Strength as a warning about scientific activity detached from ethical limits.",
+      "review_state": "search_extract",
+      "release_eligible": false,
+      "spoiler": "none"
+    },
+    {
+      "id": "p4-c-preface",
+      "source_ids": [
+        "p4-strength"
+      ],
+      "classification": "hosted_primary_excerpt",
+      "proposition": "Downing cites Lewis's preface describing That Hideous Strength as a tale of deviltry.",
+      "review_state": "search_extract",
+      "release_eligible": false,
+      "spoiler": "none"
+    },
+    {
+      "id": "p4-c-psyche",
+      "source_ids": [
+        "p4-faces"
+      ],
+      "classification": "secondary_interpretation",
+      "proposition": "Edwards identifies the Cupid and Psyche myth as a major basis of Till We Have Faces.",
+      "review_state": "search_extract",
+      "release_eligible": false,
+      "spoiler": "none"
+    },
+    {
+      "id": "p4-c-faces-reading",
+      "source_ids": [
+        "p4-faces"
+      ],
+      "classification": "secondary_interpretation",
+      "proposition": "Edwards reads the novel through conversion and Lewis's mature faith; biographical parallels are interpretation.",
+      "review_state": "search_extract",
+      "release_eligible": false,
+      "spoiler": "none"
+    },
+    {
+      "id": "p4-c-regress",
+      "source_ids": [
+        "p4-regress"
+      ],
+      "classification": "secondary_interpretation",
+      "proposition": "The Institute identifies Pilgrim's Regress as an allegory in the Bunyan tradition.",
+      "review_state": "page_reviewed",
+      "release_eligible": false,
+      "spoiler": "none"
+    },
+    {
+      "id": "p4-c-divorce",
+      "source_ids": [
+        "p4-divorceframe"
+      ],
+      "classification": "secondary_interpretation",
+      "proposition": "The Institute treats The Great Divorce as an imaginative exploration rather than a literal itinerary of the afterlife.",
+      "review_state": "search_extract",
+      "release_eligible": false,
+      "spoiler": "none"
+    },
+    {
+      "id": "p4-c-divorce-serial",
+      "source_ids": [
+        "p4-divorce"
+      ],
+      "classification": "documented_metadata",
+      "proposition": "Institute chronology dates Guardian installments November 10 1944 through April 14 1945.",
+      "review_state": "search_extract",
+      "release_eligible": false,
+      "spoiler": "none"
+    },
+    {
+      "id": "p4-c-screwtape-serial",
+      "source_ids": [
+        "p4-screwtape"
+      ],
+      "classification": "documented_metadata",
+      "proposition": "Contributor dates first Screwtape installment May 2 1941, UK collection 1942 and US 1943.",
+      "review_state": "search_extract",
+      "release_eligible": false,
+      "spoiler": "none"
+    },
+    {
+      "id": "p4-c-screwtape-book",
+      "source_ids": [
+        "p4-screwtapedate"
+      ],
+      "classification": "documented_metadata",
+      "proposition": "Contributor dates book release February 9 1942 and combined edition February 27 1961.",
+      "review_state": "search_extract",
+      "release_eligible": false,
+      "spoiler": "none"
+    },
+    {
+      "id": "p4-c-screwtape-voice",
+      "source_ids": [
+        "p4-regress"
+      ],
+      "classification": "documented_metadata",
+      "proposition": "The letters are fictional correspondence from a devil; statements cannot be attributed directly to Lewis without interpretive analysis.",
+      "review_state": "page_reviewed",
+      "release_eligible": false,
+      "spoiler": "none"
+    },
+    {
+      "id": "p4-c-boxen",
+      "source_ids": [
+        "p4-boxen"
+      ],
+      "classification": "documented_metadata",
+      "proposition": "Boxen was published May 28 1985 and combines childhood material from both brothers; it was not prepared by Lewis for publication.",
+      "review_state": "page_reviewed",
+      "release_eligible": false,
+      "spoiler": "none"
+    },
+    {
+      "id": "p4-c-myth",
+      "source_ids": [
+        "p4-myth"
+      ],
+      "classification": "hosted_primary_excerpt",
+      "proposition": "Lewis treats mythic meaning and historical occurrence as compatible in his Christian account.",
+      "review_state": "page_reviewed",
+      "release_eligible": false,
+      "spoiler": "none"
+    },
+    {
+      "id": "p4-c-myth-date",
+      "source_ids": [
+        "p4-myth"
+      ],
+      "classification": "documented_metadata",
+      "proposition": "Institute dates the essay to 1944 and cites God in the Dock 1998 pp.66–67.",
+      "review_state": "page_reviewed",
+      "release_eligible": false,
+      "spoiler": "none"
+    },
+    {
+      "id": "p4-c-stories",
+      "source_ids": [
+        "p4-stories"
+      ],
+      "classification": "documented_metadata",
+      "proposition": "The 2002 On Stories collection lists Sometimes Fairy Stories at p.45; collection is not original essay date.",
+      "review_state": "search_extract",
+      "release_eligible": false,
+      "spoiler": "none"
+    },
+    {
+      "id": "p4-c-meaning",
+      "source_ids": [
+        "p4-bluspels"
+      ],
+      "classification": "hosted_primary_excerpt",
+      "proposition": "Lewis distinguishes imagination's role in meaning from reason's role in truth; p.265 of Selected Literary Essays as cited.",
+      "review_state": "page_reviewed",
+      "release_eligible": false,
+      "spoiler": "none"
+    },
+    {
+      "id": "p4-c-meaning-date",
+      "source_ids": [
+        "p4-bluspels"
+      ],
+      "classification": "documented_metadata",
+      "proposition": "Ward dates Bluspels and Flalansferes to 1939; essay indexed in Selected Literary Essays (1969).",
+      "review_state": "page_reviewed",
+      "release_eligible": false,
+      "spoiler": "none"
+    },
+    {
+      "id": "p4-c-macdonald",
+      "source_ids": [
+        "p4-macdonald"
+      ],
+      "classification": "secondary_with_primary_excerpt",
+      "proposition": "Lewis credits George MacDonald's Phantastes with a formative change in his imagination.",
+      "review_state": "search_extract",
+      "release_eligible": false,
+      "spoiler": "none"
+    },
+    {
+      "id": "p4-c-tolkien",
+      "source_ids": [
+        "p4-tolkien"
+      ],
+      "classification": "secondary_history",
+      "proposition": "The Institute documents the conversation with Tolkien and Hugo Dyson as significant in Lewis's movement toward Christianity.",
+      "review_state": "search_extract",
+      "release_eligible": false,
+      "spoiler": "none"
+    },
+    {
+      "id": "p4-c-barfield",
+      "source_ids": [
+        "p4-barfield"
+      ],
+      "classification": "institutional_biography",
+      "proposition": "Wade documents Barfield's acknowledged influence on Lewis and their philosophical disagreements.",
+      "review_state": "page_reviewed",
+      "release_eligible": false,
+      "spoiler": "none"
+    },
+    {
+      "id": "p4-c-fantasy",
+      "source_ids": [
+        "p4-alt"
+      ],
+      "classification": "scholarly_interpretation",
+      "proposition": "The comparative essay treats Tolkien and Lewis as sharing literary interests yet differing in fantasy-making practice.",
+      "review_state": "search_extract",
+      "release_eligible": false,
+      "spoiler": "none"
+    },
+    {
+      "id": "p4-c-discarded",
+      "source_ids": [
+        "p4-boxen"
+      ],
+      "classification": "documented_metadata",
+      "proposition": "Official chronology dates The Discarded Image to May 7 1964 and describes it as based on lectures about the medieval worldview.",
+      "review_state": "page_reviewed",
+      "release_eligible": false,
+      "spoiler": "none"
+    }
+  ],
+  "works": [
+    {
+      "work_id": "w-the-lion-the-witch-and-the-wardrobe",
+      "scope": "catalogue_and_series_level",
+      "source_ids": [
+        "p4-loc",
+        "p4-hc"
+      ]
+    },
+    {
+      "work_id": "w-prince-caspian",
+      "scope": "catalogue_and_series_level",
+      "source_ids": [
+        "p4-loc",
+        "p4-hc"
+      ]
+    },
+    {
+      "work_id": "w-the-voyage-of-the-dawn-treader",
+      "scope": "catalogue_and_series_level",
+      "source_ids": [
+        "p4-loc",
+        "p4-hc"
+      ]
+    },
+    {
+      "work_id": "w-the-silver-chair",
+      "scope": "catalogue_and_series_level",
+      "source_ids": [
+        "p4-loc",
+        "p4-hc"
+      ]
+    },
+    {
+      "work_id": "w-the-horse-and-his-boy",
+      "scope": "catalogue_and_series_level",
+      "source_ids": [
+        "p4-loc",
+        "p4-hc"
+      ]
+    },
+    {
+      "work_id": "w-the-magician-s-nephew",
+      "scope": "catalogue_and_series_level",
+      "source_ids": [
+        "p4-loc",
+        "p4-hc"
+      ]
+    },
+    {
+      "work_id": "w-the-last-battle",
+      "scope": "catalogue_and_series_level",
+      "source_ids": [
+        "p4-loc",
+        "p4-hc"
+      ]
+    },
+    {
+      "work_id": "w-out-of-the-silent-planet",
+      "scope": "metadata_and_selected_secondary_extracts",
+      "source_ids": [
+        "p4-space",
+        "p4-silent"
+      ]
+    },
+    {
+      "work_id": "w-perelandra",
+      "scope": "metadata_and_selected_secondary_extracts",
+      "source_ids": [
+        "p4-space",
+        "p4-perelandra"
+      ]
+    },
+    {
+      "work_id": "w-that-hideous-strength",
+      "scope": "metadata_and_selected_secondary_extracts",
+      "source_ids": [
+        "p4-space",
+        "p4-strength",
+        "p4-cosmic"
+      ]
+    },
+    {
+      "work_id": "w-till-we-have-faces",
+      "scope": "metadata_and_selected_secondary_extracts",
+      "source_ids": [
+        "p4-faces"
+      ]
+    },
+    {
+      "work_id": "w-the-great-divorce",
+      "scope": "metadata_and_selected_secondary_extracts",
+      "source_ids": [
+        "p4-divorce",
+        "p4-divorceframe"
+      ]
+    },
+    {
+      "work_id": "w-the-pilgrim-s-regress",
+      "scope": "metadata_and_selected_secondary_extracts",
+      "source_ids": [
+        "p4-regress"
+      ]
+    },
+    {
+      "work_id": "w-the-screwtape-letters",
+      "scope": "metadata_and_selected_secondary_extracts",
+      "source_ids": [
+        "p4-screwtape",
+        "p4-screwtapedate"
+      ]
+    },
+    {
+      "work_id": "w-boxen",
+      "scope": "metadata_and_selected_secondary_extracts",
+      "source_ids": [
+        "p4-boxen"
+      ]
+    }
+  ],
+  "narnia": [
+    {
+      "work_id": "w-the-lion-the-witch-and-the-wardrobe",
+      "publication_year": 1950,
+      "publication_order": 1,
+      "internal_order": 2,
+      "source_ids": [
+        "p4-loc",
+        "p4-hc"
+      ],
+      "ward_hypothesis": "Jupiter",
+      "hypothesis_source": "p4-ward",
+      "spoiler": "none",
+      "rights": "link_only"
+    },
+    {
+      "work_id": "w-prince-caspian",
+      "publication_year": 1951,
+      "publication_order": 2,
+      "internal_order": 4,
+      "source_ids": [
+        "p4-loc",
+        "p4-hc"
+      ],
+      "ward_hypothesis": "Mars",
+      "hypothesis_source": "p4-ward",
+      "spoiler": "none",
+      "rights": "link_only"
+    },
+    {
+      "work_id": "w-the-voyage-of-the-dawn-treader",
+      "publication_year": 1952,
+      "publication_order": 3,
+      "internal_order": 5,
+      "source_ids": [
+        "p4-loc",
+        "p4-hc"
+      ],
+      "ward_hypothesis": "Sol",
+      "hypothesis_source": "p4-ward",
+      "spoiler": "none",
+      "rights": "link_only"
+    },
+    {
+      "work_id": "w-the-silver-chair",
+      "publication_year": 1953,
+      "publication_order": 4,
+      "internal_order": 6,
+      "source_ids": [
+        "p4-loc",
+        "p4-hc"
+      ],
+      "ward_hypothesis": "Luna",
+      "hypothesis_source": "p4-ward",
+      "spoiler": "none",
+      "rights": "link_only"
+    },
+    {
+      "work_id": "w-the-horse-and-his-boy",
+      "publication_year": 1954,
+      "publication_order": 5,
+      "internal_order": 3,
+      "source_ids": [
+        "p4-loc",
+        "p4-hc"
+      ],
+      "ward_hypothesis": "Mercury",
+      "hypothesis_source": "p4-ward",
+      "spoiler": "none",
+      "rights": "link_only"
+    },
+    {
+      "work_id": "w-the-magician-s-nephew",
+      "publication_year": 1955,
+      "publication_order": 6,
+      "internal_order": 1,
+      "source_ids": [
+        "p4-loc",
+        "p4-hc"
+      ],
+      "ward_hypothesis": "Venus",
+      "hypothesis_source": "p4-ward",
+      "spoiler": "none",
+      "rights": "link_only"
+    },
+    {
+      "work_id": "w-the-last-battle",
+      "publication_year": 1956,
+      "publication_order": 7,
+      "internal_order": 7,
+      "source_ids": [
+        "p4-loc",
+        "p4-hc"
+      ],
+      "ward_hypothesis": "Saturn",
+      "hypothesis_source": "p4-ward",
+      "spoiler": "none",
+      "rights": "link_only"
+    }
+  ],
+  "components": [
+    {
+      "id": "essay:myth-became-fact",
+      "title": "Myth Became Fact",
+      "original_year": 1944,
+      "collection_id": "w-god-in-the-dock",
+      "locator": "Eerdmans 1998 pp.66–67 (host citation)",
+      "source_ids": [
+        "p4-myth"
+      ]
+    },
+    {
+      "id": "essay:bluspels",
+      "title": "Bluspels and Flalansferes: A Semantic Nightmare",
+      "original_year": 1939,
+      "collection_id": "w-selected-literary-essays",
+      "locator": "Selected Literary Essays p.265 (cited by Ward; edition to authenticate)",
+      "source_ids": [
+        "p4-bluspels",
+        "p4-essayindex"
+      ]
+    },
+    {
+      "id": "essay:fairy-stories",
+      "title": "Sometimes Fairy Stories May Say Best What's to Be Said",
+      "original_year": null,
+      "collection_title": "On Stories and Other Essays on Literature",
+      "locator": "Houghton Mifflin Harcourt 2002 p.45 (contents entry)",
+      "source_ids": [
+        "p4-fairy",
+        "p4-stories"
+      ]
+    },
+    {
+      "id": "essay:on-stories",
+      "title": "On Stories",
+      "original_year": null,
+      "collection_title": "On Stories and Other Essays on Literature",
+      "locator": null,
+      "source_ids": [
+        "p4-stories"
+      ],
+      "status": "component discovery only; original passage review pending"
+    }
+  ],
+  "chronology": [
+    {
+      "work_id": "w-boxen",
+      "event": "posthumous publication",
+      "date": "1985-05-28",
+      "source_ids": [
+        "p4-boxen"
+      ]
+    },
+    {
+      "work_id": "w-the-screwtape-letters",
+      "event": "first serial installment",
+      "date": "1941-05-02",
+      "source_ids": [
+        "p4-screwtape"
+      ]
+    },
+    {
+      "work_id": "w-the-screwtape-letters",
+      "event": "UK book publication",
+      "date": "1942-02-09",
+      "source_ids": [
+        "p4-screwtapedate"
+      ]
+    },
+    {
+      "work_id": "w-the-screwtape-letters",
+      "event": "combined edition with Toast",
+      "date": "1961-02-27",
+      "source_ids": [
+        "p4-screwtapedate"
+      ]
+    },
+    {
+      "work_id": "w-the-great-divorce",
+      "event": "reported serial range",
+      "start": "1944-11-10",
+      "end": "1945-04-14",
+      "source_ids": [
+        "p4-divorce"
+      ]
+    },
+    {
+      "work_id": "w-the-lion-the-witch-and-the-wardrobe",
+      "event": "publication year",
+      "year": 1950,
+      "source_ids": [
+        "p4-loc"
+      ]
+    },
+    {
+      "work_id": "w-prince-caspian",
+      "event": "publication year",
+      "year": 1951,
+      "source_ids": [
+        "p4-loc"
+      ]
+    },
+    {
+      "work_id": "w-the-voyage-of-the-dawn-treader",
+      "event": "publication year",
+      "year": 1952,
+      "source_ids": [
+        "p4-loc"
+      ]
+    },
+    {
+      "work_id": "w-the-silver-chair",
+      "event": "publication year",
+      "year": 1953,
+      "source_ids": [
+        "p4-loc"
+      ]
+    },
+    {
+      "work_id": "w-the-horse-and-his-boy",
+      "event": "publication year",
+      "year": 1954,
+      "source_ids": [
+        "p4-loc"
+      ]
+    },
+    {
+      "work_id": "w-the-magician-s-nephew",
+      "event": "publication year",
+      "year": 1955,
+      "source_ids": [
+        "p4-loc"
+      ]
+    },
+    {
+      "work_id": "w-the-last-battle",
+      "event": "publication year",
+      "year": 1956,
+      "source_ids": [
+        "p4-loc"
+      ]
+    }
+  ],
+  "edition_receipts": [
+    {
+      "id": "p4-ed-narnia-box",
+      "isbn": "9780008663407",
+      "publisher": "HarperCollins",
+      "type": "box_set",
+      "source_ids": [
+        "p4-hc"
+      ],
+      "original_inspected": false
+    },
+    {
+      "id": "p4-ed-stories-2002",
+      "publisher": "Houghton Mifflin Harcourt",
+      "year": 2002,
+      "type": "collection",
+      "source_ids": [
+        "p4-stories"
+      ],
+      "original_inspected": false
+    }
+  ],
+  "nodes": [
+    {
+      "id": "w-the-lion-the-witch-and-the-wardrobe",
+      "type": "work"
+    },
+    {
+      "id": "w-prince-caspian",
+      "type": "work"
+    },
+    {
+      "id": "w-the-voyage-of-the-dawn-treader",
+      "type": "work"
+    },
+    {
+      "id": "w-the-silver-chair",
+      "type": "work"
+    },
+    {
+      "id": "w-the-horse-and-his-boy",
+      "type": "work"
+    },
+    {
+      "id": "w-the-magician-s-nephew",
+      "type": "work"
+    },
+    {
+      "id": "w-the-last-battle",
+      "type": "work"
+    },
+    {
+      "id": "w-out-of-the-silent-planet",
+      "type": "work"
+    },
+    {
+      "id": "w-perelandra",
+      "type": "work"
+    },
+    {
+      "id": "w-that-hideous-strength",
+      "type": "work"
+    },
+    {
+      "id": "w-till-we-have-faces",
+      "type": "work"
+    },
+    {
+      "id": "w-the-great-divorce",
+      "type": "work"
+    },
+    {
+      "id": "w-the-pilgrim-s-regress",
+      "type": "work"
+    },
+    {
+      "id": "w-the-screwtape-letters",
+      "type": "work"
+    },
+    {
+      "id": "w-boxen",
+      "type": "work"
+    },
+    {
+      "id": "series:narnia",
+      "type": "series"
+    },
+    {
+      "id": "series:ransom",
+      "type": "series"
+    },
+    {
+      "id": "person:macdonald",
+      "type": "person"
+    },
+    {
+      "id": "person:tolkien",
+      "type": "person"
+    },
+    {
+      "id": "person:dyson",
+      "type": "person"
+    },
+    {
+      "id": "person:barfield",
+      "type": "person"
+    },
+    {
+      "id": "person:lewis",
+      "type": "person"
+    },
+    {
+      "id": "concept:supposal",
+      "type": "concept"
+    },
+    {
+      "id": "concept:pilgrimage",
+      "type": "concept"
+    },
+    {
+      "id": "concept:ethical-power",
+      "type": "concept"
+    },
+    {
+      "id": "concept:myth",
+      "type": "concept"
+    },
+    {
+      "id": "concept:meaning",
+      "type": "concept"
+    },
+    {
+      "id": "concept:reason",
+      "type": "concept"
+    },
+    {
+      "id": "concept:allegory",
+      "type": "concept"
+    },
+    {
+      "id": "concept:medieval-cosmos",
+      "type": "concept"
+    },
+    {
+      "id": "concept:fictional-voice",
+      "type": "concept"
+    },
+    {
+      "id": "concept:classical-myth",
+      "type": "concept"
+    },
+    {
+      "id": "concept:collaborative-worldbuilding",
+      "type": "concept"
+    },
+    {
+      "id": "concept:spiritual-imagination",
+      "type": "concept"
+    },
+    {
+      "id": "concept:conversion",
+      "type": "concept"
+    },
+    {
+      "id": "concept:afterlife-imagining",
+      "type": "concept"
+    },
+    {
+      "id": "hypothesis:ward",
+      "type": "hypothesis"
+    },
+    {
+      "id": "planet:jupiter",
+      "type": "planet"
+    },
+    {
+      "id": "planet:mars",
+      "type": "planet"
+    },
+    {
+      "id": "planet:sol",
+      "type": "planet"
+    },
+    {
+      "id": "planet:luna",
+      "type": "planet"
+    },
+    {
+      "id": "planet:mercury",
+      "type": "planet"
+    },
+    {
+      "id": "planet:venus",
+      "type": "planet"
+    },
+    {
+      "id": "planet:saturn",
+      "type": "planet"
+    },
+    {
+      "id": "essay:bluspels",
+      "type": "essay"
+    },
+    {
+      "id": "essay:myth-became-fact",
+      "type": "essay"
+    },
+    {
+      "id": "essay:fairy-stories",
+      "type": "essay"
+    },
+    {
+      "id": "essay:on-stories",
+      "type": "essay"
+    },
+    {
+      "id": "w-the-abolition-of-man",
+      "type": "w-the-abolition-of-man"
+    },
+    {
+      "id": "w-the-discarded-image",
+      "type": "w-the-discarded-image"
+    }
+  ],
+  "edges": [
+    {
+      "id": "p4-edge-1",
+      "subject": "w-the-lion-the-witch-and-the-wardrobe",
+      "predicate": "member_of",
+      "object": "series:narnia",
+      "claim_ids": [
+        "p4-c-orders"
+      ],
+      "classification": "documented_metadata",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p4-edge-2",
+      "subject": "w-the-lion-the-witch-and-the-wardrobe",
+      "predicate": "proposed_planetary_atmosphere",
+      "object": "planet:jupiter",
+      "claim_ids": [
+        "p4-c-ward",
+        "p4-c-barrett",
+        "p4-c-overlap"
+      ],
+      "classification": "contested_scholarly_hypothesis",
+      "spoiler": "interpretive",
+      "requires_completed_work_ids": [
+        "w-the-lion-the-witch-and-the-wardrobe"
+      ],
+      "release_eligible": false
+    },
+    {
+      "id": "p4-edge-3",
+      "subject": "w-prince-caspian",
+      "predicate": "member_of",
+      "object": "series:narnia",
+      "claim_ids": [
+        "p4-c-orders"
+      ],
+      "classification": "documented_metadata",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p4-edge-4",
+      "subject": "w-prince-caspian",
+      "predicate": "proposed_planetary_atmosphere",
+      "object": "planet:mars",
+      "claim_ids": [
+        "p4-c-ward",
+        "p4-c-barrett",
+        "p4-c-overlap"
+      ],
+      "classification": "contested_scholarly_hypothesis",
+      "spoiler": "interpretive",
+      "requires_completed_work_ids": [
+        "w-prince-caspian"
+      ],
+      "release_eligible": false
+    },
+    {
+      "id": "p4-edge-5",
+      "subject": "w-the-voyage-of-the-dawn-treader",
+      "predicate": "member_of",
+      "object": "series:narnia",
+      "claim_ids": [
+        "p4-c-orders"
+      ],
+      "classification": "documented_metadata",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p4-edge-6",
+      "subject": "w-the-voyage-of-the-dawn-treader",
+      "predicate": "proposed_planetary_atmosphere",
+      "object": "planet:sol",
+      "claim_ids": [
+        "p4-c-ward",
+        "p4-c-barrett",
+        "p4-c-overlap"
+      ],
+      "classification": "contested_scholarly_hypothesis",
+      "spoiler": "interpretive",
+      "requires_completed_work_ids": [
+        "w-the-voyage-of-the-dawn-treader"
+      ],
+      "release_eligible": false
+    },
+    {
+      "id": "p4-edge-7",
+      "subject": "w-the-silver-chair",
+      "predicate": "member_of",
+      "object": "series:narnia",
+      "claim_ids": [
+        "p4-c-orders"
+      ],
+      "classification": "documented_metadata",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p4-edge-8",
+      "subject": "w-the-silver-chair",
+      "predicate": "proposed_planetary_atmosphere",
+      "object": "planet:luna",
+      "claim_ids": [
+        "p4-c-ward",
+        "p4-c-barrett",
+        "p4-c-overlap"
+      ],
+      "classification": "contested_scholarly_hypothesis",
+      "spoiler": "interpretive",
+      "requires_completed_work_ids": [
+        "w-the-silver-chair"
+      ],
+      "release_eligible": false
+    },
+    {
+      "id": "p4-edge-9",
+      "subject": "w-the-horse-and-his-boy",
+      "predicate": "member_of",
+      "object": "series:narnia",
+      "claim_ids": [
+        "p4-c-orders"
+      ],
+      "classification": "documented_metadata",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p4-edge-10",
+      "subject": "w-the-horse-and-his-boy",
+      "predicate": "proposed_planetary_atmosphere",
+      "object": "planet:mercury",
+      "claim_ids": [
+        "p4-c-ward",
+        "p4-c-barrett",
+        "p4-c-overlap"
+      ],
+      "classification": "contested_scholarly_hypothesis",
+      "spoiler": "interpretive",
+      "requires_completed_work_ids": [
+        "w-the-horse-and-his-boy"
+      ],
+      "release_eligible": false
+    },
+    {
+      "id": "p4-edge-11",
+      "subject": "w-the-magician-s-nephew",
+      "predicate": "member_of",
+      "object": "series:narnia",
+      "claim_ids": [
+        "p4-c-orders"
+      ],
+      "classification": "documented_metadata",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p4-edge-12",
+      "subject": "w-the-magician-s-nephew",
+      "predicate": "proposed_planetary_atmosphere",
+      "object": "planet:venus",
+      "claim_ids": [
+        "p4-c-ward",
+        "p4-c-barrett",
+        "p4-c-overlap"
+      ],
+      "classification": "contested_scholarly_hypothesis",
+      "spoiler": "interpretive",
+      "requires_completed_work_ids": [
+        "w-the-magician-s-nephew"
+      ],
+      "release_eligible": false
+    },
+    {
+      "id": "p4-edge-13",
+      "subject": "w-the-last-battle",
+      "predicate": "member_of",
+      "object": "series:narnia",
+      "claim_ids": [
+        "p4-c-orders"
+      ],
+      "classification": "documented_metadata",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p4-edge-14",
+      "subject": "w-the-last-battle",
+      "predicate": "proposed_planetary_atmosphere",
+      "object": "planet:saturn",
+      "claim_ids": [
+        "p4-c-ward",
+        "p4-c-barrett",
+        "p4-c-overlap"
+      ],
+      "classification": "contested_scholarly_hypothesis",
+      "spoiler": "interpretive",
+      "requires_completed_work_ids": [
+        "w-the-last-battle"
+      ],
+      "release_eligible": false
+    },
+    {
+      "id": "p4-edge-15",
+      "subject": "w-out-of-the-silent-planet",
+      "predicate": "member_of",
+      "object": "series:ransom",
+      "claim_ids": [
+        "p4-c-trilogy"
+      ],
+      "classification": "documented_metadata",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p4-edge-16",
+      "subject": "w-perelandra",
+      "predicate": "member_of",
+      "object": "series:ransom",
+      "claim_ids": [
+        "p4-c-trilogy"
+      ],
+      "classification": "documented_metadata",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p4-edge-17",
+      "subject": "w-that-hideous-strength",
+      "predicate": "member_of",
+      "object": "series:ransom",
+      "claim_ids": [
+        "p4-c-trilogy"
+      ],
+      "classification": "documented_metadata",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p4-edge-18",
+      "subject": "series:narnia",
+      "predicate": "author_describes_as",
+      "object": "concept:supposal",
+      "claim_ids": [
+        "p4-c-supposal"
+      ],
+      "classification": "reported_author_intention",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p4-edge-19",
+      "subject": "series:narnia",
+      "predicate": "subject_of",
+      "object": "hypothesis:ward",
+      "claim_ids": [
+        "p4-c-ward",
+        "p4-c-reply"
+      ],
+      "classification": "contested_scholarly_hypothesis",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p4-edge-20",
+      "subject": "w-out-of-the-silent-planet",
+      "predicate": "interpreted_through",
+      "object": "concept:pilgrimage",
+      "claim_ids": [
+        "p4-c-voyage"
+      ],
+      "classification": "secondary_interpretation",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p4-edge-21",
+      "subject": "w-perelandra",
+      "predicate": "interpreted_through",
+      "object": "concept:spiritual-imagination",
+      "claim_ids": [
+        "p4-c-perelandra"
+      ],
+      "classification": "secondary_interpretation",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p4-edge-22",
+      "subject": "w-that-hideous-strength",
+      "predicate": "interpreted_through",
+      "object": "concept:ethical-power",
+      "claim_ids": [
+        "p4-c-power"
+      ],
+      "classification": "secondary_interpretation",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p4-edge-23",
+      "subject": "w-that-hideous-strength",
+      "predicate": "editorial_thematic_parallel",
+      "object": "w-the-abolition-of-man",
+      "claim_ids": [
+        "p4-c-power"
+      ],
+      "classification": "editorial_synthesis",
+      "spoiler": "interpretive",
+      "requires_completed_work_ids": [
+        "w-that-hideous-strength"
+      ],
+      "release_eligible": false
+    },
+    {
+      "id": "p4-edge-24",
+      "subject": "w-till-we-have-faces",
+      "predicate": "retells",
+      "object": "concept:classical-myth",
+      "claim_ids": [
+        "p4-c-psyche"
+      ],
+      "classification": "secondary_interpretation",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p4-edge-25",
+      "subject": "w-till-we-have-faces",
+      "predicate": "interpreted_through",
+      "object": "concept:conversion",
+      "claim_ids": [
+        "p4-c-faces-reading"
+      ],
+      "classification": "secondary_interpretation",
+      "spoiler": "interpretive",
+      "requires_completed_work_ids": [
+        "w-till-we-have-faces"
+      ],
+      "release_eligible": false
+    },
+    {
+      "id": "p4-edge-26",
+      "subject": "w-the-pilgrim-s-regress",
+      "predicate": "literary_form",
+      "object": "concept:allegory",
+      "claim_ids": [
+        "p4-c-regress"
+      ],
+      "classification": "secondary_interpretation",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p4-edge-27",
+      "subject": "w-the-great-divorce",
+      "predicate": "interpreted_through",
+      "object": "concept:afterlife-imagining",
+      "claim_ids": [
+        "p4-c-divorce"
+      ],
+      "classification": "secondary_interpretation",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p4-edge-28",
+      "subject": "w-the-screwtape-letters",
+      "predicate": "uses",
+      "object": "concept:fictional-voice",
+      "claim_ids": [
+        "p4-c-screwtape-voice"
+      ],
+      "classification": "documented_metadata",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p4-edge-29",
+      "subject": "w-boxen",
+      "predicate": "contains_joint_childhood_material",
+      "object": "concept:collaborative-worldbuilding",
+      "claim_ids": [
+        "p4-c-boxen"
+      ],
+      "classification": "documented_metadata",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p4-edge-30",
+      "subject": "person:macdonald",
+      "predicate": "reported_influence_on",
+      "object": "person:lewis",
+      "claim_ids": [
+        "p4-c-macdonald"
+      ],
+      "classification": "secondary_with_author_testimony",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p4-edge-31",
+      "subject": "person:tolkien",
+      "predicate": "documented_conversation_with",
+      "object": "person:lewis",
+      "claim_ids": [
+        "p4-c-tolkien"
+      ],
+      "classification": "secondary_history",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p4-edge-32",
+      "subject": "person:dyson",
+      "predicate": "documented_conversation_with",
+      "object": "person:lewis",
+      "claim_ids": [
+        "p4-c-tolkien"
+      ],
+      "classification": "secondary_history",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p4-edge-33",
+      "subject": "person:barfield",
+      "predicate": "reported_influence_on",
+      "object": "person:lewis",
+      "claim_ids": [
+        "p4-c-barfield"
+      ],
+      "classification": "institutional_biography",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p4-edge-34",
+      "subject": "essay:myth-became-fact",
+      "predicate": "examines",
+      "object": "concept:myth",
+      "claim_ids": [
+        "p4-c-myth"
+      ],
+      "classification": "hosted_primary_excerpt",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p4-edge-35",
+      "subject": "essay:bluspels",
+      "predicate": "examines",
+      "object": "concept:meaning",
+      "claim_ids": [
+        "p4-c-meaning"
+      ],
+      "classification": "hosted_primary_excerpt",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p4-edge-36",
+      "subject": "essay:bluspels",
+      "predicate": "distinguishes_role_of",
+      "object": "concept:reason",
+      "claim_ids": [
+        "p4-c-meaning"
+      ],
+      "classification": "hosted_primary_excerpt",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p4-edge-37",
+      "subject": "w-the-discarded-image",
+      "predicate": "describes",
+      "object": "concept:medieval-cosmos",
+      "claim_ids": [
+        "p4-c-discarded"
+      ],
+      "classification": "documented_metadata",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    }
+  ],
+  "pathways": [
+    {
+      "id": "p4-path-first",
+      "title": "First encounter",
+      "work_ids": [
+        "w-the-lion-the-witch-and-the-wardrobe",
+        "w-prince-caspian",
+        "w-the-voyage-of-the-dawn-treader",
+        "w-the-silver-chair",
+        "w-the-horse-and-his-boy",
+        "w-the-magician-s-nephew",
+        "w-the-last-battle"
+      ],
+      "order": "publication",
+      "rationale": "editorial default for discovery; no exclusive preference asserted"
+    },
+    {
+      "id": "p4-path-chron",
+      "title": "Internal chronology",
+      "work_ids": [
+        "w-the-magician-s-nephew",
+        "w-the-lion-the-witch-and-the-wardrobe",
+        "w-the-horse-and-his-boy",
+        "w-prince-caspian",
+        "w-the-voyage-of-the-dawn-treader",
+        "w-the-silver-chair",
+        "w-the-last-battle"
+      ],
+      "order": "internal",
+      "rationale": "publisher sequence; not exact event chronology for overlapping narrative"
+    },
+    {
+      "id": "p4-path-cosmic",
+      "title": "Cosmic imagination",
+      "work_ids": [
+        "w-out-of-the-silent-planet",
+        "w-perelandra",
+        "w-that-hideous-strength"
+      ],
+      "order": "publication"
+    },
+    {
+      "id": "p4-path-voice",
+      "title": "Perspective and moral inquiry",
+      "work_ids": [
+        "w-the-screwtape-letters",
+        "w-till-we-have-faces",
+        "w-the-great-divorce"
+      ],
+      "order": "editorial_optional"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "p4-ex-wonder",
+      "title": "Encounter before explaining",
+      "prompt": "Read an authorized work privately, then write three sensations or questions without interpreting symbols. Return to compare two possible readings.",
+      "claim_ids": [
+        "p4-c-supposal",
+        "p4-c-fairy"
+      ],
+      "classification": "original_educational_exercise",
+      "spoiler": "none",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p4-ex-supposal",
+      "title": "Supposal versus allegory",
+      "prompt": "Invent an unrelated fictional setting with an ethical dilemma. Write one fixed correspondence and one what-if scenario; compare their constraints.",
+      "claim_ids": [
+        "p4-c-supposal",
+        "p4-c-regress"
+      ],
+      "classification": "original_educational_exercise",
+      "spoiler": "none",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p4-ex-planet",
+      "title": "Test a literary hypothesis",
+      "prompt": "Before reading an essay on the planetary hypothesis, predefine observable categories and possible counterexamples. Compare competing interpretations after reading; do not count motifs as proof of intent.",
+      "claim_ids": [
+        "p4-c-ward",
+        "p4-c-barrett",
+        "p4-c-overlap"
+      ],
+      "classification": "original_educational_exercise",
+      "spoiler": "none",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p4-ex-voice",
+      "title": "Whose voice is speaking?",
+      "prompt": "Create a fictional unreliable speaker and a separate narrator. Mark what each asserts and what evidence would justify attributing a view to the author.",
+      "claim_ids": [
+        "p4-c-screwtape-voice"
+      ],
+      "classification": "original_educational_exercise",
+      "spoiler": "none",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p4-ex-myth",
+      "title": "Myth and history",
+      "prompt": "Distinguish a story's meaning, its claimed historical referent, and evidence for that referent in a fictional example. Discuss Lewis's Christian account separately.",
+      "claim_ids": [
+        "p4-c-myth",
+        "p4-c-meaning"
+      ],
+      "classification": "original_educational_exercise",
+      "spoiler": "none",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p4-ex-power",
+      "title": "Science and moral judgment",
+      "prompt": "Imagine an institution with a beneficial technology and a disputed policy. Compare empirical efficacy, consent and moral legitimacy.",
+      "claim_ids": [
+        "p4-c-power"
+      ],
+      "classification": "original_educational_exercise",
+      "spoiler": "none",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p4-ex-classical",
+      "title": "Retelling and perspective",
+      "prompt": "Retell a brief original invented fable from another observer's perspective. What can each narrator know and what remains uncertain?",
+      "claim_ids": [
+        "p4-c-psyche",
+        "p4-c-faces-reading"
+      ],
+      "classification": "original_educational_exercise",
+      "spoiler": "none",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p4-ex-childhood",
+      "title": "Collaborative worlds",
+      "prompt": "Invent a tiny imaginary setting with a partner; track coauthorship, versions and differences in assumptions.",
+      "claim_ids": [
+        "p4-c-boxen"
+      ],
+      "classification": "original_educational_exercise",
+      "spoiler": "none",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p4-ex-reading-order",
+      "title": "Sequence and surprise",
+      "prompt": "Compare the publication and internal orders without reading plot explanations. Choose an order and record why; revisit only after finishing.",
+      "claim_ids": [
+        "p4-c-orders",
+        "p4-c-qualified"
+      ],
+      "classification": "original_educational_exercise",
+      "spoiler": "none",
+      "human_tested": false,
+      "release_eligible": false
+    }
+  ],
+  "audit": {
+    "scope": "Structural and semantic review of committed records; only four source URLs reopened in this pass, no full philosophical re-collation",
+    "claims": [
+      {
+        "id": "p3-c-47-scope",
+        "status": "prior_evidence_not_freshly_reverified"
+      },
+      {
+        "id": "p3-c-47-trust",
+        "status": "prior_evidence_not_freshly_reverified"
+      },
+      {
+        "id": "p3-c-47-rule",
+        "status": "prior_evidence_not_freshly_reverified"
+      },
+      {
+        "id": "p3-c-48-distinction",
+        "status": "prior_evidence_not_freshly_reverified"
+      },
+      {
+        "id": "p3-c-48-validity",
+        "status": "prior_evidence_not_freshly_reverified"
+      },
+      {
+        "id": "p3-c-48-logical",
+        "status": "prior_evidence_not_freshly_reverified"
+      },
+      {
+        "id": "p3-c-48-explanation",
+        "status": "prior_evidence_not_freshly_reverified"
+      },
+      {
+        "id": "p3-c-48-note",
+        "status": "prior_evidence_not_freshly_reverified"
+      },
+      {
+        "id": "p3-c-60-both",
+        "status": "prior_evidence_not_freshly_reverified"
+      },
+      {
+        "id": "p3-c-60-recognition",
+        "status": "prior_evidence_not_freshly_reverified"
+      },
+      {
+        "id": "p3-c-60-evolution",
+        "status": "prior_evidence_not_freshly_reverified"
+      },
+      {
+        "id": "p3-c-60-start",
+        "status": "prior_evidence_not_freshly_reverified"
+      },
+      {
+        "id": "p3-c-60-theism",
+        "status": "prior_evidence_not_freshly_reverified"
+      },
+      {
+        "id": "p3-c-81-assessment",
+        "status": "prior_evidence_not_freshly_reverified"
+      },
+      {
+        "id": "p3-c-85-talk",
+        "status": "prior_evidence_not_freshly_reverified"
+      },
+      {
+        "id": "p3-c-smilde",
+        "status": "source_reopened_bounded_prior_claim_retained"
+      },
+      {
+        "id": "p3-c-van",
+        "status": "direct_reopen_blocked_prior_abstract_retained"
+      },
+      {
+        "id": "p3-c-sarot",
+        "status": "source_reopened_bounded_prior_claim_retained"
+      },
+      {
+        "id": "p3-c-teichmann",
+        "status": "source_reopened_bounded_prior_claim_retained"
+      },
+      {
+        "id": "p3-c-reppert",
+        "status": "source_reopened_bounded_prior_claim_retained"
+      },
+      {
+        "id": "p3-c-reliability",
+        "status": "prior_evidence_not_freshly_reverified"
+      },
+      {
+        "id": "p3-c-causal-exclusion",
+        "status": "prior_evidence_not_freshly_reverified"
+      },
+      {
+        "id": "p3-c-davidson",
+        "status": "prior_evidence_not_freshly_reverified"
+      },
+      {
+        "id": "p3-c-meaning",
+        "status": "locator_supplemented_by_p4-c-meaning"
+      },
+      {
+        "id": "p3-c-bulver",
+        "status": "prior_evidence_not_freshly_reverified"
+      },
+      {
+        "id": "p3-c-abolition",
+        "status": "prior_evidence_not_freshly_reverified"
+      }
+    ],
+    "sources": [
+      {
+        "id": "p3-appendix",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p3-smilde",
+        "status": "page_reopened"
+      },
+      {
+        "id": "p3-jis",
+        "status": "page_reopened"
+      },
+      {
+        "id": "p3-ans85",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p3-van",
+        "status": "reopen_blocked"
+      },
+      {
+        "id": "p3-reppert",
+        "status": "page_reopened"
+      },
+      {
+        "id": "p3-reppertbook",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p3-naturalism",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p3-naturalized",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p3-reliability",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p3-causation",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p3-physicalism",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p3-davidson",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p3-imagination",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p3-literary",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p3-essays",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p3-bulver",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p3-abolition",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p3-abolitioncat",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p3-moral",
+        "status": "not_reopened"
+      }
+    ],
+    "revision": [
+      {
+        "id": "rev-retained",
+        "status": "editorial_comparison_retained",
+        "note": "Needs explicit Smilde claim reference for six-paragraph statement; not proved by two early-text claims."
+      },
+      {
+        "id": "rev-terminology",
+        "status": "editorial_comparison_retained",
+        "note": "No primary edition re-collation; retained as bounded comparison."
+      },
+      {
+        "id": "rev-validity",
+        "status": "editorial_comparison_retained",
+        "note": "No primary edition re-collation; retained as bounded comparison."
+      },
+      {
+        "id": "rev-explanation",
+        "status": "editorial_comparison_retained",
+        "note": "No primary edition re-collation; retained as bounded comparison."
+      },
+      {
+        "id": "rev-recognition",
+        "status": "editorial_comparison_retained",
+        "note": "No primary edition re-collation; retained as bounded comparison."
+      },
+      {
+        "id": "rev-evolution",
+        "status": "editorial_comparison_retained",
+        "note": "Comparative expansion needs direct 1947 and 1960 collated passages."
+      },
+      {
+        "id": "rev-metaphysics",
+        "status": "editorial_comparison_retained",
+        "note": "No primary edition re-collation; retained as bounded comparison."
+      },
+      {
+        "id": "rev-reassessment",
+        "status": "editorial_comparison_retained",
+        "note": "No primary edition re-collation; retained as bounded comparison."
+      }
+    ],
+    "maps": [
+      {
+        "id": "p3-map-deductive",
+        "status": "editorial_candidate_retained",
+        "note": "Modus tollens valid, bridge premise contested; no new soundness proof."
+      },
+      {
+        "id": "p3-map-defeater",
+        "status": "editorial_candidate_retained",
+        "note": "No new human testing; distinguish claim from reconstruction."
+      },
+      {
+        "id": "p3-map-two-becauses",
+        "status": "editorial_candidate_retained",
+        "note": "No new human testing; distinguish claim from reconstruction."
+      },
+      {
+        "id": "p3-map-recognition",
+        "status": "editorial_candidate_retained",
+        "note": "No new human testing; distinguish claim from reconstruction."
+      },
+      {
+        "id": "p3-map-probabilistic",
+        "status": "editorial_candidate_retained",
+        "note": "Likelihood comparison concerns evidence's relative support, not posterior ranking; priors remain necessary."
+      },
+      {
+        "id": "p3-map-evolution",
+        "status": "editorial_candidate_retained",
+        "note": "No new human testing; distinguish claim from reconstruction."
+      },
+      {
+        "id": "p3-map-value",
+        "status": "editorial_candidate_retained",
+        "note": "No new human testing; distinguish claim from reconstruction."
+      },
+      {
+        "id": "p3-map-imagination",
+        "status": "editorial_candidate_retained",
+        "note": "No new human testing; distinguish claim from reconstruction."
+      },
+      {
+        "id": "p3-map-bulverism",
+        "status": "editorial_candidate_retained",
+        "note": "No new human testing; distinguish claim from reconstruction."
+      }
+    ],
+    "inherited_overlay": [
+      {
+        "category": "claims",
+        "count": 25,
+        "disposition": "preserved; not re-adjudicated"
+      },
+      {
+        "category": "sources",
+        "count": 22,
+        "disposition": "preserved; not re-adjudicated"
+      },
+      {
+        "category": "modules",
+        "count": 11,
+        "disposition": "preserved; not re-adjudicated"
+      },
+      {
+        "category": "editions",
+        "count": 10,
+        "disposition": "preserved; not re-adjudicated"
+      },
+      {
+        "category": "components",
+        "count": 7,
+        "disposition": "preserved; not re-adjudicated"
+      }
+    ]
+  },
+  "spoiler_policy": {
+    "default": "none_only",
+    "levels": [
+      "none",
+      "interpretive",
+      "plot",
+      "ending",
+      "unknown"
+    ],
+    "unknown": "deny",
+    "projection": "filter before serializing search results, snippets, graph edges, accessibility labels and previews; no CSS-only concealment; no raw corpus delivered to client",
+    "scope": "conceptual, no UI implementation",
+    "reveal": "explicit per-work completion or per-edge reveal; cross-work requires every affected work"
+  },
+  "release_allowlist": [],
+  "gaps": [
+    "No complete novels or full primary essays read in this pass. On Stories standalone text not inspected.",
+    "No individual novel first-edition title pages or full chapter locators verified; metadata only.",
+    "Barrett paper direct access blocked by human check; Ward reply index and interview only; no independent quantitative replication.",
+    "Narnia individual work thematic analysis beyond planetary candidates remains open; no invented plot claims.",
+    "No direct Barfield/Tolkien/MacDonald letters authenticated; reported influences only; classical source edition and cosmology details deferred.",
+    "Prior Pass III source audit partial; full 20-source re-verification not completed. Original private ZIP not freshly rehashed.",
+    "No human review, browser tests or publication rights clearance."
+  ],
+  "validation": {
+    "tests": [
+      {
+        "name": "default suppresses every interpretive edge",
+        "pass": true
+      },
+      {
+        "name": "unknown denies",
+        "pass": true
+      },
+      {
+        "name": "single completed work reveals only eligible edges",
+        "pass": true
+      },
+      {
+        "name": "both orders are permutations",
+        "pass": true
+      },
+      {
+        "name": "unique IDs and evidence joins",
+        "pass": true
+      },
+      {
+        "name": "empty release",
+        "pass": true
+      }
+    ],
+    "scope": "in-memory reference projection only, not browser or production security test"
+  }
+}
