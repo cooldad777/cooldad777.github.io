@@ -1,0 +1,108 @@
+{
+  "schema": "atlas-pass15-v1",
+  "baseline": "b9b422f10d13c104d5b3fc9fe9dc0581e70e8ba2",
+  "baselineTree": "0c32a49d757fa83e65d963c0146b5a8e4ab73a24",
+  "productionBefore": "160464be23b3cfc8bf0ae568400bb26f6d3c15e9",
+  "stage03Before": "5ee8d44ccea2f3cf7f75b4b0f127605c70235453",
+  "expectedHtmlBlob": "6855d02ec14643c98fe272aca693e5305ad8a620",
+  "htmlSHA256": "c0899f1fb05af9fb6717daae39986c7ff0076321eb279ecc5a817345e4f5479a",
+  "neonArchives": [
+    {
+      "name": "Project_Resonance_NEON_Handoff_Bundle.zip",
+      "sha256": "91c8428a3342cc0a0c60b3fd3f813ecc45ee193b1a639bd963ad5273e5006dfa",
+      "entries": 12
+    },
+    {
+      "name": "Project_Resonance_NEON_Complete_v2.zip",
+      "sha256": "f5ae693bc5597a4f72d8cdd42201d627f1172a52f1f931618ac4e0aa33289000",
+      "entries": 16
+    }
+  ],
+  "benchmark": {
+    "method": "Exact original raw synthesis methods with minimal AudioBuffer shim in Node; not full output chain. Seven pitches MIDI 40,45,50,55,59,64,76, two sample rates 44100/48000, 1s samples, target-window normalized autocorrelation 100–650ms; six-note mix scaled each note by 0.1. Random NEON excitation, timing affected by cache/warmup.",
+    "notes": 42,
+    "polyphonyRuns": 6,
+    "invalidSamples": 0,
+    "clippedMixSamples": 0,
+    "results": [
+      {
+        "engine": "XIV",
+        "maxAbsCents": 0.05,
+        "meanMs": 2.42,
+        "maxMixPeak": 0.392
+      },
+      {
+        "engine": "NEON EKS",
+        "maxAbsCents": 0.05,
+        "meanMs": 0.81,
+        "maxMixPeak": 0.369
+      },
+      {
+        "engine": "NEON dual",
+        "maxAbsCents": 1.11,
+        "meanMs": 0.84,
+        "maxMixPeak": 0.263
+      }
+    ],
+    "sixNoteRawBytes": {
+      "44100": 1058400,
+      "48000": 1152000
+    },
+    "limits": "Raw allocated sample bytes only, not JS heap or cache resident memory; no definitive speed or perceptual ranking; candidate integrated dual variant independently composed from XIV wave with detuning, not identical NEON dual DSP."
+  },
+  "audit": [
+    "NEON dual cache omits duration; 1.4s request returns prior 1s buffer at same parameters, reproduced at both rates.",
+    "NEON EKS cache omits decayRho; different decay values returned same buffer at both rates.",
+    "NEON Observatory named WEBGL but calls getContext('2d'); disconnected BFS returns [start,end] implying a path.",
+    "NEON Chamber sympathetic sources not in active map; dampAll only stops tracked main sources. Prior NEON mobile voice-leading layout overflow retained in original; replacement candidate verified within viewport."
+  ],
+  "implementation": "Additive XIV-derived four-lab candidate. 36 accessible fret buttons, monophonic canvas drag audition, illustrative decaying string motion, three engine choices, procedural stereo 140ms modal convolution, gentle sympathetic open-string response, eight per-beat dynamics sliders, ±45ms melody timing, absolute clock loop boundary with lookahead, one transport and explicit editorial adjacency. Uses fresh PCM buffers rather than adopting defective caches. Keeps seven existing publisher cues; no invented timestamps. Prior applications and NEON archives not altered.",
+  "browser": {
+    "method": "Chromium headless muted, exact HTML via set_content; injected localStorage mock, not native persistence. Real DOM and Web Audio; AudioContext.suspend used for interruption test, not OS interruption.",
+    "viewports": [
+      [
+        1280,
+        800
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        320,
+        568
+      ]
+    ],
+    "checksPerViewport": [
+      "filtered_storage",
+      "no_overflow",
+      "blind_initial",
+      "36_accessible_frets",
+      "touch_fret",
+      "body_graph",
+      "stop_audition",
+      "keyboard_sympathetic",
+      "dual_play",
+      "exclusive_b",
+      "switch_stops",
+      "silent",
+      "voice_filter",
+      "contour",
+      "timing",
+      "reset_contour",
+      "progress",
+      "gapless_scheduled_boundary",
+      "loop_stops",
+      "osc_fallback",
+      "interrupt_stop",
+      "resume",
+      "related",
+      "storage_mock",
+      "export",
+      "no_errors"
+    ],
+    "passed": 78,
+    "failed": 0
+  },
+  "limitations": "Loop continuity verified scheduled boundary equality only, not measured continuous output under load. Mobile emulation, not physical iPhone or VoiceOver; no human listening or full final-bus clipping/heap profiling. Canvas drag not independently exercised in browser suite; fret buttons tested. 3D Observatory and original NEON gestural prototype remain separate, not fully integrated; no complete 29-module migration. No rights/cultural/musician approval. No deployment."
+}
