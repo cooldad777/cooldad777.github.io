@@ -1,0 +1,3206 @@
+{
+  "schema_version": 9,
+  "baseline": "97f531bef8f5cfd46f9575349565cdee81c24265",
+  "sources": [
+    {
+      "id": "p8-pbs-love",
+      "url": "https://www.pbs.org/wgbh/questionofgod/ownwords/loves.html",
+      "author": "PBS",
+      "kind": "hosted_primary_excerpt",
+      "locator": "The Four Loves (1960), VI, Charity; pagination absent",
+      "review": "selected passage read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    },
+    {
+      "id": "p8-need",
+      "url": "https://www.cslewisinstitute.org/resources/reflections-february-2014/",
+      "author": "CS Lewis Institute",
+      "kind": "hosted_primary_excerpt",
+      "locator": "The Four Loves, Inspirational Press 1984 p.214, introduction",
+      "review": "selected excerpt and citation read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    },
+    {
+      "id": "p8-friend",
+      "url": "https://www.cslewisinstitute.org/resources/reflections-on-friendship/",
+      "author": "CS Lewis Institute",
+      "kind": "hosted_primary_excerpt",
+      "locator": "The Four Loves, Harcourt 1988 pp.65–66,70–72",
+      "review": "selected excerpt and citation read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    },
+    {
+      "id": "p8-affection",
+      "url": "https://www.cslewisinstitute.org/resources/reflections-february-2016/",
+      "author": "CS Lewis Institute",
+      "kind": "hosted_primary_excerpt",
+      "locator": "The Four Loves, Inspirational Press 1986 pp.239–240",
+      "review": "selected excerpt and citation read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    },
+    {
+      "id": "p8-divine",
+      "url": "https://www.cslewisinstitute.org/resources/reflections-herein-is-love/",
+      "author": "CS Lewis Institute",
+      "kind": "hosted_primary_excerpt",
+      "locator": "The Four Loves, HarperOne 2017 pp.161–162",
+      "review": "selected excerpt and citation read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    },
+    {
+      "id": "p8-marriage",
+      "url": "https://www.cslewisinstitute.org/resources/reflections-december-2005/",
+      "author": "CS Lewis Institute",
+      "kind": "hosted_primary_excerpt",
+      "locator": "Mere Christianity, Touchstone 1996 pp.100,115",
+      "review": "selected excerpt and citation read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    },
+    {
+      "id": "p8-lovecrit",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/heyj.14146",
+      "author": "Jason Lepojärvi",
+      "kind": "scholarly_abstract",
+      "locator": "Heythrop Journal 63 (2022) pp.1109–1123",
+      "review": "abstract only",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    },
+    {
+      "id": "p8-companion",
+      "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-c-s-lewis/on-love/8362EE249EADCE223906AE5A9AD63CF3",
+      "author": "Cambridge Companion",
+      "kind": "scholarly_abstract",
+      "locator": "2010 ch.11 pp.146–159",
+      "review": "chapter summary",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    },
+    {
+      "id": "p8-nygren",
+      "url": "https://researchportal.helsinki.fi/en/publications/c-s-lewis-and-the-nygren-debate/",
+      "author": "University of Helsinki",
+      "kind": "scholarly_abstract",
+      "locator": "Lewis and the Nygren Debate",
+      "review": "search extract; direct open failed",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    },
+    {
+      "id": "p8-history",
+      "url": "https://christianhistoryinstitute.org/magazine/article/to-love-at-all-is-to-be-vulnerable",
+      "author": "Christian History",
+      "kind": "secondary_with_reported_letters",
+      "locator": "May 1 1958 letter, 1930s reading, Carnell letter, recording history",
+      "review": "selected article text read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    },
+    {
+      "id": "p8-augustine",
+      "url": "https://digitalcommons.stmarys-ca.edu/school-liberal-arts-faculty-works/1137/",
+      "author": "Joseph Zepeda",
+      "kind": "scholarly_abstract",
+      "locator": "JIS 2(2) 2012 pp.5–26",
+      "review": "abstract read; full text not read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    },
+    {
+      "id": "p8-kempis",
+      "url": "https://www.lewisiana.nl/malcolmquotes/",
+      "author": "Arend Smilde",
+      "kind": "annotation_index",
+      "locator": "Letters to Malcolm 2/1; possible Imitation I.10",
+      "review": "annotation read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    },
+    {
+      "id": "p8-imitation",
+      "url": "https://www.ccel.org/ccel/kempis/imitation.ONE.9.html",
+      "author": "CCEL",
+      "kind": "primary_translation_extract",
+      "locator": "Imitation I.9; translator not checked",
+      "review": "search extract only; contextual not exact source of allusion",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    },
+    {
+      "id": "p8-macdonald",
+      "url": "https://www.cslewisinstitute.org/resources/profiles-in-faith-george-macdonald/",
+      "author": "CS Lewis Institute",
+      "kind": "secondary_with_author_testimony",
+      "locator": "Anthology preface and Great Divorce discussion",
+      "review": "selected page read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    },
+    {
+      "id": "p8-pbs-grief",
+      "url": "https://www.pbs.org/wgbh/questionofgod/ownwords/grief.html",
+      "author": "PBS",
+      "kind": "hosted_primary_excerpt",
+      "locator": "A Grief Observed (1961) chapters 1–3",
+      "review": "selected excerpt read; page numbers not supplied",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    },
+    {
+      "id": "p8-grief",
+      "url": "https://www.cslewisinstitute.org/resources/reflections-july-2008/",
+      "author": "CS Lewis Institute",
+      "kind": "hosted_primary_excerpt",
+      "locator": "A Grief Observed, HarperSanFrancisco 1996 pp.5–7,46",
+      "review": "selected excerpt read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    },
+    {
+      "id": "p8-griefcrit",
+      "url": "https://www.cslewisinstitute.org/resources/a-grief-observed/",
+      "author": "CS Lewis Institute contributor",
+      "kind": "secondary_with_primary_excerpts",
+      "locator": "A Grief Observed, HarperSanFrancisco 2001 pp.4,28,30,37,64–67,75",
+      "review": "selected passages and footnotes read; commentary not clinical",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    },
+    {
+      "id": "p8-pain",
+      "url": "https://www.cslewisinstitute.org/resources/reflections-may-2020/",
+      "author": "CS Lewis Institute",
+      "kind": "hosted_primary_excerpt",
+      "locator": "The Problem of Pain, Touchstone 1996 pp.98–99 ch.7",
+      "review": "selected passage read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    },
+    {
+      "id": "p8-malcolm",
+      "url": "https://www.cslewisinstitute.org/resources/reflections-march-2022/",
+      "author": "CS Lewis Institute",
+      "kind": "hosted_primary_excerpt",
+      "locator": "Letters to Malcolm, Harcourt 1992 Letter V pp.25–26",
+      "review": "selected passage read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    },
+    {
+      "id": "p8-glory",
+      "url": "https://www.cslewisinstitute.org/resources/reflections-april-2019/",
+      "author": "CS Lewis Institute",
+      "kind": "hosted_primary_excerpt",
+      "locator": "The Weight of Glory, HarperSanFrancisco 1980 pp.41–45 (prior cited locator)",
+      "review": "selected passage read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    },
+    {
+      "id": "p8-forgive",
+      "url": "https://www.cslewisinstitute.org/resources/reflections-january-2007/",
+      "author": "CS Lewis Institute",
+      "kind": "hosted_primary_excerpt",
+      "locator": "The Weight of Glory, Simon & Schuster 1996 pp.135–136",
+      "review": "selected excerpt and citation read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    },
+    {
+      "id": "p8-pbs-mere",
+      "url": "https://www.pbs.org/wgbh/questionofgod/ownwords/mere2.html",
+      "author": "PBS",
+      "kind": "hosted_primary_excerpt",
+      "locator": "Mere Christianity (1952) book III chs.7,9",
+      "review": "selected passage read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    },
+    {
+      "id": "p8-virtue",
+      "url": "https://www.cslewisinstitute.org/resources/reflections-july-2019/",
+      "author": "CS Lewis Institute",
+      "kind": "hosted_primary_excerpt",
+      "locator": "Mere Christianity, Touchstone 1996 pp.75–77",
+      "review": "selected excerpt read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    },
+    {
+      "id": "p8-toy",
+      "url": "https://www.cslewisinstitute.org/resources/reflections-december-2021/",
+      "author": "CS Lewis Institute",
+      "kind": "hosted_primary_excerpt_lead",
+      "locator": "Mere Christianity book IV, The Obstinate Toy Soldiers",
+      "review": "search extract only; edition unresolved",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    },
+    {
+      "id": "p8-screwtape",
+      "url": "https://www.cslewisinstitute.org/resources/reflections-october-2018/",
+      "author": "CS Lewis Institute",
+      "kind": "hosted_fictional_excerpt",
+      "locator": "The Screwtape Letters, HarperSanFrancisco 2001 pp.69–73",
+      "review": "selected excerpt read; fictional speaker",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    },
+    {
+      "id": "p8-divorce",
+      "url": "https://www.cslewisinstitute.org/resources/reflections-march-2013/",
+      "author": "CS Lewis Institute",
+      "kind": "hosted_primary_excerpt",
+      "locator": "The Great Divorce, Touchstone 1996 pp.9–11 preface",
+      "review": "selected excerpt read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    },
+    {
+      "id": "p8-pbs-joy",
+      "url": "https://www.pbs.org/wgbh/questionofgod/ownwords/joy.html",
+      "author": "PBS",
+      "kind": "hosted_autobiographical_excerpt",
+      "locator": "Surprised by Joy (1955) ch.XIV",
+      "review": "selected passage read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    },
+    {
+      "id": "p8-joyobedience",
+      "url": "https://www.cslewisinstitute.org/resources/reflections-january-2013/",
+      "author": "CS Lewis Institute",
+      "kind": "hosted_autobiographical_excerpt",
+      "locator": "Surprised by Joy, Fontana 1959 pp.184–185",
+      "review": "excerpt metadata and introduction read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    },
+    {
+      "id": "p8-faces",
+      "url": "https://www.cslewis.com/a-way-into-till-we-have-faces/",
+      "author": "Bruce Edwards / official Lewis site",
+      "kind": "secondary_interpretation",
+      "locator": "literary interpretation; prior Pass IV receipt",
+      "review": "page reopened; selected scope only",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    },
+    {
+      "id": "p8-willard-interview",
+      "url": "https://www.lewissociety.org/willard-interview/",
+      "author": "Luci Shaw / Dallas Willard",
+      "kind": "published_interview_reprint",
+      "locator": "Radix vol.27 no.2, question about divine hiddenness",
+      "review": "selected exchange read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    },
+    {
+      "id": "p8-willard-body",
+      "url": "https://dwillard.org/resources/articles/the-human-body-and-spiritual-growth",
+      "author": "Dallas Willard",
+      "kind": "author_article",
+      "locator": "opening definition of formation and grace/effort",
+      "review": "selected paragraphs read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    },
+    {
+      "id": "p8-willard-video",
+      "url": "https://dwillard.org/resources/video/the-influence-of-c-s-lewis",
+      "author": "Willard estate site",
+      "kind": "blocked_media_page",
+      "locator": "prior 2010 metadata; no new retrieval",
+      "review": "blocked",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    },
+    {
+      "id": "p8-hiddenness",
+      "url": "https://plato.stanford.edu/entries/divine-hiddenness/",
+      "author": "Stanford Encyclopedia of Philosophy",
+      "kind": "scholarly_reference",
+      "locator": "nonresistant nonbelief and trauma discussion",
+      "review": "selected text read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    },
+    {
+      "id": "p8-joint",
+      "url": "https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en.html",
+      "author": "Catholic/Lutheran dialogue",
+      "kind": "institutional_theological_text",
+      "locator": "sections 4.5–4.7, paragraphs 31–37",
+      "review": "selected text read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    },
+    {
+      "id": "p8-ccc",
+      "url": "https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_2.html",
+      "author": "Catholic Catechism",
+      "kind": "institutional_theological_text",
+      "locator": "paras.1989–1995",
+      "review": "selected text read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    },
+    {
+      "id": "p8-wels",
+      "url": "https://wels.net/faq/joint-declaration-on-the-doctrine-of-justification/",
+      "author": "Wisconsin Evangelical Lutheran Synod",
+      "kind": "denominational_response",
+      "locator": "objections to Joint Declaration",
+      "review": "search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    },
+    {
+      "id": "p8-philia",
+      "url": "https://cslewisofficial.substack.com/p/the-original-recordings",
+      "author": "official Lewis publisher",
+      "kind": "media_metadata",
+      "locator": "Feb 7 2025, 2:33, player unsupported",
+      "review": "page read; no playback",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    },
+    {
+      "id": "p8-googlelove",
+      "url": "https://books.google.com/books/about/The_Four_Loves.html?id=oXB_bmRNDGwC",
+      "author": "Google Books publisher metadata",
+      "kind": "catalogue_description",
+      "locator": "1971 listing",
+      "review": "description read; not primary passage",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "original_full_edition_examined": false
+    }
+  ],
+  "claims": [
+    {
+      "id": "p8-c-need",
+      "source_ids": [
+        "p8-need"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis treats human dependence on God as a legitimate and central aspect of love, not as inherently selfish.",
+      "locator": "The Four Loves, Inspirational Press 1984 p.214, introduction",
+      "review_state": "selected excerpt and citation read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-gift",
+      "source_ids": [
+        "p8-divine"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis starts his account of divine love with God's initiative and generosity rather than unmet divine need.",
+      "locator": "The Four Loves, HarperOne 2017 pp.161–162",
+      "review_state": "selected excerpt and citation read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-analogy",
+      "source_ids": [
+        "p8-divine"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis explicitly limits the precision of theological models and acknowledges the need for correction by other models.",
+      "locator": "The Four Loves, HarperOne 2017 pp.161–162",
+      "review_state": "selected excerpt and citation read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-natural",
+      "source_ids": [
+        "p8-pbs-love"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis distinguishes naturally occurring gift-love from divine gift-love; similarity to divine generosity is not identical to spiritual approach.",
+      "locator": "The Four Loves (1960), VI, Charity; pagination absent",
+      "review_state": "selected passage read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-good",
+      "source_ids": [
+        "p8-pbs-love"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis contrasts generosity biased toward the giver's preferred benefits with divine gift-love directed toward the beloved's good.",
+      "locator": "The Four Loves (1960), VI, Charity; pagination absent",
+      "review_state": "selected passage read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-enemies",
+      "source_ids": [
+        "p8-pbs-love"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis presents divine gift-love as enabling love for those to whom natural attraction does not draw us.",
+      "locator": "The Four Loves (1960), VI, Charity; pagination absent",
+      "review_state": "selected passage read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-freedom",
+      "source_ids": [
+        "p8-pbs-love"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis presents the human will as something freely offered back to God despite dependence on God.",
+      "locator": "The Four Loves (1960), VI, Charity; pagination absent",
+      "review_state": "selected passage read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-neighbor",
+      "source_ids": [
+        "p8-pbs-love"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis connects practical service of strangers with service to Christ and interprets Matthew 25 in this connection.",
+      "locator": "The Four Loves (1960), VI, Charity; pagination absent",
+      "review_state": "selected passage read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-superneed",
+      "source_ids": [
+        "p8-pbs-love"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis distinguishes supernatural need-love toward God and toward other people from natural need and divine gift-love.",
+      "locator": "The Four Loves (1960), VI, Charity; pagination absent",
+      "review_state": "selected passage read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-appreciative",
+      "source_ids": [
+        "p8-pbs-love"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis distinguishes appreciative love toward God, or adoration, from supernatural need-love.",
+      "locator": "The Four Loves (1960), VI, Charity; pagination absent",
+      "review_state": "selected passage read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-friend",
+      "source_ids": [
+        "p8-friend"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Shared concern for a question can form friendship even where friends disagree about the answer.",
+      "locator": "The Four Loves, Harcourt 1988 pp.65–66,70–72",
+      "review_state": "selected excerpt and citation read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-affection",
+      "source_ids": [
+        "p8-affection"
+      ],
+      "classification": "documented_statement_with_fictional_illustration",
+      "proposition": "Lewis uses a fictional domestic example to critique gift-like care that overrides the recipient's wishes.",
+      "locator": "The Four Loves, Inspirational Press 1986 pp.239–240",
+      "review_state": "selected excerpt and citation read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-eros",
+      "source_ids": [
+        "p8-googlelove"
+      ],
+      "classification": "publisher_description",
+      "proposition": "Publisher describes eros as passionate love, capable of conflicting with happiness; exact chapter V passage remains to verify.",
+      "locator": "1971 listing",
+      "review_state": "description read; not primary passage",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-commitment",
+      "source_ids": [
+        "p8-marriage"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis distinguishes initial romantic feeling from durable committed love in marriage.",
+      "locator": "Mere Christianity, Touchstone 1996 pp.100,115",
+      "review_state": "selected excerpt and citation read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-charity-will",
+      "source_ids": [
+        "p8-marriage"
+      ],
+      "classification": "documented_statement",
+      "proposition": "In Mere Christianity Lewis characterizes Christian love in relation to the will rather than an emotion alone.",
+      "locator": "Mere Christianity, Touchstone 1996 pp.100,115",
+      "review_state": "selected excerpt and citation read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-taxonomy",
+      "source_ids": [
+        "p8-lovecrit"
+      ],
+      "classification": "scholarly_interpretation",
+      "proposition": "Lepojärvi challenges oversimplified readings of the taxonomy, concept of love and meaning of charity and distinguishes radio talks from book.",
+      "locator": "Heythrop Journal 63 (2022) pp.1109–1123",
+      "review_state": "abstract only",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-natural-distortion",
+      "source_ids": [
+        "p8-companion"
+      ],
+      "classification": "scholarly_interpretation",
+      "proposition": "The Cambridge chapter summary describes natural loves as good yet liable to distortion apart from their transformation by charity.",
+      "locator": "2010 ch.11 pp.146–159",
+      "review_state": "chapter summary",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-nygren",
+      "source_ids": [
+        "p8-nygren"
+      ],
+      "classification": "scholarly_interpretation",
+      "proposition": "The Helsinki record identifies Nygren's work as a partial context for Lewis's Four Loves.",
+      "locator": "Lewis and the Nygren Debate",
+      "review_state": "search extract; direct open failed",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-nygren-letters",
+      "source_ids": [
+        "p8-history"
+      ],
+      "classification": "reported_contemporary_testimony",
+      "proposition": "Historical author reports Lewis read Nygren in the 1930s and acknowledged influence in a Carnell letter while disagreeing with much of it.",
+      "locator": "May 1 1958 letter, 1930s reading, Carnell letter, recording history",
+      "review_state": "selected article text read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-nygren-critique",
+      "source_ids": [
+        "p8-history"
+      ],
+      "classification": "secondary_interpretation",
+      "proposition": "Historical author reads Lewis's treatment of need-love as implicit criticism of Nygren's sharp contrast between eros and agape.",
+      "locator": "May 1 1958 letter, 1930s reading, Carnell letter, recording history",
+      "review_state": "selected article text read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-kempis-four",
+      "source_ids": [
+        "p8-history"
+      ],
+      "classification": "reported_textual_reference",
+      "proposition": "Historical article identifies Lewis's use of an Imitation of Christ quotation in The Four Loves; exact source passage not established here.",
+      "locator": "May 1 1958 letter, 1930s reading, Carnell letter, recording history",
+      "review_state": "selected article text read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-kempis-malcolm",
+      "source_ids": [
+        "p8-kempis"
+      ],
+      "classification": "scholarly_annotation",
+      "proposition": "Smilde identifies an allusion to the Imitation in Malcolm Letter II, but cannot securely locate the passage.",
+      "locator": "Letters to Malcolm 2/1; possible Imitation I.10",
+      "review_state": "annotation read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-kempis-context",
+      "source_ids": [
+        "p8-imitation"
+      ],
+      "classification": "primary_translation_extract",
+      "proposition": "Imitation I.9 treats obedience and humility; context only, not the identified source of Lewis's reference.",
+      "locator": "Imitation I.9; translator not checked",
+      "review_state": "search extract only; contextual not exact source of allusion",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-augustine",
+      "source_ids": [
+        "p8-augustine"
+      ],
+      "classification": "scholarly_interpretation",
+      "proposition": "Zepeda reports Lewis's criticism of Augustine's response to bereavement in Confessions IV.",
+      "locator": "JIS 2(2) 2012 pp.5–26",
+      "review_state": "abstract read; full text not read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-augustine-objection",
+      "source_ids": [
+        "p8-augustine"
+      ],
+      "classification": "scholarly_counterargument",
+      "proposition": "Zepeda argues Lewis misreads Augustine and proposes that both writers are concerned with recognizing the beloved truthfully.",
+      "locator": "JIS 2(2) 2012 pp.5–26",
+      "review_state": "abstract read; full text not read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-macdonald",
+      "source_ids": [
+        "p8-macdonald"
+      ],
+      "classification": "reported_author_testimony",
+      "proposition": "The Institute cites Lewis's explicit acknowledgment of MacDonald as his literary master.",
+      "locator": "Anthology preface and Great Divorce discussion",
+      "review_state": "selected page read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-macdonald-distinct",
+      "source_ids": [
+        "p8-macdonald"
+      ],
+      "classification": "secondary_interpretation",
+      "proposition": "The contributor notes MacDonald's distinctive understanding of punishment and salvation; influence does not establish identical doctrine.",
+      "locator": "Anthology preface and Great Divorce discussion",
+      "review_state": "selected page read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-grief-other",
+      "source_ids": [
+        "p8-pbs-grief"
+      ],
+      "classification": "documented_autobiographical_statement",
+      "proposition": "Lewis values marriage's encounter with another person distinct from his own mental representations.",
+      "locator": "A Grief Observed (1961) chapters 1–3",
+      "review_state": "selected excerpt read; page numbers not supplied",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-grief-memory",
+      "source_ids": [
+        "p8-pbs-grief"
+      ],
+      "classification": "documented_autobiographical_statement",
+      "proposition": "Lewis distinguishes his deceased beloved from his own memories and imagined representations of her.",
+      "locator": "A Grief Observed (1961) chapters 1–3",
+      "review_state": "selected excerpt read; page numbers not supplied",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-grief-doubt",
+      "source_ids": [
+        "p8-grief"
+      ],
+      "classification": "documented_autobiographical_statement",
+      "proposition": "Lewis describes fearing a disturbing conception of God's character during grief, distinct from simply denying God's existence.",
+      "locator": "A Grief Observed, HarperSanFrancisco 1996 pp.5–7,46",
+      "review_state": "selected excerpt read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-grief-change",
+      "source_ids": [
+        "p8-grief"
+      ],
+      "classification": "documented_autobiographical_statement",
+      "proposition": "A later passage describes a change in Lewis's experienced sense of divine absence; no universal timeline implied.",
+      "locator": "A Grief Observed, HarperSanFrancisco 1996 pp.5–7,46",
+      "review_state": "selected excerpt read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-grief-julian",
+      "source_ids": [
+        "p8-griefcrit"
+      ],
+      "classification": "reported_textual_reference",
+      "proposition": "The commentator identifies Lewis's citation of Julian of Norwich at p.65 of the cited 2001 edition.",
+      "locator": "A Grief Observed, HarperSanFrancisco 2001 pp.4,28,30,37,64–67,75",
+      "review_state": "selected passages and footnotes read; commentary not clinical",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-pain-not-good",
+      "source_ids": [
+        "p8-pain"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis explicitly denies that suffering is inherently good.",
+      "locator": "The Problem of Pain, Touchstone 1996 pp.98–99 ch.7",
+      "review_state": "selected passage read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-pain-mercy",
+      "source_ids": [
+        "p8-pain"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis distinguishes possible redemptive consequences from justification of wrongdoing and treats relieving another's suffering as a good.",
+      "locator": "The Problem of Pain, Touchstone 1996 pp.98–99 ch.7",
+      "review_state": "selected passage read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-prayer-act",
+      "source_ids": [
+        "p8-malcolm"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis's reflection on the Lord's Prayer includes asking for enablement to act, not only to submit.",
+      "locator": "Letters to Malcolm, Harcourt 1992 Letter V pp.25–26",
+      "review_state": "selected passage read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-prayer-gifts",
+      "source_ids": [
+        "p8-malcolm"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis considers receptivity to unexpected blessings as another aspect of submission.",
+      "locator": "Letters to Malcolm, Harcourt 1992 Letter V pp.25–26",
+      "review_state": "selected passage read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-glory",
+      "source_ids": [
+        "p8-glory"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis reflects on the scriptural idea of being known by God as part of his account of glory.",
+      "locator": "The Weight of Glory, HarperSanFrancisco 1980 pp.41–45 (prior cited locator)",
+      "review_state": "selected passage read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-forgive",
+      "source_ids": [
+        "p8-forgive"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis distinguishes excusing a wrong from forgiving what remains genuinely culpable.",
+      "locator": "The Weight of Glory, Simon & Schuster 1996 pp.135–136",
+      "review_state": "selected excerpt and citation read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-enemy",
+      "source_ids": [
+        "p8-pbs-mere"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis argues that love for enemies does not require fond feelings or denying wrongdoing.",
+      "locator": "Mere Christianity (1952) book III chs.7,9",
+      "review_state": "selected passage read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-virtue",
+      "source_ids": [
+        "p8-virtue"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis distinguishes isolated outward compliance from formation of the inner quality of virtue.",
+      "locator": "Mere Christianity, Touchstone 1996 pp.75–77",
+      "review_state": "selected excerpt read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-incarnation",
+      "source_ids": [
+        "p8-toy"
+      ],
+      "classification": "hosted_excerpt_discovery",
+      "proposition": "Search extract identifies Book IV's toy soldier analogy as connected to the Incarnation and becoming children of God; full passage verification pending.",
+      "locator": "Mere Christianity book IV, The Obstinate Toy Soldiers",
+      "review_state": "search extract only; edition unresolved",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-humility",
+      "source_ids": [
+        "p8-screwtape"
+      ],
+      "classification": "fictional_voice_interpreted",
+      "proposition": "The fictional demon's advice represents self-absorbed pride as a distortion of humility; interpret inverted narrative voice, not direct author command.",
+      "locator": "The Screwtape Letters, HarperSanFrancisco 2001 pp.69–73",
+      "review_state": "selected excerpt read; fictional speaker",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-choice",
+      "source_ids": [
+        "p8-divorce"
+      ],
+      "classification": "documented_author_preface",
+      "proposition": "Lewis's preface distinguishes undoing evil from its gradual development into good and insists on a meaningful distinction between heaven and hell.",
+      "locator": "The Great Divorce, Touchstone 1996 pp.9–11 preface",
+      "review_state": "selected excerpt read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-joy",
+      "source_ids": [
+        "p8-pbs-joy"
+      ],
+      "classification": "documented_autobiographical_statement",
+      "proposition": "Lewis recounts coming to regard longing as directed beyond the experience of longing itself.",
+      "locator": "Surprised by Joy (1955) ch.XIV",
+      "review_state": "selected passage read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-faces",
+      "source_ids": [
+        "p8-augustine"
+      ],
+      "classification": "scholarly_interpretation",
+      "proposition": "Zepeda reads Till We Have Faces alongside Confessions IV through incomplete love and limitations of self-knowledge.",
+      "locator": "JIS 2(2) 2012 pp.5–26",
+      "review_state": "abstract read; full text not read",
+      "spoiler": "interpretive",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-willard-use",
+      "source_ids": [
+        "p8-willard-interview"
+      ],
+      "classification": "documented_author_testimony",
+      "proposition": "Willard tells Shaw that he used a Screwtape passage in The Divine Conspiracy to illuminate divine hiddenness.",
+      "locator": "Radix vol.27 no.2, question about divine hiddenness",
+      "review_state": "selected exchange read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-willard-hidden",
+      "source_ids": [
+        "p8-willard-interview"
+      ],
+      "classification": "documented_author_statement",
+      "proposition": "Willard interprets divine hiddenness partly through God's unwillingness to overwhelm human choice.",
+      "locator": "Radix vol.27 no.2, question about divine hiddenness",
+      "review_state": "selected exchange read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-willard-formation",
+      "source_ids": [
+        "p8-willard-body"
+      ],
+      "classification": "documented_author_statement",
+      "proposition": "Willard describes spiritual formation as taking on the character of Christ through grace-supported active participation.",
+      "locator": "opening definition of formation and grace/effort",
+      "review_state": "selected paragraphs read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-willard-community",
+      "source_ids": [
+        "p8-willard-body"
+      ],
+      "classification": "documented_author_statement",
+      "proposition": "Willard emphasizes supportive Christian fellowship and embodied action in formation.",
+      "locator": "opening definition of formation and grace/effort",
+      "review_state": "selected paragraphs read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-hidden-objection",
+      "source_ids": [
+        "p8-hiddenness"
+      ],
+      "classification": "scholarly_counterargument",
+      "proposition": "The divine hiddenness literature treats sincere nonresistant nonbelief as a challenge to perfect divine love; religious trauma complicates assumptions about resistance.",
+      "locator": "nonresistant nonbelief and trauma discussion",
+      "review_state": "selected text read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-joint",
+      "source_ids": [
+        "p8-joint"
+      ],
+      "classification": "institutional_doctrinal_statement",
+      "proposition": "The Catholic-Lutheran declaration affirms good works as fruits of justification and describes shared and distinct understandings.",
+      "locator": "sections 4.5–4.7, paragraphs 31–37",
+      "review_state": "selected text read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-ccc",
+      "source_ids": [
+        "p8-ccc"
+      ],
+      "classification": "institutional_doctrinal_statement",
+      "proposition": "Catholic Catechism describes justification as gracious initiative involving inner renewal and human cooperation made possible by grace.",
+      "locator": "paras.1989–1995",
+      "review_state": "selected text read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-wels",
+      "source_ids": [
+        "p8-wels"
+      ],
+      "classification": "institutional_doctrinal_disagreement",
+      "proposition": "WELS criticizes the Joint Declaration's treatment of justification and merit; do not equate all Lutheran positions.",
+      "locator": "objections to Joint Declaration",
+      "review_state": "search extract",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-media",
+      "source_ids": [
+        "p8-philia"
+      ],
+      "classification": "publisher_metadata",
+      "proposition": "Official excerpt is attributed to original Episcopal recordings; playback unsupported in retrieved page.",
+      "locator": "Feb 7 2025, 2:33, player unsupported",
+      "review_state": "page read; no playback",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-c-joy-obedience",
+      "source_ids": [
+        "p8-joyobedience"
+      ],
+      "classification": "secondary_with_primary_excerpt",
+      "proposition": "Institute frames Lewis's conversion recollection around recognition of God's claim to obedience; exact passage remains to verify beyond returned excerpt.",
+      "locator": "Surprised by Joy, Fontana 1959 pp.184–185",
+      "review_state": "excerpt metadata and introduction read",
+      "spoiler": "none",
+      "release_eligible": false
+    }
+  ],
+  "works": [
+    {
+      "work_id": "w-the-four-loves",
+      "source_ids": [
+        "p8-need",
+        "p8-friend",
+        "p8-affection",
+        "p8-divine",
+        "p8-pbs-love",
+        "p8-googlelove"
+      ],
+      "scope": "selected introduction and chapter VI, affection/friendship excerpts; Eros metadata only",
+      "complete_edition_examined": false,
+      "release_eligible": false
+    },
+    {
+      "work_id": "w-a-grief-observed",
+      "source_ids": [
+        "p8-pbs-grief",
+        "p8-grief",
+        "p8-griefcrit"
+      ],
+      "scope": "selected passages, not full notebook",
+      "complete_edition_examined": false,
+      "release_eligible": false
+    },
+    {
+      "work_id": "w-the-problem-of-pain",
+      "source_ids": [
+        "p8-pain"
+      ],
+      "scope": "chapter VII excerpt",
+      "complete_edition_examined": false,
+      "release_eligible": false
+    },
+    {
+      "work_id": "w-letters-to-malcolm-chiefly-on-prayer",
+      "source_ids": [
+        "p8-malcolm",
+        "p8-kempis"
+      ],
+      "scope": "Letter V and scholarly allusion",
+      "complete_edition_examined": false,
+      "release_eligible": false
+    },
+    {
+      "work_id": "w-transpositions-and-other-addresses",
+      "source_ids": [
+        "p8-glory",
+        "p8-forgive"
+      ],
+      "scope": "separate sermon/essay locators in later collections",
+      "complete_edition_examined": false,
+      "release_eligible": false
+    },
+    {
+      "work_id": "w-mere-christianity",
+      "source_ids": [
+        "p8-marriage",
+        "p8-pbs-mere",
+        "p8-virtue",
+        "p8-toy"
+      ],
+      "scope": "Book III excerpts, Book IV discovery only",
+      "complete_edition_examined": false,
+      "release_eligible": false
+    },
+    {
+      "work_id": "w-the-screwtape-letters",
+      "source_ids": [
+        "p8-screwtape",
+        "p8-willard-interview"
+      ],
+      "scope": "fictional voice and reported quotation",
+      "complete_edition_examined": false,
+      "release_eligible": false
+    },
+    {
+      "work_id": "w-the-great-divorce",
+      "source_ids": [
+        "p8-divorce",
+        "p8-macdonald"
+      ],
+      "scope": "author preface and secondary source",
+      "complete_edition_examined": false,
+      "release_eligible": false
+    },
+    {
+      "work_id": "w-surprised-by-joy",
+      "source_ids": [
+        "p8-pbs-joy",
+        "p8-joyobedience"
+      ],
+      "scope": "selected autobiography",
+      "complete_edition_examined": false,
+      "release_eligible": false
+    },
+    {
+      "work_id": "w-till-we-have-faces",
+      "source_ids": [
+        "p8-faces",
+        "p8-augustine"
+      ],
+      "scope": "secondary interpretation only",
+      "complete_edition_examined": false,
+      "release_eligible": false
+    },
+    {
+      "work_id": "w-george-macdonald-an-anthology",
+      "source_ids": [
+        "p8-macdonald"
+      ],
+      "scope": "reported preface testimony",
+      "complete_edition_examined": false,
+      "release_eligible": false
+    }
+  ],
+  "distinctions": [
+    {
+      "id": "p8-map-love-forms",
+      "title": "Forms of love",
+      "dimensions": "Affection, friendship, eros, charity",
+      "caution": "Need, gift and appreciative love are different conceptual dimensions; do not force a fixed matrix.",
+      "claim_ids": [
+        "p8-c-taxonomy",
+        "p8-c-natural-distortion",
+        "p8-c-friend",
+        "p8-c-affection",
+        "p8-c-eros"
+      ],
+      "classification": "editorial_distinction_map",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-map-modes",
+      "title": "Expressions of love",
+      "dimensions": "Need-love, gift-love, appreciative love",
+      "caution": "Receiving is not intrinsically inferior; giving can become controlling; adoration differs from need.",
+      "claim_ids": [
+        "p8-c-need",
+        "p8-c-good",
+        "p8-c-superneed",
+        "p8-c-appreciative"
+      ],
+      "classification": "editorial_distinction_map",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-map-divine",
+      "title": "Natural and divine",
+      "dimensions": "Created goods versus divine initiative and grace",
+      "caution": "Do not infer spiritual maturity from outward resemblance alone.",
+      "claim_ids": [
+        "p8-c-gift",
+        "p8-c-natural",
+        "p8-c-analogy",
+        "p8-c-freedom"
+      ],
+      "classification": "editorial_distinction_map",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-map-forgiveness",
+      "title": "Forgiveness and accountability",
+      "dimensions": "Forgiveness, excusing, reconciliation, trust and safety are distinct",
+      "caution": "Editorial safety distinction; no mandate to resume contact, excuse wrongdoing or waive justice.",
+      "claim_ids": [
+        "p8-c-forgive",
+        "p8-c-enemy"
+      ],
+      "classification": "editorial_distinction_map",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-map-pain",
+      "title": "Suffering and care",
+      "dimensions": "Pain, response, redemptive interpretation and causal explanation",
+      "caution": "No inference of divine purpose in individual harm; alleviate pain rather than seek it.",
+      "claim_ids": [
+        "p8-c-pain-not-good",
+        "p8-c-pain-mercy",
+        "p8-c-grief-doubt"
+      ],
+      "classification": "editorial_distinction_map",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-map-formation",
+      "title": "Grace and practice",
+      "dimensions": "Grace, earning, action, virtue and communal support",
+      "caution": "Compare authors and confessional terms; do not score salvation or spiritual worth.",
+      "claim_ids": [
+        "p8-c-virtue",
+        "p8-c-willard-formation",
+        "p8-c-willard-community",
+        "p8-c-joint",
+        "p8-c-ccc",
+        "p8-c-wels"
+      ],
+      "classification": "editorial_distinction_map",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-map-hope",
+      "title": "Longing and hope",
+      "dimensions": "Experience, interpretation, knowledge and hope",
+      "caution": "Autobiographical interpretation is not deductive proof; sincere disagreement remains possible.",
+      "claim_ids": [
+        "p8-c-joy",
+        "p8-c-glory",
+        "p8-c-hidden-objection"
+      ],
+      "classification": "editorial_distinction_map",
+      "release_eligible": false
+    },
+    {
+      "id": "p8-map-prayer",
+      "title": "Prayer and agency",
+      "dimensions": "Petition, action, submission and receptivity",
+      "caution": "Do not equate faith with passivity or promise results.",
+      "claim_ids": [
+        "p8-c-prayer-act",
+        "p8-c-prayer-gifts"
+      ],
+      "classification": "editorial_distinction_map",
+      "release_eligible": false
+    }
+  ],
+  "nodes": [
+    {
+      "id": "w-the-four-loves",
+      "type": "work"
+    },
+    {
+      "id": "w-a-grief-observed",
+      "type": "work"
+    },
+    {
+      "id": "w-the-problem-of-pain",
+      "type": "work"
+    },
+    {
+      "id": "w-letters-to-malcolm-chiefly-on-prayer",
+      "type": "work"
+    },
+    {
+      "id": "w-transpositions-and-other-addresses",
+      "type": "work"
+    },
+    {
+      "id": "w-mere-christianity",
+      "type": "work"
+    },
+    {
+      "id": "w-the-screwtape-letters",
+      "type": "work"
+    },
+    {
+      "id": "w-the-great-divorce",
+      "type": "work"
+    },
+    {
+      "id": "w-surprised-by-joy",
+      "type": "work"
+    },
+    {
+      "id": "w-till-we-have-faces",
+      "type": "work"
+    },
+    {
+      "id": "w-george-macdonald-an-anthology",
+      "type": "work"
+    },
+    {
+      "id": "person:lewis",
+      "type": "person"
+    },
+    {
+      "id": "person:willard",
+      "type": "person"
+    },
+    {
+      "id": "person:nygren",
+      "type": "person"
+    },
+    {
+      "id": "person:augustine",
+      "type": "person"
+    },
+    {
+      "id": "person:kempis",
+      "type": "person"
+    },
+    {
+      "id": "person:macdonald",
+      "type": "person"
+    },
+    {
+      "id": "person:julian-of-norwich",
+      "type": "person"
+    },
+    {
+      "id": "person:zepeda",
+      "type": "person"
+    },
+    {
+      "id": "person:lepojarvi",
+      "type": "person"
+    },
+    {
+      "id": "concept:need-love",
+      "type": "concept"
+    },
+    {
+      "id": "concept:gift-love",
+      "type": "concept"
+    },
+    {
+      "id": "concept:appreciative-love",
+      "type": "concept"
+    },
+    {
+      "id": "concept:charity",
+      "type": "concept"
+    },
+    {
+      "id": "concept:friendship",
+      "type": "concept"
+    },
+    {
+      "id": "concept:affection",
+      "type": "concept"
+    },
+    {
+      "id": "concept:eros",
+      "type": "concept"
+    },
+    {
+      "id": "concept:grief",
+      "type": "concept"
+    },
+    {
+      "id": "concept:prayer-agency",
+      "type": "concept"
+    },
+    {
+      "id": "concept:virtue",
+      "type": "concept"
+    },
+    {
+      "id": "concept:forgiveness",
+      "type": "concept"
+    },
+    {
+      "id": "concept:hiddenness",
+      "type": "concept"
+    },
+    {
+      "id": "concept:longing",
+      "type": "concept"
+    },
+    {
+      "id": "concept:human-dignity",
+      "type": "concept"
+    },
+    {
+      "id": "concept:grace",
+      "type": "concept"
+    },
+    {
+      "id": "concept:suffering",
+      "type": "concept"
+    },
+    {
+      "id": "concept:hope",
+      "type": "concept"
+    },
+    {
+      "id": "concept:formation",
+      "type": "concept"
+    },
+    {
+      "id": "work:divine-conspiracy",
+      "type": "external_work"
+    },
+    {
+      "id": "work:confessions",
+      "type": "external_work"
+    },
+    {
+      "id": "work:imitation",
+      "type": "external_work"
+    },
+    {
+      "id": "concept:freedom",
+      "type": "concept"
+    }
+  ],
+  "edges": [
+    {
+      "id": "p8-e-1",
+      "subject": "w-the-four-loves",
+      "predicate": "examines",
+      "object": "concept:need-love",
+      "claim_ids": [
+        "p8-c-need"
+      ],
+      "classification": "documented_subject",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p8-e-2",
+      "subject": "w-the-four-loves",
+      "predicate": "examines",
+      "object": "concept:gift-love",
+      "claim_ids": [
+        "p8-c-good"
+      ],
+      "classification": "documented_subject",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p8-e-3",
+      "subject": "w-the-four-loves",
+      "predicate": "examines",
+      "object": "concept:appreciative-love",
+      "claim_ids": [
+        "p8-c-appreciative"
+      ],
+      "classification": "documented_subject",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p8-e-4",
+      "subject": "w-the-four-loves",
+      "predicate": "examines",
+      "object": "concept:charity",
+      "claim_ids": [
+        "p8-c-natural"
+      ],
+      "classification": "documented_subject",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p8-e-5",
+      "subject": "w-the-four-loves",
+      "predicate": "examines",
+      "object": "concept:friendship",
+      "claim_ids": [
+        "p8-c-friend"
+      ],
+      "classification": "documented_subject",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p8-e-6",
+      "subject": "w-the-four-loves",
+      "predicate": "examines",
+      "object": "concept:affection",
+      "claim_ids": [
+        "p8-c-affection"
+      ],
+      "classification": "documented_subject",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p8-e-7",
+      "subject": "w-the-four-loves",
+      "predicate": "examines",
+      "object": "concept:eros",
+      "claim_ids": [
+        "p8-c-eros"
+      ],
+      "classification": "publisher_description",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p8-e-8",
+      "subject": "w-a-grief-observed",
+      "predicate": "examines",
+      "object": "concept:grief",
+      "claim_ids": [
+        "p8-c-grief-other",
+        "p8-c-grief-doubt"
+      ],
+      "classification": "documented_subject",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p8-e-9",
+      "subject": "w-the-problem-of-pain",
+      "predicate": "examines",
+      "object": "concept:suffering",
+      "claim_ids": [
+        "p8-c-pain-not-good",
+        "p8-c-pain-mercy"
+      ],
+      "classification": "documented_subject",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p8-e-10",
+      "subject": "w-letters-to-malcolm-chiefly-on-prayer",
+      "predicate": "examines",
+      "object": "concept:prayer-agency",
+      "claim_ids": [
+        "p8-c-prayer-act"
+      ],
+      "classification": "documented_subject",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p8-e-11",
+      "subject": "w-mere-christianity",
+      "predicate": "examines",
+      "object": "concept:virtue",
+      "claim_ids": [
+        "p8-c-virtue"
+      ],
+      "classification": "documented_subject",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p8-e-12",
+      "subject": "w-mere-christianity",
+      "predicate": "examines",
+      "object": "concept:forgiveness",
+      "claim_ids": [
+        "p8-c-enemy"
+      ],
+      "classification": "documented_subject",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p8-e-13",
+      "subject": "w-surprised-by-joy",
+      "predicate": "recounts",
+      "object": "concept:longing",
+      "claim_ids": [
+        "p8-c-joy"
+      ],
+      "classification": "autobiography",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p8-e-14",
+      "subject": "w-transpositions-and-other-addresses",
+      "predicate": "contains_sermon_on",
+      "object": "concept:hope",
+      "claim_ids": [
+        "p8-c-glory"
+      ],
+      "classification": "bounded_editorial",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p8-e-15",
+      "subject": "person:nygren",
+      "predicate": "reported_influence_and_disagreement_with",
+      "object": "person:lewis",
+      "claim_ids": [
+        "p8-c-nygren",
+        "p8-c-nygren-letters"
+      ],
+      "classification": "secondary_with_letter_testimony",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p8-e-16",
+      "subject": "w-the-four-loves",
+      "predicate": "reported_critique_of",
+      "object": "work:confessions",
+      "claim_ids": [
+        "p8-c-augustine",
+        "p8-c-augustine-objection"
+      ],
+      "classification": "contested_scholarly_interpretation",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p8-e-17",
+      "subject": "w-till-we-have-faces",
+      "predicate": "compared_by_scholar_with",
+      "object": "work:confessions",
+      "claim_ids": [
+        "p8-c-faces"
+      ],
+      "classification": "scholarly_interpretation",
+      "spoiler": "interpretive",
+      "requires_completed_work_ids": [
+        "w-till-we-have-faces"
+      ],
+      "release_eligible": false
+    },
+    {
+      "id": "p8-e-18",
+      "subject": "w-letters-to-malcolm-chiefly-on-prayer",
+      "predicate": "reported_allusion_to",
+      "object": "work:imitation",
+      "claim_ids": [
+        "p8-c-kempis-malcolm"
+      ],
+      "classification": "annotated_reference",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p8-e-19",
+      "subject": "w-the-four-loves",
+      "predicate": "reported_reference_to",
+      "object": "work:imitation",
+      "claim_ids": [
+        "p8-c-kempis-four"
+      ],
+      "classification": "secondary_report",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p8-e-20",
+      "subject": "person:macdonald",
+      "predicate": "acknowledged_literary_influence_on",
+      "object": "person:lewis",
+      "claim_ids": [
+        "p8-c-macdonald"
+      ],
+      "classification": "reported_author_testimony",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p8-e-21",
+      "subject": "w-a-grief-observed",
+      "predicate": "reported_reference_to",
+      "object": "person:julian-of-norwich",
+      "claim_ids": [
+        "p8-c-grief-julian"
+      ],
+      "classification": "secondary_locator",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p8-e-22",
+      "subject": "person:willard",
+      "predicate": "documented_discussion_of",
+      "object": "person:lewis",
+      "claim_ids": [
+        "p8-c-willard-use"
+      ],
+      "classification": "published_interview",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p8-e-23",
+      "subject": "work:divine-conspiracy",
+      "predicate": "reported_quotation_from",
+      "object": "w-the-screwtape-letters",
+      "claim_ids": [
+        "p8-c-willard-use"
+      ],
+      "classification": "published_author_testimony_not_book_inspected",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p8-e-24",
+      "subject": "person:willard",
+      "predicate": "examines",
+      "object": "concept:formation",
+      "claim_ids": [
+        "p8-c-willard-formation",
+        "p8-c-willard-community"
+      ],
+      "classification": "author_article",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p8-e-25",
+      "subject": "person:willard",
+      "predicate": "offers_account_of",
+      "object": "concept:hiddenness",
+      "claim_ids": [
+        "p8-c-willard-hidden"
+      ],
+      "classification": "published_interview",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p8-e-26",
+      "subject": "w-mere-christianity",
+      "predicate": "editorial_parallel_with",
+      "object": "person:willard",
+      "claim_ids": [
+        "p8-c-virtue",
+        "p8-c-willard-formation"
+      ],
+      "classification": "editorial_synthesis",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p8-e-27",
+      "subject": "w-letters-to-malcolm-chiefly-on-prayer",
+      "predicate": "editorial_parallel_with",
+      "object": "person:willard",
+      "claim_ids": [
+        "p8-c-prayer-act",
+        "p8-c-willard-formation"
+      ],
+      "classification": "editorial_synthesis",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p8-e-28",
+      "subject": "w-the-four-loves",
+      "predicate": "editorial_parallel_with",
+      "object": "w-a-grief-observed",
+      "claim_ids": [
+        "p8-c-good",
+        "p8-c-grief-other"
+      ],
+      "classification": "editorial_synthesis",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    },
+    {
+      "id": "p8-e-29",
+      "subject": "w-the-great-divorce",
+      "predicate": "editorial_parallel_with",
+      "object": "concept:freedom",
+      "claim_ids": [
+        "p8-c-choice"
+      ],
+      "classification": "editorial_synthesis",
+      "spoiler": "none",
+      "requires_completed_work_ids": [],
+      "release_eligible": false
+    }
+  ],
+  "modules": [
+    {
+      "id": "p8-ex-receiving",
+      "title": "Receiving help",
+      "prompt": "Consider an ordinary need and how you could ask for assistance respectfully. Receiving need not diminish dignity.",
+      "claim_ids": [
+        "p8-c-need",
+        "p8-c-superneed"
+      ],
+      "scripture": [
+        {
+          "reference": "Matthew 11:28–30",
+          "relationship": "editorial_cross_reference_not_attributed_to_author"
+        }
+      ],
+      "risk": "ordinary",
+      "optional": true,
+      "skip": true,
+      "personal_disclosure_required": false,
+      "pastoral_boundary": "Educational only; no diagnosis, coercion, guaranteed outcomes, or replacement of professional care.",
+      "classification": "editorial_original",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p8-ex-giving",
+      "title": "Care without control",
+      "prompt": "Use a fictional example of helpful intent that ignores another person's wishes. What would respectful care look like?",
+      "claim_ids": [
+        "p8-c-good",
+        "p8-c-affection"
+      ],
+      "scripture": [
+        {
+          "reference": "1 Corinthians 13:4–7",
+          "relationship": "editorial_cross_reference_not_attributed_to_author"
+        }
+      ],
+      "risk": "relationship",
+      "optional": true,
+      "skip": true,
+      "personal_disclosure_required": false,
+      "pastoral_boundary": "Educational only; no diagnosis, coercion, guaranteed outcomes, or replacement of professional care.",
+      "classification": "editorial_original",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p8-ex-friends",
+      "title": "Friendship and difference",
+      "prompt": "Ask a consenting friend about a shared interest; listen to disagreement without making agreement a condition of friendship.",
+      "claim_ids": [
+        "p8-c-friend"
+      ],
+      "scripture": [
+        {
+          "reference": "Proverbs 17:17",
+          "relationship": "editorial_cross_reference_not_attributed_to_author"
+        }
+      ],
+      "risk": "relationship",
+      "optional": true,
+      "skip": true,
+      "personal_disclosure_required": false,
+      "pastoral_boundary": "Educational only; no diagnosis, coercion, guaranteed outcomes, or replacement of professional care.",
+      "classification": "editorial_original",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p8-ex-love",
+      "title": "Affection and commitment",
+      "prompt": "Reflect on one low-stakes way to express care when enthusiasm is absent. No relationship disclosure required.",
+      "claim_ids": [
+        "p8-c-commitment",
+        "p8-c-charity-will"
+      ],
+      "scripture": [
+        {
+          "reference": "Romans 12:9–10",
+          "relationship": "editorial_cross_reference_not_attributed_to_author"
+        }
+      ],
+      "risk": "relationship",
+      "optional": true,
+      "skip": true,
+      "personal_disclosure_required": false,
+      "pastoral_boundary": "Educational only; no diagnosis, coercion, guaranteed outcomes, or replacement of professional care.",
+      "classification": "editorial_original",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p8-ex-forgive",
+      "title": "Forgiveness and boundaries",
+      "prompt": "In a fictional disagreement, distinguish acknowledging harm, accountability, forgiveness and trust. No obligation to contact anyone or reconcile.",
+      "claim_ids": [
+        "p8-c-forgive",
+        "p8-c-enemy"
+      ],
+      "scripture": [
+        {
+          "reference": "Matthew 6:12,14–15",
+          "relationship": "editorial_cross_reference_not_attributed_to_author"
+        }
+      ],
+      "risk": "sensitive",
+      "optional": true,
+      "skip": true,
+      "personal_disclosure_required": false,
+      "pastoral_boundary": "Educational only; no diagnosis, coercion, guaranteed outcomes, or replacement of professional care.",
+      "classification": "editorial_original",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p8-ex-grief",
+      "title": "Space for lament",
+      "prompt": "Optionally read a lament Psalm or simply rest. No requirement to describe loss, find meaning, feel better or continue.",
+      "claim_ids": [
+        "p8-c-grief-doubt",
+        "p8-c-grief-change"
+      ],
+      "scripture": [
+        {
+          "reference": "Psalm 13",
+          "relationship": "editorial_cross_reference_not_attributed_to_author"
+        }
+      ],
+      "risk": "sensitive",
+      "optional": true,
+      "skip": true,
+      "personal_disclosure_required": false,
+      "pastoral_boundary": "Educational only; no diagnosis, coercion, guaranteed outcomes, or replacement of professional care.",
+      "classification": "editorial_original",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p8-ex-mercy",
+      "title": "Responding to suffering",
+      "prompt": "If appropriate, offer a small practical act of help with consent. Do not interpret another person's suffering as God's punishment or test.",
+      "claim_ids": [
+        "p8-c-pain-not-good",
+        "p8-c-pain-mercy"
+      ],
+      "scripture": [
+        {
+          "reference": "Romans 12:15",
+          "relationship": "editorial_cross_reference_not_attributed_to_author"
+        },
+        {
+          "reference": "Luke 10:33–37",
+          "relationship": "editorial_cross_reference_not_attributed_to_author"
+        }
+      ],
+      "risk": "sensitive",
+      "optional": true,
+      "skip": true,
+      "personal_disclosure_required": false,
+      "pastoral_boundary": "Educational only; no diagnosis, coercion, guaranteed outcomes, or replacement of professional care.",
+      "classification": "editorial_original",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p8-ex-prayer",
+      "title": "Prayer and responsibility",
+      "prompt": "Optionally pray the Lord's Prayer, then identify one ordinary responsibility you can carry out. Do not infer an answer from the exercise.",
+      "claim_ids": [
+        "p8-c-prayer-act",
+        "p8-c-prayer-gifts"
+      ],
+      "scripture": [
+        {
+          "reference": "Matthew 6:10",
+          "relationship": "editorial_cross_reference_not_attributed_to_author"
+        },
+        {
+          "reference": "Philippians 2:5",
+          "relationship": "editorial_cross_reference_not_attributed_to_author"
+        }
+      ],
+      "risk": "ordinary",
+      "optional": true,
+      "skip": true,
+      "personal_disclosure_required": false,
+      "pastoral_boundary": "Educational only; no diagnosis, coercion, guaranteed outcomes, or replacement of professional care.",
+      "classification": "editorial_original",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p8-ex-virtue",
+      "title": "Attention to character",
+      "prompt": "Choose an ordinary action and consider motive, effects and habits. Do not quantify virtue or worth.",
+      "claim_ids": [
+        "p8-c-virtue",
+        "p8-c-willard-formation"
+      ],
+      "scripture": [
+        {
+          "reference": "Galatians 5:22–23",
+          "relationship": "editorial_cross_reference_not_attributed_to_author"
+        }
+      ],
+      "risk": "ordinary",
+      "optional": true,
+      "skip": true,
+      "personal_disclosure_required": false,
+      "pastoral_boundary": "Educational only; no diagnosis, coercion, guaranteed outcomes, or replacement of professional care.",
+      "classification": "editorial_original",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p8-ex-longing",
+      "title": "Desire and interpretation",
+      "prompt": "Consider an ordinary aesthetic experience; distinguish the feeling from alternative explanations of its meaning.",
+      "claim_ids": [
+        "p8-c-joy"
+      ],
+      "scripture": [
+        {
+          "reference": "Romans 8:24–25",
+          "relationship": "editorial_cross_reference_not_attributed_to_author"
+        }
+      ],
+      "risk": "ordinary",
+      "optional": true,
+      "skip": true,
+      "personal_disclosure_required": false,
+      "pastoral_boundary": "Educational only; no diagnosis, coercion, guaranteed outcomes, or replacement of professional care.",
+      "classification": "editorial_original",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p8-ex-hidden",
+      "title": "Questions without shame",
+      "prompt": "Compare the freedom explanation of hiddenness with sincere nonbelief using fictional examples. No claim about any reader's motives.",
+      "claim_ids": [
+        "p8-c-willard-hidden",
+        "p8-c-hidden-objection"
+      ],
+      "scripture": [
+        {
+          "reference": "Mark 9:24",
+          "relationship": "editorial_cross_reference_not_attributed_to_author"
+        }
+      ],
+      "risk": "sensitive",
+      "optional": true,
+      "skip": true,
+      "personal_disclosure_required": false,
+      "pastoral_boundary": "Educational only; no diagnosis, coercion, guaranteed outcomes, or replacement of professional care.",
+      "classification": "editorial_original",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p8-ex-humility",
+      "title": "Attention beyond self",
+      "prompt": "Notice one opportunity to attend to another person without monitoring your spiritual achievement.",
+      "claim_ids": [
+        "p8-c-humility"
+      ],
+      "scripture": [
+        {
+          "reference": "Philippians 2:3–4",
+          "relationship": "editorial_cross_reference_not_attributed_to_author"
+        }
+      ],
+      "risk": "ordinary",
+      "optional": true,
+      "skip": true,
+      "personal_disclosure_required": false,
+      "pastoral_boundary": "Educational only; no diagnosis, coercion, guaranteed outcomes, or replacement of professional care.",
+      "classification": "editorial_original",
+      "human_tested": false,
+      "release_eligible": false
+    }
+  ],
+  "bridges": [
+    {
+      "id": "p8-bridge-hidden",
+      "type": "documented_author_use",
+      "claim_ids": [
+        "p8-c-willard-use",
+        "p8-c-willard-hidden",
+        "p8-c-hidden-objection"
+      ],
+      "scope": "Interview confirms reported use; Divine Conspiracy front matter not inspected; quote remains fictional speaker; no spiritual diagnosis of nonbelief."
+    },
+    {
+      "id": "p8-bridge-character",
+      "type": "editorial_parallel",
+      "claim_ids": [
+        "p8-c-virtue",
+        "p8-c-willard-formation"
+      ],
+      "scope": "Compare character formation; no evidence this passage directly influenced Willard."
+    },
+    {
+      "id": "p8-bridge-agency",
+      "type": "editorial_parallel",
+      "claim_ids": [
+        "p8-c-prayer-act",
+        "p8-c-willard-formation",
+        "p8-c-willard-community"
+      ],
+      "scope": "Prayer/action and grace-supported practice; distinct authorial traditions."
+    }
+  ],
+  "audit": {
+    "scope": "All requested categories structurally reviewed; 9/36 source reopens attempted (8 retrieved, one blocked); remaining 27 not reopened. No comprehensive primary/audio verification.",
+    "sources": [
+      {
+        "id": "p7-wade",
+        "status": "blocked"
+      },
+      {
+        "id": "p7-oral",
+        "status": "page_reopened"
+      },
+      {
+        "id": "p7-oralbg",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p7-kilns",
+        "status": "page_reopened"
+      },
+      {
+        "id": "p7-pod",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p7-rabbit",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p7-philia",
+        "status": "page_reopened_playback_unsupported"
+      },
+      {
+        "id": "p7-day",
+        "status": "page_reopened"
+      },
+      {
+        "id": "p7-day2009",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p7-day2015",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p7-hist",
+        "status": "page_reopened"
+      },
+      {
+        "id": "p7-foundation",
+        "status": "page_reopened"
+      },
+      {
+        "id": "p7-timeline",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p7-inst",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p7-hooper",
+        "status": "page_reopened"
+      },
+      {
+        "id": "p7-oflaherty",
+        "status": "page_reopened"
+      },
+      {
+        "id": "p7-society",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p7-ct",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p7-bod561",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p7-bod562",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p7-bl",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p7-taylor",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p7-divdate",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p7-logos",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p7-verbum",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p7-retailbbc",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p7-openlib",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p7-photopolicy",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p7-collection",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p7-npg",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p7-npg1",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p7-npg2",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p7-npg3",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p7-tolkienfilm",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p7-tolkienbbc",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p7-bbc",
+        "status": "not_reopened"
+      }
+    ],
+    "claims": [
+      {
+        "id": "p7-c-wade-unit",
+        "status": "source_revisited_not_all_fields_reverified"
+      },
+      {
+        "id": "p7-c-wade-voice",
+        "status": "source_revisited_not_all_fields_reverified"
+      },
+      {
+        "id": "p7-c-wade-actor",
+        "status": "source_revisited_not_all_fields_reverified"
+      },
+      {
+        "id": "p7-c-wade-mixed",
+        "status": "source_revisited_not_all_fields_reverified"
+      },
+      {
+        "id": "p7-c-four-origin",
+        "status": "fresh_history_and_cambridge_companion_support"
+      },
+      {
+        "id": "p7-c-four-date",
+        "status": "source_revisited_not_all_fields_reverified"
+      },
+      {
+        "id": "p7-c-four-book",
+        "status": "source_revisited_not_all_fields_reverified"
+      },
+      {
+        "id": "p7-c-day-origin",
+        "status": "source_revisited_not_all_fields_reverified"
+      },
+      {
+        "id": "p7-c-day-rights",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p7-c-day-recollection",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p7-c-philia",
+        "status": "fresh_metadata_no_playback"
+      },
+      {
+        "id": "p7-c-four-edition",
+        "status": "source_revisited_not_all_fields_reverified"
+      },
+      {
+        "id": "p7-c-four-colson",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p7-c-four-not-book",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p7-c-four-bbc",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p7-c-bbc-series",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p7-c-bbc-last",
+        "status": "source_revisited_not_all_fields_reverified"
+      },
+      {
+        "id": "p7-c-bbc-rec",
+        "status": "source_revisited_not_all_fields_reverified"
+      },
+      {
+        "id": "p7-c-bbc-conflict",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p7-c-bbc-duration",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p7-c-bbc-york",
+        "status": "source_revisited_not_all_fields_reverified"
+      },
+      {
+        "id": "p7-c-div-record",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p7-c-greatdivide",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p7-c-bbc-access",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p7-c-kilns-tracks",
+        "status": "track_titles_reconfirmed_precise_durations_not_remeasured"
+      },
+      {
+        "id": "p7-c-kilns-voice",
+        "status": "source_revisited_not_all_fields_reverified"
+      },
+      {
+        "id": "p7-c-kilns-steps",
+        "status": "source_revisited_not_all_fields_reverified"
+      },
+      {
+        "id": "p7-c-kilns-release",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p7-c-oral-access",
+        "status": "source_revisited_not_all_fields_reverified"
+      },
+      {
+        "id": "p7-c-oral-origin",
+        "status": "source_revisited_not_all_fields_reverified"
+      },
+      {
+        "id": "p7-c-oral-barfield",
+        "status": "source_revisited_not_all_fields_reverified"
+      },
+      {
+        "id": "p7-c-oral-gresham",
+        "status": "source_revisited_not_all_fields_reverified"
+      },
+      {
+        "id": "p7-c-oral-havard",
+        "status": "source_revisited_not_all_fields_reverified"
+      },
+      {
+        "id": "p7-c-oral-green",
+        "status": "source_revisited_not_all_fields_reverified"
+      },
+      {
+        "id": "p7-c-oral-al",
+        "status": "source_revisited_not_all_fields_reverified"
+      },
+      {
+        "id": "p7-c-oral-baynes",
+        "status": "source_revisited_not_all_fields_reverified"
+      },
+      {
+        "id": "p7-c-tolkien",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p7-c-photo",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p7-c-npg",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p7-c-film",
+        "status": "retain_prior_scope"
+      }
+    ],
+    "records": [
+      {
+        "id": "p7-session-four",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-broadcast-four",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-rebroadcast-four",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-four-book",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-four-excerpt",
+        "status": "playback_still_unavailable"
+      },
+      {
+        "id": "p7-four-1994",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-four-2004",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-four-2011",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-newmen",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-newmen-air",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-divorce",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-divorce-air",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-williams",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-divide-lecture",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-divide",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-bunyan",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-bod561-carrier",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-bod562-carrier",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-kilns-session",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-perelandra",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-strength",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-chaucer",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-kilns-release",
+        "status": "gate_entire_release_as_plot_sensitive"
+      },
+      {
+        "id": "p7-pod1",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-pod2",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-pod3",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-wade-1",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-wade-2",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-wade-3",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-wade-4",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-wade-5",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-wade-6",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-wade-8",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-wade-9",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-wade-10",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-wade-11a",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-wade-11b",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-wade-11c",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-wade-11d",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-wade-12",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-wade-13",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-wade-14",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-wade-15",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-york",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-york-mc",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-oh-ald",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-oh-bar",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-oh-bar2",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-oh-green",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-oh-gresh",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-oh-gresh-video",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-oh-gresh2",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-oh-havard",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-oh-head",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-oh-baynes",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-greshlecture",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-tolkien-video",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-photo1",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-photo2",
+        "status": "metadata_only_retained"
+      },
+      {
+        "id": "p7-photo3",
+        "status": "metadata_only_retained"
+      }
+    ],
+    "edges": [
+      {
+        "id": "p7-e-1",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p7-e-2",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p7-e-3",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p7-e-4",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p7-e-5",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p7-e-6",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p7-e-7",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p7-e-8",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p7-e-9",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p7-e-10",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p7-e-11",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p7-e-12",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p7-e-13",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p7-e-14",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p7-e-15",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p7-e-16",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p7-e-17",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p7-e-18",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p7-e-19",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p7-e-20",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p7-e-21",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p7-e-22",
+        "status": "no timestamp or exact excerpt independently verified"
+      },
+      {
+        "id": "p7-e-23",
+        "status": "no timestamp or exact excerpt independently verified"
+      },
+      {
+        "id": "p7-e-24",
+        "status": "retain_candidate_not_equivalence"
+      },
+      {
+        "id": "p7-e-25",
+        "status": "retain_candidate_not_equivalence"
+      },
+      {
+        "id": "p7-e-26",
+        "status": "retain_candidate_not_equivalence"
+      },
+      {
+        "id": "p7-e-27",
+        "status": "retain_candidate_not_equivalence"
+      },
+      {
+        "id": "p7-e-28",
+        "status": "retain_candidate_not_equivalence"
+      },
+      {
+        "id": "p7-e-29",
+        "status": "retain_candidate_not_equivalence"
+      },
+      {
+        "id": "p7-e-30",
+        "status": "retain_candidate_not_equivalence"
+      },
+      {
+        "id": "p7-e-31",
+        "status": "retain_candidate_not_equivalence"
+      },
+      {
+        "id": "p7-e-32",
+        "status": "retain_candidate_not_equivalence"
+      },
+      {
+        "id": "p7-e-33",
+        "status": "retain_candidate_not_equivalence"
+      },
+      {
+        "id": "p7-e-34",
+        "status": "retain_candidate_not_equivalence"
+      },
+      {
+        "id": "p7-e-35",
+        "status": "retain_candidate_not_equivalence"
+      },
+      {
+        "id": "p7-e-36",
+        "status": "retain_candidate_not_equivalence"
+      },
+      {
+        "id": "p7-e-37",
+        "status": "retain_candidate_not_equivalence"
+      },
+      {
+        "id": "p7-e-38",
+        "status": "retain_candidate_not_equivalence"
+      },
+      {
+        "id": "p7-e-39",
+        "status": "retain_candidate_not_equivalence"
+      },
+      {
+        "id": "p7-e-40",
+        "status": "retain_candidate_not_equivalence"
+      },
+      {
+        "id": "p7-e-41",
+        "status": "retain_prior_scope"
+      },
+      {
+        "id": "p7-e-42",
+        "status": "retain_prior_scope"
+      }
+    ],
+    "conflicts": [
+      {
+        "id": "p7-conflict-four",
+        "status": "strongly_supported_episcopal_origin"
+      },
+      {
+        "id": "p7-conflict-newmen",
+        "status": "secondary_sources_reopened_original_BBC_log_pending"
+      },
+      {
+        "id": "p7-conflict-wade",
+        "status": "Wade direct reopen blocked"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "p7-ex-source",
+        "status": "retain_untested"
+      },
+      {
+        "id": "p7-ex-attention",
+        "status": "retain_untested"
+      },
+      {
+        "id": "p7-ex-compare",
+        "status": "retain_untested"
+      },
+      {
+        "id": "p7-ex-witness",
+        "status": "retain_untested"
+      },
+      {
+        "id": "p7-ex-rights",
+        "status": "retain_untested"
+      },
+      {
+        "id": "p7-ex-reflection",
+        "status": "retain_untested"
+      }
+    ],
+    "paths": [
+      {
+        "id": "p7-path-faith",
+        "status": "retain_access_limits"
+      },
+      {
+        "id": "p7-path-literature",
+        "status": "require spoiler gating at release and external links"
+      },
+      {
+        "id": "p7-path-witness",
+        "status": "retain_access_limits"
+      }
+    ],
+    "tests": [
+      {
+        "name": "record IDs unique",
+        "status": "rerun_original_structural_predicate"
+      },
+      {
+        "name": "source IDs unique",
+        "status": "rerun_original_structural_predicate"
+      },
+      {
+        "name": "claim IDs unique",
+        "status": "rerun_original_structural_predicate"
+      },
+      {
+        "name": "all evidence joins",
+        "status": "rerun_original_structural_predicate"
+      },
+      {
+        "name": "edge endpoints resolve",
+        "status": "rerun_original_structural_predicate"
+      },
+      {
+        "name": "paths resolve",
+        "status": "rerun_original_structural_predicate"
+      },
+      {
+        "name": "no fabricated timestamps",
+        "status": "rerun_original_structural_predicate"
+      },
+      {
+        "name": "nominal durations nonnegative",
+        "status": "rerun_original_structural_predicate"
+      },
+      {
+        "name": "three Kilns durations sum 44:48",
+        "status": "rerun_original_structural_predicate"
+      },
+      {
+        "name": "17 Wade voice rows, 14 distinct call numbers",
+        "status": "rerun_original_structural_predicate"
+      },
+      {
+        "name": "witness categories never classified Lewis",
+        "status": "rerun_original_structural_predicate"
+      },
+      {
+        "name": "release allowlist empty",
+        "status": "rerun_original_structural_predicate"
+      },
+      {
+        "name": "inherited claim joins",
+        "status": "rerun_original_structural_predicate"
+      },
+      {
+        "name": "inherited graph joins",
+        "status": "rerun_original_structural_predicate"
+      },
+      {
+        "name": "supplement claim joins",
+        "status": "rerun_original_structural_predicate"
+      },
+      {
+        "name": "supplement overlay references",
+        "status": "rerun_original_structural_predicate"
+      },
+      {
+        "name": "joint-recipient correction retained",
+        "status": "rerun_original_structural_predicate"
+      },
+      {
+        "name": "invalid date retained",
+        "status": "rerun_original_structural_predicate"
+      }
+    ]
+  },
+  "corrections": [
+    {
+      "target": "p7-path-literature",
+      "note": "All release and external links containing fiction need spoiler gating; cannot rely on track metadata alone."
+    },
+    {
+      "target": "p7-conflict-four",
+      "note": "Cambridge Companion independently describes Atlanta Episcopal origin; official site article Four Types of Love incorrectly says BBC; keep source-specific conflict, no later broadcast conclusion."
+    },
+    {
+      "target": "p7-four-excerpt",
+      "note": "Fresh page still reports unsupported playback; timestamp remains null."
+    },
+    {
+      "target": "p2-lm3",
+      "note": "Fictional correspondent claim not resolved by allusion annotation; preserve uncertainty."
+    }
+  ],
+  "pastoral_policy": {
+    "center": "Jesus Christ; independent educational resource; no spiritual authority delegated to software or authors",
+    "no_diagnosis": true,
+    "no_spiritual_scoring": true,
+    "no_forced_disclosure": true,
+    "no_coerced_reconciliation": true,
+    "no_guaranteed_outcomes": true,
+    "no_crisis_substitution": true,
+    "care": "Offer optional skip, stop, rest, trusted human support, qualified professional care as appropriate; no claim that grief/depression reflects spiritual failure.",
+    "privacy": "No automatic sharing, prompts for confession, or persistent personal data by default; local notebook requires later separate acceptance.",
+    "fiction": "Fictional voice distinct from author assertion; do not disclose plot details in default projection.",
+    "denominations": "Selected Catholic and Lutheran documents do not represent all denominations; wider Orthodox, Reformed and Wesleyan views require further research."
+  },
+  "validation": {
+    "tests": [
+      {
+        "name": "rerun: record IDs unique",
+        "pass": true
+      },
+      {
+        "name": "rerun: source IDs unique",
+        "pass": true
+      },
+      {
+        "name": "rerun: claim IDs unique",
+        "pass": true
+      },
+      {
+        "name": "rerun: all evidence joins",
+        "pass": true
+      },
+      {
+        "name": "rerun: edge endpoints resolve",
+        "pass": true
+      },
+      {
+        "name": "rerun: paths resolve",
+        "pass": true
+      },
+      {
+        "name": "rerun: no fabricated timestamps",
+        "pass": true
+      },
+      {
+        "name": "rerun: nominal durations nonnegative",
+        "pass": true
+      },
+      {
+        "name": "rerun: three Kilns durations sum 44:48",
+        "pass": true
+      },
+      {
+        "name": "rerun: 17 Wade voice rows, 14 distinct call numbers",
+        "pass": true
+      },
+      {
+        "name": "rerun: witness categories never classified Lewis",
+        "pass": true
+      },
+      {
+        "name": "rerun: release allowlist empty",
+        "pass": true
+      },
+      {
+        "name": "rerun: inherited claim joins",
+        "pass": true
+      },
+      {
+        "name": "rerun: inherited graph joins",
+        "pass": true
+      },
+      {
+        "name": "rerun: supplement claim joins",
+        "pass": true
+      },
+      {
+        "name": "rerun: supplement overlay references",
+        "pass": true
+      },
+      {
+        "name": "rerun: joint-recipient correction retained",
+        "pass": true
+      },
+      {
+        "name": "rerun: invalid date retained",
+        "pass": true
+      },
+      {
+        "name": "new IDs unique",
+        "pass": true
+      },
+      {
+        "name": "work joins",
+        "pass": true
+      },
+      {
+        "name": "claim source joins",
+        "pass": true
+      },
+      {
+        "name": "graph endpoints and evidence",
+        "pass": true
+      },
+      {
+        "name": "maps exercises bridges join",
+        "pass": true
+      },
+      {
+        "name": "optional sensitive exercises",
+        "pass": true
+      },
+      {
+        "name": "Scripture attribution",
+        "pass": true
+      },
+      {
+        "name": "spoiler default denies",
+        "pass": true
+      },
+      {
+        "name": "spoiler reveal requires work",
+        "pass": true
+      },
+      {
+        "name": "unknown classification denies",
+        "pass": true
+      },
+      {
+        "name": "no media timestamps promoted",
+        "pass": true
+      },
+      {
+        "name": "documented bridge distinct from parallels",
+        "pass": true
+      },
+      {
+        "name": "release eligibility false",
+        "pass": true
+      }
+    ],
+    "scope": "Executed in-memory structural predicates and limited spoiler projection; not clinical, theological, scholarly or browser acceptance."
+  },
+  "release_allowlist": [],
+  "gaps": [
+    "No complete primary books read. Eros chapter V, full Book IV, full Till We Have Faces and complete scholarly works remain open; selected hosted excerpts and summaries only.",
+    "Nygren original text and Augustine Confessions IV not read directly; Zepeda and Lepojärvi abstracts only; exact Kempis quotation source unresolved. No full denominational survey.",
+    "Willard interview reprint read; 2010 video page blocked; Divine Conspiracy edition front matter not examined; no media heard.",
+    "27 inherited source URLs not reopened. Wade PDF blocked; no fresh screenshot possible. No original BBC schedule reviewed. Private NEON ZIP not freshly downloaded or rehashed.",
+    "No pastoral specialist, theologian, rights reviewer or learner review; no UI implementation or browser testing. No publication approval."
+  ]
+}
