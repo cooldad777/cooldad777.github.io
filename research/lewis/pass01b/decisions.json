@@ -1,0 +1,317 @@
+{
+  "schema_version": 1,
+  "baseline": "51bc1c02cac719dfaa9a78a5d6741e01d3b3eabe",
+  "incoming": {
+    "file": "CS_LEWIS_NEON_COMPLETE_HANDOFF_V1.zip",
+    "sha256": "3a600abce0bbbfe9f5606b29c87f8eb522361e709373dcb19bde435031bb685b",
+    "bytes": 80232,
+    "files": 11,
+    "manifest_verified": 10,
+    "archive_preserved_private": true
+  },
+  "decisions": [
+    {
+      "id": "FUI-001",
+      "disposition": "adopt_direction",
+      "gate": "Static routes, lazy shards; measure compressed and uncompressed critical path, fonts separately; 150 KB gzip target, not achieved; no framework lock.",
+      "implementation_authorized": false
+    },
+    {
+      "id": "FUI-002",
+      "disposition": "adopt_direction",
+      "gate": "All three directions retained as candidates; system color preference and accessible contrast; no final visual choice.",
+      "implementation_authorized": false
+    },
+    {
+      "id": "FUI-003",
+      "disposition": "refine",
+      "gate": "Static Pagefind candidate, not implemented; focus trap/return, keyboard arrows, ARIA and per-result deep links required.",
+      "implementation_authorized": false
+    },
+    {
+      "id": "FUI-004",
+      "disposition": "adopt_direction",
+      "gate": "Validate claim and edge references, separate claim classification from review state and source class; preserve existing IDs.",
+      "implementation_authorized": false
+    },
+    {
+      "id": "FUI-005",
+      "disposition": "adopt_direction",
+      "gate": "Corrections, exclusions and scope ledger; no automatic 48-hour service promise.",
+      "implementation_authorized": false
+    },
+    {
+      "id": "FUI-006",
+      "disposition": "hold_evidence",
+      "gate": "Misquotation checker useful; individual attestations and earliest known wording required; no inferred true origin.",
+      "implementation_authorized": false
+    },
+    {
+      "id": "FUI-007",
+      "disposition": "refine",
+      "gate": "68 discovery records retained; choose reviewed 12-work projection later; edition/collection/manifestation separation; reject fixed word allowance and blanket rights badges.",
+      "implementation_authorized": false
+    },
+    {
+      "id": "FUI-008",
+      "disposition": "refine",
+      "gate": "Default concealed content must be omitted from rendered DOM/accessibility tree, search snippets and cross-work previews; global/per-work reveal.",
+      "implementation_authorized": false
+    },
+    {
+      "id": "FUI-009",
+      "disposition": "hold_evidence",
+      "gate": "Pair works only via evidence for actual pair, distinguish author-stated link from editorial parallel.",
+      "implementation_authorized": false
+    },
+    {
+      "id": "FUI-010",
+      "disposition": "hold_evidence",
+      "gate": "Flagship three-era debate approved conceptually; verify both editions and Anscombe original, label premise reconstructions as editorial, include serious counterarguments.",
+      "implementation_authorized": false
+    },
+    {
+      "id": "FUI-011",
+      "disposition": "defer",
+      "gate": "Eight modules after claim-level review; no fixed completeness claim.",
+      "implementation_authorized": false
+    },
+    {
+      "id": "FUI-012",
+      "disposition": "refine",
+      "gate": "Use typed edge records with actual subject and object, not central-node shortcut; receipts and list equivalent; separate epistemic tier from predicate.",
+      "implementation_authorized": false
+    },
+    {
+      "id": "FUI-013",
+      "disposition": "defer",
+      "gate": "Cosmology model needs source and historically accurate diagrams; Ward hypothesis contested.",
+      "implementation_authorized": false
+    },
+    {
+      "id": "FUI-014",
+      "disposition": "refine",
+      "gate": "Local-only journal: render via textContent, validate schema, import preview/merge, unique IDs, storage failure reporting, focus and export tests.",
+      "implementation_authorized": false
+    },
+    {
+      "id": "FUI-015",
+      "disposition": "hold_evidence",
+      "gate": "Separate session, track, compilation and release; no exhaustive count, no unverified timestamps, link only.",
+      "implementation_authorized": false
+    },
+    {
+      "id": "FUI-016",
+      "disposition": "defer",
+      "gate": "Chronology and matrix after evidence and coauthorship/correspondence audit.",
+      "implementation_authorized": false
+    },
+    {
+      "id": "FUI-017",
+      "disposition": "adopt_direction",
+      "gate": "Time-budget doors and existing documented Willard bridge; no historical personal relationship asserted.",
+      "implementation_authorized": false
+    },
+    {
+      "id": "FUI-018",
+      "disposition": "defer",
+      "gate": "Bounded AI and technology questions, distinguish interpretation from speculation; no hypothetical Lewis voice.",
+      "implementation_authorized": false
+    }
+  ],
+  "source_receipts": [
+    {
+      "id": "conv-fpa",
+      "url": "https://fpatheatre.com/production/c-s-lewis-on-stage-further-up-further-in/",
+      "finding": "Exact title used by stage production; trademark clearance not established",
+      "status": "publisher_listing_reviewed",
+      "access_date": "2026-12-10",
+      "rights": "link_only"
+    },
+    {
+      "id": "conv-fpa-tour",
+      "url": "https://fpatheatre.com/tour/csl2-tampa-2027/",
+      "finding": "Production has future listing; not a registry search",
+      "status": "listing_reviewed",
+      "access_date": "2026-12-10",
+      "rights": "link_only"
+    },
+    {
+      "id": "conv-humphrey",
+      "url": "https://svspress.com/edith-m-humphrey/",
+      "finding": "Publisher lists similar book title",
+      "status": "search_extract_reviewed",
+      "access_date": "2026-12-10",
+      "rights": "link_only"
+    },
+    {
+      "id": "conv-fairuse",
+      "url": "https://www.copyright.gov/help/faq/faq-fairuse.html",
+      "finding": "No fixed word-count safe harbor",
+      "status": "search_extract_reviewed",
+      "access_date": "2026-12-10",
+      "rights": "link_only"
+    },
+    {
+      "id": "conv-us",
+      "url": "https://www.copyright.gov/what-is-copyright/index.html",
+      "finding": "US general pre-1931 publication cutoff in 2026; item-specific review remains",
+      "status": "search_extract_reviewed",
+      "access_date": "2026-12-10",
+      "rights": "link_only"
+    },
+    {
+      "id": "conv-uk",
+      "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/12?view=plain",
+      "finding": "General life plus 70 term; exceptions and posthumous material not resolved",
+      "status": "search_extract_reviewed",
+      "access_date": "2026-12-10",
+      "rights": "link_only"
+    },
+    {
+      "id": "conv-ca",
+      "url": "https://www.ised-isde.canada.ca/site/canadian-intellectual-property-office/en/guide-copyright",
+      "finding": "2022 term extension does not revive already expired rights",
+      "status": "search_extract_reviewed",
+      "access_date": "2026-12-10",
+      "rights": "link_only"
+    },
+    {
+      "id": "conv-wade-tape",
+      "url": "https://wadecenterblog.wordpress.com/2020/10/02/lost-lewis-tapes/",
+      "finding": "Wade reports August 1960 home tape and three tracks, published with Rabbit Room 2020",
+      "status": "page_read",
+      "access_date": "2026-12-10",
+      "rights": "link_only"
+    },
+    {
+      "id": "conv-philia",
+      "url": "https://cslewisofficial.substack.com/p/the-original-recordings",
+      "finding": "Official publisher attributes excerpt to Episcopal Radio Hour",
+      "status": "page_read",
+      "access_date": "2026-12-10",
+      "rights": "link_only"
+    },
+    {
+      "id": "conv-bodleian",
+      "url": "https://archives.bodleian.ox.ac.uk/repositories/2/archival_objects/39616",
+      "finding": "Fresh direct access denied; retain prior discovery receipt",
+      "status": "blocked",
+      "access_date": "2026-12-10",
+      "rights": "link_only"
+    },
+    {
+      "id": "conv-anscombe",
+      "url": "https://inklings-studies.org/read/jis-1-2/",
+      "finding": "Scholarly issue describes 1947/1960 chapter comparison and different interpretations",
+      "status": "search_extract_reviewed",
+      "access_date": "2026-12-10",
+      "rights": "link_only"
+    },
+    {
+      "id": "conv-anscombe-oup",
+      "url": "https://academic.oup.com/book/9928/chapter-abstract/157260151",
+      "finding": "Abstract confirms critique and rewrite; no primary passage verified",
+      "status": "abstract_extract_reviewed",
+      "access_date": "2026-12-10",
+      "rights": "link_only"
+    },
+    {
+      "id": "conv-anscombe-taylor",
+      "url": "https://digitalcommons.georgefox.edu/cslewisjournal/vol4/iss1/5/",
+      "finding": "Scholarly reformulation candidate",
+      "status": "abstract_extract_reviewed",
+      "access_date": "2026-12-10",
+      "rights": "link_only"
+    },
+    {
+      "id": "conv-anscombe-study",
+      "url": "https://www.lewisiana.nl/anscombe/",
+      "finding": "Scholarly comparison identifies debate date February 2 1948 and 1960 revision",
+      "status": "search_extract_reviewed",
+      "access_date": "2026-12-10",
+      "rights": "link_only"
+    }
+  ],
+  "release_allowlist": [],
+  "browser": {
+    "engine": "Chromium",
+    "viewport_widths": [
+      360,
+      768,
+      1440
+    ],
+    "successful": 0,
+    "blocked": 3,
+    "reason": "ERR_BLOCKED_BY_ADMINISTRATOR localhost"
+  },
+  "media_candidates": [
+    {
+      "id": "conv-recording-kilns-1960",
+      "date_precision": "month",
+      "date": "1960-08",
+      "type": "recording_session",
+      "source_id": "conv-wade-tape",
+      "tracks": [
+        {
+          "title": "Perelandra",
+          "duration": "27:00"
+        },
+        {
+          "title": "That Hideous Strength",
+          "duration": "9:13"
+        },
+        {
+          "title": "Canterbury Tales",
+          "duration": "8:35"
+        }
+      ],
+      "duration_source": "institutional track list",
+      "playback_verified": false,
+      "timestamp": null,
+      "rights": "link_only"
+    },
+    {
+      "id": "conv-release-kilns-2020",
+      "type": "release",
+      "year": 2020,
+      "source_id": "conv-wade-tape",
+      "session_id": "conv-recording-kilns-1960",
+      "rights": "link_only"
+    }
+  ],
+  "schema_rules": [
+    "Keep original 68 IDs; alias proposed work:* IDs rather than replace",
+    "Independent source classification, claim type, review state, confidence and rights; CONSENSUS requires support from multiple independent scholars",
+    "A graph edge must justify its specific endpoints and use a valid predicate; no semantic overloading of tier",
+    "No fixed quotation allowance; release allowlist empty",
+    "Media event, recording, track, compilation, release and excerpt distinct; dates typed; no exhaustiveness assertion"
+  ],
+  "new_ideas": [
+    {
+      "id": "C01",
+      "title": "Revision Observatory",
+      "gate": "Edition-specific claim diffs with uncertainty and objections; no full-text copying"
+    },
+    {
+      "id": "C02",
+      "title": "Evidence Lens",
+      "gate": "Display claim vs source vs interpretation and review history on demand"
+    },
+    {
+      "id": "C03",
+      "title": "Objection-first inquiry",
+      "gate": "Reader can explore strongest criticism first, no predetermined victory"
+    },
+    {
+      "id": "C04",
+      "title": "Source journey",
+      "gate": "Trace concept to authorized source, reflect privately, export only on explicit action"
+    },
+    {
+      "id": "C05",
+      "title": "Spoiler-aware research graph",
+      "gate": "Hide plot-sensitive edges from UI, search and metadata before reveal"
+    }
+  ]
+}
