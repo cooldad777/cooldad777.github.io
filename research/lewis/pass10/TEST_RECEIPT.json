@@ -1,19 +1,19 @@
 {
   "baseline": "86306c0abd3f64da21cec18afec35b4aec8405af",
   "counts": {
-    "files": 12,
-    "receipts": 306,
-    "url_groups": 252,
+    "files": 13,
+    "receipts": 310,
+    "url_groups": 256,
     "repeated_url_receipts": 54,
-    "records": 1000,
-    "entities": 350,
+    "records": 1002,
+    "entities": 309,
     "links": 231,
-    "corrections": 146,
-    "effective_holds": 130,
-    "issues": 147,
+    "corrections": 149,
+    "effective_holds": 132,
+    "issues": 144,
     "types": {
       "work_record": 113,
-      "claim": 363,
+      "claim": 365,
       "edition": 36,
       "media_candidate": 7,
       "relationship": 167,
@@ -46,7 +46,7 @@
       "sermon": 2,
       "series": 2,
       "person": 42,
-      "concept": 90,
+      "concept": 49,
       "hypothesis": 1,
       "planet": 7,
       "correspondence": 10,
@@ -338,31 +338,278 @@
     {
       "name": "Pass IX inherited result inspection",
       "pass": true
+    },
+    {
+      "name": "trusted catalog positive fixture",
+      "pass": true
+    },
+    {
+      "name": "visitor cannot replace title",
+      "pass": true
+    },
+    {
+      "name": "visitor cannot inject notebook",
+      "pass": true
+    },
+    {
+      "name": "visitor cannot supply catalog",
+      "pass": true
+    },
+    {
+      "name": "visitor cannot override approval",
+      "pass": true
+    },
+    {
+      "name": "unknown classification fails closed",
+      "pass": true
+    },
+    {
+      "name": "markup title rejected",
+      "pass": true
+    },
+    {
+      "name": "unknown consent type rejected",
+      "pass": true
+    },
+    {
+      "name": "duplicates in trusted catalog rejected",
+      "pass": true
+    },
+    {
+      "name": "actual empty approval beats all reviewed fixture flags",
+      "pass": true
+    },
+    {
+      "name": "no spurious concepts from audit IDs",
+      "pass": true
+    },
+    {
+      "name": "no chronology ID collisions",
+      "pass": true
+    },
+    {
+      "name": "date correction resolved",
+      "pass": true
+    },
+    {
+      "name": "all groups have receipts",
+      "pass": true
+    },
+    {
+      "name": "all additional claims resolve",
+      "pass": true
+    },
+    {
+      "name": "evidence supplement indexed",
+      "pass": true
+    },
+    {
+      "name": "every canonical record eligible false",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: rerun: rerun: record IDs unique",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: rerun: rerun: source IDs unique",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: rerun: rerun: claim IDs unique",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: rerun: rerun: all evidence joins",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: rerun: rerun: edge endpoints resolve",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: rerun: rerun: paths resolve",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: rerun: rerun: no fabricated timestamps",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: rerun: rerun: nominal durations nonnegative",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: rerun: rerun: three Kilns durations sum 44:48",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: rerun: rerun: 17 Wade voice rows, 14 distinct call numbers",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: rerun: rerun: witness categories never classified Lewis",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: rerun: rerun: release allowlist empty",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: rerun: rerun: inherited claim joins",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: rerun: rerun: inherited graph joins",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: rerun: rerun: supplement claim joins",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: rerun: rerun: supplement overlay references",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: rerun: rerun: joint-recipient correction retained",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: rerun: rerun: invalid date retained",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: rerun: new IDs unique",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: rerun: work joins",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: rerun: claim source joins",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: rerun: graph endpoints and evidence",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: rerun: maps exercises bridges join",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: rerun: optional sensitive exercises",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: rerun: Scripture attribution",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: rerun: spoiler default denies",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: rerun: spoiler reveal requires work",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: rerun: unknown classification denies",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: rerun: no media timestamps promoted",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: rerun: documented bridge distinct from parallels",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: rerun: release eligibility false",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: new unique source and claim IDs",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: new source joins",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: counterargument joins",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: correction claim joins",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: unique discussions",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: spoiler work IDs",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: default excludes non-none",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: partial series completion denies ending",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: ending needs explicit consent",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: unknown denies",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: all questions open",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: optional and no required disclosure",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: release excluded",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: all source audit records",
+      "pass": true
+    },
+    {
+      "name": "Pass IX reproduced: preserve prior policy",
+      "pass": true
     }
   ],
-  "scope": "Executed same build/project/test function bodies in V8 against exact connector JSON; Node CLI wrapper and hash verification not executed here. Synthetic positive fixtures only, no approved real content.",
-  "pass9_audit": {
-    "source_records": 48,
+  "scope": "Executed stored pure function bodies in V8 with exact recovered JSON inputs; Node filesystem/hash CLI wrapper not executed. 46 Pass IX predicates independently reproduced; synthetic trusted projection cases exercise reference code, not browser or scholarly acceptance.",
+  "audit": {
+    "sources": 48,
     "claims": 52,
     "discussions": 13,
-    "open_questions": 13,
+    "questions": 13,
     "corrections": 8,
     "exercises": 10,
-    "stored_test_results": 46,
-    "stored_results_all_pass": true,
-    "scope": "Direct Pass IX joins and categories independently checked; 46 prior test outcomes inspected, not all individually rerun. No fresh reopen of all 48 source URLs."
+    "prior_predicates": 46,
+    "source_urls_freshly_reopened": "focused Pass X supplement only; not all 48"
   },
-  "issue_counts": {
+  "issues": {
     "edition_candidate_not_distinct_work": 1,
-    "record_collision": 2,
-    "claim_missing_explicit_locator": 143,
-    "unresolved_overlay_target": 1
+    "claim_missing_explicit_locator": 143
   },
-  "blockers": [
-    "Canonical identities are candidates; same URL groups are not unique publications and do not imply independent evidence.",
-    "Missing explicit claim locators remain quarantined; inherited vague source locators not promoted.",
-    "Unresolved targets and ambiguities retained rather than fabricated; correction engine imposes conservative holds, not comprehensive semantic rewrite.",
-    "No authentic audio playback, rights clearance, human scholarly or pastoral acceptance; no UI or notebook implementation.",
-    "Private NEON ZIP not retrieved or rehashed in this pass. Original 18 decisions preserved. No final title."
+  "decisions": [
+    "No automatic identity merges beyond explicit candidate aliases and normalized URL groups.",
+    "All correction target holds monotonic. No semantic rewrite of original source records.",
+    "No media timestamps, rights clearance, human review, production or notebook implementation. Private NEON ZIP not freshly retrieved or hashed."
   ]
 }
