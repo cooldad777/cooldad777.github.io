@@ -1,0 +1,368 @@
+{
+  "baseline": "86306c0abd3f64da21cec18afec35b4aec8405af",
+  "counts": {
+    "files": 12,
+    "receipts": 306,
+    "url_groups": 252,
+    "repeated_url_receipts": 54,
+    "records": 1000,
+    "entities": 350,
+    "links": 231,
+    "corrections": 146,
+    "effective_holds": 130,
+    "issues": 147,
+    "types": {
+      "work_record": 113,
+      "claim": 363,
+      "edition": 36,
+      "media_candidate": 7,
+      "relationship": 167,
+      "decision": 18,
+      "feature_idea": 5,
+      "component": 11,
+      "exercise": 66,
+      "revision": 8,
+      "argument_map": 9,
+      "event": 55,
+      "pathway": 7,
+      "reading_order": 7,
+      "archive_candidate": 8,
+      "historical_model": 3,
+      "correspondence": 10,
+      "archival_item": 5,
+      "date_dispute": 2,
+      "media_record": 60,
+      "media_conflict": 3,
+      "distinction_map": 8,
+      "bridge": 3,
+      "discussion": 13,
+      "open_question": 13
+    },
+    "entity_types": {
+      "collection": 37,
+      "work": 36,
+      "edition_candidate": 37,
+      "essay": 8,
+      "sermon": 2,
+      "series": 2,
+      "person": 42,
+      "concept": 90,
+      "hypothesis": 1,
+      "planet": 7,
+      "correspondence": 10,
+      "archival_item": 5,
+      "archive_candidate": 6,
+      "group": 2,
+      "institution": 2,
+      "media_session": 2,
+      "media_broadcast-series": 1,
+      "media_rebroadcast": 1,
+      "media_text-work": 1,
+      "media_excerpt": 1,
+      "media_release": 4,
+      "media_recording": 2,
+      "media_broadcast": 4,
+      "media_lecture": 1,
+      "media_recording-candidate": 1,
+      "media_carrier": 2,
+      "media_track": 3,
+      "media_discussion-episode": 3,
+      "media_catalogue-row": 17,
+      "media_narration": 1,
+      "media_mixed-release": 1,
+      "media_witness-interview-carrier": 9,
+      "media_transcript-metadata": 1,
+      "media_witness-lecture": 1,
+      "media_witness-video-lead": 1,
+      "media_photograph": 3,
+      "external_work": 3
+    }
+  },
+  "tests": [
+    {
+      "name": "unique record ids",
+      "pass": true
+    },
+    {
+      "name": "unique entity ids",
+      "pass": true
+    },
+    {
+      "name": "unique receipt ids",
+      "pass": true
+    },
+    {
+      "name": "unique group ids",
+      "pass": true
+    },
+    {
+      "name": "all canonical ids well formed",
+      "pass": true
+    },
+    {
+      "name": "all normalized receipt joins",
+      "pass": true
+    },
+    {
+      "name": "receipt grouped once",
+      "pass": true
+    },
+    {
+      "name": "record evidence joins",
+      "pass": true
+    },
+    {
+      "name": "record reference joins",
+      "pass": true
+    },
+    {
+      "name": "edge endpoints",
+      "pass": true
+    },
+    {
+      "name": "edge evidence joins",
+      "pass": true
+    },
+    {
+      "name": "feature references",
+      "pass": true
+    },
+    {
+      "name": "all original claims indexed",
+      "pass": true
+    },
+    {
+      "name": "all sources accounted",
+      "pass": true
+    },
+    {
+      "name": "correction monotonic",
+      "pass": true
+    },
+    {
+      "name": "unresolved references quarantine",
+      "pass": true
+    },
+    {
+      "name": "actual release empty",
+      "pass": true
+    },
+    {
+      "name": "all inherited allowlists empty",
+      "pass": true
+    },
+    {
+      "name": "media timestamp null",
+      "pass": true
+    },
+    {
+      "name": "invalid date preserved",
+      "pass": true
+    },
+    {
+      "name": "dispute records retained",
+      "pass": true
+    },
+    {
+      "name": "thirteen open questions",
+      "pass": true
+    },
+    {
+      "name": "component myth canonical once",
+      "pass": true
+    },
+    {
+      "name": "separate precursor identity",
+      "pass": true
+    },
+    {
+      "name": "no inferred independent sources",
+      "pass": true
+    },
+    {
+      "name": "cross-work overlay applied",
+      "pass": true
+    },
+    {
+      "name": "original convergence count",
+      "pass": true
+    },
+    {
+      "name": "synthetic positive path",
+      "pass": true
+    },
+    {
+      "name": "whitelist omits raw, notebook, URL",
+      "pass": true
+    },
+    {
+      "name": "reject malformed identifier",
+      "pass": true
+    },
+    {
+      "name": "reject unknown spoiler",
+      "pass": true
+    },
+    {
+      "name": "reject missing locator",
+      "pass": true
+    },
+    {
+      "name": "reject fictional voice attribution",
+      "pass": true
+    },
+    {
+      "name": "reject speaker not verified",
+      "pass": true
+    },
+    {
+      "name": "reject unverified timestamp",
+      "pass": true
+    },
+    {
+      "name": "reject unsafe pastoral assertion",
+      "pass": true
+    },
+    {
+      "name": "reject private notebook",
+      "pass": true
+    },
+    {
+      "name": "reject unapproved release",
+      "pass": true
+    },
+    {
+      "name": "reject rights unknown",
+      "pass": true
+    },
+    {
+      "name": "reject scholarly review missing",
+      "pass": true
+    },
+    {
+      "name": "reject pastoral review missing",
+      "pass": true
+    },
+    {
+      "name": "reject unknown external source spoiler",
+      "pass": true
+    },
+    {
+      "name": "reject missing dependency",
+      "pass": true
+    },
+    {
+      "name": "reject malformed dependency field",
+      "pass": true
+    },
+    {
+      "name": "reject unknown required works",
+      "pass": true
+    },
+    {
+      "name": "unknown ID denied even with release flag",
+      "pass": true
+    },
+    {
+      "name": "hold wins over approval",
+      "pass": true
+    },
+    {
+      "name": "cross book default denied",
+      "pass": true
+    },
+    {
+      "name": "cross book partial denied",
+      "pass": true
+    },
+    {
+      "name": "cross book both permitted synthetic",
+      "pass": true
+    },
+    {
+      "name": "ending consent required",
+      "pass": true
+    },
+    {
+      "name": "ending both and consent synthetic",
+      "pass": true
+    },
+    {
+      "name": "duplicate input ids fail closed",
+      "pass": true
+    },
+    {
+      "name": "dependency transitive closure",
+      "pass": true
+    },
+    {
+      "name": "approved dependency success synthetic",
+      "pass": true
+    },
+    {
+      "name": "empty allowlist beats synthetic flags",
+      "pass": true
+    },
+    {
+      "name": "calendar adversarial rejects June31",
+      "pass": true
+    },
+    {
+      "name": "calendar adversarial leap day",
+      "pass": true
+    },
+    {
+      "name": "contradictory dates not silently reconciled",
+      "pass": true
+    },
+    {
+      "name": "Pass IX actual category counts",
+      "pass": true
+    },
+    {
+      "name": "Pass IX claim source joins",
+      "pass": true
+    },
+    {
+      "name": "Pass IX target objection response joins",
+      "pass": true
+    },
+    {
+      "name": "Pass IX correction links",
+      "pass": true
+    },
+    {
+      "name": "Pass IX question and optionality",
+      "pass": true
+    },
+    {
+      "name": "Pass IX inherited result inspection",
+      "pass": true
+    }
+  ],
+  "scope": "Executed same build/project/test function bodies in V8 against exact connector JSON; Node CLI wrapper and hash verification not executed here. Synthetic positive fixtures only, no approved real content.",
+  "pass9_audit": {
+    "source_records": 48,
+    "claims": 52,
+    "discussions": 13,
+    "open_questions": 13,
+    "corrections": 8,
+    "exercises": 10,
+    "stored_test_results": 46,
+    "stored_results_all_pass": true,
+    "scope": "Direct Pass IX joins and categories independently checked; 46 prior test outcomes inspected, not all individually rerun. No fresh reopen of all 48 source URLs."
+  },
+  "issue_counts": {
+    "edition_candidate_not_distinct_work": 1,
+    "record_collision": 2,
+    "claim_missing_explicit_locator": 143,
+    "unresolved_overlay_target": 1
+  },
+  "blockers": [
+    "Canonical identities are candidates; same URL groups are not unique publications and do not imply independent evidence.",
+    "Missing explicit claim locators remain quarantined; inherited vague source locators not promoted.",
+    "Unresolved targets and ambiguities retained rather than fabricated; correction engine imposes conservative holds, not comprehensive semantic rewrite.",
+    "No authentic audio playback, rights clearance, human scholarly or pastoral acceptance; no UI or notebook implementation.",
+    "Private NEON ZIP not retrieved or rehashed in this pass. Original 18 decisions preserved. No final title."
+  ]
+}
