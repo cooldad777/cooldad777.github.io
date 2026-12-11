@@ -1,0 +1,1293 @@
+{
+  "schema_version": 4,
+  "baseline": "59fddd97e8a856f6b15f66af9cd2bca92904d90f",
+  "sources": [
+    {
+      "id": "p3-appendix",
+      "url": "https://www.lewisiana.nl/anscombe/appendices.pdf",
+      "author": "Arend Smilde, companion appendices",
+      "kind": "hosted_transcription_and_parallel_excerpts",
+      "locator": "A,B,E; selected text and rendered pages 1,6,7,14,21,22 (one other screenshot failed)",
+      "review_scope": "selected passages and page images, not complete original editions",
+      "rights": "link_only",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "p3-smilde",
+      "url": "https://www.lewisiana.nl/anscombe/",
+      "author": "Arend Smilde",
+      "kind": "scholarly_article",
+      "locator": "JIS 1(2), pp.9–24; sections 2,5",
+      "review_scope": "selected page text or abstract",
+      "rights": "link_only",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "p3-jis",
+      "url": "https://inklings-studies.org/read/jis-1-2/",
+      "author": "Journal of Inklings Studies",
+      "kind": "journal_abstracts",
+      "locator": "Smilde, Sarot, Teichmann, Brazier; van Inwagen listing only",
+      "review_scope": "selected page text or abstract",
+      "rights": "link_only",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "p3-ans85",
+      "url": "https://academic.oup.com/book/9928/chapter-abstract/157260151",
+      "author": "Elizabeth Anscombe",
+      "kind": "publisher_abstract",
+      "locator": "1985 talk transcript; full chapter not accessed",
+      "review_scope": "selected page text or abstract",
+      "rights": "link_only",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "p3-van",
+      "url": "https://ojs.tnkul.pl/index.php/rf/article/view/2740",
+      "author": "Peter van Inwagen",
+      "kind": "journal_abstract",
+      "locator": "2019 Polish translation of 2011 article; abstract only",
+      "review_scope": "selected page text or abstract",
+      "rights": "link_only",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "p3-reppert",
+      "url": "https://www.lewissociety.org/reason/",
+      "author": "Victor Reppert",
+      "kind": "author_permission_reprint",
+      "locator": "The Argument from Reason, middle sections and notes",
+      "review_scope": "selected page text or abstract",
+      "rights": "link_only",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "p3-reppertbook",
+      "url": "https://ivpress.com/c-s-lewis-s-dangerous-idea",
+      "author": "InterVarsity Press",
+      "kind": "publisher_metadata",
+      "locator": "2003 book description",
+      "review_scope": "selected page text or abstract",
+      "rights": "link_only",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "p3-naturalism",
+      "url": "https://plato.stanford.edu/entries/naturalism/",
+      "author": "Stanford Encyclopedia of Philosophy",
+      "kind": "scholarly_reference_extract",
+      "locator": "ontological naturalism and physical causal closure",
+      "review_scope": "returned extract only",
+      "rights": "link_only",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "p3-naturalized",
+      "url": "https://plato.stanford.edu/archives/spr2015/entries/epistemology-naturalized/",
+      "author": "Stanford Encyclopedia of Philosophy",
+      "kind": "scholarly_reference_extract",
+      "locator": "causal/reliabilist justification",
+      "review_scope": "returned extract only",
+      "rights": "link_only",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "p3-reliability",
+      "url": "https://plato.stanford.edu/archives/fall2023/entries/epistemology/",
+      "author": "Stanford Encyclopedia of Philosophy",
+      "kind": "scholarly_reference_extract",
+      "locator": "reliabilist variants",
+      "review_scope": "returned extract only",
+      "rights": "link_only",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "p3-causation",
+      "url": "https://plato.stanford.edu/entries/mental-causation/",
+      "author": "Stanford Encyclopedia of Philosophy",
+      "kind": "scholarly_reference_extract",
+      "locator": "exclusion problem",
+      "review_scope": "returned extract only",
+      "rights": "link_only",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "p3-physicalism",
+      "url": "https://plato.stanford.edu/entries/physicalism/",
+      "author": "Stanford Encyclopedia of Philosophy",
+      "kind": "scholarly_reference_extract",
+      "locator": "causal closure, supervenience, knowledge argument",
+      "review_scope": "returned extract only",
+      "rights": "link_only",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "p3-davidson",
+      "url": "https://plato.stanford.edu/archives/spr2024/entries/reasons-just-vs-expl/",
+      "author": "Stanford Encyclopedia of Philosophy",
+      "kind": "scholarly_reference_extract",
+      "locator": "Davidson reasons for action; not automatically an account of inference",
+      "review_scope": "returned extract only",
+      "rights": "link_only",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "p3-imagination",
+      "url": "https://www.cslewisinstitute.org/resources/the-importance-of-imagination-for-c-s-lewis-and-for-us/",
+      "author": "C.S. Lewis Institute",
+      "kind": "secondary_with_quotation_extract",
+      "locator": "Imagination and Meaning; edition locator absent",
+      "review_scope": "returned extract only",
+      "rights": "link_only",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "p3-literary",
+      "url": "https://books.google.com/books/about/Selected_Literary_Essays.html?id=sa48AAAAIAAJ",
+      "author": "Google Books",
+      "kind": "catalogue_extract",
+      "locator": "Cambridge UP 1969",
+      "review_scope": "returned extract only",
+      "rights": "link_only",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "p3-essays",
+      "url": "https://lewisiana.nl/cslessays/",
+      "author": "Lewisiana",
+      "kind": "bibliographical_index_extract",
+      "locator": "Bluspels and Flalansferes in 1939 and 1969 collections",
+      "review_scope": "returned extract only",
+      "rights": "link_only",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "p3-bulver",
+      "url": "https://www.cslewisinstitute.org/resources/reflections-july-2004/",
+      "author": "C.S. Lewis Institute",
+      "kind": "hosted_excerpt",
+      "locator": "God in the Dock Eerdmans 1970 pp.273–274",
+      "review_scope": "selected page text or abstract",
+      "rights": "link_only",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "p3-abolition",
+      "url": "https://cslewiseditions.com/abolition-of-man/setting-1/",
+      "author": "The Disordered Image",
+      "kind": "collector_bibliography_extract",
+      "locator": "O1a late 1943 and O1b January 6 1944",
+      "review_scope": "returned extract only",
+      "rights": "link_only",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "p3-abolitioncat",
+      "url": "https://openlibrary.org/works/OL71117W/The_Abolition_of_Man",
+      "author": "Open Library",
+      "kind": "catalogue_extract",
+      "locator": "1943 and 1944 OUP entries",
+      "review_scope": "returned extract only",
+      "rights": "link_only",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "p3-moral",
+      "url": "https://plato.stanford.edu/entries/moral-arguments-god/",
+      "author": "Stanford Encyclopedia of Philosophy",
+      "kind": "scholarly_reference",
+      "locator": "introduction and moral argument family",
+      "review_scope": "selected page text or abstract",
+      "rights": "link_only",
+      "date": "2026-12-10"
+    }
+  ],
+  "claims": [
+    {
+      "id": "p3-c-47-scope",
+      "person": "Lewis",
+      "classification": "documented_statement",
+      "source_ids": [
+        "p3-appendix"
+      ],
+      "locator": "A and E; Geoffrey Bles 1947 p.23",
+      "proposition": "Naturalism as defined in this chapter requires finite events to be explicable within the whole natural system.",
+      "review_state": "hosted_selected_primary_transcription_reviewed",
+      "release_eligible": false
+    },
+    {
+      "id": "p3-c-47-trust",
+      "person": "Lewis",
+      "classification": "documented_statement",
+      "source_ids": [
+        "p3-appendix"
+      ],
+      "locator": "E; 1947 pp.25–26",
+      "proposition": "A theory that removes the credibility of reasoning also undermines its own argumentative credentials.",
+      "review_state": "hosted_selected_primary_transcription_reviewed",
+      "release_eligible": false
+    },
+    {
+      "id": "p3-c-47-rule",
+      "person": "Lewis",
+      "classification": "documented_statement",
+      "source_ids": [
+        "p3-appendix"
+      ],
+      "locator": "E; 1947 pp.27–28",
+      "proposition": "The early version treats full explanation by irrational causes as disqualifying thought.",
+      "review_state": "hosted_selected_primary_transcription_reviewed",
+      "release_eligible": false
+    },
+    {
+      "id": "p3-c-48-distinction",
+      "person": "Anscombe",
+      "classification": "documented_statement",
+      "source_ids": [
+        "p3-appendix"
+      ],
+      "locator": "B; 1981 reprint pp.225–226; original Socratic Digest 4 pp.7–15 (whole paper range)",
+      "proposition": "Anscombe distinguishes causes that undermine reasoning from causes that are merely not themselves rational.",
+      "review_state": "hosted_selected_primary_transcription_reviewed",
+      "release_eligible": false
+    },
+    {
+      "id": "p3-c-48-validity",
+      "person": "Anscombe",
+      "classification": "documented_statement",
+      "source_ids": [
+        "p3-appendix"
+      ],
+      "locator": "B; 1981 reprint p.226",
+      "proposition": "Anscombe questions applying validity indiscriminately to the faculty of reason rather than to arguments.",
+      "review_state": "hosted_selected_primary_transcription_reviewed",
+      "release_eligible": false
+    },
+    {
+      "id": "p3-c-48-logical",
+      "person": "Anscombe",
+      "classification": "documented_statement",
+      "source_ids": [
+        "p3-appendix"
+      ],
+      "locator": "B; 1981 reprint pp.227–228",
+      "proposition": "Logical entailment is not contradicted merely by a physical explanation of the event of asserting a conclusion.",
+      "review_state": "hosted_selected_primary_transcription_reviewed",
+      "release_eligible": false
+    },
+    {
+      "id": "p3-c-48-explanation",
+      "person": "Anscombe",
+      "classification": "documented_statement",
+      "source_ids": [
+        "p3-appendix"
+      ],
+      "locator": "B; 1981 reprint pp.228–229",
+      "proposition": "A complete answer to one type of explanatory question need not exclude other types of answer.",
+      "review_state": "hosted_selected_primary_transcription_reviewed",
+      "release_eligible": false
+    },
+    {
+      "id": "p3-c-48-note",
+      "person": "Lewis",
+      "classification": "documented_statement",
+      "source_ids": [
+        "p3-appendix"
+      ],
+      "locator": "B; appended note, PDF p.14; 1981 reprint p.231 marker",
+      "proposition": "Lewis concedes his terminology was inadequate and distinguishes causal sequence from logical support while retaining his worry about their connection.",
+      "review_state": "hosted_selected_primary_transcription_reviewed",
+      "release_eligible": false
+    },
+    {
+      "id": "p3-c-60-both",
+      "person": "Lewis",
+      "classification": "documented_statement",
+      "source_ids": [
+        "p3-appendix"
+      ],
+      "locator": "E; Fontana 1960 p.20",
+      "proposition": "The revised chapter asks how causal transitions and inferential support can characterize the same reasoning process.",
+      "review_state": "hosted_selected_primary_transcription_reviewed",
+      "release_eligible": false
+    },
+    {
+      "id": "p3-c-60-recognition",
+      "person": "Lewis",
+      "classification": "documented_statement",
+      "source_ids": [
+        "p3-appendix"
+      ],
+      "locator": "E; Fontana 1960 pp.21–22",
+      "proposition": "Lewis makes recognition of a ground central to its role in prompting assent.",
+      "review_state": "hosted_selected_primary_transcription_reviewed",
+      "release_eligible": false
+    },
+    {
+      "id": "p3-c-60-evolution",
+      "person": "Lewis",
+      "classification": "documented_statement",
+      "source_ids": [
+        "p3-appendix"
+      ],
+      "locator": "E; Fontana 1960 pp.22–25",
+      "proposition": "Lewis doubts that increasing adaptive response alone accounts for intellectual insight and its justification.",
+      "review_state": "hosted_selected_primary_transcription_reviewed",
+      "release_eligible": false
+    },
+    {
+      "id": "p3-c-60-start",
+      "person": "Lewis",
+      "classification": "documented_statement",
+      "source_ids": [
+        "p3-appendix"
+      ],
+      "locator": "E; Fontana 1960 p.25",
+      "proposition": "Lewis treats reasoning as a presupposition of attempts to establish its credibility.",
+      "review_state": "hosted_selected_primary_transcription_reviewed",
+      "release_eligible": false
+    },
+    {
+      "id": "p3-c-60-theism",
+      "person": "Lewis",
+      "classification": "documented_statement",
+      "source_ids": [
+        "p3-appendix"
+      ],
+      "locator": "E; Fontana 1960 pp.26–28",
+      "proposition": "Lewis proposes divine reason as prior to natural order.",
+      "review_state": "hosted_selected_primary_transcription_reviewed",
+      "release_eligible": false
+    },
+    {
+      "id": "p3-c-81-assessment",
+      "person": "Anscombe",
+      "classification": "documented_statement",
+      "source_ids": [
+        "p3-appendix"
+      ],
+      "locator": "B; 1981 introduction pp.ix–x; PDF pp.6–7",
+      "proposition": "Anscombe regards the revised argument as more serious while leaving its key explanatory problem unresolved.",
+      "review_state": "hosted_selected_primary_transcription_reviewed",
+      "release_eligible": false
+    },
+    {
+      "id": "p3-c-85-talk",
+      "person": "Anscombe",
+      "classification": "documented_fact",
+      "source_ids": [
+        "p3-ans85"
+      ],
+      "locator": "publisher abstract",
+      "proposition": "A later talk in 1985 examined strengths and remaining weaknesses of the revision.",
+      "review_state": "bounded_secondary_or_metadata",
+      "release_eligible": false
+    },
+    {
+      "id": "p3-c-smilde",
+      "person": "Smilde",
+      "classification": "scholarly_interpretation",
+      "source_ids": [
+        "p3-smilde"
+      ],
+      "locator": "sections 2 and 5",
+      "proposition": "Smilde reads the revision as refinement rather than abandonment of Lewis’s position.",
+      "review_state": "bounded_secondary_or_metadata",
+      "release_eligible": false
+    },
+    {
+      "id": "p3-c-van",
+      "person": "van Inwagen",
+      "classification": "scholarly_interpretation",
+      "source_ids": [
+        "p3-van"
+      ],
+      "locator": "translation abstract",
+      "proposition": "Van Inwagen judges Lewis not to have established that naturalism precludes reason-based belief.",
+      "review_state": "bounded_secondary_or_metadata",
+      "release_eligible": false
+    },
+    {
+      "id": "p3-c-sarot",
+      "person": "Sarot",
+      "classification": "scholarly_interpretation",
+      "source_ids": [
+        "p3-jis"
+      ],
+      "locator": "pp.41–53 abstract",
+      "proposition": "Sarot defends a comparative-probability reading against van Inwagen’s objection.",
+      "review_state": "bounded_secondary_or_metadata",
+      "release_eligible": false
+    },
+    {
+      "id": "p3-c-teichmann",
+      "person": "Teichmann",
+      "classification": "scholarly_interpretation",
+      "source_ids": [
+        "p3-jis"
+      ],
+      "locator": "pp.55–68 abstract",
+      "proposition": "Teichmann emphasizes Anscombe’s distinction between kinds of explanation.",
+      "review_state": "bounded_secondary_or_metadata",
+      "release_eligible": false
+    },
+    {
+      "id": "p3-c-reppert",
+      "person": "Reppert",
+      "classification": "scholarly_interpretation",
+      "source_ids": [
+        "p3-reppert"
+      ],
+      "locator": "article body",
+      "proposition": "Reppert accepts that explanatory levels can coexist but challenges whether mechanistic materialism can account for rational content being causally relevant.",
+      "review_state": "bounded_secondary_or_metadata",
+      "release_eligible": false
+    },
+    {
+      "id": "p3-c-reliability",
+      "person": "SEP contributors",
+      "classification": "scholarly_context",
+      "source_ids": [
+        "p3-reliability"
+      ],
+      "locator": "reliabilism discussion",
+      "proposition": "Reliabilist accounts can evaluate justification using dependable belief-forming processes.",
+      "review_state": "bounded_secondary_or_metadata",
+      "release_eligible": false
+    },
+    {
+      "id": "p3-c-causal-exclusion",
+      "person": "SEP contributors",
+      "classification": "scholarly_context",
+      "source_ids": [
+        "p3-causation"
+      ],
+      "locator": "exclusion discussion",
+      "proposition": "Physical realizers raise a contested question about the causal efficacy of mental properties.",
+      "review_state": "bounded_secondary_or_metadata",
+      "release_eligible": false
+    },
+    {
+      "id": "p3-c-davidson",
+      "person": "SEP contributors",
+      "classification": "scholarly_context",
+      "source_ids": [
+        "p3-davidson"
+      ],
+      "locator": "Davidson 1963 discussion",
+      "proposition": "Davidson’s action theory provides an example of reasons functioning causally; extension to belief inference requires argument.",
+      "review_state": "bounded_secondary_or_metadata",
+      "release_eligible": false
+    },
+    {
+      "id": "p3-c-meaning",
+      "person": "Lewis via Institute",
+      "classification": "documented_statement_indirect",
+      "source_ids": [
+        "p3-imagination"
+      ],
+      "locator": "Imagination and Meaning; exact edition pending",
+      "proposition": "The cited essay differentiates imagination’s role in meaning from reason’s role in truth.",
+      "review_state": "secondary_quote_extract_only",
+      "release_eligible": false
+    },
+    {
+      "id": "p3-c-bulver",
+      "person": "Lewis",
+      "classification": "documented_statement",
+      "source_ids": [
+        "p3-bulver"
+      ],
+      "locator": "Eerdmans 1970 pp.273–274, hosted excerpt",
+      "proposition": "Lewis criticizes explaining away an opponent’s belief before establishing that it is mistaken.",
+      "review_state": "hosted_excerpt_reviewed",
+      "release_eligible": false
+    },
+    {
+      "id": "p3-c-abolition",
+      "person": "collector bibliography",
+      "classification": "documentary_metadata",
+      "source_ids": [
+        "p3-abolition"
+      ],
+      "locator": "O1a/O1b",
+      "proposition": "The catalogue distinguishes a late-1943 lecture-series issue from a January 1944 issue.",
+      "review_state": "bounded_secondary_or_metadata",
+      "release_eligible": false
+    }
+  ],
+  "revision": [
+    {
+      "id": "rev-retained",
+      "claim_ids": [
+        "p3-c-47-scope",
+        "p3-c-47-trust"
+      ],
+      "change": "Shared opening; Smilde identifies six retained paragraphs; no independent full collation.",
+      "classification": "editorial_comparison",
+      "full_edition_collation": false
+    },
+    {
+      "id": "rev-terminology",
+      "claim_ids": [
+        "p3-c-47-rule",
+        "p3-c-48-distinction"
+      ],
+      "change": "Separate non-rational causes from irrational or belief-defeating causes.",
+      "classification": "editorial_comparison",
+      "full_edition_collation": false
+    },
+    {
+      "id": "rev-validity",
+      "claim_ids": [
+        "p3-c-48-validity",
+        "p3-c-48-note"
+      ],
+      "change": "Validity of an inference differs from warranted assent.",
+      "classification": "editorial_comparison",
+      "full_edition_collation": false
+    },
+    {
+      "id": "rev-explanation",
+      "claim_ids": [
+        "p3-c-48-explanation",
+        "p3-c-60-both"
+      ],
+      "change": "Distinct explanatory questions can concern the same event.",
+      "classification": "editorial_comparison",
+      "full_edition_collation": false
+    },
+    {
+      "id": "rev-recognition",
+      "claim_ids": [
+        "p3-c-48-note",
+        "p3-c-60-recognition"
+      ],
+      "change": "Focus moves toward whether recognizing a ground explains assent.",
+      "classification": "editorial_comparison",
+      "full_edition_collation": false
+    },
+    {
+      "id": "rev-evolution",
+      "claim_ids": [
+        "p3-c-47-trust",
+        "p3-c-60-evolution"
+      ],
+      "change": "Expanded challenge about adaptive behavior and justified inference.",
+      "classification": "editorial_comparison",
+      "full_edition_collation": false
+    },
+    {
+      "id": "rev-metaphysics",
+      "claim_ids": [
+        "p3-c-60-start",
+        "p3-c-60-theism"
+      ],
+      "change": "A presupposition of inquiry is not by itself a demonstration of theism.",
+      "classification": "editorial_comparison",
+      "full_edition_collation": false
+    },
+    {
+      "id": "rev-reassessment",
+      "claim_ids": [
+        "p3-c-81-assessment",
+        "p3-c-85-talk"
+      ],
+      "change": "Later criticism continues; no winner classification.",
+      "classification": "editorial_comparison",
+      "full_edition_collation": false
+    }
+  ],
+  "maps": [
+    {
+      "id": "p3-map-deductive",
+      "claim_ids": [
+        "p3-c-47-rule",
+        "p3-c-47-trust",
+        "p3-c-van"
+      ],
+      "premises": [
+        "N -> not R",
+        "R"
+      ],
+      "conclusion": "not N",
+      "form": "valid modus tollens if N means specified naturalism and R means some warranted reasoning exists",
+      "objection": "N -> not R is disputed; distinguish global falsehood from lack of warrant",
+      "exercise": "Test a model where natural events realize reason-sensitive inference.",
+      "classification": "editorial_reconstruction",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p3-map-defeater",
+      "claim_ids": [
+        "p3-c-47-trust",
+        "p3-c-60-start"
+      ],
+      "premises": [
+        "If N undermines warrant for all inferential belief, it undermines warrant for inferential belief in N.",
+        "Acceptance of N is claimed to rest on inference."
+      ],
+      "conclusion": "Conditional epistemic self-defeat, not N is necessarily false",
+      "form": "conditional, not proof of negation",
+      "objection": "Premise requires defense; truth and warrant differ",
+      "exercise": "Compare true accidental belief with warranted belief.",
+      "classification": "editorial_reconstruction",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p3-map-two-becauses",
+      "claim_ids": [
+        "p3-c-48-logical",
+        "p3-c-48-explanation",
+        "p3-c-60-both"
+      ],
+      "premises": [
+        "Entailment is a relation among propositions.",
+        "Belief formation is an event.",
+        "A complete account may need both."
+      ],
+      "conclusion": "Distinguish explanations without assuming they exclude each other.",
+      "form": "conceptual distinction, not deductive metaphysical proof",
+      "objection": "Explanatory compatibility is not yet a causal account of rational agency.",
+      "exercise": "Use an original transit delay example: why the train stopped versus why you believe it stopped.",
+      "classification": "editorial_reconstruction",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p3-map-recognition",
+      "claim_ids": [
+        "p3-c-60-recognition",
+        "p3-c-reppert",
+        "p3-c-causal-exclusion"
+      ],
+      "premises": [
+        "Genuinely inferential assent responds to recognized grounds.",
+        "A purely mechanistic model must explain content sensitivity."
+      ],
+      "conclusion": "A burden of explanation for specific mechanistic models.",
+      "form": "explanatory challenge",
+      "objection": "Realization and nonreductive accounts can propose content-sensitive causation; theism also owes an account.",
+      "exercise": "Compare a reliable calculator and a human proving a theorem; do not infer consciousness from output.",
+      "classification": "editorial_reconstruction",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p3-map-probabilistic",
+      "claim_ids": [
+        "p3-c-sarot",
+        "p3-c-van",
+        "p3-c-reppert"
+      ],
+      "premises": [
+        "E = existence of rational cognition.",
+        "Compare P(E|T) and P(E|N) with nonzero priors."
+      ],
+      "conclusion": "E favors T over N only if its likelihood is higher under T.",
+      "form": "Bayesian comparative support conditional",
+      "objection": "No likelihood estimates established; hypotheses must be specified and alternatives included.",
+      "exercise": "With fictional numbers only, vary likelihoods and priors, then explain why no metaphysical probabilities were measured.",
+      "classification": "editorial_reconstruction",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p3-map-evolution",
+      "claim_ids": [
+        "p3-c-60-evolution",
+        "p3-c-reliability"
+      ],
+      "premises": [
+        "Fitness and truth are distinct.",
+        "Reliable representation can sometimes support fitness."
+      ],
+      "conclusion": "Adaptive success is neither sufficient evidence of global truth-tracking nor evidence against it by itself.",
+      "form": "explanatory comparison",
+      "objection": "Naturalistic accounts may explain calibrated reliability via learning, selection and social correction; scope of abstract reason remains disputed.",
+      "exercise": "Compare accurate navigation and a useful but false shortcut.",
+      "classification": "editorial_reconstruction",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p3-map-value",
+      "claim_ids": [
+        "p2-ab1",
+        "p2-ab2",
+        "p2-mc1"
+      ],
+      "premises": [
+        "Objective value if real is not exhausted by preference.",
+        "There are multiple proposed explanations of normativity."
+      ],
+      "conclusion": "Moral realism alone does not entail theism.",
+      "form": "conceptual non-entailment",
+      "objection": "Non-naturalist and naturalist moral realists, constructivists and theists differ; do not collapse positions.",
+      "exercise": "Compare two theories of fairness before choosing a view.",
+      "classification": "editorial_reconstruction",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p3-map-imagination",
+      "claim_ids": [
+        "p3-c-meaning",
+        "p2-gd1"
+      ],
+      "premises": [
+        "Understanding a proposition differs from determining its truth.",
+        "First-person experience and external evidence can both inform inquiry."
+      ],
+      "conclusion": "Imagination assists intelligibility without independently verifying a proposition.",
+      "form": "editorial synthesis",
+      "objection": "Vivid imagery can mislead; empirical and logical checks remain necessary.",
+      "exercise": "Explain a metaphor, then identify an observation that would support or undermine the claim.",
+      "classification": "editorial_reconstruction",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p3-map-bulverism",
+      "claim_ids": [
+        "p3-c-bulver",
+        "p3-c-48-distinction"
+      ],
+      "premises": [
+        "A belief's origins do not logically determine its truth.",
+        "Origins can matter when they undermine reliability."
+      ],
+      "conclusion": "Evaluate both reasons and relevant defeaters; avoid genetic fallacy.",
+      "form": "editorial synthesis",
+      "objection": "Proven bias can be evidence about reliability without deciding the proposition.",
+      "exercise": "Assess identical arguments from two fictional speakers with different motives.",
+      "classification": "editorial_reconstruction",
+      "human_tested": false,
+      "release_eligible": false
+    }
+  ],
+  "audit": {
+    "claims": [
+      {
+        "id": "p2-mc1",
+        "disposition": "retain_provisional",
+        "note": "Source reopened; bounded claim retained at existing evidence level; not full edition check."
+      },
+      {
+        "id": "p2-mc2",
+        "disposition": "narrow",
+        "note": "Marsden's discussion supports common Christianity; mark secondary description unless exact preface excerpt is isolated."
+      },
+      {
+        "id": "p2-mc3",
+        "disposition": "retain_provisional",
+        "note": "Source reopened; bounded claim retained at existing evidence level; not full edition check."
+      },
+      {
+        "id": "p2-mc4",
+        "disposition": "retain_provisional",
+        "note": "Source reopened; bounded claim retained at existing evidence level; not full edition check."
+      },
+      {
+        "id": "p2-mc5",
+        "disposition": "narrow",
+        "note": "Replace autonomous selfhood language with Lewis's surrender of self in Christ; do not infer loss of personhood."
+      },
+      {
+        "id": "p2-mi1",
+        "disposition": "supplement",
+        "note": "Use 1960 pages 20–22 from hosted parallel excerpts; original generic source retained."
+      },
+      {
+        "id": "p2-mi2",
+        "disposition": "retain_provisional",
+        "note": "Source reopened; bounded claim retained at existing evidence level; not full edition check."
+      },
+      {
+        "id": "p2-mi3",
+        "disposition": "narrow",
+        "note": "Improbable is Lindsley's section heading, not an edition locator; separate Hume discussion and Lewis passage."
+      },
+      {
+        "id": "p2-mi4",
+        "disposition": "retain_provisional",
+        "note": "Source reopened; bounded claim retained at existing evidence level; not full edition check."
+      },
+      {
+        "id": "p2-pp1",
+        "disposition": "retain_provisional",
+        "note": "Source reopened; bounded claim retained at existing evidence level; not full edition check."
+      },
+      {
+        "id": "p2-pp2",
+        "disposition": "retain_provisional",
+        "note": "Source reopened; bounded claim retained at existing evidence level; not full edition check."
+      },
+      {
+        "id": "p2-pp3",
+        "disposition": "retain_provisional",
+        "note": "Source reopened; bounded claim retained at existing evidence level; not full edition check."
+      },
+      {
+        "id": "p2-ab1",
+        "disposition": "retain_provisional",
+        "note": "Page 31 citation lacks verified edition."
+      },
+      {
+        "id": "p2-ab2",
+        "disposition": "retain_provisional",
+        "note": "Source reopened; bounded claim retained at existing evidence level; not full edition check."
+      },
+      {
+        "id": "p2-gd1",
+        "disposition": "retain_provisional",
+        "note": "Source reopened; bounded claim retained at existing evidence level; not full edition check."
+      },
+      {
+        "id": "p2-gd2",
+        "disposition": "retain_provisional",
+        "note": "Source reopened; bounded claim retained at existing evidence level; not full edition check."
+      },
+      {
+        "id": "p2-gd3",
+        "disposition": "retain",
+        "note": "Publisher confirms ISBN, 2014 date and counts."
+      },
+      {
+        "id": "p2-wg1",
+        "disposition": "narrow",
+        "note": "Specific excerpt concerns divine welcome and exclusion; generic argument from desire module is editorial."
+      },
+      {
+        "id": "p2-wg2",
+        "disposition": "retain_provisional",
+        "note": "Source reopened; bounded claim retained at existing evidence level; not full edition check."
+      },
+      {
+        "id": "p2-ps1",
+        "disposition": "retain_provisional",
+        "note": "Source reopened; bounded claim retained at existing evidence level; not full edition check."
+      },
+      {
+        "id": "p2-ps2",
+        "disposition": "retain_provisional",
+        "note": "Source reopened; bounded claim retained at existing evidence level; not full edition check."
+      },
+      {
+        "id": "p2-ps3",
+        "disposition": "retain_provisional",
+        "note": "Source reopened; bounded claim retained at existing evidence level; not full edition check."
+      },
+      {
+        "id": "p2-lm1",
+        "disposition": "retain_provisional",
+        "note": "Source reopened; bounded claim retained at existing evidence level; not full edition check."
+      },
+      {
+        "id": "p2-lm2",
+        "disposition": "retain_provisional",
+        "note": "Source reopened; bounded claim retained at existing evidence level; not full edition check."
+      },
+      {
+        "id": "p2-lm3",
+        "disposition": "hold_partial",
+        "note": "Chronology supports January 27, 1964; fictional correspondent not established by that source alone."
+      }
+    ],
+    "sources": [
+      {
+        "id": "p2-moral",
+        "status": "reopened_selected_text_or_abstract",
+        "note": "No full original edition authentication; review scope limited to returned portions."
+      },
+      {
+        "id": "p2-marsden",
+        "status": "reopened_selected_text_or_abstract",
+        "note": "No full original edition authentication; review scope limited to returned portions."
+      },
+      {
+        "id": "p2-trilemma",
+        "status": "reopened_selected_text_or_abstract",
+        "note": "No full original edition authentication; review scope limited to returned portions."
+      },
+      {
+        "id": "p2-morality",
+        "status": "reopened_selected_text_or_abstract",
+        "note": "No full original edition authentication; review scope limited to returned portions."
+      },
+      {
+        "id": "p2-miracles",
+        "status": "reopened_selected_text_or_abstract",
+        "note": "No full original edition authentication; review scope limited to returned portions."
+      },
+      {
+        "id": "p2-revision",
+        "status": "reopened_selected_text_or_abstract",
+        "note": "No full original edition authentication; review scope limited to returned portions."
+      },
+      {
+        "id": "p2-oup",
+        "status": "reopened_selected_text_or_abstract",
+        "note": "No full original edition authentication; review scope limited to returned portions."
+      },
+      {
+        "id": "p2-incarnation",
+        "status": "reopened_selected_text_or_abstract",
+        "note": "No full original edition authentication; review scope limited to returned portions."
+      },
+      {
+        "id": "p2-arts",
+        "status": "reopened_selected_text_or_abstract",
+        "note": "No full original edition authentication; review scope limited to returned portions."
+      },
+      {
+        "id": "p2-pain",
+        "status": "reopened_selected_text_or_abstract",
+        "note": "No full original edition authentication; review scope limited to returned portions."
+      },
+      {
+        "id": "p2-pain2",
+        "status": "reopened_selected_text_or_abstract",
+        "note": "No full original edition authentication; review scope limited to returned portions."
+      },
+      {
+        "id": "p2-evil",
+        "status": "reopened_selected_text_or_abstract",
+        "note": "No full original edition authentication; review scope limited to returned portions."
+      },
+      {
+        "id": "p2-abolition",
+        "status": "reopened_selected_text_or_abstract",
+        "note": "No full original edition authentication; review scope limited to returned portions."
+      },
+      {
+        "id": "p2-toolshed",
+        "status": "reopened_selected_text_or_abstract",
+        "note": "No full original edition authentication; review scope limited to returned portions."
+      },
+      {
+        "id": "p2-dock",
+        "status": "reopened_selected_text_or_abstract",
+        "note": "No full original edition authentication; review scope limited to returned portions."
+      },
+      {
+        "id": "p2-glory",
+        "status": "reopened_selected_text_or_abstract",
+        "note": "No full original edition authentication; review scope limited to returned portions."
+      },
+      {
+        "id": "p2-glorydate",
+        "status": "reopened_selected_text_or_abstract",
+        "note": "No full original edition authentication; review scope limited to returned portions."
+      },
+      {
+        "id": "p2-psalms",
+        "status": "reopened_selected_text_or_abstract",
+        "note": "No full original edition authentication; review scope limited to returned portions."
+      },
+      {
+        "id": "p2-scripture",
+        "status": "reopened_selected_text_or_abstract",
+        "note": "No full original edition authentication; review scope limited to returned portions."
+      },
+      {
+        "id": "p2-prayer",
+        "status": "reopened_selected_text_or_abstract",
+        "note": "No full original edition authentication; review scope limited to returned portions."
+      },
+      {
+        "id": "p2-malcolm",
+        "status": "reopened_selected_text_or_abstract",
+        "note": "No full original edition authentication; review scope limited to returned portions."
+      },
+      {
+        "id": "p2-malcolm-ed",
+        "status": "reopened_selected_text_or_abstract",
+        "note": "No full original edition authentication; review scope limited to returned portions."
+      }
+    ],
+    "modules": [
+      {
+        "id": "arg-moral-law",
+        "status": "editorial_candidate_retained",
+        "note": "Abductive bridge needs comparative explanatory premise; not deductive.",
+        "human_tested": false
+      },
+      {
+        "id": "arg-jesus-claims",
+        "status": "editorial_candidate_retained",
+        "note": "Conditional non-exhaustive; source cited for objection is not evidence of all alternatives; label original.",
+        "human_tested": false
+      },
+      {
+        "id": "arg-moral-formation",
+        "status": "editorial_candidate_retained",
+        "note": "Theological synthesis needs explicit Christ/grace premise.",
+        "human_tested": false
+      },
+      {
+        "id": "arg-reason",
+        "status": "editorial_candidate_retained",
+        "note": "Replace broad naturalism premise with specified thesis; see new maps.",
+        "human_tested": false
+      },
+      {
+        "id": "arg-miracle-testimony",
+        "status": "editorial_candidate_retained",
+        "note": "Normative assessment, not entailment from possibility; Hume nuance needed.",
+        "human_tested": false
+      },
+      {
+        "id": "arg-suffering",
+        "status": "editorial_candidate_retained",
+        "note": "Distinguish compatibility from theodicy; no individual suffering diagnosis.",
+        "human_tested": false
+      },
+      {
+        "id": "arg-value",
+        "status": "editorial_candidate_retained",
+        "note": "Conditional normative premise needed; no slide from value to coercion.",
+        "human_tested": false
+      },
+      {
+        "id": "arg-two-perspectives",
+        "status": "editorial_candidate_retained",
+        "note": "Different perspectives need not be equally warranted; context determines.",
+        "human_tested": false
+      },
+      {
+        "id": "arg-longing",
+        "status": "editorial_candidate_retained",
+        "note": "Abductive possibility only; quoted source is divine welcome not full desire argument.",
+        "human_tested": false
+      },
+      {
+        "id": "arg-praise",
+        "status": "editorial_candidate_retained",
+        "note": "Christian interpretation, not empirical proof of divine presence.",
+        "human_tested": false
+      },
+      {
+        "id": "arg-prayer",
+        "status": "editorial_candidate_retained",
+        "note": "Devotional application, not empirical promise; keep original tentative framing.",
+        "human_tested": false
+      }
+    ],
+    "editions": [
+      {
+        "id": "edition-p2-1",
+        "status": "metadata_only_retained",
+        "note": "Metadata as cited by host, no complete edition inspected."
+      },
+      {
+        "id": "edition-p2-2",
+        "status": "metadata_only_retained",
+        "note": "Metadata as cited by host, no complete edition inspected."
+      },
+      {
+        "id": "edition-p2-3",
+        "status": "metadata_only_retained",
+        "note": "Metadata as cited by host, no complete edition inspected."
+      },
+      {
+        "id": "edition-p2-4",
+        "status": "metadata_only_retained",
+        "note": "Metadata as cited by host, no complete edition inspected."
+      },
+      {
+        "id": "edition-p2-5",
+        "status": "metadata_only_retained",
+        "note": "Metadata as cited by host, no complete edition inspected."
+      },
+      {
+        "id": "edition-p2-6",
+        "status": "metadata_only_retained",
+        "note": "Metadata as cited by host, no complete edition inspected."
+      },
+      {
+        "id": "edition-p2-7",
+        "status": "metadata_only_retained",
+        "note": "Metadata as cited by host, no complete edition inspected."
+      },
+      {
+        "id": "edition-p2-8",
+        "status": "metadata_only_retained",
+        "note": "Metadata as cited by host, no complete edition inspected."
+      },
+      {
+        "id": "edition-p2-9",
+        "status": "metadata_only_retained",
+        "note": "Metadata as cited by host, no complete edition inspected."
+      },
+      {
+        "id": "edition-p2-10",
+        "status": "metadata_only_retained",
+        "note": "US 1947 cited edition distinct from Geoffrey Bles UK 1947; do not transfer page numbers."
+      }
+    ],
+    "components": [
+      {
+        "id": "component-p2-1",
+        "status": "candidate_retained",
+        "note": "Retain provisional collection membership."
+      },
+      {
+        "id": "component-p2-2",
+        "status": "candidate_retained",
+        "note": "Retain provisional collection membership."
+      },
+      {
+        "id": "component-p2-3",
+        "status": "candidate_retained",
+        "note": "Essay separate from Miracles chapter; cited Naugle footnote 17."
+      },
+      {
+        "id": "component-p2-4",
+        "status": "candidate_retained",
+        "note": "Retain provisional collection membership."
+      },
+      {
+        "id": "component-p2-5",
+        "status": "candidate_retained",
+        "note": "Retain provisional collection membership."
+      },
+      {
+        "id": "component-p2-6",
+        "status": "candidate_retained",
+        "note": "Retain provisional collection membership."
+      },
+      {
+        "id": "component-p2-7",
+        "status": "candidate_retained",
+        "note": "Do not attach later sermon to 1949 collection; verify later contents."
+      }
+    ]
+  },
+  "editions": [
+    {
+      "id": "ed-p3-1947-uk",
+      "work_id": "w-miracles",
+      "publisher": "Geoffrey Bles",
+      "year": 1947,
+      "chapter": 3,
+      "pages": "23–31",
+      "source_ids": [
+        "p3-appendix"
+      ],
+      "status": "hosted_transcription_locator"
+    },
+    {
+      "id": "ed-p3-1960-uk",
+      "work_id": "w-miracles",
+      "publisher": "Fontana",
+      "year": 1960,
+      "chapter": 3,
+      "pages": "16–28 (selected excerpts)",
+      "source_ids": [
+        "p3-appendix"
+      ],
+      "status": "hosted_parallel_excerpt_locator"
+    },
+    {
+      "id": "ed-p3-ans1948",
+      "author": "G. E. M. Anscombe",
+      "publication": "Socratic Digest 4",
+      "year": 1948,
+      "pages": "7–15",
+      "source_ids": [
+        "p3-appendix"
+      ],
+      "status": "reported original paper range"
+    },
+    {
+      "id": "ed-p3-ans1981",
+      "author": "G. E. M. Anscombe",
+      "publication": "Collected Philosophical Papers II",
+      "year": 1981,
+      "pages": "224–232 (as reported, includes appended material)",
+      "source_ids": [
+        "p3-appendix"
+      ],
+      "status": "hosted reprint transcription locator"
+    }
+  ],
+  "graph": [
+    {
+      "subject": "rational inference",
+      "predicate": "distinguished_from",
+      "object": "causal sequence",
+      "claim_ids": [
+        "p3-c-48-logical",
+        "p3-c-60-both"
+      ]
+    },
+    {
+      "subject": "recognition of grounds",
+      "predicate": "proposed_explanatory_role_in",
+      "object": "assent",
+      "claim_ids": [
+        "p3-c-60-recognition"
+      ]
+    },
+    {
+      "subject": "imagination",
+      "predicate": "editorial_conceptual_connection",
+      "object": "understanding meaning",
+      "claim_ids": [
+        "p3-c-meaning"
+      ]
+    },
+    {
+      "subject": "Bulverism",
+      "predicate": "editorial_conceptual_connection",
+      "object": "genetic fallacy",
+      "claim_ids": [
+        "p3-c-bulver"
+      ]
+    }
+  ],
+  "release_allowlist": [],
+  "gaps": [
+    "Full 1960 original chapter and authenticated physical 1947 edition not read; selected scholarly transcriptions/excerpts only; permission not established.",
+    "No complete 1985 transcript, van Inwagen paper, Sarot or Teichmann article read; abstracts only.",
+    "No complete primary Bluspels essay; consciousness and intentionality deeper research deferred; no empirical claims made.",
+    "Abolition first issue distinction corroborated by collector and catalogue but not original title pages; no exact lecture dates asserted.",
+    "All modules remain untested by human philosopher or learners."
+  ],
+  "validation": {
+    "truth_table": [
+      {
+        "n": false,
+        "r": false,
+        "premises": false,
+        "conclusion": true
+      },
+      {
+        "n": false,
+        "r": true,
+        "premises": true,
+        "conclusion": true
+      },
+      {
+        "n": true,
+        "r": false,
+        "premises": false,
+        "conclusion": false
+      },
+      {
+        "n": true,
+        "r": true,
+        "premises": false,
+        "conclusion": false
+      }
+    ],
+    "scope": "Only propositional skeleton; not soundness or metaphysical truth",
+    "unique_ids": true,
+    "reference_integrity": true,
+    "release_excluded": true
+  }
+}
