@@ -1,0 +1,88 @@
+{
+  "sources": [
+    {
+      "id": "p10-biblio-variants",
+      "url": "https://cslewiseditions.com/broadcast-talks-the-case-for-christianity/",
+      "kind": "specialist_bibliography",
+      "locator": "Broadcast Talks / Case for Christianity, settings 1 and 2",
+      "review": "selected page text",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p10-biblio-broadcast",
+      "url": "https://www.cslewis.com/anniversary-of-lewiss-first-broadcast-talk/",
+      "kind": "official_site_contributor",
+      "locator": "opening paragraphs on original broadcasts and booklets",
+      "review": "selected page text",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p10-malcolm-brown",
+      "url": "https://www.cslewis.com/c-s-lewis-on-christs-passion-and-our-shared-darkness/",
+      "kind": "official_site_contributor",
+      "locator": "Letter VIII discussion, opening paragraphs",
+      "review": "search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    },
+    {
+      "id": "p10-malcolm-prayer",
+      "url": "https://www.cslewis.com/lessons-on-prayer/",
+      "kind": "official_site_contributor",
+      "locator": "opening paragraph",
+      "review": "search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only"
+    }
+  ],
+  "claims": [
+    {
+      "id": "p10-c-precursors",
+      "classification": "bibliographic_metadata",
+      "proposition": "The British Broadcast Talks and American Case for Christianity represent distinct settings of related precursor material incorporated into Mere Christianity; exact textual equivalence is not established.",
+      "locator": "Bibliographic settings and official contributor's opening paragraphs",
+      "source_ids": [
+        "p10-biblio-variants",
+        "p10-biblio-broadcast"
+      ],
+      "release_eligible": false
+    },
+    {
+      "id": "p10-c-malcolm",
+      "classification": "secondary_interpretation",
+      "proposition": "Two official-site contributors describe Malcolm as a fictional correspondent; this supports the classification but does not authenticate the original manuscript.",
+      "locator": "Letter VIII discussion and Lessons on Prayer opening paragraph",
+      "source_ids": [
+        "p10-malcolm-brown",
+        "p10-malcolm-prayer"
+      ],
+      "release_eligible": false
+    }
+  ],
+  "corrections": [
+    {
+      "target": "p2-lm3",
+      "note": "Secondary documentary support for fictional correspondent; no independent original manuscript inspected.",
+      "claim_ids": [
+        "p10-c-malcolm"
+      ]
+    },
+    {
+      "target": "ed-1",
+      "note": "Precursor family not edition of finished 1952 book.",
+      "claim_ids": [
+        "p10-c-precursors"
+      ]
+    },
+    {
+      "target": "ed-2",
+      "note": "American manifestation of related precursor; retain distinct version.",
+      "claim_ids": [
+        "p10-c-precursors"
+      ]
+    }
+  ],
+  "release_allowlist": []
+}
