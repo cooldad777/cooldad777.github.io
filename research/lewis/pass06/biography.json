@@ -1,0 +1,3579 @@
+{
+  "schema_version": 7,
+  "baseline": "0109ca9bbd4274838f2faf256af3f45d0c41ecfe",
+  "sources": [
+    {
+      "id": "p6-foundation",
+      "url": "https://www.cslewis.org/resource/chronocsl/",
+      "author": "C.S. Lewis Foundation",
+      "kind": "institutional_chronology",
+      "locator": "selected entries 1898–1963; conflicting wedding date",
+      "review": "page_read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "full_primary_document_examined": false
+    },
+    {
+      "id": "p6-institute",
+      "url": "https://www.cslewisinstitute.org/resources/a-chronology-of-important-dates-in-the-life-of-c-s-lewis/",
+      "author": "C.S. Lewis Institute",
+      "kind": "institutional_chronology",
+      "locator": "parallel chronology; may share provenance with Foundation",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "full_primary_document_examined": false
+    },
+    {
+      "id": "p6-wadebio",
+      "url": "https://www.wheaton.edu/academics/academic-centers/wadecenter/authors/cs-lewis",
+      "author": "Wade Center",
+      "kind": "institutional_biography",
+      "locator": "life, faith and writing",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "full_primary_document_examined": false
+    },
+    {
+      "id": "p6-mcgrath",
+      "url": "https://www.abc.net.au/religion/memory-and-grace-redating-the-conversion-of-cs-lewis/10099984",
+      "author": "Alister McGrath",
+      "kind": "biographer_argument_with_letter_excerpts",
+      "locator": "2013 March 11, four reasons",
+      "review": "page_read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "full_primary_document_examined": false
+    },
+    {
+      "id": "p6-forster",
+      "url": "https://www.abc.net.au/religion/do-we-really-need-to-redate-the-conversion-of-cs-lewis-assessing/10099976",
+      "author": "Greg Forster",
+      "kind": "critical_response",
+      "locator": "2013 March 13",
+      "review": "page_read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "full_primary_document_examined": false
+    },
+    {
+      "id": "p6-letters",
+      "url": "https://www.wheaton.edu/academics/academic-centers/wadecenter/collections/collection-listings/letters",
+      "author": "Wade Center",
+      "kind": "finding_aid",
+      "locator": "W/B/X/t location codes",
+      "review": "page_read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "full_primary_document_examined": false
+    },
+    {
+      "id": "p6-letterindex",
+      "url": "https://www.wheaton.edu/__data/assets/file/0013/30631/CSLLetters20260430.pdf",
+      "author": "Wade Center",
+      "kind": "item_catalogue",
+      "locator": "printed pp.1,38–40,59,131; first screenshot successful; four later screenshots blocked; item text returned",
+      "review": "selected_pdf_text_and_first_page_image",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "full_primary_document_examined": false
+    },
+    {
+      "id": "p6-ms",
+      "url": "https://www.wheaton.edu/academics/academic-centers/wadecenter/collections/collection-listings/manuscripts",
+      "author": "Wade Center",
+      "kind": "finding_aid",
+      "locator": "call-number and original/copy conventions",
+      "review": "page_read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "full_primary_document_examined": false
+    },
+    {
+      "id": "p6-msindex",
+      "url": "https://www.wheaton.edu/__data/assets/file/0021/30639/LewisMS20251030.pdf",
+      "author": "Wade Center",
+      "kind": "item_catalogue",
+      "locator": "printed pp.1,19,28; first screenshot successful; two later screenshots blocked",
+      "review": "selected_pdf_text_and_first_page_image",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "full_primary_document_examined": false
+    },
+    {
+      "id": "p6-archives",
+      "url": "https://www.wheaton.edu/academics/academic-centers/wadecenter/collections/collection-listings/archives",
+      "author": "Wade Center",
+      "kind": "collection_finding_aid",
+      "locator": "Joy Davidman papers, Greeves diaries, Lewis diaries, Dorsett archive",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "full_primary_document_examined": false
+    },
+    {
+      "id": "p6-cam",
+      "url": "https://magdalene.maxarchiveservices.co.uk/index.php/lewis-clive-staples",
+      "author": "Magdalene College",
+      "kind": "collection_finding_aid",
+      "locator": "MCPP/CL; former F/CSL; 1951–2016; p.1261 letter reference",
+      "review": "page_read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "full_primary_document_examined": false
+    },
+    {
+      "id": "p6-bod",
+      "url": "https://archives.bodleian.ox.ac.uk/repositories/2/resources/2236",
+      "author": "Bodleian",
+      "kind": "blocked_finding_aid",
+      "locator": "prior MS Eng c 6825 discovery; fresh access denied",
+      "review": "blocked",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "full_primary_document_examined": false
+    },
+    {
+      "id": "p6-pupil",
+      "url": "https://archives.bodleian.ox.ac.uk/repositories/2/resources/2240",
+      "author": "Bodleian",
+      "kind": "blocked_finding_aid",
+      "locator": "McAlindon prior discovery; fresh access denied",
+      "review": "blocked",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "full_primary_document_examined": false
+    },
+    {
+      "id": "p6-joyletters",
+      "url": "https://lib-ojs2.wheaton.edu/index.php/vii/issue/view/142",
+      "author": "VII Wade Center",
+      "kind": "journal_issue_metadata",
+      "locator": "vol.40 (2024), published online 2025-03-31; King pp.5–62 fee",
+      "review": "page_read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "full_primary_document_examined": false
+    },
+    {
+      "id": "p6-joybio",
+      "url": "https://www.cslewisinstitute.org/resources/helen-joy-davidman-mrs-c-s-lewis-1915-1960-a-portrait/",
+      "author": "Lyle Dorsett",
+      "kind": "biographical_interpretation_and_reported_testimony",
+      "locator": "January 1950 letter, March 21 1957 wedding, literary collaboration",
+      "review": "page_read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "full_primary_document_examined": false
+    },
+    {
+      "id": "p6-joywriter",
+      "url": "https://journals-test.wheaton.edu/vii/article/view/1152",
+      "author": "Joy Davidman / Don King",
+      "kind": "journal_abstract",
+      "locator": "poetry awards, 1952 letters",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "full_primary_document_examined": false
+    },
+    {
+      "id": "p6-joysant",
+      "url": "https://books.apple.com/us/book/joy/id1366737031",
+      "author": "Abigail Santamaria / HMH",
+      "kind": "publisher_description",
+      "locator": "2015 Joy biography; independent writer",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "full_primary_document_examined": false
+    },
+    {
+      "id": "p6-inklings",
+      "url": "https://www.mythsoc.org/inklings.htm",
+      "author": "Mythopoeic Society",
+      "kind": "literary_society_history_with_memoir_excerpt",
+      "locator": "Thursday rooms, separate pub meetings; informal organization",
+      "review": "page_read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "full_primary_document_examined": false
+    },
+    {
+      "id": "p6-inklinghistory",
+      "url": "https://christianhistoryinstitute.org/magazine/article/lewis-inklings",
+      "author": "Christian History",
+      "kind": "secondary_history",
+      "locator": "works read and criticized",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "full_primary_document_examined": false
+    },
+    {
+      "id": "p6-tolkien",
+      "url": "https://www.cslewisinstitute.org/resources/c-s-lewis-and-j-r-r-tolkien/",
+      "author": "Earl Palmer",
+      "kind": "secondary_history_with_letters",
+      "locator": "Kirkpatrick, Tolkien friendship, dedications",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "full_primary_document_examined": false
+    },
+    {
+      "id": "p6-ordway",
+      "url": "https://digitalcommons.georgefox.edu/cslewisjournal/vol19/iss2/2/",
+      "author": "Holly Ordway",
+      "kind": "scholarly_abstract",
+      "locator": "2026 What Did Tolkien Really Think about Narnia? methods",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "full_primary_document_examined": false
+    },
+    {
+      "id": "p6-philology",
+      "url": "https://academic.oup.com/res/article/75/319/209/7633230",
+      "author": "Review of English Studies",
+      "kind": "scholarly_extract",
+      "locator": "2024 Lewis, Tolkien and philology",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "full_primary_document_examined": false
+    },
+    {
+      "id": "p6-barfield",
+      "url": "https://www.wheaton.edu/academics/academic-centers/wadecenter/authors/owen-barfield",
+      "author": "Wade Center",
+      "kind": "institutional_biography",
+      "locator": "acknowledged influence despite disagreements",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "full_primary_document_examined": false
+    },
+    {
+      "id": "p6-williams",
+      "url": "https://www.wheaton.edu/academics/academic-centers/wadecenter/authors/charles-williams/williams-resources",
+      "author": "Wade Center",
+      "kind": "bibliographic_discovery",
+      "locator": "Williams biographies",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "full_primary_document_examined": false
+    },
+    {
+      "id": "p6-oral",
+      "url": "https://www.wheaton.edu/academics/academic-centers/wadecenter/collections/collection-listings/a-v-recordings/oral-history-collection",
+      "author": "Wade Center",
+      "kind": "oral_history_catalogue",
+      "locator": "Barfield, Havard and other witnesses; not Lewis audio",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "full_primary_document_examined": false
+    },
+    {
+      "id": "p6-collected",
+      "url": "https://cslewiseditions.com/collected-letters/",
+      "author": "Disordered Image",
+      "kind": "specialist_bibliography",
+      "locator": "three volume ranges and edition listings",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "full_primary_document_examined": false
+    },
+    {
+      "id": "p6-sbj",
+      "url": "https://catalog.jcls.org/Record/335902",
+      "author": "Jackson County Library Services",
+      "kind": "library_catalogue",
+      "locator": "2017 HarperOne; 1955 Geoffrey Bles original",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "full_primary_document_examined": false
+    },
+    {
+      "id": "p6-sbjpreview",
+      "url": "https://litres.com/book/clive-staples-lewis/surprised-by-joy-39804385/read/",
+      "author": "LitRes retail preview",
+      "kind": "copyright_marked_primary_excerpt",
+      "locator": "preface; preview only",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "full_primary_document_examined": false
+    },
+    {
+      "id": "p6-grief",
+      "url": "https://biblia.com/api/plugins/embeddedpreview?historybuttons=false&layout=minimal&navigationbox=false&resourceName=LLS:GRIEFOBSERVED&sharebutton=false",
+      "author": "Logos / Biblia",
+      "kind": "licensed_limited_preview",
+      "locator": "foreword by Madeleine L'Engle, contents; chapter text not exposed",
+      "review": "page_read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "full_primary_document_examined": false
+    },
+    {
+      "id": "p6-griefed",
+      "url": "https://cslewiseditions.com/grief-observed-master/",
+      "author": "Disordered Image",
+      "kind": "specialist_bibliography",
+      "locator": "1961 pseudonymous publication",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "full_primary_document_examined": false
+    },
+    {
+      "id": "p6-farrer",
+      "url": "https://www.cambridge.org/core/books/explorations-in-twentiethcentury-theology-and-philosophy/c-s-lewis-on-grief/14D95D6E7A5DE5BDEA8295DE1D838C66",
+      "author": "Anthem Press via Cambridge",
+      "kind": "scholarly_abstract",
+      "locator": "Farrer commemoration and theological reflection; no inference of causal influence",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "full_primary_document_examined": false
+    },
+    {
+      "id": "p6-diary",
+      "url": "https://cslewiseditions.com/all-my-road-before-me/",
+      "author": "Disordered Image",
+      "kind": "specialist_bibliography",
+      "locator": "1922–1927 diary, 1991 edition",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "full_primary_document_examined": false
+    },
+    {
+      "id": "p6-diaryus",
+      "url": "https://books.google.com/books?id=H_ctGNb75zAC",
+      "author": "Google Books / HMH",
+      "kind": "catalogue",
+      "locator": "1992 US edition",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "full_primary_document_examined": false
+    },
+    {
+      "id": "p6-greeves",
+      "url": "https://obnb.uk/p8715549-they-stand-together-the-letters-of-cs-lewis-to-arthur-greeves-1914-1963",
+      "author": "Open British National Bibliography",
+      "kind": "catalogue",
+      "locator": "1979 Collins ISBN 0002158280",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "full_primary_document_examined": false
+    },
+    {
+      "id": "p6-warren",
+      "url": "https://ci.nii.ac.jp/ncid/BA26757075",
+      "author": "CiNii Books",
+      "kind": "union_catalogue",
+      "locator": "Brothers and Friends 1982 Harper & Row",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "full_primary_document_examined": false
+    },
+    {
+      "id": "p6-macdonald",
+      "url": "https://www.cslewis.org/resource/cslewis/",
+      "author": "C.S. Lewis Foundation",
+      "kind": "institutional_biography",
+      "locator": "general literary biography; chronology separately supports reading MacDonald",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "full_primary_document_examined": false
+    },
+    {
+      "id": "p6-marriage",
+      "url": "https://academic.oup.com/book/9928/chapter-abstract/157269159",
+      "author": "Oxford Academic",
+      "kind": "scholarly_abstract",
+      "locator": "1957 Christian marriage",
+      "review": "search_extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "full_primary_document_examined": false
+    }
+  ],
+  "claims": [
+    {
+      "id": "p6-c-birth",
+      "source_ids": [
+        "p6-foundation"
+      ],
+      "classification": "reported_biographical_fact",
+      "proposition": "Lewis was born in Belfast on 29 November 1898.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-family",
+      "source_ids": [
+        "p6-foundation"
+      ],
+      "classification": "reported_biographical_fact",
+      "proposition": "His parents were Albert and Flora Lewis; Warren was his elder brother.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-littlelea",
+      "source_ids": [
+        "p6-foundation"
+      ],
+      "classification": "reported_biographical_fact",
+      "proposition": "Family moved to Little Lea in 1905.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-mother",
+      "source_ids": [
+        "p6-foundation"
+      ],
+      "classification": "reported_biographical_fact",
+      "proposition": "Flora died on 23 August 1908.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-schools",
+      "source_ids": [
+        "p6-foundation"
+      ],
+      "classification": "reported_biographical_fact",
+      "proposition": "Lewis attended Wynyard, Campbell College and schools in Malvern.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-greeves",
+      "source_ids": [
+        "p6-foundation"
+      ],
+      "classification": "reported_biographical_fact",
+      "proposition": "Lewis met Arthur Greeves in April 1914.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-kirkpatrick",
+      "source_ids": [
+        "p6-foundation"
+      ],
+      "classification": "reported_biographical_fact",
+      "proposition": "Private tuition with W.T. Kirkpatrick began September 1914.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-macdonald",
+      "source_ids": [
+        "p6-foundation"
+      ],
+      "classification": "reported_author_recollection",
+      "proposition": "The chronology places reading Phantastes in 1916 and reports Lewis's later account of its imaginative influence; month uncertain.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-war",
+      "source_ids": [
+        "p6-foundation"
+      ],
+      "classification": "reported_biographical_fact",
+      "proposition": "Lewis entered University College in 1917 and served in the Somerset Light Infantry during the First World War.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-wound",
+      "source_ids": [
+        "p6-foundation"
+      ],
+      "classification": "reported_biographical_fact",
+      "proposition": "Lewis was wounded in April 1918.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-paddy",
+      "source_ids": [
+        "p6-foundation"
+      ],
+      "classification": "reported_biographical_fact",
+      "proposition": "Paddy Moore was his military roommate and died in the war.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-firsts",
+      "source_ids": [
+        "p6-cam"
+      ],
+      "classification": "institutional_biography",
+      "proposition": "Lewis obtained first-class results in classical studies and English.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-degrees",
+      "source_ids": [
+        "p6-institute"
+      ],
+      "classification": "reported_biographical_fact",
+      "proposition": "Chronology assigns firsts to 1920, 1922 and 1923.",
+      "review_state": "search_extract",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-moore",
+      "source_ids": [
+        "p6-foundation"
+      ],
+      "classification": "reported_biographical_fact",
+      "proposition": "Lewis lived with Janie Moore and her daughter from 1921; nature of private relationship not adjudicated.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-oxford",
+      "source_ids": [
+        "p6-cam"
+      ],
+      "classification": "institutional_biography",
+      "proposition": "Lewis served as Fellow and Tutor at Oxford's Magdalen College, 1925–1954.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-father",
+      "source_ids": [
+        "p6-foundation"
+      ],
+      "classification": "reported_biographical_fact",
+      "proposition": "Albert died in September 1929; retain month precision pending exact-day reconciliation.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-theism29",
+      "source_ids": [
+        "p6-mcgrath"
+      ],
+      "classification": "reported_autobiographical_statement",
+      "proposition": "In Surprised by Joy Lewis dated his embrace of theism to Trinity Term 1929.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-theism30",
+      "source_ids": [
+        "p6-mcgrath"
+      ],
+      "classification": "disputed_scholarly_interpretation",
+      "proposition": "McGrath proposes Trinity Term 1930 based on correspondence and behavior.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-barfieldletter",
+      "source_ids": [
+        "p6-mcgrath"
+      ],
+      "classification": "reported_contemporary_letter",
+      "proposition": "McGrath cites a 3 February 1930 Barfield letter as evidence of spiritual change.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-chapel",
+      "source_ids": [
+        "p6-mcgrath"
+      ],
+      "classification": "reported_contemporary_letter",
+      "proposition": "McGrath cites a 29 October 1930 Greeves letter about beginning morning chapel attendance.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-counter",
+      "source_ids": [
+        "p6-forster"
+      ],
+      "classification": "scholarly_counterargument",
+      "proposition": "Forster argues changes in behavior and disclosure can lag a change of belief, leaving the 1929 date possible.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-kilns",
+      "source_ids": [
+        "p6-institute"
+      ],
+      "classification": "reported_biographical_fact",
+      "proposition": "Lewis, Janie Moore and Warren acquired the Kilns in 1930; Warren joined household in 1932.",
+      "review_state": "search_extract",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-christ",
+      "source_ids": [
+        "p6-wadebio"
+      ],
+      "classification": "institutional_biography",
+      "proposition": "Lewis embraced Christianity after a conversation about myth and truth; 1931 dating supported by chronology.",
+      "review_state": "search_extract",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-dyson",
+      "source_ids": [
+        "p6-foundation"
+      ],
+      "classification": "reported_biographical_fact",
+      "proposition": "Tolkien and Hugo Dyson participated in the September 1931 conversation.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-letter1931",
+      "source_ids": [
+        "p6-letterindex"
+      ],
+      "classification": "catalogue_metadata",
+      "proposition": "Greeves letters 170 and 171 are catalogued as 22 September and 1 October 1931, originals at Wade.",
+      "review_state": "selected_pdf_text_and_first_page_image",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-chapelitem",
+      "source_ids": [
+        "p6-letterindex"
+      ],
+      "classification": "catalogue_metadata",
+      "proposition": "Greeves item 154 is catalogued as 29 October 1930; original at Wade.",
+      "review_state": "selected_pdf_text_and_first_page_image",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-inklings",
+      "source_ids": [
+        "p6-inklings"
+      ],
+      "classification": "secondary_history",
+      "proposition": "Thursday evening readings and criticism occurred in Lewis's college rooms during the 1930s–40s.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-pub",
+      "source_ids": [
+        "p6-inklings"
+      ],
+      "classification": "secondary_history",
+      "proposition": "Overlapping pub gatherings were informal and should not be conflated with manuscript reading sessions.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-informal",
+      "source_ids": [
+        "p6-inklings"
+      ],
+      "classification": "reported_member_testimony",
+      "proposition": "Warren's description identifies no formal rules, officers or elections.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-drafts",
+      "source_ids": [
+        "p6-inklinghistory"
+      ],
+      "classification": "secondary_history",
+      "proposition": "Reported readings included Tolkien's Lord of the Rings, Lewis's Great Divorce and Warren's work on Louis XIV.",
+      "review_state": "search_extract",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-williams",
+      "source_ids": [
+        "p6-foundation"
+      ],
+      "classification": "reported_biographical_fact",
+      "proposition": "Charles Williams moved to Oxford with OUP in 1939 and became a regular participant.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-barfield",
+      "source_ids": [
+        "p6-barfield"
+      ],
+      "classification": "institutional_biography",
+      "proposition": "Lewis acknowledged Barfield's philosophical influence while disagreeing with many of his views.",
+      "review_state": "search_extract",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-tolkien",
+      "source_ids": [
+        "p6-tolkien"
+      ],
+      "classification": "secondary_history",
+      "proposition": "Lewis and Tolkien shared literary and religious conversations and maintained a friendship with differences.",
+      "review_state": "search_extract",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-dedication",
+      "source_ids": [
+        "p6-tolkien"
+      ],
+      "classification": "reported_bibliographic_fact",
+      "proposition": "Lewis dedicated The Screwtape Letters to Tolkien.",
+      "review_state": "search_extract",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-philology",
+      "source_ids": [
+        "p6-philology"
+      ],
+      "classification": "scholarly_interpretation",
+      "proposition": "The article examines the friendship in the context of differing approaches to English studies and philology.",
+      "review_state": "search_extract",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-ordway",
+      "source_ids": [
+        "p6-ordway"
+      ],
+      "classification": "scholarly_method",
+      "proposition": "Ordway distinguishes published and unpublished Tolkien letters, interviews and later recollections in evaluating his views of Narnia.",
+      "review_state": "search_extract",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-sayers",
+      "source_ids": [
+        "p6-letterindex"
+      ],
+      "classification": "catalogue_metadata",
+      "proposition": "L-Sayers lists correspondence in both directions, with a catalogue range 1942–1958; not proof every date is an exchanged letter.",
+      "review_state": "selected_pdf_text_and_first_page_image",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-farreritem",
+      "source_ids": [
+        "p6-letterindex"
+      ],
+      "classification": "catalogue_metadata",
+      "proposition": "L-Farrer item 14 lists a letter to Rev. and Mrs. Austin Farrer dated July 22 [1960], with original location B.",
+      "review_state": "selected_pdf_text_and_first_page_image",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-farrer",
+      "source_ids": [
+        "p6-farrer"
+      ],
+      "classification": "scholarly_metadata",
+      "proposition": "Farrer gave a commemorative address after Lewis's death.",
+      "review_state": "search_extract",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-bbc",
+      "source_ids": [
+        "p6-institute"
+      ],
+      "classification": "reported_biographical_fact",
+      "proposition": "BBC talks began in 1941; series later became Mere Christianity.",
+      "review_state": "search_extract",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-socratic",
+      "source_ids": [
+        "p6-institute"
+      ],
+      "classification": "reported_biographical_fact",
+      "proposition": "Oxford Socratic Club first meeting dated 26 January 1942.",
+      "review_state": "search_extract",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-anscombe",
+      "source_ids": [
+        "p6-foundation"
+      ],
+      "classification": "reported_biographical_fact",
+      "proposition": "Anscombe presented her critique at the Socratic Club on 2 February 1948.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-joywriter",
+      "source_ids": [
+        "p6-joywriter"
+      ],
+      "classification": "journal_abstract_metadata",
+      "proposition": "Davidman received the 1938 Yale Younger Poets Prize and 1939 Russell Loines Award.",
+      "review_state": "search_extract",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-joycontact",
+      "source_ids": [
+        "p6-joybio"
+      ],
+      "classification": "reported_diary_evidence",
+      "proposition": "Dorsett reports Warren recorded Joy's first correspondence with Lewis in January 1950.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-joymeeting",
+      "source_ids": [
+        "p6-foundation"
+      ],
+      "classification": "reported_biographical_fact",
+      "proposition": "The chronology dates their first meeting to September 1952.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-joyarchive",
+      "source_ids": [
+        "p6-joyletters"
+      ],
+      "classification": "journal_metadata",
+      "proposition": "VII vol.40 features 25 previously unpublished Davidman letters from August to December 1952; online issue date 2025-03-31.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-cambridge",
+      "source_ids": [
+        "p6-cam"
+      ],
+      "classification": "institutional_biography",
+      "proposition": "Lewis was appointed Cambridge's first Professor of Medieval and Renaissance English in 1954.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-lecture",
+      "source_ids": [
+        "p6-institute"
+      ],
+      "classification": "reported_biographical_fact",
+      "proposition": "Lewis delivered inaugural lecture on his birthday in 1954; teaching duties began January 1955.",
+      "review_state": "search_extract",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-civil",
+      "source_ids": [
+        "p6-foundation"
+      ],
+      "classification": "reported_biographical_fact",
+      "proposition": "Civil marriage to Joy Davidman occurred April 23 1956.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-church",
+      "source_ids": [
+        "p6-joybio"
+      ],
+      "classification": "reported_witness_testimony",
+      "proposition": "Dorsett reports Peter Bide officiated at the hospital wedding on March 21 1957; supported at year level by OUP abstract.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-churchconflict",
+      "source_ids": [
+        "p6-foundation"
+      ],
+      "classification": "conflicting_secondary_date",
+      "proposition": "Foundation chronology places bedside ceremony under December 1956; preserve as conflicting, not preferred.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-joywork",
+      "source_ids": [
+        "p6-joybio"
+      ],
+      "classification": "biographical_interpretation",
+      "proposition": "Dorsett describes reciprocal literary support and specifically Lewis's foreword to Smoke on the Mountain.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-greece",
+      "source_ids": [
+        "p6-institute"
+      ],
+      "classification": "reported_biographical_fact",
+      "proposition": "Lewis and Joy travelled to Greece in April 1960 with the Greens.",
+      "review_state": "search_extract",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-joydeath",
+      "source_ids": [
+        "p6-foundation"
+      ],
+      "classification": "reported_biographical_fact",
+      "proposition": "Joy died July 13 1960.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-grief",
+      "source_ids": [
+        "p6-griefed"
+      ],
+      "classification": "bibliographic_metadata",
+      "proposition": "A Grief Observed first appeared in 1961 under N.W. Clerk.",
+      "review_state": "search_extract",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-griefms",
+      "source_ids": [
+        "p6-msindex"
+      ],
+      "classification": "catalogue_metadata",
+      "proposition": "MS-175a-b / B is catalogued as August 1960, with autograph and typed manuscript copies and revisions.",
+      "review_state": "selected_pdf_text_and_first_page_image",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-griefforeword",
+      "source_ids": [
+        "p6-grief"
+      ],
+      "classification": "editorial_testimony",
+      "proposition": "L'Engle's foreword distinguishes her own bereavement from Lewis's experience; not a Lewis statement.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-sbj",
+      "source_ids": [
+        "p6-sbjpreview"
+      ],
+      "classification": "primary_preface_extract",
+      "proposition": "Lewis frames Surprised by Joy as an account of conversion rather than a comprehensive autobiography.",
+      "review_state": "search_extract",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-sbjms",
+      "source_ids": [
+        "p6-msindex"
+      ],
+      "classification": "catalogue_metadata",
+      "proposition": "MS-116 / X contains early material later used in Pilgrim's Regress and Surprised by Joy; MS-117 / B is a fragment of the autobiography.",
+      "review_state": "selected_pdf_text_and_first_page_image",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-diary",
+      "source_ids": [
+        "p6-diary"
+      ],
+      "classification": "bibliographic_metadata",
+      "proposition": "All My Road Before Me presents Lewis's 1922–1927 diary, published posthumously in 1991.",
+      "review_state": "search_extract",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-diaryus",
+      "source_ids": [
+        "p6-diaryus"
+      ],
+      "classification": "bibliographic_metadata",
+      "proposition": "Google Books identifies a 1992 Houghton Mifflin Harcourt edition.",
+      "review_state": "search_extract",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-collected",
+      "source_ids": [
+        "p6-collected"
+      ],
+      "classification": "bibliographic_metadata",
+      "proposition": "Hooper's three volumes cover 1905–1931, 1931–1949, and 1950–1963; overlap at 1931 is intentional in titles.",
+      "review_state": "search_extract",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-greevesbook",
+      "source_ids": [
+        "p6-greeves"
+      ],
+      "classification": "bibliographic_metadata",
+      "proposition": "They Stand Together is a 1979 Collins edition of letters to Arthur Greeves, 1914–1963.",
+      "review_state": "search_extract",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-warrenbook",
+      "source_ids": [
+        "p6-warren"
+      ],
+      "classification": "bibliographic_metadata",
+      "proposition": "Brothers and Friends is a 1982 Harper & Row edition of Warren's diaries.",
+      "review_state": "search_extract",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-death",
+      "source_ids": [
+        "p6-cam"
+      ],
+      "classification": "institutional_biography",
+      "proposition": "Lewis died on November 22 1963, having been made an honorary fellow that year.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-burial",
+      "source_ids": [
+        "p6-foundation"
+      ],
+      "classification": "reported_biographical_fact",
+      "proposition": "Lewis was buried at Holy Trinity, Headington Quarry; Warren died April 9 1973.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-codes",
+      "source_ids": [
+        "p6-letters"
+      ],
+      "classification": "catalogue_metadata",
+      "proposition": "Wade W/B/X/t codes distinguish original location or transcription; a catalogue listing is not manuscript access.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-arch",
+      "source_ids": [
+        "p6-cam"
+      ],
+      "classification": "catalogue_metadata",
+      "proposition": "MCPP/CL is an assembled collection; date range 1951–2016 is archival scope, not lifespan.",
+      "review_state": "page_read",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-archivejoy",
+      "source_ids": [
+        "p6-archives"
+      ],
+      "classification": "catalogue_metadata",
+      "proposition": "Wade lists Joy Davidman Papers, Greeves diaries and Warren diary materials.",
+      "review_state": "search_extract",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-c-orality",
+      "source_ids": [
+        "p6-oral"
+      ],
+      "classification": "catalogue_metadata",
+      "proposition": "Wade oral histories include recollections by Barfield, Havard and others; these are witness recordings, not Lewis's voice.",
+      "review_state": "search_extract",
+      "release_eligible": false
+    }
+  ],
+  "chronology": [
+    {
+      "id": "p6-event-1",
+      "date": "1898-11-29",
+      "precision": "day",
+      "title": "Birth in Belfast",
+      "claim_ids": [
+        "p6-c-birth"
+      ],
+      "classification": "reported_biographical_fact",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-2",
+      "date": "1905",
+      "precision": "year",
+      "title": "Move to Little Lea",
+      "claim_ids": [
+        "p6-c-littlelea"
+      ],
+      "classification": "reported_biographical_fact",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-3",
+      "date": "1908-08-23",
+      "precision": "day",
+      "title": "Death of Flora Lewis",
+      "claim_ids": [
+        "p6-c-mother"
+      ],
+      "classification": "reported_biographical_fact",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-4",
+      "date": "1908",
+      "precision": "year",
+      "title": "Wynyard schooling begins",
+      "claim_ids": [
+        "p6-c-schools"
+      ],
+      "classification": "reported_biographical_fact",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-5",
+      "date": "1910",
+      "precision": "year",
+      "title": "Campbell College",
+      "claim_ids": [
+        "p6-c-schools"
+      ],
+      "classification": "reported_biographical_fact",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-6",
+      "date": "1911",
+      "precision": "year",
+      "title": "Malvern schooling",
+      "claim_ids": [
+        "p6-c-schools"
+      ],
+      "classification": "reported_biographical_fact",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-7",
+      "date": "1914-04",
+      "precision": "month",
+      "title": "Meets Arthur Greeves",
+      "claim_ids": [
+        "p6-c-greeves"
+      ],
+      "classification": "reported_biographical_fact",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-8",
+      "date": "1914-09",
+      "precision": "month",
+      "title": "Private tuition begins",
+      "claim_ids": [
+        "p6-c-kirkpatrick"
+      ],
+      "classification": "reported_biographical_fact",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-9",
+      "date": "1916",
+      "precision": "year",
+      "title": "Reads Phantastes, reported",
+      "claim_ids": [
+        "p6-c-macdonald"
+      ],
+      "classification": "reported_author_recollection",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-10",
+      "date": "1917",
+      "precision": "year",
+      "title": "Oxford studies and wartime service",
+      "claim_ids": [
+        "p6-c-war"
+      ],
+      "classification": "reported_biographical_fact",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-11",
+      "date": "1918-04",
+      "precision": "month",
+      "title": "Wounded in war",
+      "claim_ids": [
+        "p6-c-wound"
+      ],
+      "classification": "reported_biographical_fact",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-12",
+      "date": "1918",
+      "precision": "year",
+      "title": "Death of Paddy Moore",
+      "claim_ids": [
+        "p6-c-paddy"
+      ],
+      "classification": "reported_biographical_fact",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-13",
+      "date": "1920",
+      "precision": "year",
+      "title": "First in Honour Moderations",
+      "claim_ids": [
+        "p6-c-degrees"
+      ],
+      "classification": "reported_biographical_fact",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-14",
+      "date": "1921",
+      "precision": "year",
+      "title": "Moore household",
+      "claim_ids": [
+        "p6-c-moore"
+      ],
+      "classification": "reported_biographical_fact",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-15",
+      "date": "1922",
+      "precision": "year",
+      "title": "First in Greats",
+      "claim_ids": [
+        "p6-c-degrees"
+      ],
+      "classification": "reported_biographical_fact",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-16",
+      "date": "1923",
+      "precision": "year",
+      "title": "First in English",
+      "claim_ids": [
+        "p6-c-degrees"
+      ],
+      "classification": "reported_biographical_fact",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-17",
+      "date": "1925",
+      "precision": "year",
+      "title": "Oxford fellowship",
+      "claim_ids": [
+        "p6-c-oxford"
+      ],
+      "classification": "institutional_biography",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-18",
+      "date": "1929-09",
+      "precision": "month",
+      "title": "Death of Albert Lewis",
+      "claim_ids": [
+        "p6-c-father"
+      ],
+      "classification": "reported_biographical_fact",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-19",
+      "date": "1930",
+      "precision": "year",
+      "title": "Kilns acquisition",
+      "claim_ids": [
+        "p6-c-kilns"
+      ],
+      "classification": "reported_biographical_fact",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-20",
+      "date": "1930-02-03",
+      "precision": "day",
+      "title": "Barfield letter reported",
+      "claim_ids": [
+        "p6-c-barfieldletter"
+      ],
+      "classification": "reported_contemporary_letter",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-21",
+      "date": "1930-10-29",
+      "precision": "day",
+      "title": "Greeves chapel letter",
+      "claim_ids": [
+        "p6-c-chapelitem"
+      ],
+      "classification": "catalogue_metadata",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-22",
+      "date": "1931-09",
+      "precision": "month",
+      "title": "Conversation with Tolkien and Dyson",
+      "claim_ids": [
+        "p6-c-dyson"
+      ],
+      "classification": "reported_biographical_fact",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-23",
+      "date": "1931-09-22",
+      "precision": "day",
+      "title": "Letter to Greeves",
+      "claim_ids": [
+        "p6-c-letter1931"
+      ],
+      "classification": "catalogue_metadata",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-24",
+      "date": "1931-10-01",
+      "precision": "day",
+      "title": "Letter to Greeves",
+      "claim_ids": [
+        "p6-c-letter1931"
+      ],
+      "classification": "catalogue_metadata",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-25",
+      "date": "1931",
+      "precision": "year",
+      "title": "Christian conversion",
+      "claim_ids": [
+        "p6-c-christ"
+      ],
+      "classification": "institutional_biography",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-26",
+      "date": "1932",
+      "precision": "year",
+      "title": "Warren joins household",
+      "claim_ids": [
+        "p6-c-kilns"
+      ],
+      "classification": "reported_biographical_fact",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-27",
+      "date": "1930s–1940s",
+      "precision": "range_label",
+      "title": "Literary meetings",
+      "claim_ids": [
+        "p6-c-inklings"
+      ],
+      "classification": "secondary_history",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-28",
+      "date": "1939",
+      "precision": "year",
+      "title": "Williams moves to Oxford",
+      "claim_ids": [
+        "p6-c-williams"
+      ],
+      "classification": "reported_biographical_fact",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-29",
+      "date": "1941",
+      "precision": "year",
+      "title": "BBC broadcasts begin",
+      "claim_ids": [
+        "p6-c-bbc"
+      ],
+      "classification": "reported_biographical_fact",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-30",
+      "date": "1942-01-26",
+      "precision": "day",
+      "title": "Socratic Club first meeting",
+      "claim_ids": [
+        "p6-c-socratic"
+      ],
+      "classification": "reported_biographical_fact",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-31",
+      "date": "1948-02-02",
+      "precision": "day",
+      "title": "Anscombe critique",
+      "claim_ids": [
+        "p6-c-anscombe"
+      ],
+      "classification": "reported_biographical_fact",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-32",
+      "date": "1950-01",
+      "precision": "month",
+      "title": "Joy correspondence reported",
+      "claim_ids": [
+        "p6-c-joycontact"
+      ],
+      "classification": "reported_diary_evidence",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-33",
+      "date": "1952-09",
+      "precision": "month",
+      "title": "First meeting reported",
+      "claim_ids": [
+        "p6-c-joymeeting"
+      ],
+      "classification": "reported_biographical_fact",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-34",
+      "date": "1954",
+      "precision": "year",
+      "title": "Cambridge appointment",
+      "claim_ids": [
+        "p6-c-cambridge"
+      ],
+      "classification": "institutional_biography",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-35",
+      "date": "1954-11-29",
+      "precision": "day",
+      "title": "Inaugural lecture",
+      "claim_ids": [
+        "p6-c-lecture"
+      ],
+      "classification": "reported_biographical_fact",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-36",
+      "date": "1955-01",
+      "precision": "month",
+      "title": "Cambridge duties begin",
+      "claim_ids": [
+        "p6-c-lecture"
+      ],
+      "classification": "reported_biographical_fact",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-37",
+      "date": "1956-04-23",
+      "precision": "day",
+      "title": "Civil marriage",
+      "claim_ids": [
+        "p6-c-civil"
+      ],
+      "classification": "reported_biographical_fact",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-38",
+      "date": "1957-03-21",
+      "precision": "day",
+      "title": "Church wedding (preferred reported date, contested record)",
+      "claim_ids": [
+        "p6-c-church"
+      ],
+      "classification": "reported_witness_testimony",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-39",
+      "date": "1960-04",
+      "precision": "month",
+      "title": "Greece trip",
+      "claim_ids": [
+        "p6-c-greece"
+      ],
+      "classification": "reported_biographical_fact",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-40",
+      "date": "1960-07-13",
+      "precision": "day",
+      "title": "Joy dies",
+      "claim_ids": [
+        "p6-c-joydeath"
+      ],
+      "classification": "reported_biographical_fact",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-41",
+      "date": "1961",
+      "precision": "year",
+      "title": "A Grief Observed published",
+      "claim_ids": [
+        "p6-c-grief"
+      ],
+      "classification": "bibliographic_metadata",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-42",
+      "date": "1963-11-22",
+      "precision": "day",
+      "title": "Lewis dies",
+      "claim_ids": [
+        "p6-c-death"
+      ],
+      "classification": "institutional_biography",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-event-43",
+      "date": "1973-04-09",
+      "precision": "day",
+      "title": "Warren dies",
+      "claim_ids": [
+        "p6-c-burial"
+      ],
+      "classification": "reported_biographical_fact",
+      "release_eligible": false
+    }
+  ],
+  "alternatives": [
+    {
+      "id": "p6-dispute-theism",
+      "event": "embrace of theism",
+      "candidates": [
+        {
+          "date": "1929 Trinity Term",
+          "claim_ids": [
+            "p6-c-theism29"
+          ]
+        },
+        {
+          "date": "1930 Trinity Term",
+          "claim_ids": [
+            "p6-c-theism30",
+            "p6-c-barfieldletter",
+            "p6-c-chapel"
+          ]
+        }
+      ],
+      "counterclaim_ids": [
+        "p6-c-counter"
+      ],
+      "resolution": "unresolved; distinguish from 1931 Christianity"
+    },
+    {
+      "id": "p6-dispute-wedding",
+      "event": "church wedding",
+      "candidates": [
+        {
+          "date": "1957-03-21",
+          "claim_ids": [
+            "p6-c-church"
+          ],
+          "status": "preferred secondary date; year corroborated by OUP abstract"
+        },
+        {
+          "date": "1956-12",
+          "claim_ids": [
+            "p6-c-churchconflict"
+          ],
+          "status": "conflicting chronology entry"
+        }
+      ],
+      "resolution": "not authenticated against certificate or diary original"
+    }
+  ],
+  "letters": [
+    {
+      "id": "p6-letter-1",
+      "collection": "L-BBC",
+      "item": "1",
+      "date": "1941-02-10",
+      "precision": "day",
+      "raw_date": "1941-02-10",
+      "from": "Lewis",
+      "to": "James W. Welch",
+      "original_location_code": "X",
+      "printed_catalogue_page": 1,
+      "source_ids": [
+        "p6-letterindex"
+      ],
+      "content_reviewed": false,
+      "rights": "link_only",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-letter-2",
+      "collection": "L-Greeves",
+      "item": "144",
+      "date": "1930-07-08",
+      "precision": "day",
+      "raw_date": "1930-07-08",
+      "from": "Lewis",
+      "to": "Arthur Greeves",
+      "original_location_code": "W",
+      "printed_catalogue_page": 38,
+      "source_ids": [
+        "p6-letterindex"
+      ],
+      "content_reviewed": false,
+      "rights": "link_only",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-letter-3",
+      "collection": "L-Greeves",
+      "item": "154",
+      "date": "1930-10-29",
+      "precision": "day",
+      "raw_date": "1930-10-29",
+      "from": "Lewis",
+      "to": "Arthur Greeves",
+      "original_location_code": "W",
+      "printed_catalogue_page": 39,
+      "source_ids": [
+        "p6-letterindex"
+      ],
+      "content_reviewed": false,
+      "rights": "link_only",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-letter-4",
+      "collection": "L-Greeves",
+      "item": "170",
+      "date": "1931-09-22",
+      "precision": "day",
+      "raw_date": "1931-09-22",
+      "from": "Lewis",
+      "to": "Arthur Greeves",
+      "original_location_code": "W",
+      "printed_catalogue_page": 40,
+      "source_ids": [
+        "p6-letterindex"
+      ],
+      "content_reviewed": false,
+      "rights": "link_only",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-letter-5",
+      "collection": "L-Greeves",
+      "item": "171",
+      "date": "1931-10-01",
+      "precision": "day",
+      "raw_date": "1931-10-01",
+      "from": "Lewis",
+      "to": "Arthur Greeves",
+      "original_location_code": "W",
+      "printed_catalogue_page": 40,
+      "source_ids": [
+        "p6-letterindex"
+      ],
+      "content_reviewed": false,
+      "rights": "link_only",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-letter-6",
+      "collection": "L-Greeves",
+      "item": "143",
+      "date": null,
+      "precision": "invalid_catalogue_date",
+      "raw_date": "June 31, 1930",
+      "from": "Lewis",
+      "to": "Arthur Greeves",
+      "original_location_code": "W",
+      "printed_catalogue_page": 38,
+      "source_ids": [
+        "p6-letterindex"
+      ],
+      "content_reviewed": false,
+      "rights": "link_only",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-letter-7",
+      "collection": "L-Sayers",
+      "item": null,
+      "date": null,
+      "precision": "catalogue_range",
+      "raw_date": "1942–1958",
+      "from": "Lewis",
+      "to": "Dorothy L. Sayers",
+      "original_location_code": "W",
+      "printed_catalogue_page": 59,
+      "source_ids": [
+        "p6-letterindex"
+      ],
+      "content_reviewed": false,
+      "rights": "link_only",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-letter-8",
+      "collection": "L-Sayers",
+      "item": null,
+      "date": null,
+      "precision": "catalogue_range",
+      "raw_date": "1942–1958",
+      "from": "Dorothy L. Sayers",
+      "to": "Lewis",
+      "original_location_code": "W",
+      "printed_catalogue_page": 59,
+      "source_ids": [
+        "p6-letterindex"
+      ],
+      "content_reviewed": false,
+      "rights": "link_only",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-letter-9",
+      "collection": "L-Farrer",
+      "item": "14",
+      "date": "1960-07-22",
+      "precision": "day_with_inferred_year",
+      "raw_date": "July 22, [1960]",
+      "from": "Lewis",
+      "to": "Rev. and Mrs. Austin Farrer",
+      "original_location_code": "B",
+      "printed_catalogue_page": 131,
+      "source_ids": [
+        "p6-letterindex"
+      ],
+      "content_reviewed": false,
+      "rights": "link_only",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-letter-10",
+      "collection": "L-Farrer",
+      "item": "12",
+      "date": "1957-11-16",
+      "precision": "day",
+      "raw_date": "1957-11-16",
+      "from": "Joy Davidman",
+      "to": "Katharine Farrer",
+      "original_location_code": "B",
+      "printed_catalogue_page": 131,
+      "source_ids": [
+        "p6-letterindex"
+      ],
+      "content_reviewed": false,
+      "rights": "link_only",
+      "release_eligible": false
+    }
+  ],
+  "manuscripts": [
+    {
+      "id": "p6-ms-1",
+      "ref": "CSL / MS-116 / X",
+      "title": "Early Prose Joy",
+      "date_as_catalogued": "ca. 1931",
+      "printed_catalogue_page": 19,
+      "format": "copy; original elsewhere",
+      "source_ids": [
+        "p6-msindex"
+      ],
+      "manuscript_examined": false,
+      "rights": "link_only"
+    },
+    {
+      "id": "p6-ms-2",
+      "ref": "CSL / MS-117 / B",
+      "title": "Surprised by Joy fragment",
+      "date_as_catalogued": "ca. 1948",
+      "printed_catalogue_page": 19,
+      "format": "microfilm; original Bodleian",
+      "source_ids": [
+        "p6-msindex"
+      ],
+      "manuscript_examined": false,
+      "rights": "link_only"
+    },
+    {
+      "id": "p6-ms-3",
+      "ref": "CSL / MS-175a-b / B",
+      "title": "A Grief Observed",
+      "date_as_catalogued": "August 1960",
+      "printed_catalogue_page": 28,
+      "format": "photocopies; original Bodleian",
+      "source_ids": [
+        "p6-msindex"
+      ],
+      "manuscript_examined": false,
+      "rights": "link_only"
+    },
+    {
+      "id": "p6-ms-4",
+      "ref": "CSL / MS-176 / B",
+      "title": "Letters to Malcolm: Chiefly on Prayer",
+      "date_as_catalogued": "ca. 1963",
+      "printed_catalogue_page": 28,
+      "format": "photocopies; original Bodleian",
+      "source_ids": [
+        "p6-msindex"
+      ],
+      "manuscript_examined": false,
+      "rights": "link_only"
+    },
+    {
+      "id": "p6-ms-5",
+      "ref": "CSL / MS-6",
+      "title": "An Arrangement of Pindar",
+      "date_as_catalogued": "ca. 1947–1949",
+      "printed_catalogue_page": 1,
+      "format": "Wade original, sent to Barfield",
+      "source_ids": [
+        "p6-msindex"
+      ],
+      "manuscript_examined": false,
+      "rights": "link_only"
+    }
+  ],
+  "works": [
+    {
+      "id": "p6-work-1",
+      "canonical_work_id": "w-surprised-by-joy",
+      "title": "Surprised by Joy",
+      "year": 1955,
+      "scope": "retrospective conversion memoir",
+      "source_ids": [
+        "p6-sbj"
+      ],
+      "complete_edition_examined": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p6-work-2",
+      "canonical_work_id": "w-a-grief-observed",
+      "title": "A Grief Observed",
+      "year": 1961,
+      "scope": "bereavement reflection, pseudonymous first edition",
+      "source_ids": [
+        "p6-griefed"
+      ],
+      "complete_edition_examined": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p6-work-3",
+      "canonical_work_id": "w-collected-letters-volume-i",
+      "title": "Collected Letters Volume I",
+      "year": 2000,
+      "scope": "Family Letters, 1905–1931",
+      "source_ids": [
+        "p6-collected"
+      ],
+      "complete_edition_examined": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p6-work-4",
+      "canonical_work_id": "w-collected-letters-volume-ii",
+      "title": "Collected Letters Volume II",
+      "year": 2004,
+      "scope": "Books, Broadcasts and War, 1931–1949",
+      "source_ids": [
+        "p6-collected"
+      ],
+      "complete_edition_examined": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p6-work-5",
+      "canonical_work_id": "w-collected-letters-volume-iii",
+      "title": "Collected Letters Volume III",
+      "year": 2006,
+      "scope": "Narnia, Cambridge and Joy, 1950–1963",
+      "source_ids": [
+        "p6-cam"
+      ],
+      "complete_edition_examined": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p6-work-6",
+      "canonical_work_id": "w-all-my-road-before-me",
+      "title": "All My Road Before Me",
+      "year": 1991,
+      "scope": "contemporaneous diary edited posthumously",
+      "source_ids": [
+        "p6-diary"
+      ],
+      "complete_edition_examined": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p6-work-7",
+      "canonical_work_id": "w-they-stand-together",
+      "title": "They Stand Together",
+      "year": 1979,
+      "scope": "letters 1914–1963",
+      "source_ids": [
+        "p6-greeves"
+      ],
+      "complete_edition_examined": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p6-work-8",
+      "canonical_work_id": null,
+      "title": "Brothers and Friends",
+      "year": 1982,
+      "scope": "Warren diary selection, not authored by C.S. Lewis",
+      "source_ids": [
+        "p6-warren"
+      ],
+      "complete_edition_examined": false,
+      "release_eligible": false
+    }
+  ],
+  "nodes": [
+    {
+      "id": "person:lewis",
+      "type": "person"
+    },
+    {
+      "id": "person:warren-lewis",
+      "type": "person"
+    },
+    {
+      "id": "person:albert-lewis",
+      "type": "person"
+    },
+    {
+      "id": "person:flora-lewis",
+      "type": "person"
+    },
+    {
+      "id": "person:greeves",
+      "type": "person"
+    },
+    {
+      "id": "person:kirkpatrick",
+      "type": "person"
+    },
+    {
+      "id": "person:macdonald",
+      "type": "person"
+    },
+    {
+      "id": "person:paddy-moore",
+      "type": "person"
+    },
+    {
+      "id": "person:janie-moore",
+      "type": "person"
+    },
+    {
+      "id": "person:maureen-moore",
+      "type": "person"
+    },
+    {
+      "id": "person:tolkien",
+      "type": "person"
+    },
+    {
+      "id": "person:dyson",
+      "type": "person"
+    },
+    {
+      "id": "person:barfield",
+      "type": "person"
+    },
+    {
+      "id": "person:williams",
+      "type": "person"
+    },
+    {
+      "id": "person:joy-davidman",
+      "type": "person"
+    },
+    {
+      "id": "person:sayers",
+      "type": "person"
+    },
+    {
+      "id": "person:austin-farrer",
+      "type": "person"
+    },
+    {
+      "id": "person:katharine-farrer",
+      "type": "person"
+    },
+    {
+      "id": "person:peter-bide",
+      "type": "person"
+    },
+    {
+      "id": "person:roger-lancelyn-green",
+      "type": "person"
+    },
+    {
+      "id": "person:havard",
+      "type": "person"
+    },
+    {
+      "id": "person:hooper",
+      "type": "person"
+    },
+    {
+      "id": "person:anscombe",
+      "type": "person"
+    },
+    {
+      "id": "group:inklings",
+      "type": "group"
+    },
+    {
+      "id": "group:socratic",
+      "type": "group"
+    },
+    {
+      "id": "institution:magdalen-oxford",
+      "type": "institution"
+    },
+    {
+      "id": "institution:magdalene-cambridge",
+      "type": "institution"
+    },
+    {
+      "id": "w-surprised-by-joy",
+      "type": "work"
+    },
+    {
+      "id": "w-a-grief-observed",
+      "type": "work"
+    },
+    {
+      "id": "w-collected-letters-volume-i",
+      "type": "work"
+    },
+    {
+      "id": "w-collected-letters-volume-ii",
+      "type": "work"
+    },
+    {
+      "id": "w-collected-letters-volume-iii",
+      "type": "work"
+    },
+    {
+      "id": "w-all-my-road-before-me",
+      "type": "work"
+    },
+    {
+      "id": "w-they-stand-together",
+      "type": "work"
+    },
+    {
+      "id": "p6-work-8",
+      "type": "work"
+    }
+  ],
+  "edges": [
+    {
+      "id": "p6-edge-1",
+      "subject": "person:warren-lewis",
+      "predicate": "sibling_of",
+      "object": "person:lewis",
+      "claim_ids": [
+        "p6-c-family"
+      ],
+      "classification": "bounded_documentary_or_reported_relationship",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-edge-2",
+      "subject": "person:albert-lewis",
+      "predicate": "parent_of",
+      "object": "person:lewis",
+      "claim_ids": [
+        "p6-c-family"
+      ],
+      "classification": "bounded_documentary_or_reported_relationship",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-edge-3",
+      "subject": "person:flora-lewis",
+      "predicate": "parent_of",
+      "object": "person:lewis",
+      "claim_ids": [
+        "p6-c-family"
+      ],
+      "classification": "bounded_documentary_or_reported_relationship",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-edge-4",
+      "subject": "person:greeves",
+      "predicate": "corresponded_with",
+      "object": "person:lewis",
+      "claim_ids": [
+        "p6-c-letter1931"
+      ],
+      "classification": "bounded_documentary_or_reported_relationship",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-edge-5",
+      "subject": "person:kirkpatrick",
+      "predicate": "tutored",
+      "object": "person:lewis",
+      "claim_ids": [
+        "p6-c-kirkpatrick"
+      ],
+      "classification": "bounded_documentary_or_reported_relationship",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-edge-6",
+      "subject": "person:macdonald",
+      "predicate": "reported_literary_influence_on",
+      "object": "person:lewis",
+      "claim_ids": [
+        "p6-c-macdonald"
+      ],
+      "classification": "bounded_documentary_or_reported_relationship",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-edge-7",
+      "subject": "person:paddy-moore",
+      "predicate": "wartime_roommate_of",
+      "object": "person:lewis",
+      "claim_ids": [
+        "p6-c-paddy"
+      ],
+      "classification": "bounded_documentary_or_reported_relationship",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-edge-8",
+      "subject": "person:janie-moore",
+      "predicate": "shared_household_with",
+      "object": "person:lewis",
+      "claim_ids": [
+        "p6-c-moore"
+      ],
+      "classification": "bounded_documentary_or_reported_relationship",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-edge-9",
+      "subject": "person:tolkien",
+      "predicate": "conversation_with",
+      "object": "person:lewis",
+      "claim_ids": [
+        "p6-c-dyson"
+      ],
+      "classification": "bounded_documentary_or_reported_relationship",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-edge-10",
+      "subject": "person:dyson",
+      "predicate": "conversation_with",
+      "object": "person:lewis",
+      "claim_ids": [
+        "p6-c-dyson"
+      ],
+      "classification": "bounded_documentary_or_reported_relationship",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-edge-11",
+      "subject": "person:barfield",
+      "predicate": "acknowledged_influence_and_disagreement_with",
+      "object": "person:lewis",
+      "claim_ids": [
+        "p6-c-barfield"
+      ],
+      "classification": "bounded_documentary_or_reported_relationship",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-edge-12",
+      "subject": "person:williams",
+      "predicate": "participated_in",
+      "object": "group:inklings",
+      "claim_ids": [
+        "p6-c-williams"
+      ],
+      "classification": "bounded_documentary_or_reported_relationship",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-edge-13",
+      "subject": "person:lewis",
+      "predicate": "participated_in",
+      "object": "group:inklings",
+      "claim_ids": [
+        "p6-c-inklings"
+      ],
+      "classification": "bounded_documentary_or_reported_relationship",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-edge-14",
+      "subject": "person:warren-lewis",
+      "predicate": "participated_in",
+      "object": "group:inklings",
+      "claim_ids": [
+        "p6-c-informal"
+      ],
+      "classification": "bounded_documentary_or_reported_relationship",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-edge-15",
+      "subject": "person:tolkien",
+      "predicate": "read_drafts_to",
+      "object": "group:inklings",
+      "claim_ids": [
+        "p6-c-drafts"
+      ],
+      "classification": "bounded_documentary_or_reported_relationship",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-edge-16",
+      "subject": "person:lewis",
+      "predicate": "read_drafts_to",
+      "object": "group:inklings",
+      "claim_ids": [
+        "p6-c-drafts"
+      ],
+      "classification": "bounded_documentary_or_reported_relationship",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-edge-17",
+      "subject": "person:warren-lewis",
+      "predicate": "read_drafts_to",
+      "object": "group:inklings",
+      "claim_ids": [
+        "p6-c-drafts"
+      ],
+      "classification": "bounded_documentary_or_reported_relationship",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-edge-18",
+      "subject": "person:joy-davidman",
+      "predicate": "corresponded_with",
+      "object": "person:lewis",
+      "claim_ids": [
+        "p6-c-joycontact"
+      ],
+      "classification": "bounded_documentary_or_reported_relationship",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-edge-19",
+      "subject": "person:joy-davidman",
+      "predicate": "civil_marriage_to",
+      "object": "person:lewis",
+      "claim_ids": [
+        "p6-c-civil"
+      ],
+      "classification": "bounded_documentary_or_reported_relationship",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-edge-20",
+      "subject": "person:joy-davidman",
+      "predicate": "reported_reciprocal_literary_support_with",
+      "object": "person:lewis",
+      "claim_ids": [
+        "p6-c-joywork"
+      ],
+      "classification": "bounded_documentary_or_reported_relationship",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-edge-21",
+      "subject": "person:sayers",
+      "predicate": "corresponded_with",
+      "object": "person:lewis",
+      "claim_ids": [
+        "p6-c-sayers"
+      ],
+      "classification": "bounded_documentary_or_reported_relationship",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-edge-22",
+      "subject": "person:lewis",
+      "predicate": "catalogued_letter_to",
+      "object": "person:austin-farrer",
+      "claim_ids": [
+        "p6-c-farreritem"
+      ],
+      "classification": "bounded_documentary_or_reported_relationship",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-edge-23",
+      "subject": "person:joy-davidman",
+      "predicate": "catalogued_letter_to",
+      "object": "person:katharine-farrer",
+      "claim_ids": [
+        "p6-c-codes"
+      ],
+      "classification": "bounded_documentary_or_reported_relationship",
+      "spoiler": "none",
+      "release_eligible": false,
+      "letter_ids": [
+        "p6-letter-10"
+      ]
+    },
+    {
+      "id": "p6-edge-24",
+      "subject": "person:austin-farrer",
+      "predicate": "commemorated",
+      "object": "person:lewis",
+      "claim_ids": [
+        "p6-c-farrer"
+      ],
+      "classification": "bounded_documentary_or_reported_relationship",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-edge-25",
+      "subject": "person:anscombe",
+      "predicate": "presented_critique_to",
+      "object": "group:socratic",
+      "claim_ids": [
+        "p6-c-anscombe"
+      ],
+      "classification": "bounded_documentary_or_reported_relationship",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-edge-26",
+      "subject": "person:lewis",
+      "predicate": "held_fellowship_at",
+      "object": "institution:magdalen-oxford",
+      "claim_ids": [
+        "p6-c-oxford"
+      ],
+      "classification": "bounded_documentary_or_reported_relationship",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p6-edge-27",
+      "subject": "person:lewis",
+      "predicate": "appointed_professor_at",
+      "object": "institution:magdalene-cambridge",
+      "claim_ids": [
+        "p6-c-cambridge"
+      ],
+      "classification": "bounded_documentary_or_reported_relationship",
+      "spoiler": "none",
+      "release_eligible": false
+    }
+  ],
+  "exercises": [
+    {
+      "id": "p6-ex-memory",
+      "title": "Compare memory and contemporaneous evidence",
+      "prompt": "Use a fictional memoir and a dated fictional letter. Identify what each can establish, and what remains uncertain.",
+      "claim_ids": [
+        "p6-c-theism29",
+        "p6-c-theism30",
+        "p6-c-counter"
+      ],
+      "classification": "original_editorial",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p6-ex-date",
+      "title": "Date detective",
+      "prompt": "Compare two conflicting dates without silently choosing one. List evidence needed to resolve them.",
+      "claim_ids": [
+        "p6-c-church",
+        "p6-c-churchconflict"
+      ],
+      "classification": "original_editorial",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p6-ex-letters",
+      "title": "Archive metadata",
+      "prompt": "Use the Greeves catalogue entry to distinguish sender, date, repository, carrier and actual content.",
+      "claim_ids": [
+        "p6-c-letter1931",
+        "p6-c-codes"
+      ],
+      "classification": "original_editorial",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p6-ex-read",
+      "title": "Read aloud and critique",
+      "prompt": "Bring an original paragraph to a willing friend. Read it aloud, ask for concrete feedback, and record your choice of revision.",
+      "claim_ids": [
+        "p6-c-inklings",
+        "p6-c-drafts"
+      ],
+      "classification": "original_editorial",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p6-ex-disagree",
+      "title": "Friendship without agreement",
+      "prompt": "Consider two original fictional readers who disagree about genre. Each states the other's position fairly before replying.",
+      "claim_ids": [
+        "p6-c-barfield",
+        "p6-c-philology"
+      ],
+      "classification": "original_editorial",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p6-ex-credit",
+      "title": "Recognize collaborative labor",
+      "prompt": "Create a credit record for an original shared task: contribution, evidence, permission and remaining uncertainty.",
+      "claim_ids": [
+        "p6-c-joywork"
+      ],
+      "classification": "original_editorial",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p6-ex-grief",
+      "title": "Read with compassion",
+      "prompt": "Optionally consider the distinction between an individual's bereavement account and a universal rule. No disclosure of personal grief required.",
+      "claim_ids": [
+        "p6-c-griefforeword",
+        "p6-c-grief"
+      ],
+      "classification": "original_editorial",
+      "human_tested": false,
+      "release_eligible": false
+    },
+    {
+      "id": "p6-ex-voice",
+      "title": "Witness versus subject",
+      "prompt": "Compare an oral history catalogue and a manuscript catalogue; distinguish recollections about a person from recordings of that person.",
+      "claim_ids": [
+        "p6-c-orality",
+        "p6-c-codes"
+      ],
+      "classification": "original_editorial",
+      "human_tested": false,
+      "release_eligible": false
+    }
+  ],
+  "audit": {
+    "scope": "Structural and semantic record audit only. Two of 39 sources revisited, 37 not freshly reopened; no full scholarly re-verification.",
+    "sources": [
+      {
+        "id": "p5-allegory",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p5-words",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p5-experiment",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p5-image",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p5-discarded",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p5-smithsonian",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p5-medieval",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p5-spenser",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p5-spensernotes",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p5-sixteenth",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p5-sixteenth65",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p5-preface",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p5-companion",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p5-selected",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p5-selectedchaucer",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p5-biblio",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p5-oxford",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p5-cambridge",
+        "status": "page_reopened"
+      },
+      {
+        "id": "p5-cambridgebooks",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p5-radio",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p5-wade",
+        "status": "current_search_extract"
+      },
+      {
+        "id": "p5-walters",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p5-worth",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p5-nasa",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p5-plato",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p5-medphil",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p5-augustine",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p5-boethius",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p5-dante",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p5-spenserpoet",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p5-milton",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p5-ward",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p5-barrett",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p5-wardreply",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p5-wardinterview",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p5-alternative",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p5-vii",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p5-mcgrath",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p5-epic",
+        "status": "not_reopened"
+      }
+    ],
+    "claims": [
+      {
+        "id": "p5-c-history",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-allegory-form",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-courtly",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-words-context",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-verbicide",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-reading",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-reread",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-english-school",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-reprint",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-image-first",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-discarded-model",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-discarded-sources",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-discarded-heavens",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-medieval-collection",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-dante-essays",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-spenser-essays",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-spenser-ed",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-sixteenth-ed",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-sixteenth-vol",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-preface-lecture",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-epic",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-selected-ed",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-chaucer",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-oxford",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-archive",
+        "status": "fresh_catalogue_support"
+      },
+      {
+        "id": "p5-c-marginalia",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-radio",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-order",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-variation",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-aristotle",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-modern",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-plato",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-transmission",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-augustine",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-boethius",
+        "status": "retain_discovery_only_not_substantive_claim"
+      },
+      {
+        "id": "p5-c-dante",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-spenser-lineage",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-milton-lineage",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-ward",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-barrett-method",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-barrett-result",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-barrett-limit",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-barrett-conclusion",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-ward-response",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-reply-index",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-alternative",
+        "status": "retain_previous_scope"
+      },
+      {
+        "id": "p5-c-mcgrath",
+        "status": "retain_previous_scope"
+      }
+    ],
+    "works": [
+      {
+        "id": "w-the-discarded-image",
+        "status": "retain_existing_scope"
+      },
+      {
+        "id": "w-the-allegory-of-love",
+        "status": "retain_existing_scope"
+      },
+      {
+        "id": "w-a-preface-to-paradise-lost",
+        "status": "retain_existing_scope"
+      },
+      {
+        "id": "w-studies-in-words",
+        "status": "retain_existing_scope"
+      },
+      {
+        "id": "w-an-experiment-in-criticism",
+        "status": "retain_existing_scope"
+      },
+      {
+        "id": "w-english-literature-in-the-sixteenth-century-excluding-drama",
+        "status": "retain_existing_scope"
+      },
+      {
+        "id": "w-studies-in-medieval-and-renaissance-literature",
+        "status": "retain_existing_scope"
+      },
+      {
+        "id": "w-selected-literary-essays",
+        "status": "retain_existing_scope"
+      },
+      {
+        "id": "w-rehabilitations-and-other-essays",
+        "status": "retain_existing_scope"
+      },
+      {
+        "id": "w-spenser-s-images-of-life",
+        "status": "retain_existing_scope"
+      },
+      {
+        "id": "w-image-and-imagination",
+        "status": "retain_existing_scope"
+      }
+    ],
+    "editions": [
+      {
+        "id": "p5-ed-1",
+        "status": "retain_reported_edition_not_full_read"
+      },
+      {
+        "id": "p5-ed-2",
+        "status": "retain_reported_edition_not_full_read"
+      },
+      {
+        "id": "p5-ed-3",
+        "status": "retain_reported_edition_not_full_read"
+      },
+      {
+        "id": "p5-ed-4",
+        "status": "retain_reported_edition_not_full_read"
+      },
+      {
+        "id": "p5-ed-5",
+        "status": "retain_reported_edition_not_full_read"
+      },
+      {
+        "id": "p5-ed-6",
+        "status": "retain_reported_edition_not_full_read"
+      },
+      {
+        "id": "p5-ed-7",
+        "status": "retain_reported_edition_not_full_read"
+      },
+      {
+        "id": "p5-ed-8",
+        "status": "retain_reported_edition_not_full_read"
+      },
+      {
+        "id": "p5-ed-9",
+        "status": "retain_reported_edition_not_full_read"
+      },
+      {
+        "id": "p5-ed-10",
+        "status": "retain_reported_edition_not_full_read"
+      },
+      {
+        "id": "p5-ed-11",
+        "status": "retain_reported_edition_not_full_read"
+      },
+      {
+        "id": "p5-ed-12",
+        "status": "retain_reported_edition_not_full_read"
+      },
+      {
+        "id": "p5-ed-13",
+        "status": "retain_reported_edition_not_full_read"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "w-the-discarded-image",
+        "status": "retain_local_namespace; merge by canonical ID with prior graphs"
+      },
+      {
+        "id": "w-the-allegory-of-love",
+        "status": "retain_local_namespace; merge by canonical ID with prior graphs"
+      },
+      {
+        "id": "w-a-preface-to-paradise-lost",
+        "status": "retain_local_namespace; merge by canonical ID with prior graphs"
+      },
+      {
+        "id": "w-studies-in-words",
+        "status": "retain_local_namespace; merge by canonical ID with prior graphs"
+      },
+      {
+        "id": "w-an-experiment-in-criticism",
+        "status": "retain_local_namespace; merge by canonical ID with prior graphs"
+      },
+      {
+        "id": "w-english-literature-in-the-sixteenth-century-excluding-drama",
+        "status": "retain_local_namespace; merge by canonical ID with prior graphs"
+      },
+      {
+        "id": "w-studies-in-medieval-and-renaissance-literature",
+        "status": "retain_local_namespace; merge by canonical ID with prior graphs"
+      },
+      {
+        "id": "w-selected-literary-essays",
+        "status": "retain_local_namespace; merge by canonical ID with prior graphs"
+      },
+      {
+        "id": "w-rehabilitations-and-other-essays",
+        "status": "retain_local_namespace; merge by canonical ID with prior graphs"
+      },
+      {
+        "id": "w-spenser-s-images-of-life",
+        "status": "retain_local_namespace; merge by canonical ID with prior graphs"
+      },
+      {
+        "id": "w-image-and-imagination",
+        "status": "retain_local_namespace; merge by canonical ID with prior graphs"
+      },
+      {
+        "id": "person:plato",
+        "status": "retain_local_namespace; merge by canonical ID with prior graphs"
+      },
+      {
+        "id": "person:aristotle",
+        "status": "retain_local_namespace; merge by canonical ID with prior graphs"
+      },
+      {
+        "id": "person:ptolemy",
+        "status": "retain_local_namespace; merge by canonical ID with prior graphs"
+      },
+      {
+        "id": "person:augustine",
+        "status": "retain_local_namespace; merge by canonical ID with prior graphs"
+      },
+      {
+        "id": "person:boethius",
+        "status": "retain_local_namespace; merge by canonical ID with prior graphs"
+      },
+      {
+        "id": "person:chalcidius",
+        "status": "retain_local_namespace; merge by canonical ID with prior graphs"
+      },
+      {
+        "id": "person:macrobius",
+        "status": "retain_local_namespace; merge by canonical ID with prior graphs"
+      },
+      {
+        "id": "person:pseudo-dionysius",
+        "status": "retain_local_namespace; merge by canonical ID with prior graphs"
+      },
+      {
+        "id": "person:apuleius",
+        "status": "retain_local_namespace; merge by canonical ID with prior graphs"
+      },
+      {
+        "id": "person:dante",
+        "status": "retain_local_namespace; merge by canonical ID with prior graphs"
+      },
+      {
+        "id": "person:chaucer",
+        "status": "retain_local_namespace; merge by canonical ID with prior graphs"
+      },
+      {
+        "id": "person:spenser",
+        "status": "retain_local_namespace; merge by canonical ID with prior graphs"
+      },
+      {
+        "id": "person:milton",
+        "status": "retain_local_namespace; merge by canonical ID with prior graphs"
+      },
+      {
+        "id": "person:lewis",
+        "status": "retain_local_namespace; merge by canonical ID with prior graphs"
+      },
+      {
+        "id": "concept:historical-imagination",
+        "status": "retain_local_namespace; merge by canonical ID with prior graphs"
+      },
+      {
+        "id": "concept:semantic-shift",
+        "status": "retain_local_namespace; merge by canonical ID with prior graphs"
+      },
+      {
+        "id": "concept:reading-practice",
+        "status": "retain_local_namespace; merge by canonical ID with prior graphs"
+      },
+      {
+        "id": "concept:medieval-model",
+        "status": "retain_local_namespace; merge by canonical ID with prior graphs"
+      },
+      {
+        "id": "concept:epic",
+        "status": "retain_local_namespace; merge by canonical ID with prior graphs"
+      },
+      {
+        "id": "concept:time-eternity",
+        "status": "retain_local_namespace; merge by canonical ID with prior graphs"
+      },
+      {
+        "id": "concept:allegory",
+        "status": "retain_local_namespace; merge by canonical ID with prior graphs"
+      },
+      {
+        "id": "concept:educational-ideal",
+        "status": "retain_local_namespace; merge by canonical ID with prior graphs"
+      },
+      {
+        "id": "concept:modern-astronomy",
+        "status": "retain_local_namespace; merge by canonical ID with prior graphs"
+      }
+    ],
+    "edges": [
+      {
+        "id": "p5-e-1",
+        "status": "retain_bounded_predicate"
+      },
+      {
+        "id": "p5-e-2",
+        "status": "retain_bounded_predicate"
+      },
+      {
+        "id": "p5-e-3",
+        "status": "retain_bounded_predicate"
+      },
+      {
+        "id": "p5-e-4",
+        "status": "retain_bounded_predicate"
+      },
+      {
+        "id": "p5-e-5",
+        "status": "retain_bounded_predicate"
+      },
+      {
+        "id": "p5-e-6",
+        "status": "retain_bounded_predicate"
+      },
+      {
+        "id": "p5-e-7",
+        "status": "retain_bounded_predicate"
+      },
+      {
+        "id": "p5-e-8",
+        "status": "retain_bounded_predicate"
+      },
+      {
+        "id": "p5-e-9",
+        "status": "retain_bounded_predicate"
+      },
+      {
+        "id": "p5-e-10",
+        "status": "retain_bounded_predicate"
+      },
+      {
+        "id": "p5-e-11",
+        "status": "retain_bounded_predicate"
+      },
+      {
+        "id": "p5-e-12",
+        "status": "retain_bounded_predicate"
+      },
+      {
+        "id": "p5-e-13",
+        "status": "retain_bounded_predicate"
+      },
+      {
+        "id": "p5-e-14",
+        "status": "retain_bounded_predicate"
+      },
+      {
+        "id": "p5-e-15",
+        "status": "retain_bounded_predicate"
+      },
+      {
+        "id": "p5-e-16",
+        "status": "discovery lead not verified influence"
+      },
+      {
+        "id": "p5-e-17",
+        "status": "retain_bounded_predicate"
+      },
+      {
+        "id": "p5-e-18",
+        "status": "retain_bounded_predicate"
+      },
+      {
+        "id": "p5-e-19",
+        "status": "retain_bounded_predicate"
+      },
+      {
+        "id": "p5-e-20",
+        "status": "retain_bounded_predicate"
+      },
+      {
+        "id": "p5-e-21",
+        "status": "retain_bounded_predicate"
+      },
+      {
+        "id": "p5-e-22",
+        "status": "retain_bounded_predicate"
+      },
+      {
+        "id": "p5-e-23",
+        "status": "title-based subject association only; add Milton bibliographic evidence before release"
+      },
+      {
+        "id": "p5-e-24",
+        "status": "retain_bounded_predicate"
+      },
+      {
+        "id": "p5-e-25",
+        "status": "retain_bounded_predicate"
+      },
+      {
+        "id": "p5-e-26",
+        "status": "retain_bounded_predicate"
+      },
+      {
+        "id": "p5-e-27",
+        "status": "retain_bounded_predicate"
+      }
+    ],
+    "models": [
+      {
+        "id": "p5-model-w73",
+        "status": "retain_historical_or_modern_scope; no new astronomical verification"
+      },
+      {
+        "id": "p5-model-dante",
+        "status": "retain_historical_or_modern_scope; no new astronomical verification"
+      },
+      {
+        "id": "p5-model-modern",
+        "status": "retain_historical_or_modern_scope; no new astronomical verification"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "p5-ex-historical",
+        "status": "retain_untested"
+      },
+      {
+        "id": "p5-ex-semantic",
+        "status": "retain_untested"
+      },
+      {
+        "id": "p5-ex-verbicide",
+        "status": "retain_untested"
+      },
+      {
+        "id": "p5-ex-reading",
+        "status": "retain_untested"
+      },
+      {
+        "id": "p5-ex-cosmos",
+        "status": "retain_untested"
+      },
+      {
+        "id": "p5-ex-genre",
+        "status": "retain_untested"
+      },
+      {
+        "id": "p5-ex-lineage",
+        "status": "retain_untested"
+      },
+      {
+        "id": "p5-ex-hypothesis",
+        "status": "gate interpretation references despite safe prompt"
+      },
+      {
+        "id": "p5-ex-time",
+        "status": "retain_untested"
+      }
+    ],
+    "archive_candidates": [
+      {
+        "id": "p5-archive-mcpp-cl",
+        "status": "fresh_catalogue_read"
+      },
+      {
+        "id": "p5-media-great-divide-copy",
+        "status": "retain_closed_audio_candidate_not_new_recording"
+      }
+    ],
+    "tests": [
+      {
+        "name": "inherited default denies interpretive edges",
+        "status": "rerun_reference_semantics_only"
+      },
+      {
+        "name": "inherited unknown denied",
+        "status": "rerun_reference_semantics_only"
+      },
+      {
+        "name": "inherited single work reveal",
+        "status": "rerun_reference_semantics_only"
+      },
+      {
+        "name": "inherited order permutations",
+        "status": "rerun_reference_semantics_only"
+      },
+      {
+        "name": "inherited graph/evidence joins",
+        "status": "rerun_reference_semantics_only"
+      },
+      {
+        "name": "inherited release empty",
+        "status": "rerun_reference_semantics_only"
+      },
+      {
+        "name": "new source and claim joins",
+        "status": "rerun_reference_semantics_only"
+      },
+      {
+        "name": "new IDs unique",
+        "status": "rerun_reference_semantics_only"
+      },
+      {
+        "name": "raw planetary mapping absent from safe book projection",
+        "status": "rerun_reference_semantics_only"
+      },
+      {
+        "name": "no planetary links before work clearance",
+        "status": "rerun_reference_semantics_only"
+      },
+      {
+        "name": "one completion shows one planetary edge",
+        "status": "rerun_reference_semantics_only"
+      },
+      {
+        "name": "all seven reveal seven",
+        "status": "rerun_reference_semantics_only"
+      },
+      {
+        "name": "cross-work requires both",
+        "status": "rerun_reference_semantics_only"
+      },
+      {
+        "name": "no external source links in default projection",
+        "status": "rerun_reference_semantics_only"
+      },
+      {
+        "name": "modern classification distinct",
+        "status": "rerun_reference_semantics_only"
+      }
+    ]
+  },
+  "archive_leads": [
+    {
+      "id": "p6-archive-cam",
+      "ref": "MCPP/CL",
+      "source_ids": [
+        "p6-cam"
+      ],
+      "access": "catalogue only"
+    },
+    {
+      "id": "p6-archive-bod",
+      "ref": "MS Eng c 6825 (prior discovery)",
+      "source_ids": [
+        "p6-bod"
+      ],
+      "access": "blocked"
+    },
+    {
+      "id": "p6-archive-pupil",
+      "ref": "McAlindon papers (prior discovery)",
+      "source_ids": [
+        "p6-pupil"
+      ],
+      "access": "blocked"
+    },
+    {
+      "id": "p6-archive-joy",
+      "ref": "Joy Davidman Papers",
+      "source_ids": [
+        "p6-archives"
+      ],
+      "access": "collection description only"
+    },
+    {
+      "id": "p6-archive-greeves",
+      "ref": "Arthur Greeves Diaries Collection",
+      "source_ids": [
+        "p6-archives"
+      ],
+      "access": "collection description only"
+    },
+    {
+      "id": "p6-archive-warren",
+      "ref": "Lewis Diaries Collection",
+      "source_ids": [
+        "p6-archives"
+      ],
+      "access": "collection description only"
+    }
+  ],
+  "collaboration_model": {
+    "historical": "Informal readings of unfinished work, criticism and conversation in college rooms; overlapping pub gatherings distinct.",
+    "claim_ids": [
+      "p6-c-inklings",
+      "p6-c-pub",
+      "p6-c-informal",
+      "p6-c-drafts"
+    ],
+    "editorial_protocol": [
+      "Obtain consent and agree scope",
+      "Read original draft aloud",
+      "Ask specific questions and offer concrete criticism",
+      "Record dissent and author-controlled revision",
+      "Credit actual contributions; no simulated historic dialogue"
+    ],
+    "not_historical_rules": true
+  },
+  "corrections": [
+    {
+      "target": "p5-e-16",
+      "note": "Boethius locator remains discovery only."
+    },
+    {
+      "target": "p4-c-macdonald",
+      "note": "Literary influence, not personal acquaintance; month of reading disputed."
+    },
+    {
+      "target": "p2-lm3",
+      "note": "Manuscript listing labels genre fiction, not sufficient proof of fictional correspondent; keep pending."
+    },
+    {
+      "target": "p5-media-great-divide-copy",
+      "note": "Still separate carrier candidate, not unique audio."
+    },
+    {
+      "target": "chronology date error",
+      "note": "Wade L-Greeves 143 June 31 1930 retained raw, normalized date null; do not guess."
+    }
+  ],
+  "validation": {
+    "tests": [
+      {
+        "name": "rerun: inherited default denies interpretive edges",
+        "pass": true
+      },
+      {
+        "name": "rerun: inherited unknown denied",
+        "pass": true
+      },
+      {
+        "name": "rerun: inherited single work reveal",
+        "pass": true
+      },
+      {
+        "name": "rerun: inherited order permutations",
+        "pass": true
+      },
+      {
+        "name": "rerun: inherited graph/evidence joins",
+        "pass": true
+      },
+      {
+        "name": "rerun: inherited release empty",
+        "pass": true
+      },
+      {
+        "name": "rerun: new source and claim joins",
+        "pass": true
+      },
+      {
+        "name": "rerun: new IDs unique",
+        "pass": true
+      },
+      {
+        "name": "rerun: raw planetary mapping absent from safe book projection",
+        "pass": true
+      },
+      {
+        "name": "rerun: no planetary links before work clearance",
+        "pass": true
+      },
+      {
+        "name": "rerun: one completion shows one planetary edge",
+        "pass": true
+      },
+      {
+        "name": "rerun: all seven reveal seven",
+        "pass": true
+      },
+      {
+        "name": "rerun: cross-work requires both",
+        "pass": true
+      },
+      {
+        "name": "rerun: no external source links in default projection",
+        "pass": true
+      },
+      {
+        "name": "rerun: modern classification distinct",
+        "pass": true
+      },
+      {
+        "name": "all new source links resolve internally",
+        "pass": true
+      },
+      {
+        "name": "all new graph endpoints and claims resolve",
+        "pass": true
+      },
+      {
+        "name": "unique new IDs",
+        "pass": true
+      },
+      {
+        "name": "calendar dates valid when exact",
+        "pass": true
+      },
+      {
+        "name": "invalid catalogue date retained without normalization",
+        "pass": true
+      },
+      {
+        "name": "competing hypotheses retain both alternatives",
+        "pass": true
+      },
+      {
+        "name": "all exercise and chronology references resolve",
+        "pass": true
+      },
+      {
+        "name": "all letters and manuscripts remain metadata only",
+        "pass": true
+      },
+      {
+        "name": "canonical work references valid",
+        "pass": true
+      },
+      {
+        "name": "release exclusions",
+        "pass": true
+      }
+    ],
+    "scope": "In-memory reference semantics only; no UI, human test or scholarly verification by passing tests."
+  },
+  "release_allowlist": [],
+  "gaps": [
+    "No original letters or manuscripts inspected; finding aids only. Two PDF first-page screenshots succeeded, six later screenshots failed; item-level text returned.",
+    "Bodleian two direct finding aids blocked; no contact or access request. Joy 1952 journal article paywalled, no purchase.",
+    "Priority autobiographical volumes and correspondence collections scoped; complete primary editions not read. Surprised by Joy preface extract only; grief licensed preview exposes foreword not chapters.",
+    "Warren diary selection not full diary; complete Tolkien/Barfield disputes, Sayers/Farrer letter content and biography still open.",
+    "Theism date and exact wedding date not authenticated. No causal explanation of personal relationship strain or diagnosis.",
+    "37 of 39 inherited source records not reopened; all categories structurally audited; no exhaustive evidence verification. No fresh NEON ZIP retrieval or rehash. All prior gaps preserved."
+  ]
+}
