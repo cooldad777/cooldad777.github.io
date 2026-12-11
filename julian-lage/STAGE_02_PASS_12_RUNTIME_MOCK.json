@@ -1,0 +1,22 @@
+{
+  "schema": "atlas-pass12-runtime-mock-v1",
+  "testedCommit": "3807c5ee56566ea083a8be88e1964ab693866f2f",
+  "tests": {
+    "startup 29 activities": true,
+    "first session 6 activities": true,
+    "initial exercise title": true,
+    "A WebAudio API calls scheduled": true,
+    "A playback controls": true,
+    "fretboard shows active pitch": true,
+    "stop cancels scheduled callbacks": true,
+    "B alternate pattern API calls": true,
+    "timestamp fallback URL": true,
+    "click-to-load embed URL": true,
+    "module switch clears embed": true,
+    "local save and no share": true,
+    "export action": true,
+    "optional theory starts collapsed": true,
+    "syntax and initialization": true
+  },
+  "scope": "Executed exact committed inline script against in-memory DOM, timer, Web Audio API, localStorage and download mocks. No actual audio rendering, browser/device layout, YouTube playback, assistive technology or human audition. Mock note never stored in repository or real user data. Human and rights acceptance HOLD."
+}
