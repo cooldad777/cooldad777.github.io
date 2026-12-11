@@ -1,0 +1,114 @@
+{
+  "schema": "atlas-pass16-v1",
+  "baseline": "172ce6d517ec46655b792d62ba1bc178a985b348",
+  "baselineTree": "8e15e5de9f90c79dc5db29b0c50e6ca0d2cb8f77",
+  "productionBefore": "160464be23b3cfc8bf0ae568400bb26f6d3c15e9",
+  "stage03Before": "5ee8d44ccea2f3cf7f75b4b0f127605c70235453",
+  "expectedHtmlBlob": "0e3bd09ecc5a6daa2401ed7ce8602fc07818f474",
+  "htmlSHA256": "d25a3968316686512e21642c27ccfb3b9de9564e53354e2088da177a1ba3d9a1",
+  "checks": {
+    "canonExact": true,
+    "cueExact": true,
+    "guidanceExact": true,
+    "sourceUrlsExact": true,
+    "journeysExact": true,
+    "eventsExact": true
+  },
+  "neonArchives": [
+    {
+      "name": "Project_Resonance_NEON_Handoff_Bundle.zip",
+      "sha256": "91c8428a3342cc0a0c60b3fd3f813ecc45ee193b1a639bd963ad5273e5006dfa"
+    },
+    {
+      "name": "Project_Resonance_NEON_Complete_v2.zip",
+      "sha256": "f5ae693bc5597a4f72d8cdd42201d627f1172a52f1f931618ac4e0aa33289000"
+    }
+  ],
+  "graph": {
+    "nodes": 29,
+    "domains": 6,
+    "prerequisiteEdges": 36,
+    "neonEdges": 36,
+    "missingFromNeon": [],
+    "extraNeon": [],
+    "guidedPaths": 4,
+    "fix": "BFS returns null for disconnected nodes; all 841 ordered pairs checked for valid returned adjacency per viewport. NEON spherical-clustering formula adapted, 2D canvas projected 3D coordinates, not WebGL."
+  },
+  "implementation": "Additive standalone five-room candidate: Observatory, Listening Room, four Laboratories, Living Instrument, private Notebook. One internal Web Audio transport; room change stops playback and removes optional external iframe. 29 preserved pattern sets (42 original patterns), exact listener/theory guidance, all 22 prior cue timestamps, anchor URLs, source receipt IDs and four editorial paths. Full original player instructions remain linked rather than copied into candidate. Separate local notebook storage, no migration. No new timestamps. NEON colors and orbital geometry adapted; Pass XV instrument and synthesis retained with late-loop scheduling fail-closed guard. No native GPU/WebGL, spatial audio or full NEON gesture architecture adoption.",
+  "browser": {
+    "method": "Chromium headless muted, exact HTML via set_content, localStorage shim and intercepted external iframe stub. Real DOM and internal Web Audio; actual YouTube playback and native persistence untested.",
+    "viewports": [
+      [
+        1280,
+        800
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        320,
+        568
+      ]
+    ],
+    "checksPerViewport": 33,
+    "passed": 99,
+    "failed": 0,
+    "checks": [
+      "initial",
+      "directory",
+      "no_overflow_observe",
+      "storage_filter",
+      "projection",
+      "rotation",
+      "connected_route",
+      "disconnected_route",
+      "graph_all_pairs",
+      "selected_preserved",
+      "all_cues",
+      "related_cues",
+      "blind",
+      "theory_hidden",
+      "anchor_url",
+      "embed_cue",
+      "embed_removed",
+      "all_58_schedules",
+      "12_steps",
+      "silent",
+      "listen_audio",
+      "room_stops",
+      "no_overflow_lab",
+      "lab_audio",
+      "room_stops_2",
+      "fret",
+      "stopped",
+      "no_overflow_instrument",
+      "loop_boundary",
+      "note_context",
+      "save",
+      "export",
+      "no_errors"
+    ],
+    "metrics": [
+      {
+        "viewport": "desktop",
+        "canvasDrawMeanMs": 0.0425,
+        "dualRenderMeanMs": 1.0667
+      },
+      {
+        "viewport": "mobile",
+        "canvasDrawMeanMs": 0.03667,
+        "dualRenderMeanMs": 1.0333
+      },
+      {
+        "viewport": "narrow",
+        "canvasDrawMeanMs": 0.03083,
+        "dualRenderMeanMs": 0.94167
+      }
+    ],
+    "rawPeak": 0.941919207572937,
+    "rawBytes": 1152000,
+    "methodMetrics": "120 synchronous canvas draw calls and 12 raw dualWave buffers at 48 kHz, .5 s each. Not presentation frame rate, final bus peak or heap resident memory. Browser test all 58 variant schedules checked at three tempi; not all individually played audibly."
+  },
+  "limitations": "No physical iPhone/Safari, VoiceOver, human musician, cultural or independent rights approval. No actual source audition or external playback; no actual end-to-end audio gap/clipping or stressed loop timing verification; inherited prior raw-engine benchmarks not rerun in full. Optional spatial projection uses buttons and click selection, not continuous 3D drag. Four lab experiments retained; full Pass XI player prompts linked. Canon accent adaptations are editorial. Earlier prototypes and both NEON archives preserved; no deployment/spending."
+}
