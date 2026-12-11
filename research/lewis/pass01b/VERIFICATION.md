@@ -1,0 +1,5 @@
+# Verification receipt
+
+Original ZIP: 80232 bytes, SHA256 3a600abce0bbbfe9f5606b29c87f8eb522361e709373dcb19bde435031bb685b. CRC check passed, ten manifest file size/hash comparisons passed. Node --check passed for extracted inline JavaScript; raw HTML 63203 bytes, gzip 18176 bytes (excludes external fonts; not runtime measurement). Three Chromium attempts at 360, 768 and 1440 px blocked on localhost by administrator; no interaction executed. Decision JSON reread: 18 unique stories, 14 receipts, empty allowlist.
+
+Preservation comparison after first two convergence commits: main identical to 160464be23b3cfc8bf0ae568400bb26f6d3c15e9; Stage 03 identical to 5ee8d44ccea2f3cf7f75b4b0f127605c70235453. Lage deep research moved independently during this session from b9b422f10d13c104d5b3fc9fe9dc0581e70e8ba2, adding julian-lage/STAGE_02_PASS_15_EVIDENCE.json and julian-lage/living-instrument/index.html. No convergence writes targeted that branch; do not claim its head unchanged or revert it. Lewis branch compare showed only two new pass01b files before this receipt. No production deployment initiated.
