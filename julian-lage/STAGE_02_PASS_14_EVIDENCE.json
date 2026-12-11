@@ -1,0 +1,54 @@
+{
+  "baseline": "1e64032b22035f03cc38bc05a9938ce7da3b7326",
+  "mainBefore": "160464be23b3cfc8bf0ae568400bb26f6d3c15e9",
+  "stage03Before": "5ee8d44ccea2f3cf7f75b4b0f127605c70235453",
+  "expectedHtmlBlob": "f8b1b741b79fcab39fd38853de17ba7ed6ff8588",
+  "localSHA256": "0da70ba70eec40f8f27cd30b4ea3ed4d1cc9a19dd054ec039cf58601934669ea",
+  "tests": {
+    "fourLabs": true,
+    "eightVariants": true,
+    "allSchedules": true,
+    "sameMelody": true,
+    "sameRestPositions": true,
+    "sevenCues": true,
+    "waveFinite": true
+  },
+  "browser": {
+    "engine": "Chromium 144.0.7559.96, headless, muted",
+    "method": "Exact local HTML injected with set_content after file:// and intercepted URL navigation blocked by administrator. localStorage shim injected; native storage persistence untested. Real Web Audio, DOM, interaction and export download; no audible human audition.",
+    "viewports": [
+      [
+        1280,
+        800
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        320,
+        568
+      ]
+    ],
+    "checks": [
+      "corrupt_storage_filtered",
+      "no_overflow",
+      "blind_initial",
+      "audio_started",
+      "exclusive_b",
+      "stop",
+      "silent_visual",
+      "switch_stops",
+      "bass_muting",
+      "progressive_repeat",
+      "fallback",
+      "mock_storage_write",
+      "export",
+      "valid_links",
+      "no_page_errors"
+    ],
+    "results": "All 15 checks passed in each of 3 viewports after correcting test expectation to 3 links for voices experiment. No uncaught page errors."
+  },
+  "scope": "Additive four-lab integration candidate, not a replacement for prior 29 modules. NEON v2 archive reviewed locally; independent compact string synthesis informed by its EKS ideas, not adoption of entire NEON code. Shared transport, safe record filtering, blind reveal, theme switching, independent bass/melody/inner voices, looping and progression, articulation, local notebook. Seven retained Pass XIII source cues, no new verified timestamps. No automatic third-party embeds. No deployment.",
+  "limitations": "Actual comparative tone quality, pitch accuracy and polyphony stress not yet validated; audible quality not judged; no physical iPhone/Safari, VoiceOver, native local storage, external playback or human musician review. Loop uses 100ms startup lead each repeat; not gapless. Prior notebook retained separately; no migration. NEON advanced convolution, observatory and gestural labs remain separate in Drive, not committed. No full 29-module integration. Cultural and rights review HOLD."
+}
