@@ -1,0 +1,344 @@
+{
+  "schema": "atlas-pass13-v1",
+  "baseline": "726b793e425d72a8a5f8fd5a003205afdc3c7211",
+  "baselineTree": "a19175ffa4e16e90844d957e357a98bf1707c8f0",
+  "productionBefore": "160464be23b3cfc8bf0ae568400bb26f6d3c15e9",
+  "stage03Before": "5ee8d44ccea2f3cf7f75b4b0f127605c70235453",
+  "tests": {
+    "exact 29 original modules preserved": true,
+    "session unchanged": true,
+    "42 original patterns": true,
+    "22 unique publisher cues": true,
+    "cue module links valid": true,
+    "all schedules finite, gain bounded": true,
+    "all original note pitches retained": true,
+    "all variant sequences differ in audible parameters or note events": true,
+    "quiet contrast affects sounding events not rests": true,
+    "corrected publisher cue label": true,
+    "all source IDs syntactically valid": true,
+    "original no external script network dependency": true,
+    "JavaScript syntax": true,
+    "silent A/B controls present": true,
+    "saved observation review present": true,
+    "no publication or review outcomes changed": true
+  },
+  "browserEvidence": {
+    "engineGitBlob": "f228c5e55e3ad7878506296d5bd1f0304b5fc770",
+    "engineSHA256": "de14a957423f2bb66113b0cc78dc8aa5e709752d02f017d6e229fb46aa552bfb",
+    "browser": "Chromium 144.0.7559.96, headless, muted output",
+    "scope": "Real Web Audio PCM render and AudioContext start in isolated engine fixture, not full application. Desktop 1280x800 and mobile-emulated 390x844 touch viewport. Actual physical phone, Safari, audible human review and external video playback not tested.",
+    "desktop": {
+      "A": {
+        "peak": 0.08755593001842499,
+        "rms": 0.007926765920336965,
+        "quiet": 0,
+        "finite": true,
+        "duration": 0.165
+      },
+      "B": {
+        "peak": 0.09369474649429321,
+        "rms": 0.016110976615287636,
+        "quiet": 0,
+        "finite": true,
+        "duration": 0.47
+      },
+      "audio_context_running": true,
+      "page_errors": [],
+      "fixture_fits_viewport": true
+    },
+    "mobileEmulated": {
+      "A": {
+        "peak": 0.08755593001842499,
+        "rms": 0.007926765920336965,
+        "quiet": 0,
+        "finite": true,
+        "duration": 0.165
+      },
+      "B": {
+        "peak": 0.09369474649429321,
+        "rms": 0.016110976615919058,
+        "quiet": 0,
+        "finite": true,
+        "duration": 0.47
+      },
+      "audio_context_running": true,
+      "page_errors": [],
+      "fixture_fits_viewport": true
+    },
+    "limitations": "Initial file navigation was blocked by browser policy; fixture then loaded with set_content. Contrasts tested with different tone presets and duration, so not an isolated timbre perceptual test."
+  },
+  "sourceEvidence": {
+    "existingFive": "Reopened both publisher articles and checked iframe URLs; 2:38 detached example corrected.",
+    "newSeventeen": "Verified uploader Paul Davids YouTube description chapters, 2024-07-09, c5l7DlGTUcQ; publisher article also embeds same video (start=73). Use chapter start 74 per uploader. No transcript or actual audition; no claim about exact spoken wording at chapter start.",
+    "cues": [
+      {
+        "video": "V1-89g7DTjs",
+        "sec": 63,
+        "label": "Bass beneath melody",
+        "article": "https://acousticguitar.com/5-minute-lesson-julian-lage-teaches-how-to-add-dimension-to-your-playing/",
+        "modules": [
+          "exercise-inner-voice",
+          "exercise-dynamics"
+        ],
+        "publisher": "Acoustic Guitar Magazine",
+        "evidence": "Publisher article timestamp; article links to video ID; not independently auditioned"
+      },
+      {
+        "video": "V1-89g7DTjs",
+        "sec": 158,
+        "label": "Detached phrasing — comparison A",
+        "article": "https://acousticguitar.com/5-minute-lesson-julian-lage-teaches-how-to-add-dimension-to-your-playing/",
+        "modules": [
+          "exercise-inner-voice",
+          "exercise-dynamics"
+        ],
+        "publisher": "Acoustic Guitar Magazine",
+        "evidence": "Publisher article timestamp; article links to video ID; not independently auditioned"
+      },
+      {
+        "video": "V1-89g7DTjs",
+        "sec": 178,
+        "label": "Held note with moving line — comparison B",
+        "article": "https://acousticguitar.com/5-minute-lesson-julian-lage-teaches-how-to-add-dimension-to-your-playing/",
+        "modules": [
+          "exercise-inner-voice",
+          "exercise-dynamics"
+        ],
+        "publisher": "Acoustic Guitar Magazine",
+        "evidence": "Publisher article timestamp; article links to video ID; not independently auditioned"
+      },
+      {
+        "video": "V1-89g7DTjs",
+        "sec": 201,
+        "label": "Hear the layered idea in context",
+        "article": "https://acousticguitar.com/5-minute-lesson-julian-lage-teaches-how-to-add-dimension-to-your-playing/",
+        "modules": [
+          "exercise-inner-voice",
+          "exercise-dynamics"
+        ],
+        "publisher": "Acoustic Guitar Magazine",
+        "evidence": "Publisher article timestamp; article links to video ID; not independently auditioned"
+      },
+      {
+        "video": "CCxq_A5yfVE",
+        "sec": 193,
+        "label": "Improvising out of a rut",
+        "article": "https://acousticguitar.com/5-minute-lesson-practice-warm-up-tips-by-julian-lage/",
+        "modules": [
+          "exercise-free"
+        ],
+        "publisher": "Acoustic Guitar Magazine",
+        "evidence": "Publisher article timestamp; article links to video ID; not independently auditioned"
+      },
+      {
+        "video": "c5l7DlGTUcQ",
+        "sec": 74,
+        "label": "Sound and touch",
+        "article": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+        "publisher": "Paul Davids · verified uploader",
+        "evidence": "Uploader chapter metadata, July 9 2024; editorial module association; not independently auditioned",
+        "modules": [
+          "exercise-notice",
+          "exercise-quiet",
+          "exercise-pick",
+          "exercise-instrument"
+        ]
+      },
+      {
+        "video": "c5l7DlGTUcQ",
+        "sec": 237,
+        "label": "Tight versus open sound",
+        "article": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+        "publisher": "Paul Davids · verified uploader",
+        "evidence": "Uploader chapter metadata, July 9 2024; editorial module association; not independently auditioned",
+        "modules": [
+          "exercise-notice",
+          "exercise-quiet"
+        ]
+      },
+      {
+        "video": "c5l7DlGTUcQ",
+        "sec": 438,
+        "label": "Lead versus rhythm guitar",
+        "article": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+        "publisher": "Paul Davids · verified uploader",
+        "evidence": "Uploader chapter metadata, July 9 2024; editorial module association; not independently auditioned",
+        "modules": [
+          "exercise-outer-voices",
+          "exercise-comp",
+          "exercise-arrange"
+        ]
+      },
+      {
+        "video": "c5l7DlGTUcQ",
+        "sec": 796,
+        "label": "Exploring the fretboard and taking chances",
+        "article": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+        "publisher": "Paul Davids · verified uploader",
+        "evidence": "Uploader chapter metadata, July 9 2024; editorial module association; not independently auditioned",
+        "modules": [
+          "exercise-map",
+          "exercise-shift",
+          "exercise-free"
+        ]
+      },
+      {
+        "video": "c5l7DlGTUcQ",
+        "sec": 943,
+        "label": "Boundaries and their tradeoffs",
+        "article": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+        "publisher": "Paul Davids · verified uploader",
+        "evidence": "Uploader chapter metadata, July 9 2024; editorial module association; not independently auditioned",
+        "modules": [
+          "exercise-compose",
+          "exercise-free"
+        ]
+      },
+      {
+        "video": "c5l7DlGTUcQ",
+        "sec": 1138,
+        "label": "Knowable guitar concepts",
+        "article": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+        "publisher": "Paul Davids · verified uploader",
+        "evidence": "Uploader chapter metadata, July 9 2024; editorial module association; not independently auditioned",
+        "modules": [
+          "exercise-map",
+          "exercise-reflect"
+        ]
+      },
+      {
+        "video": "c5l7DlGTUcQ",
+        "sec": 1298,
+        "label": "A guitar exercise",
+        "article": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+        "publisher": "Paul Davids · verified uploader",
+        "evidence": "Uploader chapter metadata, July 9 2024; editorial module association; not independently auditioned",
+        "modules": [
+          "exercise-touchstone"
+        ]
+      },
+      {
+        "video": "c5l7DlGTUcQ",
+        "sec": 1432,
+        "label": "Assessing your playing level",
+        "article": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+        "publisher": "Paul Davids · verified uploader",
+        "evidence": "Uploader chapter metadata, July 9 2024; editorial module association; not independently auditioned",
+        "modules": [
+          "exercise-touchstone",
+          "exercise-reflect"
+        ]
+      },
+      {
+        "video": "c5l7DlGTUcQ",
+        "sec": 1743,
+        "label": "Theory versus feel",
+        "article": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+        "publisher": "Paul Davids · verified uploader",
+        "evidence": "Uploader chapter metadata, July 9 2024; editorial module association; not independently auditioned",
+        "modules": [
+          "exercise-reflect",
+          "exercise-voice"
+        ]
+      },
+      {
+        "video": "c5l7DlGTUcQ",
+        "sec": 2093,
+        "label": "Learning songs",
+        "article": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+        "publisher": "Paul Davids · verified uploader",
+        "evidence": "Uploader chapter metadata, July 9 2024; editorial module association; not independently auditioned",
+        "modules": [
+          "exercise-song",
+          "exercise-form"
+        ]
+      },
+      {
+        "video": "c5l7DlGTUcQ",
+        "sec": 2558,
+        "label": "Why he plays a Telecaster",
+        "article": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+        "publisher": "Paul Davids · verified uploader",
+        "evidence": "Uploader chapter metadata, July 9 2024; editorial module association; not independently auditioned",
+        "modules": [
+          "exercise-instrument"
+        ]
+      },
+      {
+        "video": "c5l7DlGTUcQ",
+        "sec": 2788,
+        "label": "Flatwound strings",
+        "article": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+        "publisher": "Paul Davids · verified uploader",
+        "evidence": "Uploader chapter metadata, July 9 2024; editorial module association; not independently auditioned",
+        "modules": [
+          "exercise-instrument",
+          "exercise-resonance"
+        ]
+      },
+      {
+        "video": "c5l7DlGTUcQ",
+        "sec": 2978,
+        "label": "Rhythm, groove and timing",
+        "article": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+        "publisher": "Paul Davids · verified uploader",
+        "evidence": "Uploader chapter metadata, July 9 2024; editorial module association; not independently auditioned",
+        "modules": [
+          "exercise-pulse",
+          "exercise-subdivide"
+        ]
+      },
+      {
+        "video": "c5l7DlGTUcQ",
+        "sec": 3156,
+        "label": "Practice mindset",
+        "article": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+        "publisher": "Paul Davids · verified uploader",
+        "evidence": "Uploader chapter metadata, July 9 2024; editorial module association; not independently auditioned",
+        "modules": [
+          "exercise-reflect",
+          "exercise-free"
+        ]
+      },
+      {
+        "video": "c5l7DlGTUcQ",
+        "sec": 3278,
+        "label": "Critiquing your playing",
+        "article": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+        "publisher": "Paul Davids · verified uploader",
+        "evidence": "Uploader chapter metadata, July 9 2024; editorial module association; not independently auditioned",
+        "modules": [
+          "exercise-reflect",
+          "exercise-voice"
+        ]
+      },
+      {
+        "video": "c5l7DlGTUcQ",
+        "sec": 3699,
+        "label": "Nerves and performing",
+        "article": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+        "publisher": "Paul Davids · verified uploader",
+        "evidence": "Uploader chapter metadata, July 9 2024; editorial module association; not independently auditioned",
+        "modules": [
+          "exercise-performance",
+          "exercise-notice"
+        ]
+      },
+      {
+        "video": "c5l7DlGTUcQ",
+        "sec": 4019,
+        "label": "Phrasing and performing",
+        "article": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
+        "publisher": "Paul Davids · verified uploader",
+        "evidence": "Uploader chapter metadata, July 9 2024; editorial module association; not independently auditioned",
+        "modules": [
+          "exercise-performance",
+          "exercise-space",
+          "exercise-sing"
+        ]
+      }
+    ]
+  },
+  "decisions": "Additive sibling prototype; no old files modified. Two-pattern modules retain both original patterns; other modules use tailored parameters or clearly disclosed generic listening variation. Harmonic oscillator/low-pass/decay synthesis, not a physical guitar model or artist timbre. Silent A/B, stop during pending playback, note-end visuals, notebook review. Existing local storage key intentionally shared with Pass XII on same origin.",
+  "gates": "HOLD: full-app actual-browser, physical-device accessibility, human musician, independent rights and cultural review; no deployment or Stage 03 advancement."
+}
