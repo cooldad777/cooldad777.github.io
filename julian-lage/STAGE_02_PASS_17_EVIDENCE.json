@@ -1,0 +1,124 @@
+{
+  "schema": "atlas-pass17-v1",
+  "baseline": "19c25b85985600ebde1fdf92f0bea682101b76a9",
+  "baselineTree": "a00733c047a70a2bb8ed8461b7af816343dca173",
+  "productionBefore": "160464be23b3cfc8bf0ae568400bb26f6d3c15e9",
+  "stage03Before": "5ee8d44ccea2f3cf7f75b4b0f127605c70235453",
+  "expectedHtmlBlob": "8cc7d8880188b96966d8325f8b095c807387f1cc",
+  "htmlSHA256": "d48c748cd05ebe26b841c7bf39012299202c1b6b243942a582e40f2fd69e4ef2",
+  "canonChecks": {
+    "CANON": true,
+    "GUIDANCE": true,
+    "ANCHORURLS": true,
+    "ALLCUES": true,
+    "JOURNEYS": true
+  },
+  "neonArchives": [
+    {
+      "name": "Project_Resonance_NEON_Handoff_Bundle.zip",
+      "sha256": "91c8428a3342cc0a0c60b3fd3f813ecc45ee193b1a639bd963ad5273e5006dfa"
+    },
+    {
+      "name": "Project_Resonance_NEON_Complete_v2.zip",
+      "sha256": "f5ae693bc5597a4f72d8cdd42201d627f1172a52f1f931618ac4e0aa33289000"
+    }
+  ],
+  "implementation": "Additive editorial redesign, sticky room navigation, context-aware bottom transport, one-tap sound entry, search, progressive disclosure, optional shader-based WebGL constellation with Canvas fallback, drag orbit with selection threshold, NEON-inspired drawable dynamic contour with interpolated beat values and keyboard sliders, audio-clock note-lane visualization, progress reset, reduced-motion alternative. Earlier canon and original sources unchanged. Negative timing offset accounted for in late scheduling guard; initial lead increased to 160ms. Frame loop only while playing. Notebook namespace intentionally shared with XVI for continuity on same origin. No automatic publication.",
+  "browser": {
+    "engine": "Chromium 144.0.7559.96 headless; muted; set_content with injected storage and intercepted external iframe stub",
+    "viewports": [
+      [
+        1280,
+        800
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        320,
+        568
+      ]
+    ],
+    "checksPerViewport": 51,
+    "passed": 153,
+    "failed": 0,
+    "checks": [
+      "initial",
+      "directory",
+      "storage_filter",
+      "initial_overflow",
+      "all_graph_pairs",
+      "disconnected",
+      "search",
+      "search_reset",
+      "renderer_ready",
+      "projection",
+      "rotate",
+      "orbit_drag",
+      "fallback",
+      "gpu_restore_or_fallback",
+      "context",
+      "all_cues",
+      "related_cues",
+      "blind",
+      "theory",
+      "options_collapsed",
+      "embed",
+      "embed_stop",
+      "all_schedules",
+      "silent",
+      "progress",
+      "12_steps",
+      "real_audio",
+      "audio_clock",
+      "exclusive_transport",
+      "lab_overflow",
+      "lab_audio",
+      "lab_context_next",
+      "switch_stops",
+      "progress_cleared",
+      "fret",
+      "fret_stop",
+      "instrument_overflow",
+      "brush_drag",
+      "brush_slider_sync",
+      "swell",
+      "reset",
+      "loop_boundary",
+      "interrupt",
+      "resume",
+      "late_guard",
+      "note_context",
+      "save",
+      "export",
+      "theme",
+      "begin_sound",
+      "no_errors"
+    ],
+    "metrics": [
+      {
+        "viewport": "desktop",
+        "canvasMeanMs": 0.1775,
+        "rawBufferMeanMs": 1.1833,
+        "rawPeak": 0.941919207572937
+      },
+      {
+        "viewport": "mobile",
+        "canvasMeanMs": 0.23167,
+        "rawBufferMeanMs": 1.60833,
+        "rawPeak": 0.941919207572937
+      },
+      {
+        "viewport": "narrow",
+        "canvasMeanMs": 0.21083,
+        "rawBufferMeanMs": 1.29167,
+        "rawPeak": 0.941919207572937
+      }
+    ],
+    "gpuMeanMs": null,
+    "renderer": "WebGL context unavailable in all configurations, including software-renderer flags. Canvas fallback exercised; shader compilation/drawing not runtime validated.",
+    "measurementScope": "120 synchronous Canvas redraws and 12 half-second raw dualWave buffers at 48kHz. Not GPU frame presentation, final audio output clipping or physical device performance. Browser AudioContext interruption tested with suspend and user restart."
+  },
+  "limits": "No physical iPhone/Safari, VoiceOver, native persistence, external video playback, audible musician review, cultural or independent rights approval. No real WebGL context, no hardware acceleration claim. No full audio output chain/loop gap stress test or heap profiling. Advanced NEON voice-leading and per-beat microtiming not fully adopted; global timing remains. Original source cue metadata preserved rather than freshly auditioned. No deployment, spending, or automatic stage advancement."
+}
