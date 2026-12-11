@@ -1,0 +1,247 @@
+{
+  "schema_version": 6,
+  "baseline": "0109ca9bbd4274838f2faf256af3f45d0c41ecfe",
+  "original_pass03_head": "28b7b6cb960186026e593ae8c46db2648facc8c7",
+  "scope": "Additive supplement in response to repeated Pass III directive after Pass V; no rewind or repeat full audit",
+  "sources": [
+    {
+      "id": "p3s-van",
+      "url": "https://www.andrewmbailey.com/pvi/Lewis_Against_Naturalism.pdf",
+      "citation": "Peter van Inwagen, Res Philosophica 90(1), January 2013, 113–124, DOI 10.11612/resphil.2013.90.1.7",
+      "review": "selected extracted article text, pp.113–116,122–124; screenshots failed",
+      "rights": "link_only",
+      "access_date": "2026-12-11"
+    },
+    {
+      "id": "p3s-sarot",
+      "url": "https://pure.uvt.nl/ws/portalfiles/portal/50189878/Cardinal_Difficulty_preprint.pdf",
+      "citation": "Marcel Sarot, JIS 1(2), 2011, 41–53, university-hosted preprint",
+      "review": "selected extracted text including introduction and conclusion; screenshot failed; final pagination not inferred",
+      "rights": "link_only",
+      "access_date": "2026-12-11"
+    },
+    {
+      "id": "p3s-sarot-html",
+      "url": "https://www.academia.edu/3480649/_The_Cardinal_Difficulty_for_Naturalism_C_S_Lewis_Argument_Reconsidered_in_Light_of_Peter_van_Inwagen_s_Critique_Journal_of_Inklings_Studies_1_2_October_2011_41_53",
+      "citation": "Sarot article preprint reproduction",
+      "review": "selected HTML body, concluding argument and notes; same work as p3s-sarot, not independent corroboration",
+      "rights": "link_only",
+      "access_date": "2026-12-11"
+    },
+    {
+      "id": "p3s-smilde",
+      "url": "https://lewisiana.nl/anscombe/",
+      "citation": "Arend Smilde, JIS 1(2), 2011, 9–24",
+      "review": "sections 2–4 extracted HTML",
+      "rights": "link_only",
+      "access_date": "2026-12-11"
+    },
+    {
+      "id": "p3s-sep",
+      "url": "https://plato.stanford.edu/entries/consciousness-intentionality/",
+      "citation": "Stanford Encyclopedia of Philosophy, Consciousness and Intentionality",
+      "review": "search extract; context only",
+      "rights": "link_only",
+      "access_date": "2026-12-11"
+    },
+    {
+      "id": "p3s-davis",
+      "url": "https://philpapers.org/rec/DAVCSL-2",
+      "citation": "Richard Brian Davis, Res Philosophica 100(3), 2023, 311–327, DOI 10.5840/resphilosophica202352698",
+      "review": "indexed abstract and metadata; direct open failed",
+      "rights": "link_only",
+      "access_date": "2026-12-11"
+    }
+  ],
+  "claims": [
+    {
+      "id": "p3s-c-van-date",
+      "source_ids": [
+        "p3s-van"
+      ],
+      "classification": "documented_fact",
+      "locator": "2013 p.113",
+      "proposition": "The reprint is dated January 2013, even though the host index labels it 2012; the article identifies an earlier Chronicle publication.",
+      "release_eligible": false
+    },
+    {
+      "id": "p3s-c-van-position",
+      "source_ids": [
+        "p3s-van"
+      ],
+      "classification": "documented_statement",
+      "locator": "p.115 n.6",
+      "proposition": "Van Inwagen identifies as Anglican and rejects naturalism; his criticism is not a defense of naturalism as true.",
+      "release_eligible": false
+    },
+    {
+      "id": "p3s-c-van-determinism",
+      "source_ids": [
+        "p3s-van"
+      ],
+      "classification": "scholarly_interpretation",
+      "locator": "p.116",
+      "proposition": "Van Inwagen distinguishes determinism given initial conditions and laws from the stronger claim that only one universe is possible; he disputes making determinism essential to naturalism.",
+      "release_eligible": false
+    },
+    {
+      "id": "p3s-c-van-proximate",
+      "source_ids": [
+        "p3s-van"
+      ],
+      "classification": "scholarly_argument",
+      "locator": "p.122",
+      "proposition": "Van Inwagen proposes a model in which distant physical causes operate through proximate belief facts rather than displacing those facts.",
+      "release_eligible": false
+    },
+    {
+      "id": "p3s-c-van-burden",
+      "source_ids": [
+        "p3s-van"
+      ],
+      "classification": "scholarly_argument",
+      "locator": "pp.123–124 §6",
+      "proposition": "His target is the sufficiency of Lewis's argument, not establishing naturalism or demonstrating its compatibility with inference.",
+      "release_eligible": false
+    },
+    {
+      "id": "p3s-c-sarot-bulver",
+      "source_ids": [
+        "p3s-sarot-html"
+      ],
+      "classification": "scholarly_interpretation",
+      "locator": "preprint section Lewis’ Argument and Van Inwagen’s Counter-Argument",
+      "proposition": "Sarot reads Lewis's anti-Bulverism as evidence against attributing a universal exclusion of rational grounds by causation.",
+      "release_eligible": false
+    },
+    {
+      "id": "p3s-c-sarot-prob",
+      "source_ids": [
+        "p3s-sarot"
+      ],
+      "classification": "scholarly_argument",
+      "locator": "abstract and Conclusion",
+      "proposition": "Sarot interprets the relevant premise as probabilistic rather than an absolute incompatibility; his argument remains disputed.",
+      "release_eligible": false
+    },
+    {
+      "id": "p3s-c-sarot-about",
+      "source_ids": [
+        "p3s-sarot-html"
+      ],
+      "classification": "scholarly_interpretation",
+      "locator": "preprint discussion before Conclusion",
+      "proposition": "Sarot relates the revised chapter to intentional content and the difference between ordinary events and beliefs; proposed influence from Anscombe's Intention is speculative.",
+      "release_eligible": false
+    },
+    {
+      "id": "p3s-c-letter-lead",
+      "source_ids": [
+        "p3s-sarot"
+      ],
+      "classification": "bibliographic_discovery",
+      "locator": "preprint n.7",
+      "proposition": "Sarot identifies Lewis's May 9 1962 letter to Kenneth R. W. Brewer in Collected Letters III as relevant to the terminology change; original letter not inspected.",
+      "release_eligible": false
+    },
+    {
+      "id": "p3s-c-smilde-six",
+      "source_ids": [
+        "p3s-smilde"
+      ],
+      "classification": "scholarly_textual_comparison",
+      "locator": "sections 3–4, journal pp.14–18",
+      "proposition": "Smilde identifies six opening paragraphs retained in the revision and reports removal of irrational terminology from Chapter III; not independently collated.",
+      "release_eligible": false
+    },
+    {
+      "id": "p3s-c-smilde-scope",
+      "source_ids": [
+        "p3s-smilde"
+      ],
+      "classification": "scholarly_textual_comparison",
+      "locator": "section 3, journal pp.15–17",
+      "proposition": "Smilde reports parallel terminology changes in Chapter IV and remaining instances after that chapter; avoid claiming a uniform replacement throughout the book.",
+      "release_eligible": false
+    },
+    {
+      "id": "p3s-c-mind",
+      "source_ids": [
+        "p3s-sep"
+      ],
+      "classification": "scholarly_context",
+      "locator": "indexed overview",
+      "proposition": "Consciousness and intentionality are distinct but related philosophical problems; no particular theory settled by the argument from reason.",
+      "release_eligible": false
+    },
+    {
+      "id": "p3s-c-davis",
+      "source_ids": [
+        "p3s-davis"
+      ],
+      "classification": "bibliographic_discovery",
+      "locator": "indexed abstract",
+      "proposition": "Davis's 2023 article critically reassesses Van Inwagen's rejection; full text not reviewed.",
+      "release_eligible": false
+    }
+  ],
+  "overlay": [
+    {
+      "target": "rev-retained",
+      "add_claim_ids": [
+        "p3s-c-smilde-six"
+      ],
+      "note": "Addresses Pass IV finding; original record retained."
+    },
+    {
+      "target": "p3-c-van",
+      "add_claim_ids": [
+        "p3s-c-van-burden",
+        "p3s-c-van-proximate",
+        "p3s-c-van-position"
+      ],
+      "note": "Upgrade from translation abstract to selected 2013 article text, not visual collation."
+    },
+    {
+      "target": "p3-c-sarot",
+      "add_claim_ids": [
+        "p3s-c-sarot-bulver",
+        "p3s-c-sarot-prob"
+      ],
+      "note": "Preprint accessed. Do not equate Sarot's conditional probability interpretation with comparative Bayesian likelihood without further premise."
+    },
+    {
+      "target": "p3-map-probabilistic",
+      "add_claim_ids": [
+        "p3s-c-sarot-prob"
+      ],
+      "note": "Bayesian comparison is original editorial map; Sarot specifically argues for low probability of rational grounding given natural causation; no measured probability."
+    }
+  ],
+  "exercise": {
+    "id": "p3s-ex-burden",
+    "classification": "original_educational_exercise",
+    "prompt": "An engineer claims a specific model cannot explain reliable inference. A critic shows that the alleged contradiction has not been established. Distinguish refuting the engineer's argument, proving consistency, and proving the model true. Then exchange roles.",
+    "claim_ids": [
+      "p3s-c-van-burden",
+      "p3s-c-sarot-prob"
+    ],
+    "human_tested": false,
+    "release_eligible": false
+  },
+  "tests": {
+    "source_joins": true,
+    "overlay_joins": true,
+    "unique_ids": true,
+    "exercise_join": true,
+    "baseline_counts": true,
+    "release_excluded": true
+  },
+  "release_allowlist": [],
+  "gaps": [
+    "Original 1947/1960 editions not freshly examined; original 1985 transcript and full Teichmann article not recovered; no complete primary source collation.",
+    "Three PDF screenshot attempts failed; extracted article text available; no claim of complete page-image inspection.",
+    "Davis metadata only; Brewer letter discovery only; no independent human philosophical review.",
+    "No private NEON ZIP rehash; integration records retained; no publication permission."
+  ]
+}
