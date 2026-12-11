@@ -1,0 +1,1350 @@
+{
+  "schema_version": 3,
+  "baseline": "991e4590ccb258278c5869c6006d0f1e3f297f35",
+  "sources": [
+    {
+      "id": "p2-moral",
+      "url": "https://plato.stanford.edu/entries/moral-arguments-god/",
+      "author_or_host": "Stanford Encyclopedia of Philosophy",
+      "source_class": "scholarly_reference",
+      "locator": "Lewis and theoretical moral arguments; introduction",
+      "review": "web_page_or_extract_reviewed",
+      "original_edition_examined": false,
+      "access_date": "2026-12-10",
+      "rights": "link_only"
+    },
+    {
+      "id": "p2-marsden",
+      "url": "https://www.cslewisinstitute.org/resources/a-biography-of-mere-christianity/",
+      "author_or_host": "George Marsden / CSL Institute",
+      "source_class": "secondary_scholarship_with_excerpt",
+      "locator": "1952 preface discussion; Touchstone 1996 p.189",
+      "review": "web_page_or_extract_reviewed",
+      "original_edition_examined": false,
+      "access_date": "2026-12-10",
+      "rights": "link_only"
+    },
+    {
+      "id": "p2-trilemma",
+      "url": "https://www.cslewisinstitute.org/resources/holy-land-jesus-name-above-all-names/",
+      "author_or_host": "Randy Newman / CSL Institute",
+      "source_class": "quoted_primary_excerpt",
+      "locator": "Mere Christianity book II chapter 3; edition unspecified",
+      "review": "web_page_or_extract_reviewed",
+      "original_edition_examined": false,
+      "access_date": "2026-12-10",
+      "rights": "link_only"
+    },
+    {
+      "id": "p2-morality",
+      "url": "https://www.cslewisinstitute.org/resources/reflections-june-2020/",
+      "author_or_host": "CSL Institute",
+      "source_class": "quoted_primary_excerpt",
+      "locator": "Mere Christianity Touchstone 1996 pp.69–73",
+      "review": "web_page_or_extract_reviewed",
+      "original_edition_examined": false,
+      "access_date": "2026-12-10",
+      "rights": "link_only"
+    },
+    {
+      "id": "p2-miracles",
+      "url": "https://www.cslewisinstitute.org/resources/c-s-lewis-on-miracles/",
+      "author_or_host": "CSL Institute",
+      "source_class": "secondary_interpretation_with_excerpt",
+      "locator": "Miracles chapter III and section Improbable; exact edition not established",
+      "review": "web_page_or_extract_reviewed",
+      "original_edition_examined": false,
+      "access_date": "2026-12-10",
+      "rights": "link_only"
+    },
+    {
+      "id": "p2-revision",
+      "url": "https://inklings-studies.org/read/jis-1-2/",
+      "author_or_host": "Journal of Inklings Studies",
+      "source_class": "scholarly_abstracts",
+      "locator": "Volume 1 no.2 October 2011",
+      "review": "web_page_or_extract_reviewed",
+      "original_edition_examined": false,
+      "access_date": "2026-12-10",
+      "rights": "link_only"
+    },
+    {
+      "id": "p2-oup",
+      "url": "https://academic.oup.com/book/9928/chapter-abstract/157260151",
+      "author_or_host": "Oxford Academic",
+      "source_class": "scholarly_abstract",
+      "locator": "C. S. Lewis’s Rewrite of Chapter III of Miracles",
+      "review": "web_page_or_extract_reviewed",
+      "original_edition_examined": false,
+      "access_date": "2026-12-10",
+      "rights": "link_only"
+    },
+    {
+      "id": "p2-incarnation",
+      "url": "https://www.cslewis.com/the-grand-miracle/",
+      "author_or_host": "Official Lewis site",
+      "source_class": "publisher_excerpt",
+      "locator": "Miracles chapter 14; edition unspecified",
+      "review": "web_page_or_extract_reviewed",
+      "original_edition_examined": false,
+      "access_date": "2026-12-10",
+      "rights": "link_only"
+    },
+    {
+      "id": "p2-arts",
+      "url": "https://www.cslewis.com/with-their-christianity-latent-c-s-lewis-on-the-arts/",
+      "author_or_host": "David K. Naugle / official Lewis site",
+      "source_class": "secondary_interpretation_with_excerpt",
+      "locator": "God in the Dock Eerdmans 1970 pp.66–67, 80–88; Miracles Macmillan 1947 ch.14",
+      "review": "web_page_or_extract_reviewed",
+      "original_edition_examined": false,
+      "access_date": "2026-12-10",
+      "rights": "link_only"
+    },
+    {
+      "id": "p2-pain",
+      "url": "https://www.cslewisinstitute.org/resources/reflections-may-2020/",
+      "author_or_host": "CSL Institute",
+      "source_class": "quoted_primary_excerpt",
+      "locator": "The Problem of Pain Touchstone 1996 ch.7 pp.98–99",
+      "review": "web_page_or_extract_reviewed",
+      "original_edition_examined": false,
+      "access_date": "2026-12-10",
+      "rights": "link_only"
+    },
+    {
+      "id": "p2-pain2",
+      "url": "https://www.cslewisinstitute.org/resources/c-s-lewis-on-the-problem-of-pain/",
+      "author_or_host": "CSL Institute",
+      "source_class": "secondary_interpretation",
+      "locator": "free will and logical problem",
+      "review": "web_page_or_extract_reviewed",
+      "original_edition_examined": false,
+      "access_date": "2026-12-10",
+      "rights": "link_only"
+    },
+    {
+      "id": "p2-evil",
+      "url": "https://plato.stanford.edu/archives/spr2024/entries/evil/",
+      "author_or_host": "Stanford Encyclopedia of Philosophy",
+      "source_class": "scholarly_reference",
+      "locator": "§1.2 incompatibility and inductive formulations",
+      "review": "web_page_or_extract_reviewed",
+      "original_edition_examined": false,
+      "access_date": "2026-12-10",
+      "rights": "link_only"
+    },
+    {
+      "id": "p2-abolition",
+      "url": "https://www.cslewis.com/education-and-the-abolition-of-man/",
+      "author_or_host": "David K. Naugle / official Lewis site",
+      "source_class": "secondary_interpretation_with_excerpt",
+      "locator": "chapter 1 quoted p.31; edition not verified here; third lecture commentary",
+      "review": "web_page_or_extract_reviewed",
+      "original_edition_examined": false,
+      "access_date": "2026-12-10",
+      "rights": "link_only"
+    },
+    {
+      "id": "p2-toolshed",
+      "url": "https://www.cslewisinstitute.org/resources/reflections-november-2019/",
+      "author_or_host": "CSL Institute",
+      "source_class": "quoted_primary_excerpt",
+      "locator": "God in the Dock Eerdmans 1998 pp.212–215",
+      "review": "web_page_or_extract_reviewed",
+      "original_edition_examined": false,
+      "access_date": "2026-12-10",
+      "rights": "link_only"
+    },
+    {
+      "id": "p2-dock",
+      "url": "https://www.eerdmans.com/9780802871831/god-in-the-dock/",
+      "author_or_host": "Eerdmans",
+      "source_class": "publisher_metadata",
+      "locator": "2014 paperback ISBN 9780802871831",
+      "review": "web_page_or_extract_reviewed",
+      "original_edition_examined": false,
+      "access_date": "2026-12-10",
+      "rights": "link_only"
+    },
+    {
+      "id": "p2-glory",
+      "url": "https://www.cslewisinstitute.org/resources/reflections-april-2019/",
+      "author_or_host": "CSL Institute",
+      "source_class": "quoted_primary_excerpt",
+      "locator": "The Weight of Glory HarperSanFrancisco 1980 pp.41–45",
+      "review": "web_page_or_extract_reviewed",
+      "original_edition_examined": false,
+      "access_date": "2026-12-10",
+      "rights": "link_only"
+    },
+    {
+      "id": "p2-glorydate",
+      "url": "https://www.cslewisinstitute.org/resources/reflections-november-2018/",
+      "author_or_host": "CSL Institute",
+      "source_class": "institutional_history",
+      "locator": "June 8 1941 sermon",
+      "review": "web_page_or_extract_reviewed",
+      "original_edition_examined": false,
+      "access_date": "2026-12-10",
+      "rights": "link_only"
+    },
+    {
+      "id": "p2-psalms",
+      "url": "https://www.cslewisinstitute.org/resources/reflections-september-2017/",
+      "author_or_host": "CSL Institute",
+      "source_class": "quoted_primary_excerpt",
+      "locator": "Reflections on the Psalms Harcourt Brace 1958 pp.92–93",
+      "review": "web_page_or_extract_reviewed",
+      "original_edition_examined": false,
+      "access_date": "2026-12-10",
+      "rights": "link_only"
+    },
+    {
+      "id": "p2-scripture",
+      "url": "https://www.cslewis.com/taking-up-scripture-reflections-on-the-psalms/",
+      "author_or_host": "Official Lewis site contributor",
+      "source_class": "secondary_interpretation",
+      "locator": "discussion of human authorship and divine purpose",
+      "review": "web_page_or_extract_reviewed",
+      "original_edition_examined": false,
+      "access_date": "2026-12-10",
+      "rights": "link_only"
+    },
+    {
+      "id": "p2-prayer",
+      "url": "https://www.cslewisinstitute.org/resources/reflections-march-2022/",
+      "author_or_host": "CSL Institute",
+      "source_class": "quoted_primary_excerpt",
+      "locator": "Letters to Malcolm Harcourt 1992 Letter V pp.25–26",
+      "review": "web_page_or_extract_reviewed",
+      "original_edition_examined": false,
+      "access_date": "2026-12-10",
+      "rights": "link_only"
+    },
+    {
+      "id": "p2-malcolm",
+      "url": "https://www.cslewis.com/jack-in-retrospect-monthly-january/",
+      "author_or_host": "William O'Flaherty / official Lewis site",
+      "source_class": "secondary_chronology",
+      "locator": "January 1942 broadcasts; January 1964 publication; essay and sermon dates",
+      "review": "web_page_or_extract_reviewed",
+      "original_edition_examined": false,
+      "access_date": "2026-12-10",
+      "rights": "link_only"
+    },
+    {
+      "id": "p2-malcolm-ed",
+      "url": "https://books.google.com/books?id=MBgX564BBrgC",
+      "author_or_host": "Google Books",
+      "source_class": "bibliographic_metadata",
+      "locator": "Geoffrey Bles 1964",
+      "review": "web_page_or_extract_reviewed",
+      "original_edition_examined": false,
+      "access_date": "2026-12-10",
+      "rights": "link_only"
+    }
+  ],
+  "claims": [
+    {
+      "id": "p2-mc1",
+      "work_id": "w-mere-christianity",
+      "source_ids": [
+        "p2-moral"
+      ],
+      "classification": "scholarly_interpretation",
+      "proposition": "Mere Christianity opens with a moral argument for God.",
+      "locator": "Book I; scholarly overview",
+      "edition_locator": false,
+      "review_state": "secondary_interpretation_reviewed",
+      "confidence": "bounded_to_cited_source",
+      "rights": "link_only",
+      "release_eligible": false,
+      "correction_history": []
+    },
+    {
+      "id": "p2-mc2",
+      "work_id": "w-mere-christianity",
+      "source_ids": [
+        "p2-marsden"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis intends his common-Christian exposition to center shared historic beliefs rather than adjudicate disputed denominational questions.",
+      "locator": "1952 preface as discussed by Marsden",
+      "edition_locator": false,
+      "review_state": "hosted_excerpt_locator_incomplete",
+      "confidence": "bounded_to_cited_source",
+      "rights": "link_only",
+      "release_eligible": false,
+      "correction_history": []
+    },
+    {
+      "id": "p2-mc3",
+      "work_id": "w-mere-christianity",
+      "source_ids": [
+        "p2-trilemma"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis challenges the adequacy of calling Jesus merely a great moral teacher given the claims he attributes to Jesus.",
+      "locator": "Book II ch.3",
+      "edition_locator": false,
+      "review_state": "hosted_excerpt_locator_incomplete",
+      "confidence": "bounded_to_cited_source",
+      "rights": "link_only",
+      "release_eligible": false,
+      "correction_history": []
+    },
+    {
+      "id": "p2-mc4",
+      "work_id": "w-mere-christianity",
+      "source_ids": [
+        "p2-morality"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis identifies interpersonal conduct, internal order and life's ultimate purpose as distinct dimensions of morality.",
+      "locator": "Touchstone 1996 pp.70–73",
+      "edition_locator": true,
+      "review_state": "hosted_excerpt_with_edition_locator",
+      "confidence": "bounded_to_cited_source",
+      "rights": "link_only",
+      "release_eligible": false,
+      "correction_history": []
+    },
+    {
+      "id": "p2-mc5",
+      "work_id": "w-mere-christianity",
+      "source_ids": [
+        "p2-marsden"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis presents transformation in Christ as involving relinquishment of autonomous selfhood.",
+      "locator": "Touchstone 1996 p.189 (as quoted by Marsden)",
+      "edition_locator": true,
+      "review_state": "hosted_excerpt_with_edition_locator",
+      "confidence": "bounded_to_cited_source",
+      "rights": "link_only",
+      "release_eligible": false,
+      "correction_history": []
+    },
+    {
+      "id": "p2-mi1",
+      "work_id": "w-miracles",
+      "source_ids": [
+        "p2-miracles"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis argues that a naturalistic account must make room for knowing and rational insight if it is to support its own claims.",
+      "locator": "chapter III; quoted passage edition unresolved",
+      "edition_locator": false,
+      "review_state": "hosted_excerpt_locator_incomplete",
+      "confidence": "bounded_to_cited_source",
+      "rights": "link_only",
+      "release_eligible": false,
+      "correction_history": []
+    },
+    {
+      "id": "p2-mi2",
+      "work_id": "w-miracles",
+      "source_ids": [
+        "p2-revision"
+      ],
+      "classification": "documented_fact",
+      "proposition": "The 1947 chapter III was challenged by Anscombe and rewritten for the 1960 edition.",
+      "locator": "JIS 1(2) abstracts",
+      "edition_locator": false,
+      "review_state": "documentary_metadata_reviewed",
+      "confidence": "bounded_to_cited_source",
+      "rights": "link_only",
+      "release_eligible": false,
+      "correction_history": []
+    },
+    {
+      "id": "p2-mi3",
+      "work_id": "w-miracles",
+      "source_ids": [
+        "p2-miracles"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis challenges a circular use of uniform experience to exclude all miracle testimony in advance.",
+      "locator": "section Improbable; original book locator unresolved",
+      "edition_locator": false,
+      "review_state": "hosted_excerpt_locator_incomplete",
+      "confidence": "bounded_to_cited_source",
+      "rights": "link_only",
+      "release_eligible": false,
+      "correction_history": []
+    },
+    {
+      "id": "p2-mi4",
+      "work_id": "w-miracles",
+      "source_ids": [
+        "p2-incarnation"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis treats the Incarnation as central to Christian miracles.",
+      "locator": "chapter 14; edition unresolved",
+      "edition_locator": false,
+      "review_state": "hosted_excerpt_locator_incomplete",
+      "confidence": "bounded_to_cited_source",
+      "rights": "link_only",
+      "release_eligible": false,
+      "correction_history": []
+    },
+    {
+      "id": "p2-pp1",
+      "work_id": "w-the-problem-of-pain",
+      "source_ids": [
+        "p2-pain2"
+      ],
+      "classification": "scholarly_interpretation",
+      "proposition": "Free will is a major element of Lewis's response to the apparent contradiction between God and suffering.",
+      "locator": "institutional commentary",
+      "edition_locator": false,
+      "review_state": "secondary_interpretation_reviewed",
+      "confidence": "bounded_to_cited_source",
+      "rights": "link_only",
+      "release_eligible": false,
+      "correction_history": []
+    },
+    {
+      "id": "p2-pp2",
+      "work_id": "w-the-problem-of-pain",
+      "source_ids": [
+        "p2-pain"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis distinguishes evil actions from possible redemptive goods that arise from them, denying that the latter justify the former.",
+      "locator": "Touchstone 1996 ch.7 pp.98–99",
+      "edition_locator": true,
+      "review_state": "hosted_excerpt_with_edition_locator",
+      "confidence": "bounded_to_cited_source",
+      "rights": "link_only",
+      "release_eligible": false,
+      "correction_history": []
+    },
+    {
+      "id": "p2-pp3",
+      "work_id": "w-the-problem-of-pain",
+      "source_ids": [
+        "p2-pain"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis identifies compassion and acts of mercy as fitting responses to another person's suffering.",
+      "locator": "Touchstone 1996 ch.7 pp.98–99",
+      "edition_locator": true,
+      "review_state": "hosted_excerpt_with_edition_locator",
+      "confidence": "bounded_to_cited_source",
+      "rights": "link_only",
+      "release_eligible": false,
+      "correction_history": []
+    },
+    {
+      "id": "p2-ab1",
+      "work_id": "w-the-abolition-of-man",
+      "source_ids": [
+        "p2-abolition"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis argues that emotional responses can be appropriate or inappropriate to objective value without themselves constituting judgments.",
+      "locator": "chapter 1 p.31 as cited; edition unresolved",
+      "edition_locator": false,
+      "review_state": "hosted_excerpt_locator_incomplete",
+      "confidence": "bounded_to_cited_source",
+      "rights": "link_only",
+      "release_eligible": false,
+      "correction_history": []
+    },
+    {
+      "id": "p2-ab2",
+      "work_id": "w-the-abolition-of-man",
+      "source_ids": [
+        "p2-abolition"
+      ],
+      "classification": "scholarly_interpretation",
+      "proposition": "Naugle interprets the final lecture as warning of domination through control of value formation.",
+      "locator": "third lecture commentary",
+      "edition_locator": false,
+      "review_state": "secondary_interpretation_reviewed",
+      "confidence": "bounded_to_cited_source",
+      "rights": "link_only",
+      "release_eligible": false,
+      "correction_history": []
+    },
+    {
+      "id": "p2-gd1",
+      "work_id": "w-god-in-the-dock",
+      "source_ids": [
+        "p2-toolshed"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis denies that external observation is intrinsically superior to participatory experience and calls for evaluating both.",
+      "locator": "Meditation in a Toolshed; Eerdmans 1998 pp.212–215",
+      "edition_locator": true,
+      "review_state": "hosted_excerpt_with_edition_locator",
+      "confidence": "bounded_to_cited_source",
+      "rights": "link_only",
+      "release_eligible": false,
+      "correction_history": []
+    },
+    {
+      "id": "p2-gd2",
+      "work_id": "w-god-in-the-dock",
+      "source_ids": [
+        "p2-arts"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis presents Christian mythic meaning as compatible with a claim to historical occurrence.",
+      "locator": "Myth Became Fact; Eerdmans 1970 pp.66–67",
+      "edition_locator": true,
+      "review_state": "hosted_excerpt_with_edition_locator",
+      "confidence": "bounded_to_cited_source",
+      "rights": "link_only",
+      "release_eligible": false,
+      "correction_history": []
+    },
+    {
+      "id": "p2-gd3",
+      "work_id": "w-god-in-the-dock",
+      "source_ids": [
+        "p2-dock"
+      ],
+      "classification": "documented_fact",
+      "proposition": "Eerdmans describes its 2014 edition as a collection of 48 essays and 12 letters written from 1940 to 1963.",
+      "locator": "ISBN 9780802871831 publisher description",
+      "edition_locator": true,
+      "review_state": "documentary_metadata_reviewed",
+      "confidence": "bounded_to_cited_source",
+      "rights": "link_only",
+      "release_eligible": false,
+      "correction_history": []
+    },
+    {
+      "id": "p2-wg1",
+      "work_id": "w-transpositions-and-other-addresses",
+      "source_ids": [
+        "p2-glory"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis interprets longing for inclusion in divine glory as pointing to a deeper human condition.",
+      "locator": "The Weight of Glory HarperSanFrancisco 1980 pp.41–45",
+      "edition_locator": true,
+      "review_state": "hosted_excerpt_with_edition_locator",
+      "confidence": "bounded_to_cited_source",
+      "rights": "link_only",
+      "release_eligible": false,
+      "correction_history": []
+    },
+    {
+      "id": "p2-wg2",
+      "work_id": "w-transpositions-and-other-addresses",
+      "source_ids": [
+        "p2-glorydate"
+      ],
+      "classification": "documented_fact",
+      "proposition": "The Institute dates the Oxford sermon to June 8 1941.",
+      "locator": "institutional sermon history",
+      "edition_locator": false,
+      "review_state": "documentary_metadata_reviewed",
+      "confidence": "bounded_to_cited_source",
+      "rights": "link_only",
+      "release_eligible": false,
+      "correction_history": []
+    },
+    {
+      "id": "p2-ps1",
+      "work_id": "w-reflections-on-the-psalms",
+      "source_ids": [
+        "p2-psalms"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis rejects the picture of God as needing praise for divine self-esteem.",
+      "locator": "Harcourt Brace 1958 pp.92–93",
+      "edition_locator": true,
+      "review_state": "hosted_excerpt_with_edition_locator",
+      "confidence": "bounded_to_cited_source",
+      "rights": "link_only",
+      "release_eligible": false,
+      "correction_history": []
+    },
+    {
+      "id": "p2-ps2",
+      "work_id": "w-reflections-on-the-psalms",
+      "source_ids": [
+        "p2-psalms"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis describes communal worship as one way God communicates his presence.",
+      "locator": "Harcourt Brace 1958 pp.92–93",
+      "edition_locator": true,
+      "review_state": "hosted_excerpt_with_edition_locator",
+      "confidence": "bounded_to_cited_source",
+      "rights": "link_only",
+      "release_eligible": false,
+      "correction_history": []
+    },
+    {
+      "id": "p2-ps3",
+      "work_id": "w-reflections-on-the-psalms",
+      "source_ids": [
+        "p2-scripture"
+      ],
+      "classification": "scholarly_interpretation",
+      "proposition": "The official-site contributor interprets Lewis's approach as holding human authorship and divine purpose together.",
+      "locator": "article interpretation; original chapter unresolved",
+      "edition_locator": false,
+      "review_state": "secondary_interpretation_reviewed",
+      "confidence": "bounded_to_cited_source",
+      "rights": "link_only",
+      "release_eligible": false,
+      "correction_history": []
+    },
+    {
+      "id": "p2-lm1",
+      "work_id": "w-letters-to-malcolm-chiefly-on-prayer",
+      "source_ids": [
+        "p2-prayer"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis reads the petition for God's will as including active obedience as well as acceptance.",
+      "locator": "Harcourt 1992 Letter V pp.25–26",
+      "edition_locator": true,
+      "review_state": "hosted_excerpt_with_edition_locator",
+      "confidence": "bounded_to_cited_source",
+      "rights": "link_only",
+      "release_eligible": false,
+      "correction_history": []
+    },
+    {
+      "id": "p2-lm2",
+      "work_id": "w-letters-to-malcolm-chiefly-on-prayer",
+      "source_ids": [
+        "p2-prayer"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis also considers openness to blessings that differ from what one expected.",
+      "locator": "Harcourt 1992 Letter V pp.25–26",
+      "edition_locator": true,
+      "review_state": "hosted_excerpt_with_edition_locator",
+      "confidence": "bounded_to_cited_source",
+      "rights": "link_only",
+      "release_eligible": false,
+      "correction_history": []
+    },
+    {
+      "id": "p2-lm3",
+      "work_id": "w-letters-to-malcolm-chiefly-on-prayer",
+      "source_ids": [
+        "p2-malcolm"
+      ],
+      "classification": "documented_fact",
+      "proposition": "The book uses a fictional correspondent and appeared posthumously in January 1964.",
+      "locator": "official-site chronology",
+      "edition_locator": false,
+      "review_state": "documentary_metadata_reviewed",
+      "confidence": "bounded_to_cited_source",
+      "rights": "link_only",
+      "release_eligible": false,
+      "correction_history": []
+    }
+  ],
+  "modules": [
+    {
+      "id": "arg-moral-law",
+      "classification": "editorial_synthesis",
+      "claim_ids": [
+        "p2-mc1"
+      ],
+      "premises": [
+        "Moral judgments appear to have authority beyond preference.",
+        "If that authority is real, its grounding needs explanation.",
+        "Theism is one candidate explanation."
+      ],
+      "conclusion": "Moral experience may provide evidence for theism, not a deductive proof of Christianity.",
+      "objection": {
+        "text": "Secular moral realism can ground objective norms without God; evolutionary and social accounts may explain moral beliefs.",
+        "type": "editorial_steelman",
+        "source_ids": [
+          "p2-moral"
+        ],
+        "not_attributed_to_source_author": true
+      },
+      "response": {
+        "text": "Distinguish causal origins of belief from truth and compare explanatory accounts; neither distinction proves theism.",
+        "type": "editorial_response"
+      },
+      "scripture": [
+        {
+          "reference": "Romans 2:14–15",
+          "relationship": "editorial_cross_reference_not_claim_of_Lewis_citation"
+        }
+      ],
+      "exercise": {
+        "text": "Separate three examples of preference, convention and obligation. Compare a theistic and a secular account.",
+        "classification": "original_educational_exercise",
+        "tested_with_humans": false
+      },
+      "status": "candidate_not_release_approved"
+    },
+    {
+      "id": "arg-jesus-claims",
+      "classification": "editorial_synthesis",
+      "claim_ids": [
+        "p2-mc3"
+      ],
+      "premises": [
+        "If the strong claims attributed to Jesus are authentic and intended literally, a teacher-only account needs explanation.",
+        "A serious false claim can be sincere error or deception; a true claim requires theological assessment."
+      ],
+      "conclusion": "A merely admirable-teacher account may be inadequate under the stated assumptions.",
+      "objection": {
+        "text": "Historical attribution, metaphor, legendary development and sincere mistake broaden the possibilities.",
+        "type": "editorial_steelman",
+        "source_ids": [
+          "p2-marsden"
+        ],
+        "not_attributed_to_source_author": true
+      },
+      "response": {
+        "text": "Examine the historical premises and interpretation independently; do not treat the popular trilemma as exhaustive.",
+        "type": "editorial_response"
+      },
+      "scripture": [
+        {
+          "reference": "John 10:30",
+          "relationship": "editorial_cross_reference_not_claim_of_Lewis_citation"
+        },
+        {
+          "reference": "Mark 2:5–12",
+          "relationship": "editorial_cross_reference_not_claim_of_Lewis_citation"
+        }
+      ],
+      "exercise": {
+        "text": "Draw a branching tree of possible explanations. Identify evidence needed before eliminating any branch.",
+        "classification": "original_educational_exercise",
+        "tested_with_humans": false
+      },
+      "status": "candidate_not_release_approved"
+    },
+    {
+      "id": "arg-moral-formation",
+      "classification": "editorial_synthesis",
+      "claim_ids": [
+        "p2-mc4",
+        "p2-mc5"
+      ],
+      "premises": [
+        "Good interpersonal conduct is one dimension of ethical life.",
+        "Character and ultimate aims also matter."
+      ],
+      "conclusion": "Christian ethics includes inner transformation and orientation toward God.",
+      "objection": {
+        "text": "Non-Christian virtue traditions also value character and purposes; Christians dispute accounts of sanctification.",
+        "type": "editorial_steelman",
+        "source_ids": [
+          "p2-morality"
+        ],
+        "not_attributed_to_source_author": true
+      },
+      "response": {
+        "text": "Compare models of moral formation without reducing grace to self-improvement.",
+        "type": "editorial_response"
+      },
+      "scripture": [
+        {
+          "reference": "Galatians 5:22–23",
+          "relationship": "editorial_cross_reference_not_claim_of_Lewis_citation"
+        },
+        {
+          "reference": "Romans 12:2",
+          "relationship": "editorial_cross_reference_not_claim_of_Lewis_citation"
+        }
+      ],
+      "exercise": {
+        "text": "Choose an ordinary ethical choice and distinguish conduct, motive and purpose.",
+        "classification": "original_educational_exercise",
+        "tested_with_humans": false
+      },
+      "status": "candidate_not_release_approved"
+    },
+    {
+      "id": "arg-reason",
+      "classification": "editorial_synthesis",
+      "claim_ids": [
+        "p2-mi1",
+        "p2-mi2"
+      ],
+      "premises": [
+        "Reasoning depends on sensitivity to inferential grounds.",
+        "A causal account of belief must explain how grounds matter."
+      ],
+      "conclusion": "A theory excluding rational grounds faces an explanatory challenge.",
+      "objection": {
+        "text": "Naturalists may treat reasons as realized in reliable cognitive processes; a cause is not necessarily a defeater.",
+        "type": "editorial_steelman",
+        "source_ids": [
+          "p2-revision",
+          "p2-oup"
+        ],
+        "not_attributed_to_source_author": true
+      },
+      "response": {
+        "text": "Compare rational justification with causal history; a full 1947/1948/1960 reconstruction awaits Pass III.",
+        "type": "editorial_response"
+      },
+      "scripture": [
+        {
+          "reference": "1 Thessalonians 5:21",
+          "relationship": "editorial_cross_reference_not_claim_of_Lewis_citation"
+        }
+      ],
+      "exercise": {
+        "text": "Compare two people arriving at the same conclusion, one by evidence and one by a guess. Explain what is different.",
+        "classification": "original_educational_exercise",
+        "tested_with_humans": false
+      },
+      "status": "candidate_not_release_approved"
+    },
+    {
+      "id": "arg-miracle-testimony",
+      "classification": "editorial_synthesis",
+      "claim_ids": [
+        "p2-mi3",
+        "p2-mi4"
+      ],
+      "premises": [
+        "Possibility is distinct from actual occurrence.",
+        "Testimony must be assessed without assuming every miracle report false."
+      ],
+      "conclusion": "A miracle report deserves an evidential assessment; the Incarnation is a distinct Christian theological claim.",
+      "objection": {
+        "text": "Low prior probabilities and unreliable testimony can rationally lower confidence without circular exclusion.",
+        "type": "editorial_steelman",
+        "source_ids": [
+          "p2-miracles"
+        ],
+        "not_attributed_to_source_author": true
+      },
+      "response": {
+        "text": "Distinguish priors, evidential likelihoods and background commitments; do not equate possibility with historical proof.",
+        "type": "editorial_response"
+      },
+      "scripture": [
+        {
+          "reference": "John 1:14",
+          "relationship": "editorial_cross_reference_not_claim_of_Lewis_citation"
+        },
+        {
+          "reference": "1 Corinthians 15:14",
+          "relationship": "editorial_cross_reference_not_claim_of_Lewis_citation"
+        }
+      ],
+      "exercise": {
+        "text": "Compare two hypothetical witness reports using the same evidence standards.",
+        "classification": "original_educational_exercise",
+        "tested_with_humans": false
+      },
+      "status": "candidate_not_release_approved"
+    },
+    {
+      "id": "arg-suffering",
+      "classification": "editorial_synthesis",
+      "claim_ids": [
+        "p2-pp1",
+        "p2-pp2",
+        "p2-pp3"
+      ],
+      "premises": [
+        "Free agency may allow moral evil.",
+        "A good outcome from evil does not make the evil action good."
+      ],
+      "conclusion": "The logical compatibility defense and redemptive response are distinct from a complete explanation of suffering.",
+      "objection": {
+        "text": "Natural evil, animal pain and apparently gratuitous suffering remain serious evidential challenges.",
+        "type": "editorial_steelman",
+        "source_ids": [
+          "p2-evil"
+        ],
+        "not_attributed_to_source_author": true
+      },
+      "response": {
+        "text": "A compatibility argument does not settle probability or explain each tragedy; compassion and protection take precedence in care.",
+        "type": "editorial_response"
+      },
+      "scripture": [
+        {
+          "reference": "Job 42:7",
+          "relationship": "editorial_cross_reference_not_claim_of_Lewis_citation"
+        },
+        {
+          "reference": "John 9:1–3",
+          "relationship": "editorial_cross_reference_not_claim_of_Lewis_citation"
+        },
+        {
+          "reference": "Romans 12:15",
+          "relationship": "editorial_cross_reference_not_claim_of_Lewis_citation"
+        }
+      ],
+      "exercise": {
+        "text": "Use a fictional case to distinguish explanation, justification and compassionate action. Never demand disclosure of personal trauma.",
+        "classification": "original_educational_exercise",
+        "tested_with_humans": false
+      },
+      "status": "candidate_not_release_approved"
+    },
+    {
+      "id": "arg-value",
+      "classification": "editorial_synthesis",
+      "claim_ids": [
+        "p2-ab1",
+        "p2-ab2"
+      ],
+      "premises": [
+        "Education shapes emotional dispositions.",
+        "If values are objective, formation can align or misalign with them."
+      ],
+      "conclusion": "Training judgment and feeling matters; manipulation by power warrants scrutiny.",
+      "objection": {
+        "text": "Pluralist and anti-realist educators may still defend critical thinking and autonomy.",
+        "type": "editorial_steelman",
+        "source_ids": [
+          "p2-abolition"
+        ],
+        "not_attributed_to_source_author": true
+      },
+      "response": {
+        "text": "Distinguish objectivity from coercive consensus; discuss cultural disagreement and test institutional power.",
+        "type": "editorial_response"
+      },
+      "scripture": [
+        {
+          "reference": "Romans 12:2",
+          "relationship": "editorial_cross_reference_not_claim_of_Lewis_citation"
+        },
+        {
+          "reference": "Philippians 4:8",
+          "relationship": "editorial_cross_reference_not_claim_of_Lewis_citation"
+        }
+      ],
+      "exercise": {
+        "text": "Compare two fictional school policies for how they develop judgment versus merely enforce conformity.",
+        "classification": "original_educational_exercise",
+        "tested_with_humans": false
+      },
+      "status": "candidate_not_release_approved"
+    },
+    {
+      "id": "arg-two-perspectives",
+      "classification": "editorial_synthesis",
+      "claim_ids": [
+        "p2-gd1",
+        "p2-gd2"
+      ],
+      "premises": [
+        "External description and lived participation disclose different aspects.",
+        "Neither method is automatically epistemically superior."
+      ],
+      "conclusion": "Compare both modes in inquiry; historical claims still need historical evidence.",
+      "objection": {
+        "text": "Experience may be biased; outsider analysis may miss meaning; both can err.",
+        "type": "editorial_steelman",
+        "source_ids": [
+          "p2-toolshed"
+        ],
+        "not_attributed_to_source_author": true
+      },
+      "response": {
+        "text": "Use independent checks and allow disagreement. Religious participation is optional.",
+        "type": "editorial_response"
+      },
+      "scripture": [
+        {
+          "reference": "John 17:3",
+          "relationship": "editorial_cross_reference_not_claim_of_Lewis_citation"
+        }
+      ],
+      "exercise": {
+        "text": "Listen to a short original sound or observe a familiar object; write an analytic description and a first-person description. Compare limits.",
+        "classification": "original_educational_exercise",
+        "tested_with_humans": false
+      },
+      "status": "candidate_not_release_approved"
+    },
+    {
+      "id": "arg-longing",
+      "classification": "editorial_synthesis",
+      "claim_ids": [
+        "p2-wg1"
+      ],
+      "premises": [
+        "Human longing may exceed satisfaction from finite goods.",
+        "Lewis reads this through Christian hope."
+      ],
+      "conclusion": "Longing can be interpreted as a clue, not a proof, of transcendent fulfillment.",
+      "objection": {
+        "text": "Desire may arise through psychology or culture without guaranteeing a corresponding object.",
+        "type": "editorial_steelman",
+        "source_ids": [
+          "p2-glory"
+        ],
+        "not_attributed_to_source_author": true
+      },
+      "response": {
+        "text": "Distinguish experience from its explanation; consider alternatives and the Christian interpretation.",
+        "type": "editorial_response"
+      },
+      "scripture": [
+        {
+          "reference": "Romans 8:18–25",
+          "relationship": "editorial_cross_reference_not_claim_of_Lewis_citation"
+        },
+        {
+          "reference": "1 Peter 1:3",
+          "relationship": "editorial_cross_reference_not_claim_of_Lewis_citation"
+        }
+      ],
+      "exercise": {
+        "text": "Compare a memory of longing with alternative interpretations. No requirement to assent.",
+        "classification": "original_educational_exercise",
+        "tested_with_humans": false
+      },
+      "status": "candidate_not_release_approved"
+    },
+    {
+      "id": "arg-praise",
+      "classification": "editorial_synthesis",
+      "claim_ids": [
+        "p2-ps1",
+        "p2-ps2",
+        "p2-ps3"
+      ],
+      "premises": [
+        "Praise need not function as flattery.",
+        "Worship may express and deepen appreciation."
+      ],
+      "conclusion": "Lewis offers a way to understand praise as response and encounter rather than divine need.",
+      "objection": {
+        "text": "Communal worship can also exert social pressure; divergent traditions experience worship differently.",
+        "type": "editorial_steelman",
+        "source_ids": [
+          "p2-psalms"
+        ],
+        "not_attributed_to_source_author": true
+      },
+      "response": {
+        "text": "Separate theological claim, reported experience and social explanation; do not infer God's presence from emotion alone.",
+        "type": "editorial_response"
+      },
+      "scripture": [
+        {
+          "reference": "Psalm 50:12",
+          "relationship": "editorial_cross_reference_not_claim_of_Lewis_citation"
+        },
+        {
+          "reference": "Psalm 117",
+          "relationship": "editorial_cross_reference_not_claim_of_Lewis_citation"
+        }
+      ],
+      "exercise": {
+        "text": "Compare gratitude, admiration and flattery in an ordinary context; optionally read Psalm 50.",
+        "classification": "original_educational_exercise",
+        "tested_with_humans": false
+      },
+      "status": "candidate_not_release_approved"
+    },
+    {
+      "id": "arg-prayer",
+      "classification": "editorial_synthesis",
+      "claim_ids": [
+        "p2-lm1",
+        "p2-lm2",
+        "p2-lm3"
+      ],
+      "premises": [
+        "The petition for God's will may include action by the petitioner.",
+        "Receptivity includes openness to unexpected good."
+      ],
+      "conclusion": "Prayer can orient both acceptance and responsible action.",
+      "objection": {
+        "text": "Providence, free will and petitionary efficacy are disputed among Christians; skeptics may interpret prayer psychologically.",
+        "type": "editorial_steelman",
+        "source_ids": [
+          "p2-prayer"
+        ],
+        "not_attributed_to_source_author": true
+      },
+      "response": {
+        "text": "Keep Lewis's tentative letter form; distinguish devotional application from empirical claims and never promise outcomes.",
+        "type": "editorial_response"
+      },
+      "scripture": [
+        {
+          "reference": "Matthew 6:10",
+          "relationship": "editorial_cross_reference_not_claim_of_Lewis_citation"
+        },
+        {
+          "reference": "Philippians 2:5",
+          "relationship": "editorial_cross_reference_not_claim_of_Lewis_citation"
+        },
+        {
+          "reference": "James 1:27",
+          "relationship": "editorial_cross_reference_not_claim_of_Lewis_citation"
+        }
+      ],
+      "exercise": {
+        "text": "Choose a small duty and consider how prayer and action relate. Offer a secular reflective alternative.",
+        "classification": "original_educational_exercise",
+        "tested_with_humans": false
+      },
+      "status": "candidate_not_release_approved"
+    }
+  ],
+  "components": [
+    {
+      "id": "component-p2-1",
+      "collection_id": "w-god-in-the-dock",
+      "title": "Meditation in a Toolshed",
+      "event_date": null,
+      "event_type": null,
+      "source_ids": [
+        "p2-toolshed"
+      ],
+      "relationship": "collection_membership_candidate"
+    },
+    {
+      "id": "component-p2-2",
+      "collection_id": "w-god-in-the-dock",
+      "title": "Myth Became Fact",
+      "event_date": null,
+      "event_type": null,
+      "source_ids": [
+        "p2-arts"
+      ],
+      "relationship": "collection_membership_candidate"
+    },
+    {
+      "id": "component-p2-3",
+      "collection_id": "w-god-in-the-dock",
+      "title": "The Grand Miracle",
+      "event_date": null,
+      "event_type": null,
+      "source_ids": [
+        "p2-arts"
+      ],
+      "relationship": "collection_membership_candidate"
+    },
+    {
+      "id": "component-p2-4",
+      "collection_id": "w-god-in-the-dock",
+      "title": "Religion and Science",
+      "event_date": "1945-01-03",
+      "event_type": "periodical_publication",
+      "source_ids": [
+        "p2-malcolm"
+      ],
+      "relationship": "collection_membership_candidate"
+    },
+    {
+      "id": "component-p2-5",
+      "collection_id": "w-god-in-the-dock",
+      "title": "Meditation on the Third Commandment",
+      "event_date": "1941-01-10",
+      "event_type": "periodical_publication",
+      "source_ids": [
+        "p2-malcolm"
+      ],
+      "relationship": "collection_membership_candidate"
+    },
+    {
+      "id": "component-p2-6",
+      "collection_id": "w-transpositions-and-other-addresses",
+      "title": "The Weight of Glory",
+      "event_date": "1941-06-08",
+      "event_type": "sermon_delivery",
+      "source_ids": [
+        "p2-glorydate"
+      ],
+      "relationship": "collection_membership_candidate"
+    },
+    {
+      "id": "component-p2-7",
+      "collection_id": "w-transpositions-and-other-addresses",
+      "title": "A Slip of the Tongue",
+      "event_date": "1956-01-29",
+      "event_type": "sermon_delivery",
+      "source_ids": [
+        "p2-malcolm"
+      ],
+      "relationship": "later_revised_collection_candidate"
+    }
+  ],
+  "editions": [
+    {
+      "id": "edition-p2-1",
+      "work_id": "w-mere-christianity",
+      "publisher": "Touchstone",
+      "year": 1996,
+      "isbn": null,
+      "source_ids": [
+        "p2-morality"
+      ],
+      "original_examined": false,
+      "metadata_status": "cited_or_catalogued_edition"
+    },
+    {
+      "id": "edition-p2-2",
+      "work_id": "w-the-problem-of-pain",
+      "publisher": "Touchstone",
+      "year": 1996,
+      "isbn": null,
+      "source_ids": [
+        "p2-pain"
+      ],
+      "original_examined": false,
+      "metadata_status": "cited_or_catalogued_edition"
+    },
+    {
+      "id": "edition-p2-3",
+      "work_id": "w-god-in-the-dock",
+      "publisher": "Eerdmans",
+      "year": 1970,
+      "isbn": null,
+      "source_ids": [
+        "p2-arts"
+      ],
+      "original_examined": false,
+      "metadata_status": "cited_or_catalogued_edition"
+    },
+    {
+      "id": "edition-p2-4",
+      "work_id": "w-god-in-the-dock",
+      "publisher": "Eerdmans",
+      "year": 1998,
+      "isbn": null,
+      "source_ids": [
+        "p2-toolshed"
+      ],
+      "original_examined": false,
+      "metadata_status": "cited_or_catalogued_edition"
+    },
+    {
+      "id": "edition-p2-5",
+      "work_id": "w-god-in-the-dock",
+      "publisher": "Eerdmans",
+      "year": 2014,
+      "isbn": "9780802871831",
+      "source_ids": [
+        "p2-dock"
+      ],
+      "original_examined": false,
+      "metadata_status": "cited_or_catalogued_edition"
+    },
+    {
+      "id": "edition-p2-6",
+      "work_id": "w-transpositions-and-other-addresses",
+      "publisher": "HarperSanFrancisco",
+      "year": 1980,
+      "isbn": null,
+      "source_ids": [
+        "p2-glory"
+      ],
+      "original_examined": false,
+      "metadata_status": "cited_or_catalogued_edition"
+    },
+    {
+      "id": "edition-p2-7",
+      "work_id": "w-reflections-on-the-psalms",
+      "publisher": "Harcourt Brace",
+      "year": 1958,
+      "isbn": null,
+      "source_ids": [
+        "p2-psalms"
+      ],
+      "original_examined": false,
+      "metadata_status": "cited_or_catalogued_edition"
+    },
+    {
+      "id": "edition-p2-8",
+      "work_id": "w-letters-to-malcolm-chiefly-on-prayer",
+      "publisher": "Harcourt",
+      "year": 1992,
+      "isbn": null,
+      "source_ids": [
+        "p2-prayer"
+      ],
+      "original_examined": false,
+      "metadata_status": "cited_or_catalogued_edition"
+    },
+    {
+      "id": "edition-p2-9",
+      "work_id": "w-letters-to-malcolm-chiefly-on-prayer",
+      "publisher": "Geoffrey Bles",
+      "year": 1964,
+      "isbn": null,
+      "source_ids": [
+        "p2-malcolm-ed"
+      ],
+      "original_examined": false,
+      "metadata_status": "cited_or_catalogued_edition"
+    },
+    {
+      "id": "edition-p2-10",
+      "work_id": "w-miracles",
+      "publisher": "Macmillan",
+      "year": 1947,
+      "isbn": null,
+      "source_ids": [
+        "p2-arts"
+      ],
+      "original_examined": false,
+      "metadata_status": "cited_or_catalogued_edition"
+    }
+  ],
+  "release_allowlist": [],
+  "revision_observatory": {
+    "work_id": "w-miracles",
+    "events": [
+      {
+        "year": 1947,
+        "event": "original chapter III",
+        "source_ids": [
+          "p2-revision"
+        ]
+      },
+      {
+        "year": 1948,
+        "event": "Anscombe critique",
+        "source_ids": [
+          "p2-oup"
+        ]
+      },
+      {
+        "year": 1960,
+        "event": "revised chapter III",
+        "source_ids": [
+          "p2-revision"
+        ]
+      }
+    ],
+    "status": "secondary_documentation_only",
+    "open": [
+      "primary edition passages",
+      "original critique",
+      "precise premise comparison",
+      "no victory or defeat verdict"
+    ]
+  },
+  "bibliographic_cautions": [
+    "Pass I lists Abolition 1943 while official contributor reports 1944-01-06 appearance; verify first edition and lecture date separately.",
+    "A Slip of the Tongue appears in revised Weight of Glory collection; do not attach to 1949 edition.",
+    "Case for Christianity US variant and Broadcast Talks UK precursor are not simply independent works; reconcile exact dates and contents.",
+    "God in the Dock and Undeceptions contents not assumed identical."
+  ],
+  "rights": "link_only; no copied source passages; no fixed quote threshold",
+  "gaps": [
+    "No complete original editions read; hosted excerpts only; rights for republication not established.",
+    "Moral argument exact Book I text and trilemma edition locator pending.",
+    "Anscombe original paper and both Miracles editions not independently examined.",
+    "Detailed denominational theology, philosophical scholarship beyond selected sources and human exercise testing pending.",
+    "Full archive and first publication reconciliation remains open."
+  ]
+}
