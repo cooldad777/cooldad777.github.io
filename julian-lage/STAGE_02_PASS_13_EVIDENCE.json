@@ -20,7 +20,8 @@
     "JavaScript syntax": true,
     "silent A/B controls present": true,
     "saved observation review present": true,
-    "no publication or review outcomes changed": true
+    "no publication or review outcomes changed": true,
+    "finalChapterSecondsMatchUploader": true
   },
   "browserEvidence": {
     "engineGitBlob": "f228c5e55e3ad7878506296d5bd1f0304b5fc770",
@@ -171,7 +172,7 @@
       },
       {
         "video": "c5l7DlGTUcQ",
-        "sec": 796,
+        "sec": 798,
         "label": "Exploring the fretboard and taking chances",
         "article": "https://pauldavidsguitar.com/blog/julian-lage-on-guitar-mastery-touch-nerves-and-finding-your-true-voice/",
         "publisher": "Paul Davids · verified uploader",
@@ -337,8 +338,29 @@
           "exercise-sing"
         ]
       }
-    ]
+    ],
+    "correction": "Final review corrected fretboard chapter to 13:18 (798 seconds), matching uploader metadata; 2:38 detached label also corrected."
   },
   "decisions": "Additive sibling prototype; no old files modified. Two-pattern modules retain both original patterns; other modules use tailored parameters or clearly disclosed generic listening variation. Harmonic oscillator/low-pass/decay synthesis, not a physical guitar model or artist timbre. Silent A/B, stop during pending playback, note-end visuals, notebook review. Existing local storage key intentionally shared with Pass XII on same origin.",
-  "gates": "HOLD: full-app actual-browser, physical-device accessibility, human musician, independent rights and cultural review; no deployment or Stage 03 advancement."
+  "gates": "HOLD: full-app actual-browser, physical-device accessibility, human musician, independent rights and cultural review; no deployment or Stage 03 advancement.",
+  "readback": {
+    "testedCommit": "2679d81f58996aaa6b49eb2807317b62c8e688ea",
+    "exactBrowserEngine": true,
+    "priorFiles": 157,
+    "allPriorBlobsUnchanged": true,
+    "mockChecks": {
+      "startup": true,
+      "silentNoAudio": true,
+      "silentFretboard": true,
+      "stopClears": true,
+      "audioScheduled": true,
+      "allButtonsLocked": true,
+      "allButtonsRestored": true,
+      "chapterShown": true,
+      "reviewAndStorage": true,
+      "export": true,
+      "restartReadsPriorNotes": true
+    },
+    "scope": "Exact committed UI script plus engine executed with DOM, Web Audio, localStorage, timer and download mocks. No user note or personal data stored. The final correction changes only chapter timestamp metadata."
+  }
 }
