@@ -1,0 +1,1168 @@
+{
+  "schema_version": 2,
+  "baseline": "0e6ff513ea9dc0a618c0e0e084c214cabb9ae2dd",
+  "sources": [
+    {
+      "id": "bib",
+      "title": "Wade select bibliography",
+      "url": "https://www.wheaton.edu/__data/assets/file/0017/30590/CSL-Bibliography20240219.pdf",
+      "type": "institutional_bibliography",
+      "access": "search_extract_reviewed",
+      "date": "2026-12-10",
+      "rights": "link_only",
+      "full_original_reviewed": false
+    },
+    {
+      "id": "journal",
+      "title": "VII contents index",
+      "url": "https://lib-ojs2.wheaton.edu/vii/article_index",
+      "type": "journal_index",
+      "access": "search_extract_reviewed",
+      "date": "2026-12-10",
+      "rights": "link_only",
+      "full_original_reviewed": false
+    },
+    {
+      "id": "v39",
+      "title": "VII volume 39",
+      "url": "https://lib-ojs2.wheaton.edu/index.php/vii/issue/view/140",
+      "type": "journal_listing",
+      "access": "search_extract_reviewed",
+      "date": "2026-12-10",
+      "rights": "link_only",
+      "full_original_reviewed": false
+    },
+    {
+      "id": "v40",
+      "title": "VII volume 40",
+      "url": "https://lib-ojs2.wheaton.edu/vii/issue/view/142",
+      "type": "journal_listing",
+      "access": "search_extract_reviewed",
+      "date": "2026-12-10",
+      "rights": "link_only",
+      "full_original_reviewed": false
+    },
+    {
+      "id": "bbc",
+      "title": "Bodleian radio cassette Dep. e. 561",
+      "url": "https://archives.bodleian.ox.ac.uk/repositories/2/archival_objects/39616",
+      "type": "closed_archive_listing",
+      "access": "search_extract_reviewed",
+      "date": "2026-12-10",
+      "rights": "link_only",
+      "full_original_reviewed": false
+    },
+    {
+      "id": "letters",
+      "title": "Bodleian letters MS Eng c 6825",
+      "url": "https://archives.bodleian.ox.ac.uk/repositories/2/resources/2236",
+      "type": "archive_listing",
+      "access": "search_extract_reviewed",
+      "date": "2026-12-10",
+      "rights": "link_only",
+      "full_original_reviewed": false
+    },
+    {
+      "id": "pupil",
+      "title": "Bodleian McAlindon papers",
+      "url": "https://archives.bodleian.ox.ac.uk/repositories/2/resources/2240",
+      "type": "archive_listing",
+      "access": "search_extract_reviewed",
+      "date": "2026-12-10",
+      "rights": "link_only",
+      "full_original_reviewed": false
+    },
+    {
+      "id": "wadeletters",
+      "title": "Wade letters",
+      "url": "https://www.wheaton.edu/academics/academic-centers/wadecenter/collections/collection-listings/letters",
+      "type": "finding_aid",
+      "access": "search_extract_reviewed",
+      "date": "2026-12-10",
+      "rights": "link_only",
+      "full_original_reviewed": false
+    },
+    {
+      "id": "wadems",
+      "title": "Wade manuscripts",
+      "url": "https://www.wheaton.edu/academics/academic-centers/wadecenter/collections/collection-listings/manuscripts",
+      "type": "finding_aid",
+      "access": "search_extract_reviewed",
+      "date": "2026-12-10",
+      "rights": "link_only",
+      "full_original_reviewed": false
+    },
+    {
+      "id": "voice",
+      "title": "Official original recordings",
+      "url": "https://cslewisofficial.substack.com/p/the-original-recordings",
+      "type": "publisher_description",
+      "access": "search_extract_reviewed",
+      "date": "2026-12-10",
+      "rights": "link_only",
+      "full_original_reviewed": false
+    },
+    {
+      "id": "audio",
+      "title": "California Lewis Society audio catalogue",
+      "url": "https://www.lewissociety.org/audio-videos/",
+      "type": "secondary_catalogue",
+      "access": "search_extract_reviewed",
+      "date": "2026-12-10",
+      "rights": "link_only",
+      "full_original_reviewed": false
+    },
+    {
+      "id": "willard",
+      "title": "Willard official interview",
+      "url": "https://dwillard.org/resources/video/the-influence-of-cs-lewis",
+      "type": "official_description",
+      "access": "search_extract_reviewed",
+      "date": "2026-12-10",
+      "rights": "link_only",
+      "full_original_reviewed": false
+    },
+    {
+      "id": "shaw",
+      "title": "Luci Shaw interview reprint",
+      "url": "https://www.lewissociety.org/willard-interview/",
+      "type": "interview_transcript",
+      "access": "search_extract_reviewed",
+      "date": "2026-12-10",
+      "rights": "link_only",
+      "full_original_reviewed": false
+    },
+    {
+      "id": "love",
+      "title": "Official Four Loves archive",
+      "url": "https://www.cslewis.com/tag/the-four-loves/",
+      "type": "publisher_description",
+      "access": "search_extract_reviewed",
+      "date": "2026-12-10",
+      "rights": "link_only",
+      "full_original_reviewed": false
+    }
+  ],
+  "works": [
+    {
+      "id": "w-boxen",
+      "title": "Boxen",
+      "category": "fiction",
+      "listed_publication_year": 1985,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-the-pilgrim-s-regress",
+      "title": "The Pilgrim's Regress",
+      "category": "fiction",
+      "listed_publication_year": 1933,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-out-of-the-silent-planet",
+      "title": "Out of the Silent Planet",
+      "category": "fiction",
+      "listed_publication_year": 1938,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-the-screwtape-letters",
+      "title": "The Screwtape Letters",
+      "category": "fiction",
+      "listed_publication_year": 1942,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-perelandra",
+      "title": "Perelandra",
+      "category": "fiction",
+      "listed_publication_year": 1943,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-that-hideous-strength",
+      "title": "That Hideous Strength",
+      "category": "fiction",
+      "listed_publication_year": 1945,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-the-great-divorce",
+      "title": "The Great Divorce",
+      "category": "fiction",
+      "listed_publication_year": 1945,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-the-lion-the-witch-and-the-wardrobe",
+      "title": "The Lion, the Witch and the Wardrobe",
+      "category": "fiction",
+      "listed_publication_year": 1950,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-prince-caspian",
+      "title": "Prince Caspian",
+      "category": "fiction",
+      "listed_publication_year": 1951,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-the-voyage-of-the-dawn-treader",
+      "title": "The Voyage of the Dawn Treader",
+      "category": "fiction",
+      "listed_publication_year": 1952,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-the-silver-chair",
+      "title": "The Silver Chair",
+      "category": "fiction",
+      "listed_publication_year": 1953,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-the-horse-and-his-boy",
+      "title": "The Horse and His Boy",
+      "category": "fiction",
+      "listed_publication_year": 1954,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-the-magician-s-nephew",
+      "title": "The Magician's Nephew",
+      "category": "fiction",
+      "listed_publication_year": 1955,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-the-last-battle",
+      "title": "The Last Battle",
+      "category": "fiction",
+      "listed_publication_year": 1956,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-till-we-have-faces",
+      "title": "Till We Have Faces",
+      "category": "fiction",
+      "listed_publication_year": 1956,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-screwtape-proposes-a-toast-and-other-pieces",
+      "title": "Screwtape Proposes a Toast and Other Pieces",
+      "category": "fiction",
+      "listed_publication_year": 1965,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-mark-vs-tristram",
+      "title": "Mark vs. Tristram",
+      "category": "fiction",
+      "listed_publication_year": 1967,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-the-dark-tower-and-other-stories",
+      "title": "The Dark Tower and Other Stories",
+      "category": "fiction",
+      "listed_publication_year": 1977,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-a-cretaceous-perambulator-the-re-examination-of",
+      "title": "A Cretaceous Perambulator (The Re-examination of)",
+      "category": "fiction",
+      "listed_publication_year": 1983,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-letters-of-c-s-lewis",
+      "title": "Letters of C.S. Lewis",
+      "category": "correspondence",
+      "listed_publication_year": 1966,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-letters-to-an-american-lady",
+      "title": "Letters to an American Lady",
+      "category": "correspondence",
+      "listed_publication_year": 1967,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-they-stand-together",
+      "title": "They Stand Together",
+      "category": "correspondence",
+      "listed_publication_year": 1979,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-letters-to-children",
+      "title": "Letters to Children",
+      "category": "correspondence",
+      "listed_publication_year": 1985,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-letters-c-s-lewis-don-giovanni-calabria",
+      "title": "Letters: C.S. Lewis / Don Giovanni Calabria",
+      "category": "correspondence",
+      "listed_publication_year": 1988,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-letters-of-c-s-lewis-hooper-and-w-h-lewis-edition",
+      "title": "Letters of C.S. Lewis (Hooper and W.H. Lewis edition)",
+      "category": "correspondence",
+      "listed_publication_year": 1988,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-collected-letters-volume-i",
+      "title": "Collected Letters Volume I",
+      "category": "correspondence",
+      "listed_publication_year": 2000,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-collected-letters-volume-ii",
+      "title": "Collected Letters Volume II",
+      "category": "correspondence",
+      "listed_publication_year": 2004,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-collected-letters-volume-iii",
+      "title": "Collected Letters Volume III",
+      "category": "correspondence",
+      "listed_publication_year": 2006,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-yours-jack",
+      "title": "Yours, Jack",
+      "category": "correspondence",
+      "listed_publication_year": 2008,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-the-allegory-of-love",
+      "title": "The Allegory of Love",
+      "category": "nonfiction",
+      "listed_publication_year": 1936,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-rehabilitations-and-other-essays",
+      "title": "Rehabilitations and Other Essays",
+      "category": "nonfiction",
+      "listed_publication_year": 1939,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-the-personal-heresy",
+      "title": "The Personal Heresy",
+      "category": "nonfiction",
+      "listed_publication_year": 1939,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-a-preface-to-paradise-lost",
+      "title": "A Preface to Paradise Lost",
+      "category": "nonfiction",
+      "listed_publication_year": 1942,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-essays-presented-to-charles-williams",
+      "title": "Essays Presented to Charles Williams",
+      "category": "nonfiction",
+      "listed_publication_year": 1947,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-arthurian-torso",
+      "title": "Arthurian Torso",
+      "category": "nonfiction",
+      "listed_publication_year": 1948,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-transpositions-and-other-addresses",
+      "title": "Transpositions and Other Addresses",
+      "category": "nonfiction",
+      "listed_publication_year": 1949,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-english-literature-in-the-sixteenth-century-excluding-drama",
+      "title": "English Literature in the Sixteenth Century, Excluding Drama",
+      "category": "nonfiction",
+      "listed_publication_year": 1954,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-surprised-by-joy",
+      "title": "Surprised by Joy",
+      "category": "nonfiction",
+      "listed_publication_year": 1955,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-the-four-loves",
+      "title": "The Four Loves",
+      "category": "nonfiction",
+      "listed_publication_year": 1960,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-studies-in-words",
+      "title": "Studies in Words",
+      "category": "nonfiction",
+      "listed_publication_year": 1960,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-the-world-s-last-night-and-other-essays",
+      "title": "The World's Last Night and Other Essays",
+      "category": "nonfiction",
+      "listed_publication_year": 1960,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-an-experiment-in-criticism",
+      "title": "An Experiment in Criticism",
+      "category": "nonfiction",
+      "listed_publication_year": 1961,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-they-asked-for-a-paper",
+      "title": "They Asked for a Paper",
+      "category": "nonfiction",
+      "listed_publication_year": 1962,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-the-discarded-image",
+      "title": "The Discarded Image",
+      "category": "nonfiction",
+      "listed_publication_year": 1964,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-studies-in-medieval-and-renaissance-literature",
+      "title": "Studies in Medieval and Renaissance Literature",
+      "category": "nonfiction",
+      "listed_publication_year": 1966,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-of-other-worlds",
+      "title": "Of Other Worlds",
+      "category": "nonfiction",
+      "listed_publication_year": 1966,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-spenser-s-images-of-life",
+      "title": "Spenser's Images of Life",
+      "category": "nonfiction",
+      "listed_publication_year": 1967,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-christian-reflections",
+      "title": "Christian Reflections",
+      "category": "nonfiction",
+      "listed_publication_year": 1967,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-selected-literary-essays",
+      "title": "Selected Literary Essays",
+      "category": "nonfiction",
+      "listed_publication_year": 1969,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-god-in-the-dock",
+      "title": "God in the Dock",
+      "category": "nonfiction",
+      "listed_publication_year": 1970,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-fern-seed-and-elephants",
+      "title": "Fern-Seed and Elephants",
+      "category": "nonfiction",
+      "listed_publication_year": 1975,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-present-concerns",
+      "title": "Present Concerns",
+      "category": "nonfiction",
+      "listed_publication_year": 1986,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-all-my-road-before-me",
+      "title": "All My Road Before Me",
+      "category": "nonfiction",
+      "listed_publication_year": 1991,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-image-and-imagination",
+      "title": "Image and Imagination",
+      "category": "nonfiction",
+      "listed_publication_year": 2013,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-spirits-in-bondage",
+      "title": "Spirits in Bondage",
+      "category": "poetry",
+      "listed_publication_year": 1919,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-dymer",
+      "title": "Dymer",
+      "category": "poetry",
+      "listed_publication_year": 1926,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-poems",
+      "title": "Poems",
+      "category": "poetry",
+      "listed_publication_year": 1964,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-narrative-poems",
+      "title": "Narrative Poems",
+      "category": "poetry",
+      "listed_publication_year": 1969,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-c-s-lewis-s-lost-aeneid",
+      "title": "C.S. Lewis's Lost Aeneid",
+      "category": "poetry",
+      "listed_publication_year": 2011,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-the-collected-poems-of-c-s-lewis",
+      "title": "The Collected Poems of C.S. Lewis",
+      "category": "poetry",
+      "listed_publication_year": 2015,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-the-abolition-of-man",
+      "title": "The Abolition of Man",
+      "category": "religious",
+      "listed_publication_year": 1943,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-miracles",
+      "title": "Miracles",
+      "category": "religious",
+      "listed_publication_year": 1947,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-the-problem-of-pain",
+      "title": "The Problem of Pain",
+      "category": "religious",
+      "listed_publication_year": 1940,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-mere-christianity",
+      "title": "Mere Christianity",
+      "category": "religious",
+      "listed_publication_year": 1952,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-reflections-on-the-psalms",
+      "title": "Reflections on the Psalms",
+      "category": "religious",
+      "listed_publication_year": 1958,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-a-grief-observed",
+      "title": "A Grief Observed",
+      "category": "religious",
+      "listed_publication_year": 1961,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-letters-to-malcolm-chiefly-on-prayer",
+      "title": "Letters to Malcolm: Chiefly on Prayer",
+      "category": "religious",
+      "listed_publication_year": 1964,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    },
+    {
+      "id": "w-george-macdonald-an-anthology",
+      "title": "George MacDonald: An Anthology",
+      "category": "edited",
+      "listed_publication_year": 1946,
+      "year_scope": "bibliography_listed_volume_not_necessarily_first_serial_or_work",
+      "source_ids": [
+        "bib"
+      ],
+      "status": "discovery",
+      "rights": "unassessed_link_only"
+    }
+  ],
+  "editions": [
+    {
+      "id": "ed-1",
+      "work_id": "w-mere-christianity",
+      "title": "Broadcast Talks",
+      "year": 1942,
+      "relationship": "precursor_or_variant_pending_component_reconciliation",
+      "source_ids": [
+        "bib"
+      ],
+      "isbn": null,
+      "publisher": null
+    },
+    {
+      "id": "ed-2",
+      "work_id": "w-mere-christianity",
+      "title": "The Case for Christianity",
+      "year": 1943,
+      "relationship": "precursor_or_variant_pending_component_reconciliation",
+      "source_ids": [
+        "bib"
+      ],
+      "isbn": null,
+      "publisher": null
+    },
+    {
+      "id": "ed-3",
+      "work_id": "w-mere-christianity",
+      "title": "Christian Behavior",
+      "year": 1943,
+      "relationship": "precursor_or_variant_pending_component_reconciliation",
+      "source_ids": [
+        "bib"
+      ],
+      "isbn": null,
+      "publisher": null
+    },
+    {
+      "id": "ed-4",
+      "work_id": "w-mere-christianity",
+      "title": "Beyond Personality",
+      "year": 1944,
+      "relationship": "precursor_or_variant_pending_component_reconciliation",
+      "source_ids": [
+        "bib"
+      ],
+      "isbn": null,
+      "publisher": null
+    },
+    {
+      "id": "ed-5",
+      "work_id": "w-mere-christianity",
+      "title": "Mere Christianity",
+      "year": 1952,
+      "relationship": "precursor_or_variant_pending_component_reconciliation",
+      "source_ids": [
+        "bib"
+      ],
+      "isbn": null,
+      "publisher": null
+    },
+    {
+      "id": "ed-6",
+      "work_id": "w-god-in-the-dock",
+      "title": "Undeceptions",
+      "year": 1971,
+      "relationship": "precursor_or_variant_pending_component_reconciliation",
+      "source_ids": [
+        "bib"
+      ],
+      "isbn": null,
+      "publisher": null
+    },
+    {
+      "id": "ed-7",
+      "work_id": "w-transpositions-and-other-addresses",
+      "title": "The Weight of Glory and Other Addresses",
+      "year": null,
+      "relationship": "precursor_or_variant_pending_component_reconciliation",
+      "source_ids": [
+        "bib"
+      ],
+      "isbn": null,
+      "publisher": null
+    }
+  ],
+  "media": [
+    {
+      "id": "m-1",
+      "title": "Beyond Personality",
+      "date": "1944-03-21",
+      "date_type": "broadcast",
+      "source_ids": [
+        "bbc"
+      ],
+      "speaker": "C. S. Lewis (catalogue attribution)",
+      "access": "closed",
+      "audio_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only"
+    },
+    {
+      "id": "m-2",
+      "title": "Prologue to The Great Divorce",
+      "date": "1948-02-27",
+      "date_type": "recorded",
+      "source_ids": [
+        "bbc"
+      ],
+      "speaker": "C. S. Lewis (catalogue attribution)",
+      "access": "closed",
+      "audio_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only"
+    },
+    {
+      "id": "m-3",
+      "title": "Charles Williams",
+      "date": "1949-02-11",
+      "date_type": "broadcast",
+      "source_ids": [
+        "bbc"
+      ],
+      "speaker": "C. S. Lewis (catalogue attribution)",
+      "access": "closed",
+      "audio_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only"
+    },
+    {
+      "id": "m-4",
+      "title": "The Great Divide",
+      "date": "1955-04-06",
+      "date_type": "broadcast",
+      "source_ids": [
+        "bbc"
+      ],
+      "speaker": "C. S. Lewis (catalogue attribution)",
+      "access": "closed",
+      "audio_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only"
+    },
+    {
+      "id": "m-5",
+      "title": "Philia excerpt",
+      "date": null,
+      "date_type": null,
+      "source_ids": [
+        "voice"
+      ],
+      "speaker": "C. S. Lewis (publisher attribution)",
+      "access": "listing_reviewed",
+      "audio_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c-1",
+      "classification": "documented_fact",
+      "claim": "The official Willard resource dates its Lewis Foundation interview to March 2, 2010.",
+      "source_ids": [
+        "willard"
+      ],
+      "locator": "page heading",
+      "status": "metadata_verified",
+      "timestamp": null
+    },
+    {
+      "id": "c-2",
+      "classification": "documented_statement",
+      "claim": "In the Shaw interview reprint Willard says he used a Screwtape passage in The Divine Conspiracy in discussing divine hiddenness.",
+      "source_ids": [
+        "shaw"
+      ],
+      "locator": "exchange about why God is not obvious",
+      "status": "transcript_extract_reviewed",
+      "timestamp": null
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "subject": "Dallas Willard",
+      "predicate": "documented_discussion_of",
+      "object": "C. S. Lewis",
+      "claim_ids": [
+        "c-1",
+        "c-2"
+      ]
+    }
+  ],
+  "release_allowlist": [],
+  "gaps": [
+    "Complete annotated checklist and Hooper bibliography not accessed",
+    "Cambridge, Foundation, publisher full catalogue and BBC direct records not freshly retrieved",
+    "Individual essay, sermon, poem and letter inventory incomplete",
+    "Edition ISBNs and first serial dates unresolved",
+    "Audio not listened to; conflicting BBC versus Episcopal descriptions",
+    "Rights not cleared",
+    "No Gemini return received"
+  ]
+}
