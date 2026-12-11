@@ -1,0 +1,2899 @@
+{
+  "schema_version": 6,
+  "baseline": "76672790f7441f2b588e62b0110dbddfc5c845ed",
+  "sources": [
+    {
+      "id": "p5-allegory",
+      "url": "https://assets.cambridge.org/97811076/59438/excerpt/9781107659438_excerpt.pdf",
+      "author": "Cambridge UP / Lewis",
+      "kind": "publisher_primary_excerpt",
+      "locator": "ISBN 9781107659438 pp.1–3, especially printed p.2",
+      "review": "text and page image p.2",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "unknown"
+    },
+    {
+      "id": "p5-words",
+      "url": "https://assets.cambridge.org/97805213/98312/excerpt/9780521398312_excerpt.pdf",
+      "author": "Cambridge UP / Lewis",
+      "kind": "publisher_primary_excerpt",
+      "locator": "ISBN 9780521398312 second ed., printed pp.1,7",
+      "review": "page images pp.1,7",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "unknown"
+    },
+    {
+      "id": "p5-experiment",
+      "url": "https://assets.cambridge.org/97805214/22819/excerpt/9780521422819_excerpt.pdf",
+      "author": "Cambridge UP / Lewis",
+      "kind": "publisher_primary_excerpt",
+      "locator": "ISBN 9780521422819 printed pp.1–2",
+      "review": "page images pp.1–2",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "unknown"
+    },
+    {
+      "id": "p5-image",
+      "url": "https://assets.cambridge.org/97811076/39270/excerpt/9781107639270_excerpt.pdf",
+      "author": "Cambridge UP / Hooper and Lewis",
+      "kind": "publisher_primary_excerpt_and_editorial_intro",
+      "locator": "ISBN 9781107639270 editor Part I intro; English School p.3 and original 1939 pp.57–77",
+      "review": "extracted text read; screenshot failed",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "unknown"
+    },
+    {
+      "id": "p5-discarded",
+      "url": "https://books.google.com/books/about/The_Discarded_Image.html?id=WADDM36d3TAC",
+      "author": "Cambridge UP via Google Books",
+      "kind": "publisher_metadata",
+      "locator": "1994 edition contents pp.22–91 classical/seminal sources; heavens p.92; influence p.198; epilogue p.216",
+      "review": "returned catalogue text",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "unknown"
+    },
+    {
+      "id": "p5-smithsonian",
+      "url": "https://www.si.edu/object/discarded-image-introduction-medieval-and-renaissance-literature-c-s-lewis%3Asiris_sil_16214",
+      "author": "Smithsonian Libraries",
+      "kind": "institutional_catalogue",
+      "locator": "1964 contents",
+      "review": "search extract; direct open failed",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "unknown"
+    },
+    {
+      "id": "p5-medieval",
+      "url": "https://books.google.com/books?id=NwQmBgAAQBAJ",
+      "author": "Cambridge UP via Google Books",
+      "kind": "publisher_metadata",
+      "locator": "2013 edition, 14 essays; Dante pp.64,78,94; Spenser pp.121,146,149,164; Milton p.175",
+      "review": "catalogue and contents extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "unknown"
+    },
+    {
+      "id": "p5-spenser",
+      "url": "https://catalog.folger.edu/record/21498",
+      "author": "Folger Shakespeare Library",
+      "kind": "institutional_catalogue",
+      "locator": "Cambridge UP 1967, ed. Alastair Fowler, ix+143 pp.",
+      "review": "search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "unknown"
+    },
+    {
+      "id": "p5-spensernotes",
+      "url": "https://www.peterharrington.co.uk/spensers-images-of-life-196944.html",
+      "author": "Peter Harrington",
+      "kind": "bookseller_metadata",
+      "locator": "posthumous lecture-note compilation",
+      "review": "search extract only; secondary corroboration needed",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "unknown"
+    },
+    {
+      "id": "p5-sixteenth",
+      "url": "https://openlibrary.org/books/OL13545248M/English_literature_in_the_sixteenth_century",
+      "author": "Open Library",
+      "kind": "catalogue",
+      "locator": "Clarendon Press 1954; LCCN 54004883",
+      "review": "search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "unknown"
+    },
+    {
+      "id": "p5-sixteenth65",
+      "url": "https://books.google.com/books?id=TzzsAAAAMAAJ",
+      "author": "Google Books",
+      "kind": "catalogue",
+      "locator": "Clarendon 1965; Oxford History vol.3",
+      "review": "search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "unknown"
+    },
+    {
+      "id": "p5-preface",
+      "url": "https://catalog.folger.edu/record/21496",
+      "author": "Folger Shakespeare Library",
+      "kind": "institutional_catalogue",
+      "locator": "1949 sixth impression, revised and enlarged, title specifies 1941 Ballard Matthews lectures",
+      "review": "Exa extract; direct open failed",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "unknown"
+    },
+    {
+      "id": "p5-companion",
+      "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-c-s-lewis/literary-theorist/D9B22A38066180DB6B73D3CE3727D19E",
+      "author": "Cambridge Companion",
+      "kind": "scholarly_abstract",
+      "locator": "Literary theorist chapter",
+      "review": "search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "unknown"
+    },
+    {
+      "id": "p5-selected",
+      "url": "https://catalogue.bnf.fr/ark%3A/12148/cb35440033j",
+      "author": "Bibliothèque nationale de France",
+      "kind": "national_library_catalogue",
+      "locator": "Cambridge UP 1969, Walter Hooper ed.",
+      "review": "search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "unknown"
+    },
+    {
+      "id": "p5-selectedchaucer",
+      "url": "https://www.cambridge.org/core/books/abs/joy-of-love-in-the-middle-ages/bibliography/8EF2A6D331BBB7EC4B3F3C763C5B4AD3",
+      "author": "Cambridge UP bibliography",
+      "kind": "bibliography",
+      "locator": "What Chaucer Really Did to Il Filostrato, 1969 pp.27–44",
+      "review": "search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "unknown"
+    },
+    {
+      "id": "p5-biblio",
+      "url": "https://www.cslewisinstitute.org/resources/a-selected-annotated-bibliography-of-works-by-or-on-lewis-books-by-c-s-lewis/",
+      "author": "CSL Institute",
+      "kind": "institutional_bibliography",
+      "locator": "scholarly works and collection contents",
+      "review": "search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "unknown"
+    },
+    {
+      "id": "p5-oxford",
+      "url": "https://www.magd.ox.ac.uk/events/c-s-lewis-words-worlds/",
+      "author": "Magdalen College Oxford",
+      "kind": "institutional_history",
+      "locator": "1925 fellowship, 1954 Cambridge election",
+      "review": "search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "unknown"
+    },
+    {
+      "id": "p5-cambridge",
+      "url": "https://magdalene.maxarchiveservices.co.uk/index.php/lewis-clive-staples",
+      "author": "Magdalene College Cambridge",
+      "kind": "archival_finding_aid",
+      "locator": "MCPP/CL; 1951–2016; archival description and career",
+      "review": "page text read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "unknown"
+    },
+    {
+      "id": "p5-cambridgebooks",
+      "url": "https://www.magd.cam.ac.uk/library-news/cs-lewis",
+      "author": "Helen Cooper / Magdalene College",
+      "kind": "institutional_essay",
+      "locator": "annotated Arden Shakespeare copies and letters",
+      "review": "Exa extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "unknown"
+    },
+    {
+      "id": "p5-radio",
+      "url": "https://archives.bodleian.ox.ac.uk/repositories/2/archival_objects/39617",
+      "author": "Bodleian Libraries",
+      "kind": "archival_finding_aid",
+      "locator": "Dep. e. 562; 1955 radio adaptation; closed cassette",
+      "review": "page text read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "unknown"
+    },
+    {
+      "id": "p5-wade",
+      "url": "https://www.wheaton.edu/academics/academic-centers/wadecenter/authors/cs-lewis/lewis-resources",
+      "author": "Wade Center",
+      "kind": "institutional_finding_aid",
+      "locator": "bibliography and collection resources",
+      "review": "search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "unknown"
+    },
+    {
+      "id": "p5-walters",
+      "url": "https://uk.thedigitalwalters.org/Data/WaltersManuscripts/html/W73/description.html",
+      "author": "Walters Art Museum",
+      "kind": "manuscript_catalogue",
+      "locator": "W.73 cosmography; wheel diagram inscription and label",
+      "review": "page text read; image not inspected",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "unknown"
+    },
+    {
+      "id": "p5-worth",
+      "url": "https://astronomy.edwardworthlibrary.ie/astronomy-and-astronomers/ancient-and-medieval-astronomy/",
+      "author": "Edward Worth Library",
+      "kind": "history_of_science",
+      "locator": "Almagest and Planetary Hypotheses section",
+      "review": "page text read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "unknown"
+    },
+    {
+      "id": "p5-nasa",
+      "url": "https://science.nasa.gov/solar-system/planets/",
+      "author": "NASA",
+      "kind": "modern_science_reference",
+      "locator": "eight planet list",
+      "review": "search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "unknown"
+    },
+    {
+      "id": "p5-plato",
+      "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2%3A28/",
+      "author": "Perseus / Plato, R. G. Bury trans.",
+      "kind": "primary_translation_extract",
+      "locator": "Timaeus 28a–c",
+      "review": "search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "unknown"
+    },
+    {
+      "id": "p5-medphil",
+      "url": "https://plato.stanford.edu/archives/spr2026/entries/medieval-philosophy/",
+      "author": "Stanford Encyclopedia of Philosophy",
+      "kind": "scholarly_reference",
+      "locator": "Greek, Latin, Arabic, Jewish traditions and Calcidius translation",
+      "review": "search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "unknown"
+    },
+    {
+      "id": "p5-augustine",
+      "url": "https://plato.stanford.edu/archives/sum2021/entries/augustine/",
+      "author": "Stanford Encyclopedia of Philosophy",
+      "kind": "scholarly_reference",
+      "locator": "Confessions XI.17–41 creation/time",
+      "review": "search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "unknown"
+    },
+    {
+      "id": "p5-boethius",
+      "url": "https://www.gutenberg.org/files/14328/14328-h/14328-h.htm",
+      "author": "Boethius / H.R. James trans.",
+      "kind": "primary_translation_locator",
+      "locator": "Consolation Book V; hosted table of contents",
+      "review": "search extract, not full passage review",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "unknown"
+    },
+    {
+      "id": "p5-dante",
+      "url": "https://dante.princeton.edu/cgi-bin/dante/DispToynbeeByTitOrId.pl?INP_ID=214400&SMALL=0",
+      "author": "Princeton Dante Project / Toynbee",
+      "kind": "scholarly_reference",
+      "locator": "Paradiso entry, sphere order",
+      "review": "search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "unknown"
+    },
+    {
+      "id": "p5-spenserpoet",
+      "url": "https://www.poetryfoundation.org/poets/edmund-spenser",
+      "author": "Poetry Foundation",
+      "kind": "literary_biography",
+      "locator": "Chaucer and literary allegory",
+      "review": "search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "unknown"
+    },
+    {
+      "id": "p5-milton",
+      "url": "https://www.poetryfoundation.org/poets/john-milton",
+      "author": "Poetry Foundation",
+      "kind": "literary_biography",
+      "locator": "Spenser citation in Areopagitica",
+      "review": "search extract",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "unknown"
+    },
+    {
+      "id": "p5-ward",
+      "url": "https://academic.oup.com/book/26647",
+      "author": "Oxford UP / Ward",
+      "kind": "publisher_abstract",
+      "locator": "Planet Narnia mapping",
+      "review": "search extract; direct open failed",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "interpretive_or_plot"
+    },
+    {
+      "id": "p5-barrett",
+      "url": "https://www.researchgate.net/publication/282851446_Some_Planets_in_Narnia_A_Quantitative_Investigation_of_the_Planet_Narnia_Thesis",
+      "author": "Justin Barrett",
+      "kind": "author_uploaded_article",
+      "locator": "Method pp.3–5; Results p.5; discussion pp.9–13",
+      "review": "selected full-text HTML passages read; not independent replication",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "interpretive_or_plot"
+    },
+    {
+      "id": "p5-wardreply",
+      "url": "https://journals.wheaton.edu/public/journals/4/pdfs/Vol28_Ward-Barrett-Response-Planet-Narnia-web.pdf",
+      "author": "VII / Ward",
+      "kind": "blocked_article",
+      "locator": "Quality or Quantity? vol.28 2011",
+      "review": "human check; no full text",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "interpretive_or_plot"
+    },
+    {
+      "id": "p5-wardinterview",
+      "url": "https://anunexpectedjournal.com/seven-questions-auj-with-michael-ward/",
+      "author": "Michael Ward",
+      "kind": "author_interview",
+      "locator": "question 3: incremental scheme, context and ambiguity",
+      "review": "page text read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "interpretive_or_plot"
+    },
+    {
+      "id": "p5-alternative",
+      "url": "https://anunexpectedjournal.com/reconsidering-the-planet-narnia-thesis/",
+      "author": "An Unexpected Journal",
+      "kind": "critical_essay",
+      "locator": "conclusion and objection to rigid one-to-one scheme",
+      "review": "page text read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "interpretive_or_plot"
+    },
+    {
+      "id": "p5-vii",
+      "url": "https://lib-ojs2.wheaton.edu/index.php/vii/online-only",
+      "author": "VII Wade Center",
+      "kind": "journal_index",
+      "locator": "vol.27 2010 and vol.28 2011",
+      "review": "page text read",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "unknown"
+    },
+    {
+      "id": "p5-mcgrath",
+      "url": "https://academic.oup.com/book/62429/chapter-abstract/556174375",
+      "author": "Alister McGrath / OUP",
+      "kind": "scholarly_abstract",
+      "locator": "2026 ch.2 pp.52–94",
+      "review": "search extract; direct open failed; spoiler-bearing",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "interpretive_or_plot"
+    },
+    {
+      "id": "p5-epic",
+      "url": "https://academic.oup.com/crj/article/17/1/64/7919312",
+      "author": "Classical Receptions Journal",
+      "kind": "scholarly_extract",
+      "locator": "1941 lectures, epic and time in fiction",
+      "review": "search extract; spoiler-bearing",
+      "access_date": "2026-12-11",
+      "rights": "link_only",
+      "external_spoiler_status": "interpretive_or_plot"
+    }
+  ],
+  "claims": [
+    {
+      "id": "p5-c-history",
+      "source_ids": [
+        "p5-allegory"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis argues historical imagination helps readers recover the mentality in which medieval allegorical verse made sense.",
+      "locator": "p.2",
+      "review_state": "text and page image p.2",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-allegory-form",
+      "source_ids": [
+        "p5-allegory"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis distinguishes the literal narrative from its allegorical significance.",
+      "locator": "p.1 (extracted text)",
+      "review_state": "text and page image p.2",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-courtly",
+      "source_ids": [
+        "p5-allegory"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis describes courtly love as a historically particular literary convention, not universal romantic behavior.",
+      "locator": "pp.2–3",
+      "review_state": "text and page image p.2",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-words-context",
+      "source_ids": [
+        "p5-words"
+      ],
+      "classification": "documented_statement",
+      "proposition": "The project began in teaching older English and tracing relations among word senses; newer senses can distort older writing.",
+      "locator": "p.1",
+      "review_state": "page images pp.1,7",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-verbicide",
+      "source_ids": [
+        "p5-words"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis criticizes language that loses descriptive precision through inflation and evaluative usage.",
+      "locator": "p.7",
+      "review_state": "page images pp.1,7",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-reading",
+      "source_ids": [
+        "p5-experiment"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis proposes reversing the usual order of criticism by beginning with modes of reading instead of rankings of books.",
+      "locator": "p.1",
+      "review_state": "page images pp.1–2",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-reread",
+      "source_ids": [
+        "p5-experiment"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis treats willingness to reread as one feature of literary engagement in his proposed distinction.",
+      "locator": "p.2; not an empirical universal",
+      "review_state": "page images pp.1–2",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-english-school",
+      "source_ids": [
+        "p5-image"
+      ],
+      "classification": "documented_statement",
+      "proposition": "Lewis treats Oxford's English School as an imperfect realization of an educational ideal and asks critics to understand its aims.",
+      "locator": "p.3",
+      "review_state": "extracted text read; screenshot failed",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-reprint",
+      "source_ids": [
+        "p5-image"
+      ],
+      "classification": "documented_metadata",
+      "proposition": "Publisher excerpt identifies The Idea of an English School as previously published in Rehabilitations 1939 pp.57–77.",
+      "locator": "editorial footnote p.3",
+      "review_state": "extracted text read; screenshot failed",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-image-first",
+      "source_ids": [
+        "p5-image"
+      ],
+      "classification": "editorial_metadata",
+      "proposition": "Editor describes Image and Imagination as first published in this collection and as examining the reciprocal relation between mental images and imagination.",
+      "locator": "Part I editorial introduction",
+      "review_state": "extracted text read; screenshot failed",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-discarded-model",
+      "source_ids": [
+        "p5-discarded"
+      ],
+      "classification": "publisher_description",
+      "proposition": "The book reconstructs a medieval synthesis to explain medieval and Renaissance literature.",
+      "locator": "catalogue description",
+      "review_state": "returned catalogue text",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-discarded-sources",
+      "source_ids": [
+        "p5-discarded"
+      ],
+      "classification": "documented_metadata",
+      "proposition": "Contents explicitly include Apuleius, Chalcidius, Macrobius, Pseudo-Dionysius and Boethius.",
+      "locator": "contents pp.40–75",
+      "review_state": "returned catalogue text",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-discarded-heavens",
+      "source_ids": [
+        "p5-discarded"
+      ],
+      "classification": "documented_metadata",
+      "proposition": "The heavens section begins p.92 and the influence of the model begins p.198 in the listed 1994 edition.",
+      "locator": "contents",
+      "review_state": "returned catalogue text",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-medieval-collection",
+      "source_ids": [
+        "p5-medieval"
+      ],
+      "classification": "documented_metadata",
+      "proposition": "The publisher describes fourteen essays, seven not published during Lewis's lifetime.",
+      "locator": "catalogue description",
+      "review_state": "catalogue and contents extract",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-dante-essays",
+      "source_ids": [
+        "p5-medieval"
+      ],
+      "classification": "documented_metadata",
+      "proposition": "The listed collection includes studies of Dante's similes and Statius.",
+      "locator": "contents pp.64,94",
+      "review_state": "catalogue and contents extract",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-spenser-essays",
+      "source_ids": [
+        "p5-medieval"
+      ],
+      "classification": "documented_metadata",
+      "proposition": "The collection includes readings of Spenser, Neoplatonism and Comus.",
+      "locator": "contents pp.146,149,175",
+      "review_state": "catalogue and contents extract",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-spenser-ed",
+      "source_ids": [
+        "p5-spenser"
+      ],
+      "classification": "documented_metadata",
+      "proposition": "Spenser's Images of Life was published by Cambridge in 1967, edited by Alastair Fowler.",
+      "locator": "Folger catalogue",
+      "review_state": "search extract",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-sixteenth-ed",
+      "source_ids": [
+        "p5-sixteenth"
+      ],
+      "classification": "documented_metadata",
+      "proposition": "The 1954 Clarendon Press record identifies the sixteenth-century literary history.",
+      "locator": "LCCN 54004883",
+      "review_state": "search extract",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-sixteenth-vol",
+      "source_ids": [
+        "p5-sixteenth65"
+      ],
+      "classification": "documented_metadata",
+      "proposition": "The 1965 listing identifies it as volume 3 of Oxford History of English Literature.",
+      "locator": "catalogue",
+      "review_state": "search extract",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-preface-lecture",
+      "source_ids": [
+        "p5-preface"
+      ],
+      "classification": "documented_metadata",
+      "proposition": "The Folger title identifies the 1941 Ballard Matthews lectures as the basis of the book; its record is the 1949 sixth impression.",
+      "locator": "catalogue extract",
+      "review_state": "Exa extract; direct open failed",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-epic",
+      "source_ids": [
+        "p5-companion"
+      ],
+      "classification": "scholarly_interpretation",
+      "proposition": "The Companion identifies primary and secondary epic as a topic of Lewis's literary theory in A Preface to Paradise Lost.",
+      "locator": "chapter abstract",
+      "review_state": "search extract",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-selected-ed",
+      "source_ids": [
+        "p5-selected"
+      ],
+      "classification": "documented_metadata",
+      "proposition": "BnF records Selected Literary Essays as a 1969 Cambridge publication edited by Walter Hooper.",
+      "locator": "catalogue",
+      "review_state": "search extract",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-chaucer",
+      "source_ids": [
+        "p5-selectedchaucer"
+      ],
+      "classification": "documented_metadata",
+      "proposition": "A Cambridge scholarly bibliography locates What Chaucer Really Did to Il Filostrato at pp.27–44 of the 1969 collection.",
+      "locator": "bibliography",
+      "review_state": "search extract",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-oxford",
+      "source_ids": [
+        "p5-oxford"
+      ],
+      "classification": "documented_metadata",
+      "proposition": "Lewis became Fellow and Tutor in English at Magdalen in 1925 and was elected to the Cambridge professorship in 1954.",
+      "locator": "exhibition description",
+      "review_state": "search extract",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-archive",
+      "source_ids": [
+        "p5-cambridge"
+      ],
+      "classification": "documented_metadata",
+      "proposition": "MCPP/CL is an assembled archival collection, with letters and college records; collection date range is not Lewis's lifespan.",
+      "locator": "collection description",
+      "review_state": "page text read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-marginalia",
+      "source_ids": [
+        "p5-cambridgebooks"
+      ],
+      "classification": "institutional_statement",
+      "proposition": "Cooper reports annotations and textual variants in Lewis's Arden Shakespeare volumes held at Magdalene.",
+      "locator": "extract",
+      "review_state": "Exa extract",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-radio",
+      "source_ids": [
+        "p5-radio"
+      ],
+      "classification": "documented_metadata",
+      "proposition": "Dep. e. 562 is a closed audio cassette of a 1955 radio adaptation of De Descriptione Temporum, not the original lecture recording.",
+      "locator": "catalogue",
+      "review_state": "page text read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-order",
+      "source_ids": [
+        "p5-walters"
+      ],
+      "classification": "documented_metadata",
+      "proposition": "The described W.73 wheel places Earth at the center and Moon, Mercury, Venus, Sun, Mars, Jupiter, Saturn in concentric rings.",
+      "locator": "catalogue label",
+      "review_state": "page text read; image not inspected",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-variation",
+      "source_ids": [
+        "p5-worth"
+      ],
+      "classification": "historical_context",
+      "proposition": "Medieval commentators disagreed on placement of Mercury and Venus relative to the Sun.",
+      "locator": "Ptolemy section",
+      "review_state": "page text read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-aristotle",
+      "source_ids": [
+        "p5-worth"
+      ],
+      "classification": "historical_context",
+      "proposition": "Ptolemy's mathematical astronomy and Aristotelian physical cosmology were historically combined but were not identical disciplines.",
+      "locator": "Ptolemy section",
+      "review_state": "page text read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-modern",
+      "source_ids": [
+        "p5-nasa"
+      ],
+      "classification": "modern_science",
+      "proposition": "Modern solar-system astronomy identifies eight planets, including Earth but excluding the Sun and Moon.",
+      "locator": "planet list",
+      "review_state": "search extract",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-plato",
+      "source_ids": [
+        "p5-plato"
+      ],
+      "classification": "primary_translation_extract",
+      "proposition": "Timaeus 28 frames a question about the cosmos having a beginning; distinguish dialogue's argument from Christian creation doctrine.",
+      "locator": "28a–c",
+      "review_state": "search extract",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-transmission",
+      "source_ids": [
+        "p5-medphil"
+      ],
+      "classification": "historical_context",
+      "proposition": "Medieval philosophy involves multiple linguistic and religious traditions; Calcidius transmitted part of Plato's Timaeus in Latin.",
+      "locator": "historical overview",
+      "review_state": "search extract",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-augustine",
+      "source_ids": [
+        "p5-augustine"
+      ],
+      "classification": "scholarly_context",
+      "proposition": "Augustine's Confessions XI investigates temporality in relation to creation and eternity.",
+      "locator": "XI.17–41 as cited",
+      "review_state": "search extract",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-boethius",
+      "source_ids": [
+        "p5-boethius"
+      ],
+      "classification": "discovery_only",
+      "proposition": "Book V of the Consolation is a primary-source lead on eternity and providence; full passage review not completed.",
+      "locator": "Book V contents",
+      "review_state": "search extract, not full passage review",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-dante",
+      "source_ids": [
+        "p5-dante"
+      ],
+      "classification": "scholarly_context",
+      "proposition": "Toynbee describes Dante's nine concentric celestial spheres, including fixed stars and Primum Mobile beyond the seven planetary spheres.",
+      "locator": "Paradiso entry",
+      "review_state": "search extract",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-spenser-lineage",
+      "source_ids": [
+        "p5-spenserpoet"
+      ],
+      "classification": "scholarly_context",
+      "proposition": "Spenser engaged the English literary tradition associated with Chaucer and employed multiple types of allegory.",
+      "locator": "biographical essay",
+      "review_state": "search extract",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-milton-lineage",
+      "source_ids": [
+        "p5-milton"
+      ],
+      "classification": "scholarly_context",
+      "proposition": "Milton explicitly praised Spenser in Areopagitica as reported by the Poetry Foundation.",
+      "locator": "biographical essay",
+      "review_state": "search extract",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-ward",
+      "source_ids": [
+        "p5-ward"
+      ],
+      "classification": "scholarly_hypothesis",
+      "proposition": "Ward proposes a distinct planetary atmosphere for each Narnia volume.",
+      "locator": "abstract",
+      "review_state": "search extract; direct open failed",
+      "spoiler": "interpretive",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-barrett-method",
+      "source_ids": [
+        "p5-barrett"
+      ],
+      "classification": "documented_scholarly_method",
+      "proposition": "Barrett operationalizes planetary concepts using word frequencies including derivatives and synonyms, comparing across books.",
+      "locator": "Method pp.3–5",
+      "review_state": "selected full-text HTML passages read; not independent replication",
+      "spoiler": "interpretive",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-barrett-result",
+      "source_ids": [
+        "p5-barrett"
+      ],
+      "classification": "reported_scholarly_result",
+      "proposition": "Barrett reports four supportive book correspondences, one inconclusive and two unsupported by his measures.",
+      "locator": "Results p.5 and discussion",
+      "review_state": "selected full-text HTML passages read; not independent replication",
+      "spoiler": "interpretive",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-barrett-limit",
+      "source_ids": [
+        "p5-barrett"
+      ],
+      "classification": "documented_scholarly_limitation",
+      "proposition": "Barrett acknowledges word counts may miss metaphor and complex literary atmosphere.",
+      "locator": "Method p.3",
+      "review_state": "selected full-text HTML passages read; not independent replication",
+      "spoiler": "interpretive",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-barrett-conclusion",
+      "source_ids": [
+        "p5-barrett"
+      ],
+      "classification": "scholarly_interpretation",
+      "proposition": "Barrett favors a weaker inspiration hypothesis over a strict all-seven formula.",
+      "locator": "Discussion pp.12–13",
+      "review_state": "selected full-text HTML passages read; not independent replication",
+      "spoiler": "interpretive",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-ward-response",
+      "source_ids": [
+        "p5-wardinterview"
+      ],
+      "classification": "author_statement",
+      "proposition": "Ward defends incremental development rather than advance planning of the entire series and emphasizes context and symbolic ambiguity.",
+      "locator": "Q3",
+      "review_state": "page text read",
+      "spoiler": "interpretive",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-reply-index",
+      "source_ids": [
+        "p5-vii"
+      ],
+      "classification": "documented_metadata",
+      "proposition": "VII lists Barrett in volume 27 (2010) and Ward response in volume 28 (2011); ResearchGate labels January 2011, retain discrepancy.",
+      "locator": "volumes 27–28",
+      "review_state": "page text read",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-alternative",
+      "source_ids": [
+        "p5-alternative"
+      ],
+      "classification": "critical_interpretation",
+      "proposition": "The essay accepts pervasive planetary imagery while challenging its reduction to a rigid book-by-book mapping.",
+      "locator": "conclusion",
+      "review_state": "page text read",
+      "spoiler": "interpretive",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-c-mcgrath",
+      "source_ids": [
+        "p5-mcgrath"
+      ],
+      "classification": "scholarly_interpretation",
+      "proposition": "McGrath's abstract interprets the medieval model as a framework of meaning and contrasts participation with detached observation.",
+      "locator": "2026 ch.2 abstract; no full chapter",
+      "review_state": "search extract; direct open failed; spoiler-bearing",
+      "spoiler": "interpretive",
+      "release_eligible": false
+    }
+  ],
+  "works": [
+    {
+      "work_id": "w-the-discarded-image",
+      "title": "The Discarded Image",
+      "first_listed_year": 1964,
+      "scope": "catalogue contents; no full text",
+      "source_ids": [
+        "p5-discarded",
+        "p5-smithsonian"
+      ],
+      "release_eligible": false
+    },
+    {
+      "work_id": "w-the-allegory-of-love",
+      "title": "The Allegory of Love",
+      "first_listed_year": 1936,
+      "scope": "primary excerpt pp.1–3",
+      "source_ids": [
+        "p5-allegory"
+      ],
+      "release_eligible": false
+    },
+    {
+      "work_id": "w-a-preface-to-paradise-lost",
+      "title": "A Preface to Paradise Lost",
+      "first_listed_year": 1942,
+      "scope": "1941 lecture/1949 impression metadata; secondary theory abstract",
+      "source_ids": [
+        "p5-preface",
+        "p5-companion"
+      ],
+      "release_eligible": false
+    },
+    {
+      "work_id": "w-studies-in-words",
+      "title": "Studies in Words",
+      "first_listed_year": 1960,
+      "scope": "second-edition primary excerpt pp.1,7",
+      "source_ids": [
+        "p5-words"
+      ],
+      "release_eligible": false
+    },
+    {
+      "work_id": "w-an-experiment-in-criticism",
+      "title": "An Experiment in Criticism",
+      "first_listed_year": 1961,
+      "scope": "primary excerpt pp.1–2",
+      "source_ids": [
+        "p5-experiment"
+      ],
+      "release_eligible": false
+    },
+    {
+      "work_id": "w-english-literature-in-the-sixteenth-century-excluding-drama",
+      "title": "English Literature in the Sixteenth Century, Excluding Drama",
+      "first_listed_year": 1954,
+      "scope": "1954 and 1965 catalogue metadata",
+      "source_ids": [
+        "p5-sixteenth",
+        "p5-sixteenth65"
+      ],
+      "release_eligible": false
+    },
+    {
+      "work_id": "w-studies-in-medieval-and-renaissance-literature",
+      "title": "Studies in Medieval and Renaissance Literature",
+      "first_listed_year": 1966,
+      "scope": "2013 collection contents",
+      "source_ids": [
+        "p5-medieval"
+      ],
+      "release_eligible": false
+    },
+    {
+      "work_id": "w-selected-literary-essays",
+      "title": "Selected Literary Essays",
+      "first_listed_year": 1969,
+      "scope": "1969 national library record and component locator",
+      "source_ids": [
+        "p5-selected",
+        "p5-selectedchaucer"
+      ],
+      "release_eligible": false
+    },
+    {
+      "work_id": "w-rehabilitations-and-other-essays",
+      "title": "Rehabilitations and Other Essays",
+      "first_listed_year": 1939,
+      "scope": "1939 component reprint locator",
+      "source_ids": [
+        "p5-image",
+        "p5-biblio"
+      ],
+      "release_eligible": false
+    },
+    {
+      "work_id": "w-spenser-s-images-of-life",
+      "title": "Spenser's Images of Life",
+      "first_listed_year": 1967,
+      "scope": "1967 edited volume metadata",
+      "source_ids": [
+        "p5-spenser",
+        "p5-spensernotes"
+      ],
+      "release_eligible": false
+    },
+    {
+      "work_id": "w-image-and-imagination",
+      "title": "Image and Imagination",
+      "first_listed_year": 2013,
+      "scope": "editorial intro and English School excerpt",
+      "source_ids": [
+        "p5-image"
+      ],
+      "release_eligible": false
+    }
+  ],
+  "editions": [
+    {
+      "id": "p5-ed-1",
+      "work_id": "w-the-allegory-of-love",
+      "year": null,
+      "isbn": "9781107659438",
+      "publisher": "Cambridge UP",
+      "scope": "excerpt",
+      "source_ids": [
+        "p5-allegory"
+      ],
+      "complete_original_examined": false
+    },
+    {
+      "id": "p5-ed-2",
+      "work_id": "w-studies-in-words",
+      "year": null,
+      "isbn": "9780521398312",
+      "publisher": "Cambridge UP",
+      "scope": "second edition excerpt",
+      "source_ids": [
+        "p5-words"
+      ],
+      "complete_original_examined": false
+    },
+    {
+      "id": "p5-ed-3",
+      "work_id": "w-an-experiment-in-criticism",
+      "year": null,
+      "isbn": "9780521422819",
+      "publisher": "Cambridge UP",
+      "scope": "excerpt",
+      "source_ids": [
+        "p5-experiment"
+      ],
+      "complete_original_examined": false
+    },
+    {
+      "id": "p5-ed-4",
+      "work_id": "w-image-and-imagination",
+      "year": 2013,
+      "isbn": "9781107639270",
+      "publisher": "Cambridge UP",
+      "scope": "excerpt",
+      "source_ids": [
+        "p5-image"
+      ],
+      "complete_original_examined": false
+    },
+    {
+      "id": "p5-ed-5",
+      "work_id": "w-the-discarded-image",
+      "year": 1994,
+      "isbn": null,
+      "publisher": "Cambridge UP",
+      "scope": "contents",
+      "source_ids": [
+        "p5-discarded"
+      ],
+      "complete_original_examined": false
+    },
+    {
+      "id": "p5-ed-6",
+      "work_id": "w-the-discarded-image",
+      "year": 1964,
+      "isbn": null,
+      "publisher": null,
+      "scope": "catalogue",
+      "source_ids": [
+        "p5-smithsonian"
+      ],
+      "complete_original_examined": false
+    },
+    {
+      "id": "p5-ed-7",
+      "work_id": "w-studies-in-medieval-and-renaissance-literature",
+      "year": 2013,
+      "isbn": null,
+      "publisher": "Cambridge UP",
+      "scope": "contents",
+      "source_ids": [
+        "p5-medieval"
+      ],
+      "complete_original_examined": false
+    },
+    {
+      "id": "p5-ed-8",
+      "work_id": "w-spenser-s-images-of-life",
+      "year": 1967,
+      "isbn": null,
+      "publisher": "Cambridge UP",
+      "scope": "catalogue; Fowler editor",
+      "source_ids": [
+        "p5-spenser"
+      ],
+      "complete_original_examined": false
+    },
+    {
+      "id": "p5-ed-9",
+      "work_id": "w-english-literature-in-the-sixteenth-century-excluding-drama",
+      "year": 1954,
+      "isbn": null,
+      "publisher": "Clarendon",
+      "scope": "catalogue",
+      "source_ids": [
+        "p5-sixteenth"
+      ],
+      "complete_original_examined": false
+    },
+    {
+      "id": "p5-ed-10",
+      "work_id": "w-english-literature-in-the-sixteenth-century-excluding-drama",
+      "year": 1965,
+      "isbn": null,
+      "publisher": "Clarendon",
+      "scope": "catalogue",
+      "source_ids": [
+        "p5-sixteenth65"
+      ],
+      "complete_original_examined": false
+    },
+    {
+      "id": "p5-ed-11",
+      "work_id": "w-a-preface-to-paradise-lost",
+      "year": 1949,
+      "isbn": null,
+      "publisher": "Oxford UP",
+      "scope": "sixth impression, revised/enlarged as listed",
+      "source_ids": [
+        "p5-preface"
+      ],
+      "complete_original_examined": false
+    },
+    {
+      "id": "p5-ed-12",
+      "work_id": "w-selected-literary-essays",
+      "year": 1969,
+      "isbn": null,
+      "publisher": "Cambridge UP",
+      "scope": "Hooper editor",
+      "source_ids": [
+        "p5-selected"
+      ],
+      "complete_original_examined": false
+    },
+    {
+      "id": "p5-ed-13",
+      "work_id": "w-rehabilitations-and-other-essays",
+      "year": 1939,
+      "isbn": null,
+      "publisher": "Oxford UP",
+      "scope": "editorial footnote, pp.57–77",
+      "source_ids": [
+        "p5-image"
+      ],
+      "complete_original_examined": false
+    }
+  ],
+  "nodes": [
+    {
+      "id": "w-the-discarded-image",
+      "type": "work"
+    },
+    {
+      "id": "w-the-allegory-of-love",
+      "type": "work"
+    },
+    {
+      "id": "w-a-preface-to-paradise-lost",
+      "type": "work"
+    },
+    {
+      "id": "w-studies-in-words",
+      "type": "work"
+    },
+    {
+      "id": "w-an-experiment-in-criticism",
+      "type": "work"
+    },
+    {
+      "id": "w-english-literature-in-the-sixteenth-century-excluding-drama",
+      "type": "work"
+    },
+    {
+      "id": "w-studies-in-medieval-and-renaissance-literature",
+      "type": "work"
+    },
+    {
+      "id": "w-selected-literary-essays",
+      "type": "work"
+    },
+    {
+      "id": "w-rehabilitations-and-other-essays",
+      "type": "work"
+    },
+    {
+      "id": "w-spenser-s-images-of-life",
+      "type": "work"
+    },
+    {
+      "id": "w-image-and-imagination",
+      "type": "work"
+    },
+    {
+      "id": "person:plato",
+      "type": "person"
+    },
+    {
+      "id": "person:aristotle",
+      "type": "person"
+    },
+    {
+      "id": "person:ptolemy",
+      "type": "person"
+    },
+    {
+      "id": "person:augustine",
+      "type": "person"
+    },
+    {
+      "id": "person:boethius",
+      "type": "person"
+    },
+    {
+      "id": "person:chalcidius",
+      "type": "person"
+    },
+    {
+      "id": "person:macrobius",
+      "type": "person"
+    },
+    {
+      "id": "person:pseudo-dionysius",
+      "type": "person"
+    },
+    {
+      "id": "person:apuleius",
+      "type": "person"
+    },
+    {
+      "id": "person:dante",
+      "type": "person"
+    },
+    {
+      "id": "person:chaucer",
+      "type": "person"
+    },
+    {
+      "id": "person:spenser",
+      "type": "person"
+    },
+    {
+      "id": "person:milton",
+      "type": "person"
+    },
+    {
+      "id": "person:lewis",
+      "type": "person"
+    },
+    {
+      "id": "concept:historical-imagination",
+      "type": "concept"
+    },
+    {
+      "id": "concept:semantic-shift",
+      "type": "concept"
+    },
+    {
+      "id": "concept:reading-practice",
+      "type": "concept"
+    },
+    {
+      "id": "concept:medieval-model",
+      "type": "concept"
+    },
+    {
+      "id": "concept:epic",
+      "type": "concept"
+    },
+    {
+      "id": "concept:time-eternity",
+      "type": "concept"
+    },
+    {
+      "id": "concept:allegory",
+      "type": "concept"
+    },
+    {
+      "id": "concept:educational-ideal",
+      "type": "concept"
+    },
+    {
+      "id": "concept:modern-astronomy",
+      "type": "concept"
+    }
+  ],
+  "edges": [
+    {
+      "id": "p5-e-1",
+      "subject": "w-the-allegory-of-love",
+      "predicate": "examines",
+      "object": "concept:historical-imagination",
+      "claim_ids": [
+        "p5-c-history"
+      ],
+      "classification": "documented_statement",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-e-2",
+      "subject": "w-the-allegory-of-love",
+      "predicate": "examines",
+      "object": "concept:allegory",
+      "claim_ids": [
+        "p5-c-allegory-form"
+      ],
+      "classification": "documented_statement",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-e-3",
+      "subject": "w-studies-in-words",
+      "predicate": "examines",
+      "object": "concept:semantic-shift",
+      "claim_ids": [
+        "p5-c-words-context",
+        "p5-c-verbicide"
+      ],
+      "classification": "documented_statement",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-e-4",
+      "subject": "w-an-experiment-in-criticism",
+      "predicate": "examines",
+      "object": "concept:reading-practice",
+      "claim_ids": [
+        "p5-c-reading",
+        "p5-c-reread"
+      ],
+      "classification": "documented_statement",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-e-5",
+      "subject": "w-rehabilitations-and-other-essays",
+      "predicate": "contains_essay_on",
+      "object": "concept:educational-ideal",
+      "claim_ids": [
+        "p5-c-english-school",
+        "p5-c-reprint"
+      ],
+      "classification": "documented_statement",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-e-6",
+      "subject": "w-the-discarded-image",
+      "predicate": "describes",
+      "object": "concept:medieval-model",
+      "claim_ids": [
+        "p5-c-discarded-model"
+      ],
+      "classification": "publisher_description",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-e-7",
+      "subject": "w-the-discarded-image",
+      "predicate": "explicit_subject_in_contents",
+      "object": "person:apuleius",
+      "claim_ids": [
+        "p5-c-discarded-sources"
+      ],
+      "classification": "catalogue",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-e-8",
+      "subject": "w-the-discarded-image",
+      "predicate": "explicit_subject_in_contents",
+      "object": "person:chalcidius",
+      "claim_ids": [
+        "p5-c-discarded-sources"
+      ],
+      "classification": "catalogue",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-e-9",
+      "subject": "w-the-discarded-image",
+      "predicate": "explicit_subject_in_contents",
+      "object": "person:macrobius",
+      "claim_ids": [
+        "p5-c-discarded-sources"
+      ],
+      "classification": "catalogue",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-e-10",
+      "subject": "w-the-discarded-image",
+      "predicate": "explicit_subject_in_contents",
+      "object": "person:pseudo-dionysius",
+      "claim_ids": [
+        "p5-c-discarded-sources"
+      ],
+      "classification": "catalogue",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-e-11",
+      "subject": "w-the-discarded-image",
+      "predicate": "explicit_subject_in_contents",
+      "object": "person:boethius",
+      "claim_ids": [
+        "p5-c-discarded-sources"
+      ],
+      "classification": "catalogue",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-e-12",
+      "subject": "person:chalcidius",
+      "predicate": "translated_part_of_work_by",
+      "object": "person:plato",
+      "claim_ids": [
+        "p5-c-transmission"
+      ],
+      "classification": "scholarly_context",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-e-13",
+      "subject": "person:aristotle",
+      "predicate": "historical_context_for",
+      "object": "concept:medieval-model",
+      "claim_ids": [
+        "p5-c-aristotle",
+        "p5-c-variation"
+      ],
+      "classification": "historical_context",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-e-14",
+      "subject": "person:ptolemy",
+      "predicate": "historical_context_for",
+      "object": "concept:medieval-model",
+      "claim_ids": [
+        "p5-c-aristotle",
+        "p5-c-variation"
+      ],
+      "classification": "historical_context",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-e-15",
+      "subject": "person:augustine",
+      "predicate": "examines",
+      "object": "concept:time-eternity",
+      "claim_ids": [
+        "p5-c-augustine"
+      ],
+      "classification": "scholarly_context",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-e-16",
+      "subject": "person:boethius",
+      "predicate": "primary_source_lead_for",
+      "object": "concept:time-eternity",
+      "claim_ids": [
+        "p5-c-boethius"
+      ],
+      "classification": "discovery_only",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-e-17",
+      "subject": "person:dante",
+      "predicate": "literary_worldview_context",
+      "object": "concept:medieval-model",
+      "claim_ids": [
+        "p5-c-dante"
+      ],
+      "classification": "scholarly_context",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-e-18",
+      "subject": "w-studies-in-medieval-and-renaissance-literature",
+      "predicate": "explicit_subject",
+      "object": "person:dante",
+      "claim_ids": [
+        "p5-c-dante-essays"
+      ],
+      "classification": "catalogue",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-e-19",
+      "subject": "w-studies-in-medieval-and-renaissance-literature",
+      "predicate": "explicit_subject",
+      "object": "person:spenser",
+      "claim_ids": [
+        "p5-c-spenser-essays"
+      ],
+      "classification": "catalogue",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-e-20",
+      "subject": "w-studies-in-medieval-and-renaissance-literature",
+      "predicate": "explicit_subject",
+      "object": "person:milton",
+      "claim_ids": [
+        "p5-c-spenser-essays"
+      ],
+      "classification": "catalogue",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-e-21",
+      "subject": "w-spenser-s-images-of-life",
+      "predicate": "explicit_subject",
+      "object": "person:spenser",
+      "claim_ids": [
+        "p5-c-spenser-ed"
+      ],
+      "classification": "catalogue",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-e-22",
+      "subject": "w-selected-literary-essays",
+      "predicate": "explicit_subject",
+      "object": "person:chaucer",
+      "claim_ids": [
+        "p5-c-chaucer"
+      ],
+      "classification": "catalogue",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-e-23",
+      "subject": "w-a-preface-to-paradise-lost",
+      "predicate": "explicit_subject",
+      "object": "person:milton",
+      "claim_ids": [
+        "p5-c-preface-lecture"
+      ],
+      "classification": "catalogue",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-e-24",
+      "subject": "w-a-preface-to-paradise-lost",
+      "predicate": "examines",
+      "object": "concept:epic",
+      "claim_ids": [
+        "p5-c-epic"
+      ],
+      "classification": "scholarly_interpretation",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-e-25",
+      "subject": "person:spenser",
+      "predicate": "engages_literary_tradition_of",
+      "object": "person:chaucer",
+      "claim_ids": [
+        "p5-c-spenser-lineage"
+      ],
+      "classification": "secondary_context",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-e-26",
+      "subject": "person:milton",
+      "predicate": "documented_praise_of",
+      "object": "person:spenser",
+      "claim_ids": [
+        "p5-c-milton-lineage"
+      ],
+      "classification": "secondary_context",
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-e-27",
+      "subject": "concept:medieval-model",
+      "predicate": "historically_distinct_from",
+      "object": "concept:modern-astronomy",
+      "claim_ids": [
+        "p5-c-order",
+        "p5-c-modern"
+      ],
+      "classification": "editorial_comparison",
+      "spoiler": "none",
+      "release_eligible": false
+    }
+  ],
+  "models": [
+    {
+      "id": "p5-model-w73",
+      "type": "historical_manuscript_model",
+      "center": "Earth",
+      "outward": [
+        "Moon",
+        "Mercury",
+        "Venus",
+        "Sun",
+        "Mars",
+        "Jupiter",
+        "Saturn"
+      ],
+      "outer": "zodiac band in this wheel",
+      "source_ids": [
+        "p5-walters"
+      ],
+      "status": "catalogue description; not a scale model or modern astronomy"
+    },
+    {
+      "id": "p5-model-dante",
+      "type": "historical_literary_model",
+      "center": "Earth",
+      "outward": [
+        "Moon",
+        "Mercury",
+        "Venus",
+        "Sun",
+        "Mars",
+        "Jupiter",
+        "Saturn",
+        "Fixed Stars",
+        "Primum Mobile"
+      ],
+      "outer": "theological Empyrean not a physical planet; separate verification pending",
+      "source_ids": [
+        "p5-dante"
+      ],
+      "status": "scholarly reference; not every medieval model"
+    },
+    {
+      "id": "p5-model-modern",
+      "type": "modern_solar_system",
+      "center": "Sun (simplified; bodies orbit barycenters)",
+      "outward": [
+        "Mercury",
+        "Venus",
+        "Earth",
+        "Mars",
+        "Jupiter",
+        "Saturn",
+        "Uranus",
+        "Neptune"
+      ],
+      "moon": "Earth's natural satellite, not a planet",
+      "source_ids": [
+        "p5-nasa"
+      ],
+      "status": "modern astronomical context; schematic not scale"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "p5-ex-historical",
+      "title": "Read before judging",
+      "prompt": "Choose a public-domain older poem, record unfamiliar assumptions, locate a historical source, then distinguish understanding from endorsement.",
+      "claim_ids": [
+        "p5-c-history"
+      ],
+      "classification": "editorial_original",
+      "human_tested": false,
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-ex-semantic",
+      "title": "Semantic drift",
+      "prompt": "Compare two dated dictionary examples of a familiar word; propose a contextual reading and check it against the historical evidence.",
+      "claim_ids": [
+        "p5-c-words-context"
+      ],
+      "classification": "editorial_original",
+      "human_tested": false,
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-ex-verbicide",
+      "title": "Recover description",
+      "prompt": "Replace a vague approving or disapproving adjective in an original sentence with an observable description.",
+      "claim_ids": [
+        "p5-c-verbicide"
+      ],
+      "classification": "editorial_original",
+      "human_tested": false,
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-ex-reading",
+      "title": "Read twice",
+      "prompt": "Read a short authorized text once for information and once for form or sound; compare the experience without ranking the reader.",
+      "claim_ids": [
+        "p5-c-reading",
+        "p5-c-reread"
+      ],
+      "classification": "editorial_original",
+      "human_tested": false,
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-ex-cosmos",
+      "title": "Model comparison",
+      "prompt": "Draw a schematic from each catalogue and modern reference, label historical and scientific claims separately, and identify what each is meant to explain.",
+      "claim_ids": [
+        "p5-c-order",
+        "p5-c-variation",
+        "p5-c-modern"
+      ],
+      "classification": "editorial_original",
+      "human_tested": false,
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-ex-genre",
+      "title": "Epic and form",
+      "prompt": "Compare an original oral-style narration with an original written narration; note how delivery affects attention without asserting Lewis endorsed your example.",
+      "claim_ids": [
+        "p5-c-epic"
+      ],
+      "classification": "editorial_original",
+      "human_tested": false,
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-ex-lineage",
+      "title": "Trace a documented relationship",
+      "prompt": "Choose a person explicitly named in a collection contents; distinguish object of study, quotation, reported influence and mere thematic resemblance.",
+      "claim_ids": [
+        "p5-c-discarded-sources",
+        "p5-c-chaucer"
+      ],
+      "classification": "editorial_original",
+      "human_tested": false,
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-ex-hypothesis",
+      "title": "Test interpretation",
+      "prompt": "Use an original toy corpus of seven short texts. Predefine a motif count and compare against qualitative context; record counterexamples before deciding.",
+      "claim_ids": [
+        "p5-c-barrett-method",
+        "p5-c-barrett-limit",
+        "p5-c-ward-response"
+      ],
+      "classification": "editorial_original",
+      "human_tested": false,
+      "spoiler": "none",
+      "release_eligible": false
+    },
+    {
+      "id": "p5-ex-time",
+      "title": "Time and eternity",
+      "prompt": "Distinguish an imagined endless succession from an atemporal conception; compare only after reading legitimate philosophical sources.",
+      "claim_ids": [
+        "p5-c-augustine",
+        "p5-c-boethius"
+      ],
+      "classification": "editorial_original",
+      "human_tested": false,
+      "spoiler": "none",
+      "release_eligible": false
+    }
+  ],
+  "archive_candidates": [
+    {
+      "id": "p5-archive-mcpp-cl",
+      "source_ids": [
+        "p5-cambridge"
+      ],
+      "reference": "MCPP/CL",
+      "access": "finding aid only"
+    },
+    {
+      "id": "p5-media-great-divide-copy",
+      "source_ids": [
+        "p5-radio"
+      ],
+      "reference": "Dep. e. 562",
+      "event_year": 1955,
+      "relationship_to_prior_media": "possible same broadcast as m-4 on separate carrier; not a new unique recording",
+      "access": "closed",
+      "audio_reviewed": false,
+      "timestamp": null,
+      "rights": "link_only"
+    }
+  ],
+  "ward_review": {
+    "source_ids": [
+      "p5-ward",
+      "p5-barrett",
+      "p5-wardreply",
+      "p5-wardinterview",
+      "p5-alternative",
+      "p5-vii"
+    ],
+    "reported_counts": {
+      "supportive": 4,
+      "inconclusive": 1,
+      "unsupported": 2,
+      "total": 7
+    },
+    "interpretation": "Barrett's reported result, not our replication or measure of truth of Ward thesis",
+    "spoiler": "interpretive",
+    "required_work_ids": [
+      "w-the-lion-the-witch-and-the-wardrobe",
+      "w-prince-caspian",
+      "w-the-voyage-of-the-dawn-treader",
+      "w-the-silver-chair",
+      "w-the-horse-and-his-boy",
+      "w-the-magician-s-nephew",
+      "w-the-last-battle"
+    ],
+    "full_ward_reply_read": false
+  },
+  "audit": {
+    "scope": "All categories structurally reviewed; 12 of 29 source records revisited at varying levels; other 17 not freshly reopened; no assertion of full claim-level verification",
+    "sources": [
+      {
+        "id": "p4-loc",
+        "status": "blocked"
+      },
+      {
+        "id": "p4-hc",
+        "status": "page_reopened"
+      },
+      {
+        "id": "p4-brown",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p4-msu",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p4-ward",
+        "status": "search_extract_direct_blocked"
+      },
+      {
+        "id": "p4-vii",
+        "status": "page_reopened"
+      },
+      {
+        "id": "p4-barrett",
+        "status": "journal_blocked_author_uploaded_alternative_read"
+      },
+      {
+        "id": "p4-wardreply",
+        "status": "page_reopened"
+      },
+      {
+        "id": "p4-space",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p4-silent",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p4-perelandra",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p4-strength",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p4-cosmic",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p4-faces",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p4-regress",
+        "status": "search_extract"
+      },
+      {
+        "id": "p4-boxen",
+        "status": "page_reopened"
+      },
+      {
+        "id": "p4-screwtape",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p4-screwtapedate",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p4-divorce",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p4-divorceframe",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p4-myth",
+        "status": "page_reopened"
+      },
+      {
+        "id": "p4-stories",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p4-fairy",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p4-essayindex",
+        "status": "search_extract"
+      },
+      {
+        "id": "p4-bluspels",
+        "status": "page_reopened"
+      },
+      {
+        "id": "p4-macdonald",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p4-tolkien",
+        "status": "not_reopened"
+      },
+      {
+        "id": "p4-barfield",
+        "status": "page_reopened"
+      },
+      {
+        "id": "p4-alt",
+        "status": "not_reopened"
+      }
+    ],
+    "claims": [
+      {
+        "id": "p4-c-orders",
+        "status": "revisited_at_source_record_scope_no_full_passage_check"
+      },
+      {
+        "id": "p4-c-publisher-order",
+        "status": "revisited_at_source_record_scope_no_full_passage_check"
+      },
+      {
+        "id": "p4-c-qualified",
+        "status": "retained_unreverified"
+      },
+      {
+        "id": "p4-c-supposal",
+        "status": "retained_unreverified"
+      },
+      {
+        "id": "p4-c-fairy",
+        "status": "retained_unreverified"
+      },
+      {
+        "id": "p4-c-ward",
+        "status": "retain_contested_not_authorial_intent"
+      },
+      {
+        "id": "p4-c-barrett",
+        "status": "superseded_access_scope_by_p5_barrett_method_result_limit"
+      },
+      {
+        "id": "p4-c-reply",
+        "status": "revisited_at_source_record_scope_no_full_passage_check"
+      },
+      {
+        "id": "p4-c-overlap",
+        "status": "revisited_at_source_record_scope_no_full_passage_check"
+      },
+      {
+        "id": "p4-c-trilogy",
+        "status": "retained_unreverified"
+      },
+      {
+        "id": "p4-c-voyage",
+        "status": "retained_unreverified"
+      },
+      {
+        "id": "p4-c-perelandra",
+        "status": "retained_unreverified"
+      },
+      {
+        "id": "p4-c-power",
+        "status": "retained_unreverified"
+      },
+      {
+        "id": "p4-c-preface",
+        "status": "retained_unreverified"
+      },
+      {
+        "id": "p4-c-psyche",
+        "status": "retained_unreverified"
+      },
+      {
+        "id": "p4-c-faces-reading",
+        "status": "retained_unreverified"
+      },
+      {
+        "id": "p4-c-regress",
+        "status": "revisited_at_source_record_scope_no_full_passage_check"
+      },
+      {
+        "id": "p4-c-divorce",
+        "status": "retained_unreverified"
+      },
+      {
+        "id": "p4-c-divorce-serial",
+        "status": "retained_unreverified"
+      },
+      {
+        "id": "p4-c-screwtape-serial",
+        "status": "retained_unreverified"
+      },
+      {
+        "id": "p4-c-screwtape-book",
+        "status": "retained_unreverified"
+      },
+      {
+        "id": "p4-c-screwtape-voice",
+        "status": "split_metadata_from_editorial_attribution_rule"
+      },
+      {
+        "id": "p4-c-boxen",
+        "status": "revisited_at_source_record_scope_no_full_passage_check"
+      },
+      {
+        "id": "p4-c-myth",
+        "status": "revisited_at_source_record_scope_no_full_passage_check"
+      },
+      {
+        "id": "p4-c-myth-date",
+        "status": "revisited_at_source_record_scope_no_full_passage_check"
+      },
+      {
+        "id": "p4-c-stories",
+        "status": "retained_unreverified"
+      },
+      {
+        "id": "p4-c-meaning",
+        "status": "revisited_at_source_record_scope_no_full_passage_check"
+      },
+      {
+        "id": "p4-c-meaning-date",
+        "status": "publication_year_not_composition_date"
+      },
+      {
+        "id": "p4-c-macdonald",
+        "status": "retained_unreverified"
+      },
+      {
+        "id": "p4-c-tolkien",
+        "status": "retained_unreverified"
+      },
+      {
+        "id": "p4-c-barfield",
+        "status": "revisited_at_source_record_scope_no_full_passage_check"
+      },
+      {
+        "id": "p4-c-fantasy",
+        "status": "retained_unreverified"
+      },
+      {
+        "id": "p4-c-discarded",
+        "status": "revisited_at_source_record_scope_no_full_passage_check"
+      }
+    ],
+    "works": [
+      {
+        "id": "w-the-lion-the-witch-and-the-wardrobe",
+        "status": "retain_discovery_scope"
+      },
+      {
+        "id": "w-prince-caspian",
+        "status": "retain_discovery_scope"
+      },
+      {
+        "id": "w-the-voyage-of-the-dawn-treader",
+        "status": "retain_discovery_scope"
+      },
+      {
+        "id": "w-the-silver-chair",
+        "status": "retain_discovery_scope"
+      },
+      {
+        "id": "w-the-horse-and-his-boy",
+        "status": "retain_discovery_scope"
+      },
+      {
+        "id": "w-the-magician-s-nephew",
+        "status": "retain_discovery_scope"
+      },
+      {
+        "id": "w-the-last-battle",
+        "status": "retain_discovery_scope"
+      },
+      {
+        "id": "w-out-of-the-silent-planet",
+        "status": "retain_discovery_scope"
+      },
+      {
+        "id": "w-perelandra",
+        "status": "retain_discovery_scope"
+      },
+      {
+        "id": "w-that-hideous-strength",
+        "status": "retain_discovery_scope"
+      },
+      {
+        "id": "w-till-we-have-faces",
+        "status": "retain_discovery_scope"
+      },
+      {
+        "id": "w-the-great-divorce",
+        "status": "retain_discovery_scope"
+      },
+      {
+        "id": "w-the-pilgrim-s-regress",
+        "status": "retain_discovery_scope"
+      },
+      {
+        "id": "w-the-screwtape-letters",
+        "status": "retain_discovery_scope"
+      },
+      {
+        "id": "w-boxen",
+        "status": "retain_discovery_scope"
+      }
+    ],
+    "components": [
+      {
+        "id": "essay:myth-became-fact",
+        "status": "retain_locator_limits"
+      },
+      {
+        "id": "essay:bluspels",
+        "status": "retain_locator_limits"
+      },
+      {
+        "id": "essay:fairy-stories",
+        "status": "retain_locator_limits"
+      },
+      {
+        "id": "essay:on-stories",
+        "status": "retain_locator_limits"
+      }
+    ],
+    "chronology": [
+      {
+        "index": 0,
+        "work_id": "w-boxen",
+        "status": "retain_reported_event_not_authenticated"
+      },
+      {
+        "index": 1,
+        "work_id": "w-the-screwtape-letters",
+        "status": "retain_reported_event_not_authenticated"
+      },
+      {
+        "index": 2,
+        "work_id": "w-the-screwtape-letters",
+        "status": "retain_reported_event_not_authenticated"
+      },
+      {
+        "index": 3,
+        "work_id": "w-the-screwtape-letters",
+        "status": "retain_reported_event_not_authenticated"
+      },
+      {
+        "index": 4,
+        "work_id": "w-the-great-divorce",
+        "status": "retain_reported_event_not_authenticated"
+      },
+      {
+        "index": 5,
+        "work_id": "w-the-lion-the-witch-and-the-wardrobe",
+        "status": "retain_reported_event_not_authenticated"
+      },
+      {
+        "index": 6,
+        "work_id": "w-prince-caspian",
+        "status": "retain_reported_event_not_authenticated"
+      },
+      {
+        "index": 7,
+        "work_id": "w-the-voyage-of-the-dawn-treader",
+        "status": "retain_reported_event_not_authenticated"
+      },
+      {
+        "index": 8,
+        "work_id": "w-the-silver-chair",
+        "status": "retain_reported_event_not_authenticated"
+      },
+      {
+        "index": 9,
+        "work_id": "w-the-horse-and-his-boy",
+        "status": "retain_reported_event_not_authenticated"
+      },
+      {
+        "index": 10,
+        "work_id": "w-the-magician-s-nephew",
+        "status": "retain_reported_event_not_authenticated"
+      },
+      {
+        "index": 11,
+        "work_id": "w-the-last-battle",
+        "status": "retain_reported_event_not_authenticated"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "w-the-lion-the-witch-and-the-wardrobe",
+        "status": "retain"
+      },
+      {
+        "id": "w-prince-caspian",
+        "status": "retain"
+      },
+      {
+        "id": "w-the-voyage-of-the-dawn-treader",
+        "status": "retain"
+      },
+      {
+        "id": "w-the-silver-chair",
+        "status": "retain"
+      },
+      {
+        "id": "w-the-horse-and-his-boy",
+        "status": "retain"
+      },
+      {
+        "id": "w-the-magician-s-nephew",
+        "status": "retain"
+      },
+      {
+        "id": "w-the-last-battle",
+        "status": "retain"
+      },
+      {
+        "id": "w-out-of-the-silent-planet",
+        "status": "retain"
+      },
+      {
+        "id": "w-perelandra",
+        "status": "retain"
+      },
+      {
+        "id": "w-that-hideous-strength",
+        "status": "retain"
+      },
+      {
+        "id": "w-till-we-have-faces",
+        "status": "retain"
+      },
+      {
+        "id": "w-the-great-divorce",
+        "status": "retain"
+      },
+      {
+        "id": "w-the-pilgrim-s-regress",
+        "status": "retain"
+      },
+      {
+        "id": "w-the-screwtape-letters",
+        "status": "retain"
+      },
+      {
+        "id": "w-boxen",
+        "status": "retain"
+      },
+      {
+        "id": "series:narnia",
+        "status": "retain"
+      },
+      {
+        "id": "series:ransom",
+        "status": "retain"
+      },
+      {
+        "id": "person:macdonald",
+        "status": "retain"
+      },
+      {
+        "id": "person:tolkien",
+        "status": "retain"
+      },
+      {
+        "id": "person:dyson",
+        "status": "retain"
+      },
+      {
+        "id": "person:barfield",
+        "status": "retain"
+      },
+      {
+        "id": "person:lewis",
+        "status": "retain"
+      },
+      {
+        "id": "concept:supposal",
+        "status": "retain"
+      },
+      {
+        "id": "concept:pilgrimage",
+        "status": "retain"
+      },
+      {
+        "id": "concept:ethical-power",
+        "status": "retain"
+      },
+      {
+        "id": "concept:myth",
+        "status": "retain"
+      },
+      {
+        "id": "concept:meaning",
+        "status": "retain"
+      },
+      {
+        "id": "concept:reason",
+        "status": "retain"
+      },
+      {
+        "id": "concept:allegory",
+        "status": "retain"
+      },
+      {
+        "id": "concept:medieval-cosmos",
+        "status": "retain"
+      },
+      {
+        "id": "concept:fictional-voice",
+        "status": "retain"
+      },
+      {
+        "id": "concept:classical-myth",
+        "status": "retain"
+      },
+      {
+        "id": "concept:collaborative-worldbuilding",
+        "status": "retain"
+      },
+      {
+        "id": "concept:spiritual-imagination",
+        "status": "retain"
+      },
+      {
+        "id": "concept:conversion",
+        "status": "retain"
+      },
+      {
+        "id": "concept:afterlife-imagining",
+        "status": "retain"
+      },
+      {
+        "id": "hypothesis:ward",
+        "status": "retain"
+      },
+      {
+        "id": "planet:jupiter",
+        "status": "retain"
+      },
+      {
+        "id": "planet:mars",
+        "status": "retain"
+      },
+      {
+        "id": "planet:sol",
+        "status": "retain"
+      },
+      {
+        "id": "planet:luna",
+        "status": "retain"
+      },
+      {
+        "id": "planet:mercury",
+        "status": "retain"
+      },
+      {
+        "id": "planet:venus",
+        "status": "retain"
+      },
+      {
+        "id": "planet:saturn",
+        "status": "retain"
+      },
+      {
+        "id": "essay:bluspels",
+        "status": "retain"
+      },
+      {
+        "id": "essay:myth-became-fact",
+        "status": "retain"
+      },
+      {
+        "id": "essay:fairy-stories",
+        "status": "retain"
+      },
+      {
+        "id": "essay:on-stories",
+        "status": "retain"
+      },
+      {
+        "id": "w-the-abolition-of-man",
+        "status": "correct_type_to_work"
+      },
+      {
+        "id": "w-the-discarded-image",
+        "status": "correct_type_to_work"
+      }
+    ],
+    "edges": [
+      {
+        "id": "p4-edge-1",
+        "status": "retain_provisional"
+      },
+      {
+        "id": "p4-edge-2",
+        "status": "attach_new_barrett_receipts_and_gate_all_views"
+      },
+      {
+        "id": "p4-edge-3",
+        "status": "retain_provisional"
+      },
+      {
+        "id": "p4-edge-4",
+        "status": "attach_new_barrett_receipts_and_gate_all_views"
+      },
+      {
+        "id": "p4-edge-5",
+        "status": "retain_provisional"
+      },
+      {
+        "id": "p4-edge-6",
+        "status": "attach_new_barrett_receipts_and_gate_all_views"
+      },
+      {
+        "id": "p4-edge-7",
+        "status": "retain_provisional"
+      },
+      {
+        "id": "p4-edge-8",
+        "status": "attach_new_barrett_receipts_and_gate_all_views"
+      },
+      {
+        "id": "p4-edge-9",
+        "status": "retain_provisional"
+      },
+      {
+        "id": "p4-edge-10",
+        "status": "attach_new_barrett_receipts_and_gate_all_views"
+      },
+      {
+        "id": "p4-edge-11",
+        "status": "retain_provisional"
+      },
+      {
+        "id": "p4-edge-12",
+        "status": "attach_new_barrett_receipts_and_gate_all_views"
+      },
+      {
+        "id": "p4-edge-13",
+        "status": "retain_provisional"
+      },
+      {
+        "id": "p4-edge-14",
+        "status": "attach_new_barrett_receipts_and_gate_all_views"
+      },
+      {
+        "id": "p4-edge-15",
+        "status": "retain_provisional"
+      },
+      {
+        "id": "p4-edge-16",
+        "status": "retain_provisional"
+      },
+      {
+        "id": "p4-edge-17",
+        "status": "retain_provisional"
+      },
+      {
+        "id": "p4-edge-18",
+        "status": "retain_provisional"
+      },
+      {
+        "id": "p4-edge-19",
+        "status": "retain_provisional"
+      },
+      {
+        "id": "p4-edge-20",
+        "status": "retain_provisional"
+      },
+      {
+        "id": "p4-edge-21",
+        "status": "retain_provisional"
+      },
+      {
+        "id": "p4-edge-22",
+        "status": "retain_provisional"
+      },
+      {
+        "id": "p4-edge-23",
+        "status": "add_both_endpoint_work_clearances"
+      },
+      {
+        "id": "p4-edge-24",
+        "status": "retain_provisional"
+      },
+      {
+        "id": "p4-edge-25",
+        "status": "retain_provisional"
+      },
+      {
+        "id": "p4-edge-26",
+        "status": "retain_provisional"
+      },
+      {
+        "id": "p4-edge-27",
+        "status": "retain_provisional"
+      },
+      {
+        "id": "p4-edge-28",
+        "status": "retain_provisional"
+      },
+      {
+        "id": "p4-edge-29",
+        "status": "retain_provisional"
+      },
+      {
+        "id": "p4-edge-30",
+        "status": "retain_provisional"
+      },
+      {
+        "id": "p4-edge-31",
+        "status": "retain_provisional"
+      },
+      {
+        "id": "p4-edge-32",
+        "status": "retain_provisional"
+      },
+      {
+        "id": "p4-edge-33",
+        "status": "retain_provisional"
+      },
+      {
+        "id": "p4-edge-34",
+        "status": "retain_provisional"
+      },
+      {
+        "id": "p4-edge-35",
+        "status": "retain_provisional"
+      },
+      {
+        "id": "p4-edge-36",
+        "status": "retain_provisional"
+      },
+      {
+        "id": "p4-edge-37",
+        "status": "retain_provisional"
+      }
+    ],
+    "pathways": [
+      {
+        "id": "p4-path-first",
+        "status": "retain_editorial_or_publisher_order"
+      },
+      {
+        "id": "p4-path-chron",
+        "status": "retain_editorial_or_publisher_order"
+      },
+      {
+        "id": "p4-path-cosmic",
+        "status": "retain_editorial_or_publisher_order"
+      },
+      {
+        "id": "p4-path-voice",
+        "status": "retain_editorial_or_publisher_order"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "p4-ex-wonder",
+        "status": "retain_untested"
+      },
+      {
+        "id": "p4-ex-supposal",
+        "status": "retain_untested"
+      },
+      {
+        "id": "p4-ex-planet",
+        "status": "gate_external_readings_for_spoilers"
+      },
+      {
+        "id": "p4-ex-voice",
+        "status": "retain_untested"
+      },
+      {
+        "id": "p4-ex-myth",
+        "status": "retain_untested"
+      },
+      {
+        "id": "p4-ex-power",
+        "status": "retain_untested"
+      },
+      {
+        "id": "p4-ex-classical",
+        "status": "retain_untested"
+      },
+      {
+        "id": "p4-ex-childhood",
+        "status": "retain_untested"
+      },
+      {
+        "id": "p4-ex-reading-order",
+        "status": "retain_untested"
+      }
+    ],
+    "tests": [
+      {
+        "name": "default suppresses every interpretive edge",
+        "status": "rerun_inherited_semantics_below; not production security"
+      },
+      {
+        "name": "unknown denies",
+        "status": "rerun_inherited_semantics_below; not production security"
+      },
+      {
+        "name": "single completed work reveals only eligible edges",
+        "status": "rerun_inherited_semantics_below; not production security"
+      },
+      {
+        "name": "both orders are permutations",
+        "status": "rerun_inherited_semantics_below; not production security"
+      },
+      {
+        "name": "unique IDs and evidence joins",
+        "status": "rerun_inherited_semantics_below; not production security"
+      },
+      {
+        "name": "empty release",
+        "status": "rerun_inherited_semantics_below; not production security"
+      }
+    ]
+  },
+  "correction_overlay": {
+    "node_types": [
+      {
+        "id": "w-the-abolition-of-man",
+        "prior_type": "w-the-abolition-of-man",
+        "new_type": "work"
+      },
+      {
+        "id": "w-the-discarded-image",
+        "prior_type": "w-the-discarded-image",
+        "new_type": "work"
+      }
+    ],
+    "projection": "omit raw ward_hypothesis field; default allowlist explicit fields; filter before emitting; external sources need independent spoiler clearance; no raw research object in browser",
+    "cross_work": "p4-edge-23 requires both endpoints",
+    "release_allowlist": []
+  },
+  "validation": {
+    "tests": [
+      {
+        "name": "inherited default denies interpretive edges",
+        "pass": true
+      },
+      {
+        "name": "inherited unknown denied",
+        "pass": true
+      },
+      {
+        "name": "inherited single work reveal",
+        "pass": true
+      },
+      {
+        "name": "inherited order permutations",
+        "pass": true
+      },
+      {
+        "name": "inherited graph/evidence joins",
+        "pass": true
+      },
+      {
+        "name": "inherited release empty",
+        "pass": true
+      },
+      {
+        "name": "new source and claim joins",
+        "pass": true
+      },
+      {
+        "name": "new IDs unique",
+        "pass": true
+      },
+      {
+        "name": "raw planetary mapping absent from safe book projection",
+        "pass": true
+      },
+      {
+        "name": "no planetary links before work clearance",
+        "pass": true
+      },
+      {
+        "name": "one completion shows one planetary edge",
+        "pass": true
+      },
+      {
+        "name": "all seven reveal seven",
+        "pass": true
+      },
+      {
+        "name": "cross-work requires both",
+        "pass": true
+      },
+      {
+        "name": "no external source links in default projection",
+        "pass": true
+      },
+      {
+        "name": "modern classification distinct",
+        "pass": true
+      }
+    ],
+    "scope": "In-memory reference checks only; no executable production projector or adversarial browser tests; tests do not establish source or scholarly truth."
+  },
+  "release_allowlist": [],
+  "gaps": [
+    "Eleven works scoped, only four publisher excerpts inspected, not complete books. Discarded Image content beyond catalogue not verified; standalone Image and Imagination essay not read.",
+    "Barrett author-uploaded HTML selected passages read; journal PDF blocked, no replication. Ward reply blocked; interview and independent critical essay used instead; Ward full book not read.",
+    "No complete medieval primary text review; Plato extract and Boethius locator only. Historical model is illustrative and not scale or uniform across cultures.",
+    "Primary manuscript images not inspected. Cambridge and Oxford collection descriptions only; no archival item request.",
+    "17 inherited source records not reopened; no exhaustive claim-level audit, no human tests or production UI; private Neon ZIP not rehashed.",
+    "No rights clearance, no publication projection."
+  ]
+}
